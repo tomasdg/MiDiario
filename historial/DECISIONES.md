@@ -146,3 +146,9 @@ Origen: este repositorio es un fork de El Diario de Yrigoyen. Se conservan las r
 ## Fe de erratas pendiente
 
 (ninguna)
+
+## Datos de respaldo — 29 de noviembre de 2026
+
+- Edición Nº 33: WebFetch otra vez no pudo leer DolarApi, las dos URLs de MET Norway ni el SMN (permiso no concedido a tiempo en la corrida programada). Dólar de cierre del viernes 27 según La Nación (vivo, 17:55) y Que Pasa Salta ($ 1.575 / $ 1.625), venta coincidente con MinutoYA y Panorama Directo; sin variación contra la Nº 32. Clima: SMN vía Crónica (28/11) para los cuatro días, coincidente con La Nación (29/11) para hoy y con Derecha Diario; sin lluvia en mm para martes y miércoles.
+- Como en ediciones anteriores, WebFetch sólo abrió URLs aparecidas en resultados de WebSearch; varias notas se apoyan en medios secundarios (AI.info, News for Agent, CVE Brief) y la nota principal en TechCrunch más la publicación de Edwin Arbus que cita.
+- Claude Tip: el plazo de 30 días de /loop (2.1.330) se verificó en Claude Updates y AI Drops; la guía oficial de tareas programadas que devuelve WebFetch todavía dice 7 días, así que el tip aclara que las tareas creadas antes de esa versión siguen venciendo a los 7.

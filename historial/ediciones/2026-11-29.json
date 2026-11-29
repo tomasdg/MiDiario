@@ -10,6 +10,167 @@
         "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
         "https://x.com/edwinarbus/status/2126507795642187855"
       ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Google Research publica seis trabajos de matemática hechos por un agente sobre Gemini 4",
+      "urls": [
+        "https://ai.info/news/google-research-six-cogentic-mathematics-papers",
+        "https://github.com/google-research/google-research/tree/master/cogentic_research_papers"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Claude aprobó casi la mitad de los parches equivocados que le dieron a revisar",
+      "urls": [
+        "https://ai.info/news/claude-code-reviewers-wrong-patches-effort-study",
+        "https://arxiv.org/html/2611.33639v1"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Sarvam gastará hasta US$ 200 millones en un modelo de un billón de parámetros",
+      "urls": [
+        "https://newsforagent.com/news/2026-11-28/sarvam-ai-trillion-parameter-model-cost"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Foxconn presenta un modelo de IA que entra en un solo servidor",
+      "urls": [
+        "https://ai.info/news/foxbrain-v21-single-server-taiwan-ai-benchmark"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "BharatGen libera Patram 1.5, un modelo abierto que lee documentos como imágenes",
+      "urls": [
+        "https://ai.info/news/bharatgen-patram-1-5-open-document-model",
+        "https://huggingface.co/bharatgenai/Patram1.5-7B"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "Kimi regala hasta US$ 20.000 en créditos a investigadores",
+      "urls": [
+        "https://ai.info/news/kimi-science-researchers-free-api-credits"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "El Black Friday online deja un récord de US$ 13.100 millones en Estados Unidos",
+      "urls": [
+        "https://www.marketreview.com/news/black-friday-online-spending-2026/",
+        "https://www.forbes.com/sites/joanverdon/2026/11/28/black-friday-isnt-dead-but-definitely-different-as-ai-and-online-grow/",
+        "https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Shopify procesó US$ 2,3 millones por minuto y triplicó las ventas hechas por agentes",
+      "urls": [
+        "https://newsforagent.com/news/2026-11-28/shopify-ai-agents-black-friday-sales"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Accertify: las transacciones de Black Friday crecieron 24% y Muse dominó las compras por agentes",
+      "urls": [
+        "https://newsforagent.com/news/2026-11-28/accertify-black-friday-volume-risk"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Más de 100.000 inversores indios quisieron reservar acciones de Anthropic en horas",
+      "urls": [
+        "https://newsforagent.com/news/2026-11-28/groww-anthropic-ipo-pre-orders"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Tom Blomfield, cofundador de Monzo, se habría ido de Anthropic a los cinco meses",
+      "urls": [
+        "https://ai.info/news/tom-blomfield-reportedly-leaves-anthropic"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Una integradora japonesa vende 200 servidores Nvidia por US$ 42,5 millones",
+      "urls": [
+        "https://ai.info/news/woodman-200-blackwell-gpu-servers-order"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "La app de viajes Namma Yatri suma fondos de la fundación de Michael Dell",
+      "urls": [
+        "https://techstartups.com/2026/11/27/startup-funding-news-today-november-27-2026-altair-semiconductor-zerith-vector-singularity-more/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Hackers entran a la nube de la Fuerza Aérea de Estados Unidos",
+      "urls": [
+        "https://gizmodo.com/hackers-broke-into-the-u-s-air-forces-cloud-systems-2000846174",
+        "https://bytebrief.ai/brief/2026-11-28"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Irán habría usado Starlink para dirigir ataques con drones contra Estados Unidos",
+      "urls": [
+        "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Atacan una falla de Drupal que deja tomar un sitio por el instalador",
+      "urls": [
+        "https://cvebrief.com/cve/cve-2026-136716/",
+        "https://www.drupal.org/sa-core-2026-019"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Una falla de Vertex AI dejaba leer y escribir en chats ajenos",
+      "urls": [
+        "https://cvebrief.com/cve/cve-2026-85258/",
+        "https://docs.cloud.google.com/vertex-ai/docs/release-notes#April_13_2026"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "GeoServer, también en la lista de fallas atacadas",
+      "urls": [
+        "https://cvebrief.com/cve/cve-2026-120705/"
+      ]
     }
-  ]
+  ],
+  "glosario": [
+    "Equilibrio de Nash",
+    "Plano de control (control plane)",
+    "Tasa de conversión",
+    "Reconocimiento óptico de caracteres (OCR)"
+  ],
+  "claude_tip": {
+    "titulo": "Dejá un /loop vigilando algo durante un mes",
+    "urls": [
+      "https://www.claudeupdates.dev/version/2.1.330",
+      "https://getaidrops.com/claude/changelog/2.1.330",
+      "https://code.claude.com/docs/en/scheduled-tasks.md"
+    ]
+  },
+  "dolar_oficial": {
+    "compra": 1575,
+    "venta": 1625,
+    "fecha": "2026-11-29"
+  },
+  "fuentes_datos": [
+    "SMN vía Crónica (28/11) y La Nación (29/11)",
+    "La Nación y Que Pasa Salta, coincidentes (DolarApi no respondió)"
+  ],
+  "preflight": {
+    "ok": true,
+    "generado": "2026-11-29T09:09:03.566Z"
+  }
 }

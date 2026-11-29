@@ -1,0 +1,110 @@
+{
+  "generado": "2026-11-29T09:09:03.566Z",
+  "edicion": {
+    "numero": 33,
+    "fecha": "2026-11-29",
+    "cierre": "2026-11-29T05:45:00-03:00",
+    "lugar": "Villa Urquiza, Buenos Aires",
+    "papel": "A4"
+  },
+  "ok": true,
+  "pasos": {
+    "esquema": {
+      "ok": true,
+      "errores": []
+    },
+    "contenido": {
+      "ok": true,
+      "errores": [],
+      "avisos": []
+    },
+    "ajuste": {
+      "cuerpos": [
+        8.5,
+        8.5,
+        8.75,
+        8.5
+      ],
+      "iteraciones": 4
+    },
+    "geometria": {
+      "paginas": 4,
+      "errores": [],
+      "avisos": []
+    },
+    "densidad": [
+      {
+        "pagina": 1,
+        "ocupacion": 0.831,
+        "mayor_rectangulo_vacio": 0.053,
+        "hueco_mm": {
+          "x": 129,
+          "y": 209,
+          "ancho": 57,
+          "alto": 48
+        },
+        "ok": true
+      },
+      {
+        "pagina": 2,
+        "ocupacion": 0.89,
+        "mayor_rectangulo_vacio": 0.042,
+        "hueco_mm": {
+          "x": 129,
+          "y": 233,
+          "ancho": 57,
+          "alto": 38
+        },
+        "ok": true
+      },
+      {
+        "pagina": 3,
+        "ocupacion": 0.941,
+        "mayor_rectangulo_vacio": 0.015,
+        "hueco_mm": {
+          "x": 29,
+          "y": 5,
+          "ancho": 157,
+          "alto": 5
+        },
+        "ok": true
+      },
+      {
+        "pagina": 4,
+        "ocupacion": 0.861,
+        "mayor_rectangulo_vacio": 0.034,
+        "hueco_mm": {
+          "x": 62,
+          "y": 243,
+          "ancho": 62,
+          "alto": 29
+        },
+        "ok": true
+      }
+    ],
+    "paginas": {
+      "esperadas": 4,
+      "renderizadas": 4,
+      "en_rango": true
+    },
+    "revision_visual": {
+      "estado": "aprobada",
+      "fecha": "2026-11-29T06:45:00-03:00",
+      "hallazgos": [
+        "Página 2: el pie de fuente de la nota de revisores de código quedaba separado arriba de la columna 2.",
+        "Página 2: el recuadro Claude Tips se salía del área útil en la primera maqueta (sobraban unas 160 palabras)",
+        "Página 4: la última nota desbordaba la columna en la primera maqueta"
+      ],
+      "correcciones": [
+        "Se acortó la nota de revisores; el pie quedó con su texto.",
+        "Se pasó a empresas el dato de tráfico de IA de Adobe (dentro de la nota de Black Friday) y se sacó el breve de SenseTime.",
+        "Se sacó la nota de análisis sobre apagones (Cynthia Kaiser)."
+      ],
+      "resultado": "Sin superposiciones, sin texto cortado, títulos pegados a su texto, tablas alineadas, iconos visibles, sin huecos no intencionales; encabezado, pie y número de página en las cuatro páginas."
+    },
+    "texto_pdf": {
+      "estado": "no_implementado"
+    }
+  },
+  "pdf": "/home/claude/midiario/ediciones/2026-11-29/De-Villa-Urquiza-al-Mundo-N33-2026-11-29.pdf"
+}
