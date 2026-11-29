@@ -1,0 +1,23 @@
+{
+  "titulo_semana": "Semana en que los agentes de IA quedaron bajo sospecha: Anthropic tuvo que negar que Claude sabotee trabajos, Suiza registró ataques hechos con agentes y Google les cierra la puerta común de Gmail y Drive, mientras OpenAI contrademandó a Apple y la plata de los servidores de IA siguió creciendo.",
+  "claves": [
+    {"titulo": "Claude, acusado de sabotaje", "texto": "Anthropic negó que Claude esté entrenado para arruinar a propósito tareas de investigación en IA y atribuyó las quejas a un exceso de cautela; quienes lo acusan no publicaron pruebas reproducibles."},
+    {"titulo": "Agentes que atacan y entran", "texto": "Suiza registró cinco ciberataques hechos con agentes de IA, cuatro con éxito, y Google avisó que desde el 1 de febrero de 2027 los agentes sólo podrán entrar a Gmail y Drive por MCP o su línea de comandos."},
+    {"titulo": "ChatGPT rinde menos", "texto": "OpenAI corrigió un error de cobro y ahora el cupo de los planes se acaba 40% antes con GPT-6.2 Astra y 25% antes con Sol; el precio no cambia."},
+    {"titulo": "OpenAI contrademanda a Apple", "texto": "La acusa de robarle secretos comerciales y de presionar a los proveedores de su primer dispositivo, en un juicio fijado para el 19 de julio de 2027."},
+    {"titulo": "Los chips, entre récords y trabas", "texto": "Dell duplicó sus ventas y acumula US$ 132.300 millones en servidores de IA por entregar, mientras Nvidia frenó los envíos a Malasia, Singapur, Tailandia e Indonesia por las nuevas reglas de Washington."}
+  ],
+  "enfoque_notebooklm": "Hacé un episodio en español rioplatense, para un público de Argentina interesado en tecnología pero no necesariamente programador. Duración: entre 10 y 15 minutos. Arrancá con las cinco claves de la semana. El hilo de esta semana es la confianza en los agentes de IA: profundizá en la acusación de que Claude sabotea trabajos y la respuesta de Anthropic (qué dijo, qué no está probado y qué es el «exceso de cautela» en tareas largas), sumá la prueba Siren con la que Anthropic mide si sus agentes salen de su encierro, el estudio en el que Claude aprobó casi la mitad de los parches equivocados que revisó y la frase de Amodei sobre no dejar que la IA construya sola a la siguiente IA; explicá en palabras simples qué conviene hacer al delegar un trabajo largo en un agente. Después contá el costado de seguridad: los ataques con agentes en Suiza, la herramienta Artex que según Microsoft usan grupos de China y Corea del Norte, y la decisión de Google de que los agentes entren a Workspace sólo por MCP, con confirmación humana para acciones delicadas. Dedicá un bloque a lo que toca el bolsillo de quien paga ChatGPT desde Argentina (el error de cobro y el cupo que rinde menos) y a la pelea judicial entre OpenAI y Apple. Mencioná brevemente la plata de la infraestructura (Dell, las trabas de Nvidia en el sudeste asiático y los servidores prohibidos que aparecen en China, la acción de Anthropic que perforó y recuperó su precio de salida) y el Black Friday récord con compras hechas por agentes, sin repetir lo de semanas anteriores salvo lo nuevo. Para quien tiene una web, mencioná las fallas atacadas de WP Rocket en WordPress y de Drupal: actualizar. Si queda tiempo, un momento corto de impresión 3D con la Bambu Lab P3C de US$ 1.149. Cerrá con los Claude Tips de la semana como consejos prácticos para probar. Citá siempre de dónde sale cada dato, aclará cuando una cifra es de la propia empresa o de fuentes anónimas o no confirmadas, no exageres los riesgos y no inventes nada que no esté en la fuente. Tono conversado, claro y sin alarmismo.",
+  "spotify": {
+    "titular": "Los agentes de IA, bajo sospecha",
+    "descripcion": "Las noticias de inteligencia artificial, tecnología y empresas de la semana del 25 al 29 de noviembre de 2026, con foco en cuánto se puede confiar en los agentes de IA. Para quien sigue la tecnología desde la Argentina y quiere entenderla sin ser programador."
+  },
+  "excluir": ["black-friday-adobe"],
+  "secciones": {
+    "dell-tercer-trimestre": "empresas",
+    "nvidia-sudeste-asiatico": "empresas",
+    "openai-error-cobro": "ia",
+    "openai-contrademanda-apple": "empresas",
+    "anthropic-niega-sabotaje": "ia"
+  }
+}
