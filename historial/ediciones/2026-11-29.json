@@ -1,0 +1,15 @@
+{
+  "numero": 33,
+  "fecha": "2026-11-29",
+  "cierre": "2026-11-29T05:45:00-03:00",
+  "temas": [
+    {
+      "seccion": "principal",
+      "titulo": "Anthropic niega que Claude esté entrenado para sabotear trabajos y culpa al exceso de cautela",
+      "urls": [
+        "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "https://x.com/edwinarbus/status/2126507795642187855"
+      ]
+    }
+  ]
+}
