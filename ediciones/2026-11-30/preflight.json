@@ -1,0 +1,112 @@
+{
+  "generado": "2026-11-30T09:13:00.714Z",
+  "edicion": {
+    "numero": 34,
+    "fecha": "2026-11-30",
+    "cierre": "2026-11-30T05:45:00-03:00",
+    "lugar": "Villa Urquiza, Buenos Aires",
+    "papel": "A4"
+  },
+  "ok": true,
+  "pasos": {
+    "esquema": {
+      "ok": true,
+      "errores": []
+    },
+    "contenido": {
+      "ok": true,
+      "errores": [],
+      "avisos": [
+        {
+          "tipo": "fuente_ya_usada",
+          "url": "https://stocktwits.com/news-articles/markets/equity/adbe-stock-on-track-for-4-day-rally-adobe-reports-surge-in-ai-traffic-7-1-b-thanksgiving-sales/cNb6GnOR9Va",
+          "edicion": "2026-11-28"
+        }
+      ]
+    },
+    "ajuste": {
+      "cuerpos": [
+        9,
+        9,
+        8.75,
+        8.5
+      ],
+      "iteraciones": 4
+    },
+    "geometria": {
+      "paginas": 4,
+      "errores": [],
+      "avisos": []
+    },
+    "densidad": [
+      {
+        "pagina": 1,
+        "ocupacion": 0.835,
+        "mayor_rectangulo_vacio": 0.049,
+        "hueco_mm": {
+          "x": 133,
+          "y": 209,
+          "ancho": 52,
+          "alto": 48
+        },
+        "ok": true
+      },
+      {
+        "pagina": 2,
+        "ocupacion": 0.918,
+        "mayor_rectangulo_vacio": 0.016,
+        "hueco_mm": {
+          "x": 129,
+          "y": 257,
+          "ancho": 57,
+          "alto": 14
+        },
+        "ok": true
+      },
+      {
+        "pagina": 3,
+        "ocupacion": 0.91,
+        "mayor_rectangulo_vacio": 0.032,
+        "hueco_mm": {
+          "x": 129,
+          "y": 243,
+          "ancho": 57,
+          "alto": 29
+        },
+        "ok": true
+      },
+      {
+        "pagina": 4,
+        "ocupacion": 0.876,
+        "mayor_rectangulo_vacio": 0.046,
+        "hueco_mm": {
+          "x": 62,
+          "y": 233,
+          "ancho": 62,
+          "alto": 38
+        },
+        "ok": true
+      }
+    ],
+    "paginas": {
+      "esperadas": 4,
+      "renderizadas": 4,
+      "en_rango": true
+    },
+    "revision_visual": {
+      "estado": "aprobada",
+      "hallazgos": [
+        "Página 4: el jueves 3 figuraba «Mayormente despejado» y el SMN (vía C5N) dice «algo nublado».",
+        "Sin superposiciones, texto cortado, títulos separados ni huecos no intencionales en las cuatro páginas; encabezados, pies y números presentes."
+      ],
+      "correcciones": [
+        "Símbolo del jueves 3 cambiado a parcialmente nublado y edición reconstruida.",
+        "Antes de la revisión: principal y agenda acortadas en portada; breve de routers y un término de glosario quitados en la página 4 por desborde."
+      ]
+    },
+    "texto_pdf": {
+      "estado": "no_implementado"
+    }
+  },
+  "pdf": "/home/claude/midiario/ediciones/2026-11-30/De-Villa-Urquiza-al-Mundo-N34-2026-11-30.pdf"
+}

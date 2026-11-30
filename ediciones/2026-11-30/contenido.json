@@ -1,0 +1,639 @@
+{
+  "edicion": {
+    "numero": 34,
+    "fecha": "2026-11-30",
+    "cierre": "2026-11-30T05:45:00-03:00",
+    "lugar": "Villa Urquiza, Buenos Aires",
+    "papel": "A4"
+  },
+  "portada": {
+    "principal": {
+      "id": "huang-congreso-gtc",
+      "seccion": "principal",
+      "titulo": "Huang enfrenta al Congreso en la misma semana en que Nvidia abre su conferencia en Washington",
+      "bajada": "El jefe de Nvidia, reincorporado hace una semana, declara el martes ante la Cámara de Representantes y el jueves ante el Comité Bancario del Senado, mientras su empresa celebra GTC a pocas cuadras.",
+      "cuerpo": [
+        "Nvidia arranca hoy una semana cargada en Washington. Desde este lunes y hasta el jueves 3 de diciembre la empresa celebra en la capital estadounidense su conferencia de desarrolladores GTC, la primera vez que la hace allí, y en paralelo su director ejecutivo, Jensen Huang, tiene que rendir cuentas ante el Congreso. Según EFE, la presentación principal del martes no la dará Huang sino Ian Buck, jefe del negocio de centros de datos.",
+        "La agenda legislativa es apretada. El martes 1 de diciembre Huang declara a puertas cerradas ante el Comité de Asuntos Exteriores de la Cámara de Representantes y en una entrevista transcripta con los comités selectos sobre China y sobre Inteligencia. El miércoles le toca a Tim Teter, el abogado general de la empresa. El jueves 3 llega la audiencia pública ante el Comité Bancario del Senado, el que controla las exportaciones de chips; el secretario de Comercio, Howard Lutnick, está citado para el 10 de diciembre.",
+        "El trasfondo es la crisis de gobierno corporativo de las últimas tres semanas. Huang renunció el 12 de noviembre después de revelaciones sobre su vida personal y el directorio lo reincorporó por unanimidad el 23. En el medio, la acción llegó a caer 14% en un día, hasta US$ 125,53 el 20 de noviembre, 47,5% por debajo de su récord del 6 de octubre; después de la vuelta de Huang subió más de 30% y cerró la semana en US$ 150,49.",
+        "Los legisladores quieren respuestas sobre el control de los chips que terminan en China por terceros países, un tema que el Departamento de Comercio endureció el 19 de noviembre con una regla sobre el acceso remoto a chips avanzados. Para el lector argentino el efecto es indirecto pero real: Nvidia es una de las acciones de mayor peso del Nasdaq, y cualquier traba nueva a sus ventas se siente en los fondos y los CEDEAR que siguen a ese índice."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-11-30",
+      "importancia": 5,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "fuentes": [
+        {
+          "url": "https://www.infobae.com/america/mundo/2026/11/30/nvidia-celebra-esta-semana-su-conferencia-anual-de-desarrolladores-mientras-jensen-huang-comparece-ante-el-congreso-de-eeuu/",
+          "medio": "Infobae (con información de EFE)",
+          "titulo": "Nvidia celebra esta semana su conferencia anual de desarrolladores mientras Jensen Huang comparece ante el Congreso de EEUU",
+          "fecha_publicacion": "2026-11-30",
+          "consultado": "2026-11-30T06:30:00-03:00"
+        },
+        {
+          "url": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-11-30/",
+          "medio": "Gotrade",
+          "titulo": "US Market Week Ahead: Jobs Data, Fed and Earnings",
+          "fecha_publicacion": "2026-11-30",
+          "consultado": "2026-11-30T06:30:00-03:00"
+        },
+        {
+          "url": "https://fxempire.com/forecasts/article/the-week-ahead-jobs-report-tests-sp-500-index-rebound-1648021",
+          "medio": "FXEmpire",
+          "titulo": "The Week Ahead: Jobs Report Tests S&P 500 Index Rebound",
+          "fecha_publicacion": "2026-11-29",
+          "consultado": "2026-11-30T06:30:00-03:00"
+        }
+      ]
+    },
+    "secundarias": [
+      {
+        "titulo": "OpenAI apaga Agent Builder",
+        "resumen": "Desde hoy deja de funcionar la herramienta visual para armar agentes, junto con los prompts reutilizables y Evals; OpenAI recomienda pasarse al Agents SDK.",
+        "pagina": 2
+      },
+      {
+        "titulo": "Gemini 4 Carbon cuesta el doble",
+        "resumen": "Termina el precio de lanzamiento: desde mañana la API cobra US$ 4 por millón de tokens de entrada y US$ 20 por millón de salida.",
+        "pagina": 2
+      },
+      {
+        "titulo": "Polonia adopta la IA militar de Palantir",
+        "resumen": "El Ejército polaco desplegará el sistema Maven en todas sus fuerzas por unos US$ 300 millones en cinco años, sin dar acceso a sus datos.",
+        "pagina": 2
+      },
+      {
+        "titulo": "Semana de resultados",
+        "resumen": "Marvell, MongoDB y Okta presentan el martes; Salesforce y Snowflake el miércoles; DocuSign el jueves. Rubrik abre la ronda hoy.",
+        "pagina": 3
+      },
+      {
+        "titulo": "Cyber Monday récord",
+        "resumen": "Adobe prevé US$ 15.100 millones en compras online en Estados Unidos, después de un Black Friday que superó su propia previsión.",
+        "pagina": 3
+      },
+      {
+        "titulo": "Uber y Nuro, sin conductor",
+        "resumen": "Las dos empresas empezaron a probar camionetas autónomas sin nadie al volante en San Francisco, el terreno de Waymo.",
+        "pagina": 4
+      },
+      {
+        "titulo": "Cae RuneScape",
+        "resumen": "Jagex apagó los accesos al juego, reinició todas las sesiones y confirmó que quedaron expuestos correos de jugadores.",
+        "pagina": 4
+      }
+    ],
+    "agenda": [
+      {
+        "cuando": "30 nov",
+        "texto": "Cyber Monday en Estados Unidos; Rubrik presenta resultados al cierre."
+      },
+      {
+        "cuando": "1 dic",
+        "texto": "Huang declara a puertas cerradas en la Cámara de Representantes; resultados de Marvell, MongoDB y Okta."
+      },
+      {
+        "cuando": "2 dic",
+        "texto": "Salesforce y Snowflake presentan resultados."
+      },
+      {
+        "cuando": "3 dic",
+        "texto": "Audiencia pública de Huang en el Comité Bancario del Senado; resultados de DocuSign."
+      },
+      {
+        "cuando": "31 dic",
+        "texto": "Cierra Rocket, la plataforma india para crear apps con IA."
+      }
+    ],
+    "llamadas": [
+      {
+        "etiqueta": "Claude Tips",
+        "texto": "Frená los comandos que corren las skills.",
+        "pagina": 2
+      },
+      {
+        "etiqueta": "Empresas",
+        "texto": "Wall Street, su mejor semana desde 2025.",
+        "pagina": 3
+      },
+      {
+        "etiqueta": "Tecnología",
+        "texto": "Una falla de vCenter ya tiene ataque público.",
+        "pagina": 4
+      },
+      {
+        "etiqueta": "Hoy",
+        "texto": "Calor con humo, 35°.",
+        "pagina": 4
+      }
+    ],
+    "dato_del_dia": {
+      "etiqueta": "La cifra del día",
+      "titulo": "US$ 15.100 millones",
+      "texto": "Lo que Adobe espera que los estadounidenses gasten en compras online durante este Cyber Monday, 6,2% más que hace un año: sería el día de mayor gasto online de la historia."
+    }
+  },
+  "notas": [
+    {
+      "id": "openai-cierra-agent-builder",
+      "seccion": "ia",
+      "titulo": "OpenAI apaga hoy Agent Builder, su herramienta para armar agentes sin programar",
+      "bajada": "Con el editor visual también se retiran los prompts reutilizables y Evals; la empresa pide migrar al Agents SDK o a los agentes de ChatGPT.",
+      "cuerpo": [
+        "Este lunes 30 de noviembre deja de funcionar Agent Builder, el editor visual con el que OpenAI permitía armar agentes de IA conectando bloques, sin escribir código. Lo había lanzado en beta en octubre de 2025 como parte de su kit para agentes. El retiro estaba anunciado desde el 3 de junio en la tabla de funciones discontinuadas de la documentación para desarrolladores, es decir, con unos 180 días de aviso.",
+        "No se va solo. En la misma fecha terminan los prompts reutilizables, que permitían guardar y versionar instrucciones para usarlas desde la API, y Evals, la herramienta para medir el desempeño de un modelo con pruebas propias. ChatKit, el componente para insertar un chat en una página, sigue disponible.",
+        "OpenAI propone dos caminos: el Agents SDK, su biblioteca de código para construir agentes, o los agentes de espacio de trabajo de ChatGPT para quien no programa. Para las evaluaciones, la propia documentación sugiere herramientas externas como Promptfoo. La documentación no indica hora ni huso del apagado; el desarrollador Pasquale Pillitteri, citado por Infobae, tomó el domingo como último día seguro para exportar flujos.",
+        "El cierre muestra lo rápido que rotan estas herramientas: Agent Builder duró poco más de un año. Quien tenga flujos armados allí y no los haya exportado tendrá que rehacerlos en código o en ChatGPT."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-11-30",
+      "importancia": 4,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "incertidumbres": "La documentación de OpenAI no se pudo abrir directamente; los datos salen de Infobae, que la cita.",
+      "fuentes": [
+        {
+          "url": "https://www.infobae.com/tecno/2026/11/29/openai-cerrara-el-30-de-noviembre-agent-builder-su-herramienta-para-crear-agentes-de-ia/",
+          "medio": "Infobae",
+          "titulo": "OpenAI cerrará el 30 de noviembre Agent Builder, su herramienta para crear agentes de IA",
+          "fecha_publicacion": "2026-11-29",
+          "consultado": "2026-11-30T06:30:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "gemini-4-carbon-precio",
+      "seccion": "ia",
+      "titulo": "Gemini 4 Carbon duplica su precio desde mañana",
+      "bajada": "Termina la tarifa de lanzamiento del modelo más nuevo de Google, que queda al mismo valor que Claude Opus 5.5.",
+      "cuerpo": [
+        "Google abrió Gemini 4 Carbon a desarrolladores y empresas el 10 de noviembre con un precio de promoción que vence hoy. Desde el martes 1 de diciembre, la API cobra US$ 4 por millón de tokens de entrada y US$ 20 por millón de salida, el doble que hasta ahora; la entrada en caché pasa de US$ 0,10 a US$ 0,20. Los modos por lotes y Flex también se duplican, a US$ 2 y US$ 10.",
+        "Con ese ajuste, según GadgetReview, Carbon queda al mismo precio que Claude Opus 5.5 y por debajo de Claude Fable 5.2 (US$ 8 y US$ 40). Google dice que es primero en CursorBench 4.0 y otras pruebas de agentes con menos de la mitad del costo por tarea, pero son mediciones propias. En el índice independiente de Artificial Analysis saca 60 puntos, contra 62 de Fable. No está en el nivel gratuito de la API."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-01",
+      "importancia": 3,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "fuentes": [
+        {
+          "url": "https://www.eweek.com/news/google-gemini-4-carbon-api-pricing/",
+          "medio": "eWEEK",
+          "titulo": "Google Opens Gemini 4 Carbon to Businesses, but API Prices Double Dec. 1",
+          "fecha_publicacion": "2026-11-11",
+          "consultado": "2026-11-30T06:30:00-03:00"
+        },
+        {
+          "url": "https://www.gadgetreview.com/?p=428718",
+          "medio": "GadgetReview",
+          "titulo": "Google Gemini 4 Carbon Is Now Publicly Available, Undercuts Claude Fable 5.2 and Opus 5.5 on Price",
+          "fecha_publicacion": "2026-11-11",
+          "consultado": "2026-11-30T06:30:00-03:00"
+        },
+        {
+          "url": "https://braindetox.kr/en/posts/gemini_4_carbon_general_availability.html",
+          "medio": "Braindetox",
+          "titulo": "Gemini 4 Carbon now available: $2/$10 intro price, $4/$20 from Dec 1",
+          "fecha_publicacion": "2026-11-11",
+          "consultado": "2026-11-30T06:30:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "polonia-palantir-maven",
+      "seccion": "ia",
+      "titulo": "Polonia despliega en todo su Ejército el sistema de IA militar de Palantir",
+      "bajada": "El contrato, de unos US$ 300 millones en cinco años, funciona en redes cerradas y deja las claves y los datos en manos polacas.",
+      "cuerpo": [
+        "El Ministerio de Defensa de Polonia firmó el viernes 27 un contrato para usar Maven Smart System, la plataforma de Palantir que cruza imágenes, sensores e inteligencia con IA para apoyar decisiones en combate, en todas sus fuerzas armadas, bajo el nombre en clave Saturn. El ministro Władysław Kosiniak-Kamysz lo valuó en unos US$ 300 millones en cinco años, según Reuters.",
+        "El sistema corre en redes cerradas: Palantir no tendrá acceso a los datos, a las claves ni al sistema una vez instalado. En paralelo, Polonia desarrolla dos plataformas propias, AIRON y NEFRYT, para reemplazarlo con el tiempo. Francia y Alemania, en cambio, comprometieron una alternativa europea llamada Arcadia."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-11-27",
+      "importancia": 3,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://sofx.com/poland-adopts-palantir-maven-ai-on-closed-networks-while-keeping-keys-and-data",
+          "medio": "SOFX",
+          "titulo": "Poland Adopts Palantir Maven AI on Closed Networks While Keeping Keys and Data",
+          "fecha_publicacion": "2026-11-30",
+          "consultado": "2026-11-30T06:30:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "claude-citas-hinge",
+      "seccion": "ia",
+      "titulo": "Grabó sus citas a escondidas, las analizó con Claude y Hinge lo echó",
+      "bajada": "El caso, contado por The New York Times, muestra un uso de asistentes de IA que las apps de citas empiezan a castigar.",
+      "cuerpo": [
+        "Un administrador de fondos de inversión identificado como «Kyle» grababa sus citas sin avisar con Granola, una app que transcribe reuniones, y después subía las transcripciones a Claude para que le diera consejos sobre cómo le había ido. TechCrunch resumió el domingo el perfil publicado por The New York Times. En octubre, Hinge lo dio de baja, lo que también lo deja afuera de Tinder y The League, del mismo grupo; la app no explicó el motivo. Grabar a alguien sin su consentimiento, además, puede ser ilegal según dónde ocurra."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-11-29",
+      "importancia": 2,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+          "medio": "TechCrunch",
+          "titulo": "Whatever you do with AI, don't use it to secretly record your dates",
+          "fecha_publicacion": "2026-11-29",
+          "consultado": "2026-11-30T06:30:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-retiros-modelos",
+      "seccion": "breve",
+      "seccion_destino": "ia",
+      "titulo": "Anthropic retira hoy el modo rápido de Opus 4.8",
+      "cuerpo": [
+        "Las notas de versión de la plataforma de desarrolladores fijaron para este 30 de noviembre el fin del modo rápido de Claude Opus 4.8, y para el 22 de enero de 2027 el retiro de Opus 4.5 en la API; el reemplazo recomendado es Opus 5.5."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-11-30",
+      "importancia": 2,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://releasebot.io/updates/anthropic/claude-developer-platform",
+          "medio": "Releasebot (copia de las notas de Anthropic)",
+          "titulo": "Claude Developer Platform Updates by Anthropic - November 2026",
+          "fecha_publicacion": "2026-11-23",
+          "consultado": "2026-11-30T06:30:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "semana-resultados-marvell-salesforce",
+      "seccion": "empresas",
+      "titulo": "Marvell, Salesforce y Snowflake ponen a prueba esta semana el gasto en IA",
+      "bajada": "Una docena de tecnológicas presenta resultados entre hoy y el jueves, después de que Wall Street cerrara su mejor semana en más de un año y medio.",
+      "cuerpo": [
+        "La temporada de balances del tercer trimestre tiene esta semana su último tramo fuerte para el software y los chips. Abre hoy, al cierre del mercado, Rubrik, la empresa de respaldo de datos: los analistas esperan una ganancia de US$ 0,08 por acción con ingresos de US$ 431 millones, en línea con lo que ella misma había anticipado.",
+        "El martes 1 de diciembre llega el turno más esperado del lado del hardware. Marvell, que diseña chips a medida para centros de datos, debería mostrar ingresos de unos US$ 3.160 millones y US$ 1,10 por acción; su acción cayó más de 30% desde que anunció, el 2 de noviembre, la compra de Lumentum, y cerró el viernes en US$ 140,54. El mismo día presentan Credo, que fabrica cables y chips de conexión para servidores de IA, MongoDB, Okta, NetApp, GitLab, Box y Asana.",
+        "El miércoles 2 presenta Salesforce, con un consenso de US$ 11.460 millones de ingresos y unos US$ 3,43 por acción, casi idéntico a su propia guía. Ese mismo día lo hace Snowflake, de la que se esperan US$ 1.650 millones y US$ 0,60 por acción. El jueves cierran DocuSign, SentinelOne, UiPath, Samsara y Veeva.",
+        "Las cifras son estimaciones de analistas recopiladas por Earnings Whispers y FXEmpire; las presentaciones dirán si la demanda de IA se traduce en ventas de software y no sólo de chips."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-11-30",
+      "importancia": 4,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "fuentes": [
+        {
+          "url": "https://www.earningswhispers.com/thedrift/356/tech-and-retail-take-center-stage-as-earnings-parade-rolls-on",
+          "medio": "Earnings Whispers",
+          "titulo": "Tech and Retail Take Center Stage as Earnings Parade Rolls On",
+          "fecha_publicacion": "2026-11-28",
+          "consultado": "2026-11-30T06:30:00-03:00"
+        },
+        {
+          "url": "https://fxempire.com/forecasts/article/the-week-ahead-jobs-report-tests-sp-500-index-rebound-1648021",
+          "medio": "FXEmpire",
+          "titulo": "The Week Ahead: Jobs Report Tests S&P 500 Index Rebound",
+          "fecha_publicacion": "2026-11-29",
+          "consultado": "2026-11-30T06:30:00-03:00"
+        },
+        {
+          "url": "https://fourweekmba.com/ai-earnings-week-ahead-marvell-salesforce-snowflake/",
+          "medio": "FourWeekMBA",
+          "titulo": "AI Earnings Week Ahead: Marvell, Salesforce, Snowflake",
+          "fecha_publicacion": "2026-11-28",
+          "consultado": "2026-11-30T06:30:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "wall-street-mejor-semana",
+      "seccion": "empresas",
+      "titulo": "Wall Street cerró su mejor semana desde abril de 2025, con los chips al frente",
+      "bajada": "El Nasdaq ganó 6,68% en cinco ruedas y la suba siguió esta madrugada en Asia.",
+      "cuerpo": [
+        "En la rueda corta del viernes posterior al Día de Acción de Gracias, el S&P 500 subió 1,61% y terminó en 7.297,49 puntos, con lo que acumuló 5,6% en la semana, la mejor desde abril de 2025. El Nasdaq Compuesto cerró en 24.129,50, con 2,31% en el día y 6,68% en la semana, empujado por los fabricantes de chips tras la vuelta de Jensen Huang a Nvidia. El Dow Jones superó los 50.700 puntos.",
+        "El rebote llegó a Asia: esta madrugada el Nikkei japonés subía 1,64% y el ASX australiano 1,11% en las primeras operaciones. La semana trae datos que pueden moverlo todo: el viernes 4 sale el informe de empleo de noviembre, y la Reserva Federal se reúne el 8 y 9 de diciembre."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-11-27",
+      "importancia": 3,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "incertidumbres": "FXEmpire y JournalArta difieren en unos pocos puntos sobre el cierre del Dow Jones.",
+      "fuentes": [
+        {
+          "url": "https://fxempire.com/forecasts/article/the-week-ahead-jobs-report-tests-sp-500-index-rebound-1648021",
+          "medio": "FXEmpire",
+          "titulo": "The Week Ahead: Jobs Report Tests S&P 500 Index Rebound",
+          "fecha_publicacion": "2026-11-29",
+          "consultado": "2026-11-30T06:30:00-03:00"
+        },
+        {
+          "url": "https://journalarta.com/en/2026/11/30/asia-stock-market-today-nikkei-and-asx-200-climb-after-wall-street-rally",
+          "medio": "JournalArta",
+          "titulo": "Asia Stock Market Today: Nikkei and ASX 200 Rise",
+          "fecha_publicacion": "2026-11-30",
+          "consultado": "2026-11-30T06:30:00-03:00"
+        },
+        {
+          "url": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-11-30/",
+          "medio": "Gotrade",
+          "titulo": "US Market Week Ahead: Jobs Data, Fed and Earnings",
+          "fecha_publicacion": "2026-11-30",
+          "consultado": "2026-11-30T06:30:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "cyber-monday-adobe",
+      "seccion": "empresas",
+      "titulo": "Cyber Monday: Adobe espera un récord de US$ 15.100 millones en compras online",
+      "bajada": "Sería la primera vez que un solo día supera los US$ 15.000 millones en Estados Unidos, después de un Black Friday más fuerte de lo previsto.",
+      "cuerpo": [
+        "Adobe Digital Insights, que mide las ventas de los principales comercios electrónicos de Estados Unidos, prevé que hoy se gasten US$ 15.100 millones online, 6,2% más que el Cyber Monday de 2025. El Black Friday dejó US$ 13.100 millones, 11,1% más que un año atrás y por encima de los US$ 12.900 millones que la misma Adobe había pronosticado, y el Día de Acción de Gracias sumó US$ 7.100 millones.",
+        "Para el tramo que va de Acción de Gracias a hoy, la previsión es de US$ 47.500 millones, y para toda la temporada de fin de año, US$ 275.100 millones. Adobe espera además que las visitas a tiendas llegadas desde chats y navegadores con IA crezcan 88% hoy. La Federación Nacional de Minoristas y Mastercard advierten que cerca de la mitad del crecimiento se explica por precios más altos, no por más compras."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-11-30",
+      "importancia": 3,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "fuentes": [
+        {
+          "url": "https://www.bostonglobe.com/2026/11/30/business/cyber-monday/",
+          "medio": "The Boston Globe (AP)",
+          "titulo": "Cyber Monday could set a daily online spending record as shoppers try to snag more discounts",
+          "fecha_publicacion": "2026-11-30",
+          "consultado": "2026-11-30T06:30:00-03:00"
+        },
+        {
+          "url": "https://thebostonreport.com/2026/11/29/cyber-monday-2026-adobe-forecast-15-1-billion",
+          "medio": "The Boston Report",
+          "titulo": "Cyber Monday 2026: Adobe Forecasts Record $15.1 Billion",
+          "fecha_publicacion": "2026-11-29",
+          "consultado": "2026-11-30T06:30:00-03:00"
+        },
+        {
+          "url": "https://stocktwits.com/news-articles/markets/equity/adbe-stock-on-track-for-4-day-rally-adobe-reports-surge-in-ai-traffic-7-1-b-thanksgiving-sales/cNb6GnOR9Va",
+          "medio": "Stocktwits",
+          "titulo": "ADBE Stock On Track For 4-Day Rally: Adobe Reports Surge In AI Traffic, $7.1B Thanksgiving Sales",
+          "fecha_publicacion": "2026-11-27",
+          "consultado": "2026-11-30T06:30:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "rocket-cierra",
+      "seccion": "empresas",
+      "titulo": "Cierra Rocket, la rival india de Lovable y Replit",
+      "bajada": "La plataforma para crear aplicaciones con IA dejará de funcionar el 31 de diciembre, después de que sus inversores cancelaran una ronda.",
+      "cuerpo": [
+        "Rocket avisó a sus usuarios que descarguen sus datos antes del 31 de diciembre, cuando apagará el servicio, y ya no acepta compras nuevas. Según TechCrunch, los inversores cancelaron una ronda de financiamiento después de que su director ejecutivo, Vishal Virani, sufriera un problema de salud a fines de septiembre; un vocero admitió que les quedaban «un par de meses» de caja.",
+        "La empresa había levantado US$ 15 millones en septiembre de 2025, en una ronda liderada por Salesforce Ventures, y decía tener más de 400.000 usuarios y US$ 4,5 millones de ingresos anuales recurrentes. El sitio Moneycontrol informó diferencias en la revisión de esos números, algo que Rocket niega."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-11-29",
+      "importancia": 3,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+          "medio": "TechCrunch",
+          "titulo": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+          "fecha_publicacion": "2026-11-29",
+          "consultado": "2026-11-30T06:30:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-autos-ganancia",
+      "seccion": "empresas",
+      "titulo": "Xiaomi gana 68% menos y el auto eléctrico deja de salvarla",
+      "bajada": "Las ventas de autos en China cayeron 20% y los envíos de teléfonos, 29%, en medio de la escasez de memoria.",
+      "cuerpo": [
+        "Xiaomi informó la semana pasada una caída de 68% interanual en su ganancia, arrastrada por una baja de 20% en la venta de autos eléctricos en China, según The Daily Upside sobre la base de un análisis de Bloomberg. El mercado chino de autos eléctricos vendió cerca de 22% menos en los primeros tres trimestres.",
+        "Los teléfonos tampoco ayudan: los envíos del trimestre bajaron 29%, de 43,3 a 30,7 millones de unidades, en un mercado mundial que se achicó 20% por el encarecimiento de la memoria, según Omdia citada por The Korea Herald. Xiaomi subió casi 40% su precio promedio, a 1.486 yuanes, pero su margen en celulares cayó a 9,2%. La empresa planea entrar al mercado alemán de autos en la segunda mitad del año próximo."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-11-24",
+      "importancia": 3,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "fuentes": [
+        {
+          "url": "https://www.thedailyupside.com/industries/electric-vehicles/chinas-ev-market-is-finally-out-of-juice/",
+          "medio": "The Daily Upside",
+          "titulo": "China's EV Market Is Finally Out of Juice",
+          "fecha_publicacion": "2026-11-30",
+          "consultado": "2026-11-30T06:30:00-03:00"
+        },
+        {
+          "url": "https://www.koreaherald.com/article/10950486",
+          "medio": "The Korea Herald",
+          "titulo": "Xiaomi shipments plunge 29% as Samsung holds lead amid memory crunch",
+          "fecha_publicacion": "2026-11-26",
+          "consultado": "2026-11-30T06:30:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "substack-beehiiv-frenan",
+      "seccion": "empresas",
+      "titulo": "El negocio de los newsletters pierde velocidad",
+      "bajada": "Substack crece menos y Beehiiv no llegó a su meta de ingresos del tercer trimestre, según The Wall Street Journal.",
+      "cuerpo": [
+        "El crecimiento de los ingresos de Substack se desacelera y la empresa estaría gastando los US$ 100 millones de su ronda Serie C de 2025, según el Journal, resumido por TechCrunch. Su competidora Beehiiv no alcanzó su objetivo de ingresos del tercer trimestre. Uno de los fundadores de Substack, Hamish McKenzie, mencionó conversaciones con Elon Musk, y Microsoft habría mostrado interés. La tasa de apertura promedio bajó de 34% a 33% desde comienzos de 2025, según Omeda."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-11-29",
+      "importancia": 2,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+          "medio": "TechCrunch",
+          "titulo": "Is the newsletter business slowing down?",
+          "fecha_publicacion": "2026-11-29",
+          "consultado": "2026-11-30T06:30:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "uber-nuro-san-francisco",
+      "seccion": "tecnologia",
+      "titulo": "Uber y Nuro sacan camionetas sin conductor a las calles de San Francisco",
+      "bajada": "Empiezan con un par de docenas de Lucid Gravity y quieren llegar a cientos cuando lancen el servicio comercial en 2027, en la ciudad donde Waymo domina.",
+      "cuerpo": [
+        "Uber y Nuro comenzaron a probar en la vía pública de San Francisco sus camionetas eléctricas Lucid Gravity sin nadie al volante. La flota inicial es de un par de docenas de vehículos y la idea es llevarla a cientos cuando arranque el servicio pago, previsto para 2027. Es la entrada directa al mercado donde Waymo, de Alphabet, opera robotaxis desde hace años.",
+        "Uber también amplía su oferta autónoma en Las Vegas: ya suma a Zoox, la empresa de Amazon, y pronto agregará a Motional en su aplicación. Mientras tanto, Waymo hizo un retiro de software que alcanza a más de 4.400 vehículos, registrado ante el regulador de seguridad vial de Estados Unidos, y el alcalde de San Francisco, Daniel Lurie, dijo que la empresa pausaba su servicio por las tormentas anunciadas.",
+        "Ninguno de estos servicios funciona en la Argentina."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-11-29",
+      "importancia": 3,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
+          "medio": "TechCrunch",
+          "titulo": "TechCrunch Mobility: Uber and Nuro enter Waymo's turf",
+          "fecha_publicacion": "2026-11-29",
+          "consultado": "2026-11-30T06:30:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "runescape-jagex-brecha",
+      "seccion": "tecnologia",
+      "titulo": "RuneScape apaga sus accesos y confirma que expuso correos de jugadores",
+      "bajada": "Jagex reinició todas las sesiones y suspendió la verificación por app de autenticación mientras investiga.",
+      "cuerpo": [
+        "Jagex, el estudio británico detrás de RuneScape y Old School RuneScape, cortó el sábado 28 los servidores de inicio de sesión de ambos juegos como precaución ante un ataque. El domingo confirmó que quedaron expuestas direcciones de correo y reinició todos los tokens de autenticación: por ahora los jugadores entran con un código enviado por mail. Dice que no se vieron afectados los datos de pago ni las cuentas de juego, y no informó cuántas personas están alcanzadas. El acceso ya era estable el domingo."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-11-28",
+      "importancia": 2,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "incertidumbres": "Beinsure habla de contraseñas cifradas potencialmente afectadas; Jagex no lo confirmó.",
+      "fuentes": [
+        {
+          "url": "https://cybersecuritynews.com/runescape-data-breach/",
+          "medio": "Cyber Security News",
+          "titulo": "Hackers Breach RuneScape Systems, Triggering Game Shutdown and Security Token Resets",
+          "fecha_publicacion": "2026-11-30",
+          "consultado": "2026-11-30T06:30:00-03:00"
+        },
+        {
+          "url": "https://beinsure.com/news/runescape-data-breach-exposes-millions/",
+          "medio": "Beinsure",
+          "titulo": "RuneScape data breach exposes millions of player emails and login information",
+          "fecha_publicacion": "2026-11-29",
+          "consultado": "2026-11-30T06:30:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "college-board-hackeo-ia",
+      "seccion": "tecnologia",
+      "titulo": "Entran a College Board, la organizadora del SAT, con ayuda de una IA abierta",
+      "bajada": "Los atacantes vieron nombres y correos y pudieron disparar cambios de contraseña en algunas cuentas.",
+      "cuerpo": [
+        "College Board, la entidad que toma el examen de ingreso universitario SAT en Estados Unidos, informó un ataque que expuso nombres y correos y permitió iniciar cambios de contraseña en una parte de las cuentas. Durante el fin de semana largo suspendió la creación de cuentas y el formulario de ayuda financiera CSS Profile. Le dijo a Reuters que los primeros indicios apuntan al uso de una herramienta de IA de código abierto y que el sistema de notas y exámenes no fue alcanzado."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-11-29",
+      "importancia": 2,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://cybersecuritynews.com/sat-provider-college-board-hacked/",
+          "medio": "Cyber Security News",
+          "titulo": "SAT Provider College Board Hacked, Exposing User Data and Triggering Password Resets",
+          "fecha_publicacion": "2026-11-29",
+          "consultado": "2026-11-30T06:30:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "vcenter-poc-metasploit",
+      "seccion": "tecnologia",
+      "titulo": "La falla de vCenter que usan espías chinos ya tiene ataque público",
+      "bajada": "Con un módulo de Metasploit y una prueba en GitHub, cualquiera puede explotar CVE-2026-123890: hay que actualizar ya.",
+      "cuerpo": [
+        "La vulnerabilidad CVE-2026-123890 de VMware vCenter, con gravedad 9,8 sobre 10, permite saltear la autenticación y llegar a controlar el servidor como administrador. Google y Mandiant la atribuyen a un grupo vinculado a China que la explota desde septiembre. Broadcom publicó los parches el 19 de noviembre y desde el 24 hay un módulo para Metasploit y una prueba de concepto pública.",
+        "Las versiones corregidas son vCenter 9.1.1.0200, 9.0.2.0200 y 8.0 U3m, y VMware Cloud Foundation 5.2.5. La 7.0 ya no tiene parche público. Mientras se actualiza, se recomienda limitar por firewall los puertos TCP 2012, 443 y 22."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-11-27",
+      "importancia": 3,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://securityonline.info/cve-2026-123890-vmware-vcenter-authentication-bypass/",
+          "medio": "Daily CyberSecurity",
+          "titulo": "CVE-2026-123890: Actively Exploited vCenter Auth Bypass Flaw Gets PoC",
+          "fecha_publicacion": "2026-11-27",
+          "consultado": "2026-11-30T06:30:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "cisa-kev-semana-48",
+      "seccion": "tecnologia",
+      "titulo": "Ocho fallas críticas entraron a la lista de vulnerabilidades atacadas",
+      "bajada": "Mitel MiCollab, Xen Orchestra y los routers Session Smart de Juniper, entre las que la agencia estadounidense CISA mandó corregir.",
+      "cuerpo": [
+        "Entre el 23 y el 29 de noviembre, la CISA sumó a su catálogo de fallas explotadas ocho vulnerabilidades con gravedad 9,8. Además de las de Drupal ya informadas, figuran dos en Mitel MiCollab, una en Xen Orchestra que deja entrar con un token vacío, una en los Session Smart de HPE Juniper y otra en MONAI Label, una herramienta para etiquetar imágenes médicas con IA."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-11-29",
+      "importancia": 2,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://dev.to/__821e81ac/critical-actively-exploited-cves-week-48-2026-nov-23-29-2nod",
+          "medio": "DEV Community",
+          "titulo": "Critical, actively exploited CVEs — week 48, 2026 (Nov 23–29)",
+          "fecha_publicacion": "2026-11-30",
+          "consultado": "2026-11-30T06:30:00-03:00"
+        }
+      ]
+    }
+  ],
+  "finanzas": "@datos/finanzas.json",
+  "clima": "@datos/clima.json",
+  "glosario": [
+    {
+      "termino": "Catálogo KEV",
+      "definicion": "Lista de la agencia estadounidense CISA con las vulnerabilidades que se sabe que están siendo atacadas; obliga a los organismos federales a corregirlas en plazo.",
+      "nota_relacionada": "cisa-kev-semana-48"
+    },
+    {
+      "termino": "Prueba de concepto (PoC)",
+      "definicion": "Código que demuestra que una falla se puede explotar; cuando se publica, baja la barrera para que otros la usen.",
+      "nota_relacionada": "vcenter-poc-metasploit"
+    },
+    {
+      "termino": "Consenso de analistas",
+      "definicion": "Promedio de las estimaciones de ganancia o ingresos que publican los analistas antes de un balance; superarlo o no mueve la acción.",
+      "nota_relacionada": "semana-resultados-marvell-salesforce"
+    }
+  ],
+  "fe_de_erratas": [],
+  "claude_tip": {
+    "titulo": "Frená los comandos que una skill ejecuta al cargarse",
+    "donde": "Claude Code",
+    "origen": "Visto en AI Parabellum, que lo probó; confirmado en el registro de cambios",
+    "texto": [
+      "La versión 2.1.332 de Claude Code, del 24 de noviembre, sumó el evento de hook PreSkillShellCommand: corre antes de cada comando de terminal incrustado (la sintaxis !`…`) que una skill o un comando ejecuta al cargarse, y puede bloquearlo. AI Parabellum lo probó el 30 de noviembre y publicó un ejemplo.",
+      "Importa porque esos comandos no son llamadas a herramientas: un hook PreToolUse no los ve. Si instalás skills de terceros, es la forma de que ninguna corra algo peligroso sin que te enteres."
+    ],
+    "pasos": [
+      "Actualizá con «claude update» y confirmá la 2.1.332 o posterior; en versiones viejas, nombrar el evento abre un aviso.",
+      "En .claude/settings.json, agregá en «hooks» una entrada «PreSkillShellCommand» con «matcher»: «Bash» y un script tuyo que devuelva «deny» si el comando contiene, por ejemplo, «rm -rf».",
+      "Probalo con una skill inofensiva cuyo cuerpo sea !`echo 'rm -rf'`: al invocarla verás «Not run» en lugar de la salida.",
+      "Copiá el mismo script en PreToolUse para cubrir los dos caminos; un filtro por texto no atrapa variantes como «rm -fr»."
+    ],
+    "fuentes": [
+      {
+        "url": "https://aiparabellum.com/whats-new-in-claude-code-nov-23-29/",
+        "medio": "AI Parabellum",
+        "titulo": "What's New in Claude Code This Week (Nov 23-29, 2026)",
+        "fecha_publicacion": "2026-11-30",
+        "consultado": "2026-11-30T06:30:00-03:00"
+      }
+    ]
+  }
+}

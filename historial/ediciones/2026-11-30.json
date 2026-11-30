@@ -1,0 +1,162 @@
+{
+  "numero": 34,
+  "fecha": "2026-11-30",
+  "cierre": "2026-11-30T05:45:00-03:00",
+  "temas": [
+    {
+      "seccion": "principal",
+      "titulo": "Huang enfrenta al Congreso en la misma semana en que Nvidia abre su conferencia en Washington",
+      "urls": [
+        "https://www.infobae.com/america/mundo/2026/11/30/nvidia-celebra-esta-semana-su-conferencia-anual-de-desarrolladores-mientras-jensen-huang-comparece-ante-el-congreso-de-eeuu/",
+        "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-11-30/",
+        "https://fxempire.com/forecasts/article/the-week-ahead-jobs-report-tests-sp-500-index-rebound-1648021"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "OpenAI apaga hoy Agent Builder, su herramienta para armar agentes sin programar",
+      "urls": [
+        "https://www.infobae.com/tecno/2026/11/29/openai-cerrara-el-30-de-noviembre-agent-builder-su-herramienta-para-crear-agentes-de-ia/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Gemini 4 Carbon duplica su precio desde mañana",
+      "urls": [
+        "https://www.eweek.com/news/google-gemini-4-carbon-api-pricing/",
+        "https://www.gadgetreview.com/?p=428718",
+        "https://braindetox.kr/en/posts/gemini_4_carbon_general_availability.html"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Polonia despliega en todo su Ejército el sistema de IA militar de Palantir",
+      "urls": [
+        "https://sofx.com/poland-adopts-palantir-maven-ai-on-closed-networks-while-keeping-keys-and-data"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Grabó sus citas a escondidas, las analizó con Claude y Hinge lo echó",
+      "urls": [
+        "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "Anthropic retira hoy el modo rápido de Opus 4.8",
+      "urls": [
+        "https://releasebot.io/updates/anthropic/claude-developer-platform"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Marvell, Salesforce y Snowflake ponen a prueba esta semana el gasto en IA",
+      "urls": [
+        "https://www.earningswhispers.com/thedrift/356/tech-and-retail-take-center-stage-as-earnings-parade-rolls-on",
+        "https://fxempire.com/forecasts/article/the-week-ahead-jobs-report-tests-sp-500-index-rebound-1648021",
+        "https://fourweekmba.com/ai-earnings-week-ahead-marvell-salesforce-snowflake/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Wall Street cerró su mejor semana desde abril de 2025, con los chips al frente",
+      "urls": [
+        "https://fxempire.com/forecasts/article/the-week-ahead-jobs-report-tests-sp-500-index-rebound-1648021",
+        "https://journalarta.com/en/2026/11/30/asia-stock-market-today-nikkei-and-asx-200-climb-after-wall-street-rally",
+        "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-11-30/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Cyber Monday: Adobe espera un récord de US$ 15.100 millones en compras online",
+      "urls": [
+        "https://www.bostonglobe.com/2026/11/30/business/cyber-monday/",
+        "https://thebostonreport.com/2026/11/29/cyber-monday-2026-adobe-forecast-15-1-billion",
+        "https://stocktwits.com/news-articles/markets/equity/adbe-stock-on-track-for-4-day-rally-adobe-reports-surge-in-ai-traffic-7-1-b-thanksgiving-sales/cNb6GnOR9Va"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Cierra Rocket, la rival india de Lovable y Replit",
+      "urls": [
+        "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Xiaomi gana 68% menos y el auto eléctrico deja de salvarla",
+      "urls": [
+        "https://www.thedailyupside.com/industries/electric-vehicles/chinas-ev-market-is-finally-out-of-juice/",
+        "https://www.koreaherald.com/article/10950486"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "El negocio de los newsletters pierde velocidad",
+      "urls": [
+        "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Uber y Nuro sacan camionetas sin conductor a las calles de San Francisco",
+      "urls": [
+        "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "RuneScape apaga sus accesos y confirma que expuso correos de jugadores",
+      "urls": [
+        "https://cybersecuritynews.com/runescape-data-breach/",
+        "https://beinsure.com/news/runescape-data-breach-exposes-millions/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Entran a College Board, la organizadora del SAT, con ayuda de una IA abierta",
+      "urls": [
+        "https://cybersecuritynews.com/sat-provider-college-board-hacked/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "La falla de vCenter que usan espías chinos ya tiene ataque público",
+      "urls": [
+        "https://securityonline.info/cve-2026-123890-vmware-vcenter-authentication-bypass/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Ocho fallas críticas entraron a la lista de vulnerabilidades atacadas",
+      "urls": [
+        "https://dev.to/__821e81ac/critical-actively-exploited-cves-week-48-2026-nov-23-29-2nod"
+      ]
+    }
+  ],
+  "glosario": [
+    "Catálogo KEV",
+    "Prueba de concepto (PoC)",
+    "Consenso de analistas"
+  ],
+  "claude_tip": {
+    "titulo": "Frená los comandos que una skill ejecuta al cargarse",
+    "urls": [
+      "https://aiparabellum.com/whats-new-in-claude-code-nov-23-29/"
+    ]
+  },
+  "dolar_oficial": {
+    "compra": 1575,
+    "venta": 1625,
+    "fecha": "2026-11-30"
+  },
+  "fuentes_datos": [
+    "SMN vía La Nación (30/11) y C5N (30/11)",
+    "Ámbito y Que Pasa Salta, coincidentes (DolarApi no respondió)"
+  ],
+  "preflight": {
+    "ok": true,
+    "generado": "2026-11-30T09:13:00.714Z"
+  }
+}
