@@ -1,0 +1,105 @@
+{
+  "generado": "2026-12-01T09:06:44.833Z",
+  "edicion": {
+    "numero": 35,
+    "fecha": "2026-12-01",
+    "cierre": "2026-12-01T05:45:00-03:00",
+    "lugar": "Villa Urquiza, Buenos Aires",
+    "papel": "A4"
+  },
+  "ok": true,
+  "pasos": {
+    "esquema": {
+      "ok": true,
+      "errores": []
+    },
+    "contenido": {
+      "ok": true,
+      "errores": [],
+      "avisos": []
+    },
+    "ajuste": {
+      "cuerpos": [
+        8.5,
+        8.5,
+        8.75,
+        8.5
+      ],
+      "iteraciones": 4
+    },
+    "geometria": {
+      "paginas": 4,
+      "errores": [],
+      "avisos": []
+    },
+    "densidad": [
+      {
+        "pagina": 1,
+        "ocupacion": 0.848,
+        "mayor_rectangulo_vacio": 0.037,
+        "hueco_mm": {
+          "x": 129,
+          "y": 224,
+          "ancho": 57,
+          "alto": 33
+        },
+        "ok": true
+      },
+      {
+        "pagina": 2,
+        "ocupacion": 0.918,
+        "mayor_rectangulo_vacio": 0.021,
+        "hueco_mm": {
+          "x": 129,
+          "y": 252,
+          "ancho": 57,
+          "alto": 19
+        },
+        "ok": true
+      },
+      {
+        "pagina": 3,
+        "ocupacion": 0.906,
+        "mayor_rectangulo_vacio": 0.037,
+        "hueco_mm": {
+          "x": 129,
+          "y": 238,
+          "ancho": 57,
+          "alto": 33
+        },
+        "ok": true
+      },
+      {
+        "pagina": 4,
+        "ocupacion": 0.914,
+        "mayor_rectangulo_vacio": 0.017,
+        "hueco_mm": {
+          "x": 62,
+          "y": 257,
+          "ancho": 62,
+          "alto": 14
+        },
+        "ok": true
+      }
+    ],
+    "paginas": {
+      "esperadas": 4,
+      "renderizadas": 4,
+      "en_rango": true
+    },
+    "revision_visual": {
+      "estado": "aprobada",
+      "revisado": "2026-12-01T06:40:00-03:00",
+      "hallazgos": [
+        "Primera versión: el recuadro Claude Tips se salía de la página 2, la nota de Crux AI desbordaba la página 3, la nota de verificación por SMS de Google se superponía con la columna de datos de la página 4 y la principal y la agenda chocaban con las llamadas en la portada."
+      ],
+      "correcciones": [
+        "Se sacaron las notas de Google (historial sin entrenamiento y SMS) y de Crux AI; se acortaron la principal, la agenda, varias notas de IA, el tip y los textos de fuente del clima. En las cuatro páginas finales no hay superposiciones, texto cortado ni huecos no intencionales; encabezado, pie y número de página presentes."
+      ]
+    },
+    "texto_pdf": {
+      "estado": "no_implementado"
+    }
+  },
+  "pdf": "/home/claude/midiario/ediciones/2026-12-01/De-Villa-Urquiza-al-Mundo-N35-2026-12-01.pdf"
+}

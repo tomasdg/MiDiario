@@ -159,3 +159,10 @@ Origen: este repositorio es un fork de El Diario de Yrigoyen. Se conservan las r
 - El cambio de temas del 25/11 (página 3 Empresas, página 4 Tecnología) ya estaba en el repositorio; no hubo que aplicarlo.
 - Como en ediciones anteriores, WebFetch sólo abrió URLs aparecidas en resultados de WebSearch. Varias candidatas de los resúmenes diarios resultaron viejas (la financiación de US$ 63.000 millones de Broadcom para Anthropic es de octubre) y se descartaron.
 - Claude Tip: el hook PreSkillShellCommand (2.1.332) se verificó en AI Parabellum, Gradually.ai y Releasebot (texto literal del registro de cambios); sólo se cita AI Parabellum porque las otras dos URLs ya se usaron en tips anteriores. La documentación oficial de hooks no se pudo abrir. Se descartó un tip sobre /tasks porque la guía oficial no lo documenta.
+
+## Datos de respaldo — 1 de diciembre de 2026
+
+- Edición Nº 35: WebFetch otra vez no pudo leer DolarApi, las dos URLs de MET Norway ni el SMN (permiso no concedido a tiempo en la corrida programada). Dólar de cierre del lunes 30 según Ámbito, El Litoral y Canal 26 ($ 1.580 / $ 1.630), coincidentes; +$ 5 contra la Nº 34. Clima: SMN vía Canal 26 y A24 (coincidentes) para los cuatro días; viento de hoy, SMN vía La Nación y Perfil. Ámbito daba 31° de máxima para hoy y 18° de mínima para miércoles y viernes; se usaron los valores en que coinciden dos medios.
+- Como en ediciones anteriores, WebFetch sólo abrió URLs aparecidas en resultados de WebSearch; las de los resúmenes diarios (blog de OpenAI, NPR, Al Jazeera, CNBC) quedaron bloqueadas y se buscaron fuentes alternativas.
+- Claude Tip: el cambio de --allowedTools/--tools (2.1.333) se verificó en el registro de cambios oficial (code.claude.com), en Claude Updates y en Neomanex. No se cita la URL oficial porque ya se usó el 24/10 (el preflight la marca como tip repetido). Se descartó un tip sobre REVIEW.md en /code-review porque el registro oficial no lo menciona.
+- Se descartaron por espacio las notas de Google (historial sin entrenamiento de IA y verificación por SMS) y el préstamo de Crux AI.

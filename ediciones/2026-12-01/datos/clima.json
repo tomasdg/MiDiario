@@ -1,0 +1,38 @@
+{
+  "lugar": "Villa Urquiza",
+  "corte": "2026-12-01T03:03:00Z",
+  "fuente": "SMN vía Canal 26, A24, La Nación y Perfil",
+  "dias": [
+    {
+      "fecha": "2026-12-01",
+      "codigo_wmo": 95,
+      "max": 28,
+      "min": 22,
+      "viento_kmh": 22,
+      "rafagas_kmh": 40
+    },
+    {
+      "fecha": "2026-12-02",
+      "codigo_wmo": 3,
+      "max": 25,
+      "min": 16,
+      "rafagas_kmh": 59
+    },
+    {
+      "fecha": "2026-12-03",
+      "codigo_wmo": 1,
+      "max": 24,
+      "min": 14
+    },
+    {
+      "fecha": "2026-12-04",
+      "codigo_wmo": 1,
+      "max": 29,
+      "min": 16
+    }
+  ],
+  "previos": [],
+  "cambio_brusco": "De 28° hoy a una mínima de 14° el jueves",
+  "alertas": "Crecida del Río de la Plata en la costa de la Ciudad (Hidrografía Naval)",
+  "no_disponible": []
+}

@@ -1,0 +1,653 @@
+{
+ "edicion": {
+  "numero": 35,
+  "fecha": "2026-12-01",
+  "cierre": "2026-12-01T05:45:00-03:00",
+  "lugar": "Villa Urquiza, Buenos Aires",
+  "papel": "A4"
+ },
+ "portada": {
+  "principal": {
+   "id": "anthropic-demora-preentrenamiento",
+   "seccion": "principal",
+   "titulo": "Anthropic frena seis semanas el entrenamiento de su próximo modelo y le pide al Congreso un límite de velocidad para la IA",
+   "bajada": "Dario Amodei anunció que el preentrenamiento pasa de noviembre a enero, que ningún modelo nuevo se usará durante 14 días para mejorar a sus sucesores y que más de 100 técnicos pasan a seguridad.",
+   "cuerpo": [
+    "Anthropic postergó al menos seis semanas el preentrenamiento de su próximo modelo de frontera: estaba previsto para noviembre y arrancará en enero, y la demora puede extenderse si la empresa no está conforme con sus avances en seguridad. Lo anunció su director ejecutivo, Dario Amodei, en el ensayo «We Must Pace the Frontier, Part 2», publicado el lunes 30 de noviembre. Según el texto, no responde a ningún incidente sino a la necesidad de proteger mejor los pesos del modelo y mejorar su alineación.",
+    "El ensayo suma una regla voluntaria que la empresa presenta como experimento: durante los primeros 14 días después de entrenar un modelo que supere el estado del arte, Anthropic no lo usará para investigar cómo mejorar las capacidades de modelos futuros; el trabajo de seguridad y alineación queda exceptuado. Amodei cuenta además que frenó el lanzamiento general de nuevos modelos de frontera hasta mejorar sus filtros contra el mal uso y que traslada a seguridad a más de 100 técnicos, entre ellos varios líderes de equipos de capacidades. Dice también que la empresa encontró y corrigió más de 18.000 fallas de seguridad en sus sistemas internos.",
+    "Al Congreso de Estados Unidos le propone cinco principios: evaluaciones de riesgo obligatorias, incluso para modelos de uso interno, con aviso público de incidentes graves; pruebas y auditorías de terceros habilitados, con poder para frenar lanzamientos; evaluadores con acceso de empleado dentro de las empresas; una espera legal de 60 a 90 días antes de usar un modelo más capaz para mejorar a los siguientes, a la que llama «barra de control»; y una agencia que fije umbrales de capacidad y bloquee los modelos que los crucen sin resguardos.",
+    "Horas después, OpenAI publicó su propia propuesta de límites a la superinteligencia (página 2). La acción de Anthropic llegó a subir 11,9% el lunes al mediodía, a US$ 102,85, según Yahoo Finanzas citado por Tech Times; los precios de cierre que informan los medios difieren. Charlie Bullock, del instituto LawAI, dijo a TechCrunch que la empresa, en la práctica, seguirá oponiéndose a leyes de seguridad estrictas."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-11-30",
+   "importancia": 5,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+     "medio": "Blog de Dario Amodei",
+     "titulo": "We Must Pace the Frontier, Part 2",
+     "fecha_publicacion": "2026-11-30",
+     "consultado": "2026-12-01T05:55:00-03:00"
+    },
+    {
+     "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+     "medio": "TechCrunch",
+     "titulo": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+     "fecha_publicacion": "2026-11-30",
+     "consultado": "2026-12-01T05:55:00-03:00"
+    },
+    {
+     "url": "https://www.techtimes.com/articles/331878/20261201/anthropic-delays-ai-model-six-weeks-asks-congress-mandate-60-90-day-self-improvement-pause.htm",
+     "medio": "Tech Times",
+     "titulo": "Anthropic Delays AI Model Six Weeks, Asks Congress to Mandate 60-to-90-Day Self-Improvement Pause",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-01T05:55:00-03:00"
+    }
+   ]
+  },
+  "secundarias": [
+   {
+    "titulo": "Claude halla un ataque teórico al cifrado poscuántico",
+    "resumen": "Anthropic publicó cuatro trabajos sobre retículos hechos con modelos sin lanzar; la empresa y criptógrafos externos coinciden en que hoy no hay riesgo práctico.",
+    "pagina": 2
+   },
+   {
+    "titulo": "OpenAI pide topes a la superinteligencia",
+    "resumen": "Altman y Brockman proponen límites cambiantes atados a resguardos comprobados, medidos con perplejidad, pero sin cifras, plazos ni un árbitro externo.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Cursor ahora se llama Grok Build",
+    "resumen": "SpaceX renombra el editor y suma un comando que importa la configuración de Claude Code; desde el 7 de diciembre se menciona a @Build.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Nvidia exige rastrear sus chips afuera",
+    "resumen": "Las neonubes extranjeras deberán probar dónde están sus GPU; la empresa crea un jefe de cumplimiento mientras Huang declara ante el Congreso.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Cyber Monday de récord",
+    "resumen": "Adobe elevó su pronóstico a hasta US$ 15.600 millones: sería el mayor día de compras online de la historia en Estados Unidos.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Espía italiano en el App Store",
+    "resumen": "UltraMob, disfrazado de app de prueba de red, estuvo seis meses en la tienda de Apple y podía grabar audio y leer WhatsApp.",
+    "pagina": 4
+   },
+   {
+    "titulo": "AWS arma su propio Office con agentes",
+    "resumen": "Quick Docs entra en vista previa este mes y Quick Sheets y Quick Slides llegan en enero, incluidas en la suscripción de Quick.",
+    "pagina": 4
+   }
+  ],
+  "agenda": [
+   {
+    "cuando": "1 dic",
+    "texto": "Huang declara a puertas cerradas en la Cámara de Representantes."
+   },
+   {
+    "cuando": "3 dic",
+    "texto": "Huang, en audiencia pública en el Senado."
+   },
+   {
+    "cuando": "7 dic",
+    "texto": "Cursor: las menciones pasan a @Build."
+   },
+   {
+    "cuando": "29 dic",
+    "texto": "China exige licencia para exportar robots con patas."
+   },
+   {
+    "cuando": "ene 2027",
+    "texto": "Anthropic retomaría el preentrenamiento de su próximo modelo."
+   }
+  ],
+  "llamadas": [
+   {
+    "etiqueta": "Claude Tips",
+    "texto": "La lista de herramientas, en un solo valor.",
+    "pagina": 2
+   },
+   {
+    "etiqueta": "Empresas",
+    "texto": "Nvidia exige rastrear sus chips afuera.",
+    "pagina": 3
+   },
+   {
+    "etiqueta": "Tecnología",
+    "texto": "Un espía italiano en el App Store.",
+    "pagina": 4
+   },
+   {
+    "etiqueta": "Hoy",
+    "texto": "Tormentas y 28°; el jueves, 14°.",
+    "pagina": 4
+   }
+  ],
+  "dato_del_dia": {
+   "etiqueta": "La cifra del día",
+   "titulo": "18.000",
+   "texto": "Fallas de seguridad que Anthropic dice haber encontrado y corregido en sus propios sistemas internos, según el ensayo en el que posterga su próximo modelo."
+  }
+ },
+ "notas": [
+  {
+   "id": "anthropic-reticulos-cripto",
+   "seccion": "ia",
+   "titulo": "Modelos de Claude sin lanzar encuentran un ataque teórico contra el cifrado que protege internet",
+   "bajada": "Anthropic publicó cuatro trabajos sobre criptografía de retículos; la empresa y los criptógrafos que los revisaron coinciden en que hoy no hay riesgo práctico.",
+   "cuerpo": [
+    "Anthropic publicó el lunes 30 de noviembre cuatro artículos sobre criptografía basada en retículos, la familia matemática sobre la que se apoyan los nuevos estándares pensados para resistir a las computadoras cuánticas. Según la empresa, los resultados salieron de «modelos de Claude no lanzados» y describen un método nuevo, por ahora teórico, para atacar algunos de los problemas matemáticos que sostienen ese cifrado.",
+    "La propia Anthropic bajó el tono: en X escribió que los resultados no tienen consecuencias prácticas para los sistemas de seguridad actuales y los llamó «una señal limitada» de que podrían aparecer debilidades en un método de cifrado clave. Según la agencia AP, explotarlo exigiría recursos extraordinarios incluso para una futura computadora cuántica.",
+    "Los trabajos pasaron antes por el Cryptography Incident Review Group, un grupo nuevo de criptógrafos del MIT, Stanford y otras instituciones, que dijo que muestran la importancia de colaborar con los laboratorios de IA y de invertir en criptoanálisis y en sistemas más resistentes. Nadim Kobeissi, investigador que revisó el material antes de su publicación, lo calificó de «resultado criptográfico notable» que parece haber salido por completo de pedirle cosas a Claude."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-11-30",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://abcnews.com/Business/wireStory/anthropic-found-theoretical-crack-encryption-protects-internet-138548627",
+     "medio": "ABC News (AP)",
+     "titulo": "Anthropic says it found a theoretical way to crack encryption that protects the internet",
+     "fecha_publicacion": "2026-11-30",
+     "consultado": "2026-12-01T05:55:00-03:00"
+    },
+    {
+     "url": "https://www.abc.net.au/news/2026-12-01/anthropic-found-way-to-crack-encryption-that-protects-internet/107446598",
+     "medio": "ABC Australia",
+     "titulo": "Anthropic says it found a theoretical way to crack encryption that protects internet",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-01T05:55:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "openai-limites-superinteligencia",
+   "seccion": "ia",
+   "titulo": "OpenAI propone topes a la superinteligencia, pero sin cifras ni árbitro",
+   "bajada": "Sam Altman y Greg Brockman piden límites que se aflojen a medida que haya pruebas de que los resguardos funcionan.",
+   "cuerpo": [
+    "Horas después del ensayo de Amodei, OpenAI publicó «People must remain in control of the future», firmado por su director ejecutivo, Sam Altman, y su presidente, Greg Brockman. Propone dos principios para toda la industria: límites cambiantes sobre cuánto puede superar la IA a las personas, y demostrar resguardos suficientes antes de cruzar cada nuevo umbral de capacidad.",
+    "Para medir el avance, OpenAI usará la perplejidad, que describe como su «aproximación más cercana al coeficiente intelectual» de un modelo, una cifra interna que no puede verificarse desde afuera. El texto no fija números ni dice quién decide si los resguardos alcanzan. Recuerda que la empresa frenó en septiembre el entrenamiento de sus modelos más capaces por trabajo de seguridad, algo que llama un «costo competitivo real»."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-11-30",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.anews.com.tr/world/2026/11/30/openai-proposes-limits-on-superintelligence-to-preserve-human-control",
+     "medio": "Anadolu, vía A News",
+     "titulo": "OpenAI proposes limits on superintelligence to preserve human control",
+     "fecha_publicacion": "2026-11-30",
+     "consultado": "2026-12-01T05:55:00-03:00"
+    },
+    {
+     "url": "https://superpowerdaily.com/posts/openai-proposes-limits-on-superintelligence-tied-to-demonstrated-safeguards",
+     "medio": "Superpower Daily",
+     "titulo": "OpenAI proposes limits on superintelligence tied to demonstrated safeguards",
+     "fecha_publicacion": "2026-11-30",
+     "consultado": "2026-12-01T05:55:00-03:00"
+    },
+    {
+     "url": "https://shiftdelete.net/en/openai-superintelligence-limits-perplexity-thresholds",
+     "medio": "ShiftDelete.Net",
+     "titulo": "OpenAI Calls for Limits on How Smart Superintelligence Can Get",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-01T05:55:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "gemini-molecule-one-reaccion",
+   "seccion": "ia",
+   "titulo": "Gemini y un laboratorio robótico descubren una reacción química en 31 días",
+   "bajada": "Molecule.one y Google DeepMind probaron 1.728 reacciones en miniatura; los químicos tuvieron que corregir un error que la IA no vio.",
+   "cuerpo": [
+    "Molecule.one y Google DeepMind anunciaron el 30 de noviembre que un flujo de trabajo con Gemini 4 y Maria, el laboratorio robótico de Molecule.one, propuso y validó en 31 días una reacción nueva: un proceso en un solo recipiente que une átomos de carbono dentro de moléculas parecidas a fármacos. Gemini generó diez propuestas y químicos eligieron tres.",
+    "El primer ciclo falló porque dos ingredientes eran incompatibles, algo que ni la IA ni el sistema detectaron. En el segundo, el robot corrió 1.728 reacciones a microescala: 37 de 96 combinaciones superaron 10% de rendimiento y la mejor llegó a 76,3%. El hallazgo todavía debe escalarse, replicarse y pasar revisión de pares."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-11-30",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.convergence-now.com/artificial-intelligence/gemini-ai-and-robot-lab-discover-new-drug-chemistry-reaction-in-just-31-days/",
+     "medio": "Convergence Now",
+     "titulo": "Gemini AI and Robot Lab Discover New Drug Chemistry Reaction in Just 31 Days",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-01T05:55:00-03:00"
+    },
+    {
+     "url": "https://www.thebrief.news/en/standard/article/48679/moleculeone-and-google-run-a-month-long-ai-chemistry-loop-from-question-to-validated-reaction",
+     "medio": "The Brief",
+     "titulo": "Molecule.one and Google Run a Month-Long AI Chemistry Loop, From Question to Validated Reaction",
+     "fecha_publicacion": "2026-11-30",
+     "consultado": "2026-12-01T05:55:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "cursor-grok-build",
+   "seccion": "ia",
+   "titulo": "Cursor pasa a llamarse Grok Build y ya importa la configuración de Claude Code",
+   "bajada": "SpaceX unifica bajo una marca el editor que compró en agosto y su herramienta de terminal; desde el 7 de diciembre hay que mencionar a @Build.",
+   "cuerpo": [
+    "La aplicación de escritorio de Cursor, el editor de código con agentes que SpaceX terminó de comprar en agosto, se llama desde el 30 de noviembre Grok Build. Llega con una ventana de agentes reescrita desde cero que, según la empresa, responde tres veces más rápido y usa menos memoria; está en beta abierta.",
+    "El editor, las sesiones y los modelos de terceros siguen funcionando. La versión de terminal suma modelos de Anthropic, Google y desarrolladores abiertos, y el comando /import-claude, que trae permisos, variables, servidores MCP y hooks de Claude Code; /resume-claude y /resume-codex retoman sesiones de esas herramientas. El único cambio obligatorio: desde el 7 de diciembre, quien mencione a @Cursor en Slack, GitHub, Linear o Jira debe escribir @Build. No se anunciaron cambios de precio."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-11-30",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.testingcatalog.com/cursor-becomes-grok-build-with-a-rewritten-agents-window/",
+     "medio": "TestingCatalog",
+     "titulo": "Cursor becomes Grok Build with a rewritten Agents Window",
+     "fecha_publicacion": "2026-11-30",
+     "consultado": "2026-12-01T05:55:00-03:00"
+    },
+    {
+     "url": "https://analyticsindiamag.com/ai-news/goodbye-cursor-spacex-rebrands-ai-coding-tool-as-grok-build",
+     "medio": "Analytics India Magazine",
+     "titulo": "SpaceX Rebrands Cursor as Grok Build",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-01T05:55:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "mistral-clipstral",
+   "seccion": "ia",
+   "titulo": "Mistral libera Clipstral, un modelo para buscar imágenes y videos con palabras",
+   "bajada": "Tiene 1.240 millones de parámetros, licencia Apache 2.0 y entra en una sola GPU.",
+   "cuerpo": [
+    "Mistral presentó el 30 de noviembre Mistral Multimodal Embed, apodado Clipstral: un modelo de embeddings que convierte imágenes, clips de video de 16 cuadros y texto en muchos idiomas en vectores de 1.024 dimensiones dentro de un mismo espacio, de modo que se puede encontrar un video describiéndolo. Los pesos están abiertos en Hugging Face.",
+    "En pruebas de la propia Mistral contra 14 modelos abiertos, logra 80,2% en búsqueda de imágenes frente a 77,5% del modelo de Qwen y lidera la prueba en 36 idiomas; en clasificación de imágenes queda detrás de PE-Core-G, de Meta. No anunció API alojada ni precio: está pensado para instalarse en servidores propios."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-11-30",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+     "medio": "Mistral AI",
+     "titulo": "Introducing Mistral Multimodal Embed",
+     "fecha_publicacion": "2026-11-30",
+     "consultado": "2026-12-01T05:55:00-03:00"
+    },
+    {
+     "url": "https://thenextweb.com/news/mistral-clipstral-multimodal-embedding",
+     "medio": "The Next Web",
+     "titulo": "Mistral releases open-weight model for image and video search",
+     "fecha_publicacion": "2026-11-30",
+     "consultado": "2026-12-01T05:55:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "nvidia-fleet-intelligence-cumplimiento",
+   "seccion": "empresas",
+   "titulo": "Nvidia obliga a las nubes extranjeras a demostrar dónde están sus chips y crea un jefe de cumplimiento",
+   "bajada": "A horas de que Jensen Huang declare ante el Congreso, la empresa hace obligatorio su software de rastreo para las neonubes fuera de Estados Unidos.",
+   "cuerpo": [
+    "Nvidia anunció el lunes 30 de noviembre que las neonubes (empresas que alquilan capacidad de GPU) de fuera de Estados Unidos tendrán que usar Fleet Intelligence, su software de gestión de flotas, para verificar la identidad y la ubicación de los chips ante las auditorías de la Oficina de Industria y Seguridad del Departamento de Comercio. Según la empresa, la herramienta ya cubre más de 100.000 GPU de centros de datos. El anuncio no fija fecha de inicio, costo ni sanción para quien no la adopte, y no aclara si alcanza a los chips ya instalados.",
+    "También crea el cargo de director de cumplimiento, que responderá al director ejecutivo y al directorio (en mayo la empresa admitía no tener uno) y para el que todavía busca candidatos afuera. El jefe de seguridad pasa a reportar directo al director ejecutivo y se suma una vicepresidencia de inteligencia global y seguridad nacional con exfuncionarios.",
+    "El momento no es casual. Huang, reincorporado el 23 de noviembre tras once días fuera del cargo, declara hoy a puertas cerradas ante comités de la Cámara de Representantes y el jueves 3, en audiencia pública, ante el Comité Bancario del Senado, por el presunto desvío de chips a China a través de la singapurense Megaspeed. La acción subía 0,9% el lunes al mediodía, a US$ 151,83."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-11-30",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://thecompanychronicle.com/story/nvidia-compliance-fleet-intelligence-chief-compliance-officer-november-30-2026",
+     "medio": "The Company Chronicle",
+     "titulo": "Nvidia will require location tracking for overseas cloud customers and hire a compliance chief",
+     "fecha_publicacion": "2026-11-30",
+     "consultado": "2026-12-01T05:55:00-03:00"
+    },
+    {
+     "url": "https://www.stocktitan.net/articles/nvidia-export-controls-fleet-intelligence-chip-location-2026",
+     "medio": "StockTitan",
+     "titulo": "Nvidia (NVDA) Export Control Plan Says Foreign Neoclouds Must Show Where Nvidia Chips Are",
+     "fecha_publicacion": "2026-11-30",
+     "consultado": "2026-12-01T05:55:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "cyber-monday-record-adobe",
+   "seccion": "empresas",
+   "titulo": "El Cyber Monday apunta a un récord de hasta US$ 15.600 millones",
+   "bajada": "A las 17 de Nueva York ya se habían gastado US$ 8.700 millones online, 8,7% más que hace un año, según Adobe.",
+   "cuerpo": [
+    "Adobe Analytics subió su pronóstico para el Cyber Monday a entre US$ 15.200 y 15.600 millones de gasto online en Estados Unidos, desde los US$ 15.100 millones que esperaba antes: sería el día de compras por internet más grande de la historia del país. A las 17, hora del este, el gasto ya sumaba US$ 8.700 millones, 8,7% más que un año antes.",
+    "Para toda la Cyber Week, los cinco días desde el Día de Acción de Gracias, la estimación pasó a entre US$ 48.200 y 48.600 millones. El pago en cuotas de «comprá ahora, pagá después» movía US$ 1.090 millones, 5,3% más, y Adobe espera que las visitas que llegan desde herramientas de IA crezcan 88%. El dato final del día se conocerá hoy."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-11-30",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://gsmglobalnews.com/article/d20261130-gap2227-adobecm1.html",
+     "medio": "GSM Global News",
+     "titulo": "Cyber Monday Online Spending Hit $8.7 Billion by Late Afternoon as Adobe Raised Its Full-Day Forecast",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-01T05:55:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "nuvacore-ronda-coatue-arm",
+   "seccion": "empresas",
+   "titulo": "Los creadores de Nuvia vuelven con Nuvacore, que ya vale US$ 2.200 millones",
+   "bajada": "La empresa de procesadores para centros de datos cierra una ronda de más de US$ 200 millones liderada por Coatue, con Arm como inversor.",
+   "cuerpo": [
+    "Nuvacore, fundada por Gerard Williams, John Bruno y Ram Srinivasan —los ex Apple que en 2021 vendieron Nuvia a Qualcomm por US$ 1.400 millones—, anunció el 30 de noviembre una ronda serie A de más de US$ 200 millones liderada por Coatue, que la valúa en más de US$ 2.200 millones. Arm entra como inversor estratégico, aunque desde marzo vende su propio procesador para centros de datos; Sequoia había liderado la ronda semilla.",
+    "Nuvacore diseña un procesador eficiente para cargas de IA, todavía en una etapa muy temprana: Williams habla de un primer chip «en unos pocos años». Tiene unos 140 empleados. Las fuentes difieren en un punto: TechCrunch da la ronda por recaudada y Moor Insights dice que se está terminando de cerrar. En octubre, Reuters había informado que buscaba una valuación de unos US$ 2.500 millones."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-11-30",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://finance.yahoo.com/technology/ai/articles/next-gen-cpu-startup-nuvacore-141143202.html",
+     "medio": "TechCrunch",
+     "titulo": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+     "fecha_publicacion": "2026-11-30",
+     "consultado": "2026-12-01T05:55:00-03:00"
+    },
+    {
+     "url": "https://moorinsightsstrategy.com/field-notes/nuvacores-200-million-plus-series-a-lines-up-coatue-and-arm-behind-a-clean-sheet-datacenter-cpu-core/",
+     "medio": "Moor Insights & Strategy",
+     "titulo": "Nuvacore's $200 Million-Plus Series A Lines Up Coatue And Arm",
+     "fecha_publicacion": "2026-11-30",
+     "consultado": "2026-12-01T05:55:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "riverlane-serie-d",
+   "seccion": "empresas",
+   "titulo": "Riverlane recauda US$ 140 millones para corregir errores cuánticos, con Nvidia y AMD",
+   "bajada": "La británica pasa a valer más de US$ 1.200 millones.",
+   "cuerpo": [
+    "La británica Riverlane, que desarrolla sistemas para corregir en tiempo real los errores de las computadoras cuánticas, cerró una serie D de US$ 140 millones liderada por Planet First Partners, con Nvidia, AMD Ventures, Rigetti y Fidelity International, entre otros. Tras la operación vale más de US$ 1.200 millones. Usará el dinero en Deltaflow, su hardware, y Deltakit, su software, y para crecer en Estados Unidos y Asia. La empresa asegura que su decodificador responde en menos de 20 microsegundos y que la tolerancia a fallas podría llegar en 2028 o 2029: son afirmaciones propias, sin verificación externa."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-11-30",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://thequantuminsider.com/2026/11/30/riverlane-raises-140-million-series-d-funding/",
+     "medio": "The Quantum Insider",
+     "titulo": "Riverlane Raises $140 Million in Series D Funding",
+     "fecha_publicacion": "2026-11-30",
+     "consultado": "2026-12-01T05:55:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "microchip-pmc-solutions",
+   "seccion": "empresas",
+   "titulo": "Microchip separa su negocio de centros de datos y lo sacará a la bolsa",
+   "bajada": "PMC Solutions funcionará sola desde el 1 de abril de 2027; la empresa también mejoró su previsión de ventas.",
+   "cuerpo": [
+    "Microchip Technology anunció que escindirá su unidad de centros de datos —conmutadores PCIe y controladores de almacenamiento y de memoria— como PMC Solutions, que operará de forma independiente desde el 1 de abril de 2027 bajo la dirección de Brian McCarson. Planea una oferta pública inicial dentro de 12 a 18 meses y quedarse con al menos 80%. Según Dataconomy, la unidad facturó US$ 302,7 millones en 2025 y espera unos US$ 500 millones en 2026.",
+    "A la vez, Microchip mejoró su previsión para el trimestre que termina en diciembre: ventas entre 1% abajo y 1% arriba del trimestre anterior, contra el rango de 3% abajo a 1% arriba que había dado el 5 de noviembre. La acción había cerrado el viernes en US$ 60,37."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-11-30",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://dataconomy.com/2026/11/30/microchip-to-spin-off-data-center-unit-plans-pmc-solutions/",
+     "medio": "Dataconomy",
+     "titulo": "Microchip To Spin Off Data Center Unit, Plans PMC Solutions IPO",
+     "fecha_publicacion": "2026-11-30",
+     "consultado": "2026-12-01T05:55:00-03:00"
+    },
+    {
+     "url": "https://blockonomi.com/microchip-technology-mchp-raises-q3-sales-outlook-and-plans-pmc-solutions-spin-off/",
+     "medio": "Blockonomi",
+     "titulo": "Microchip Technology (MCHP) Raises Q3 Sales Outlook and Plans PMC Solutions Spin-Off",
+     "fecha_publicacion": "2026-11-30",
+     "consultado": "2026-12-01T05:55:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "meta-dsa-dos-clics",
+   "seccion": "empresas",
+   "titulo": "Meta evita una multa europea con denuncias de contenido ilegal en dos clics",
+   "bajada": "La Comisión Europea volvió obligatorios sus compromisos para Facebook e Instagram; tiene cuatro meses para aplicarlos.",
+   "cuerpo": [
+    "La Comisión Europea hizo vinculantes el 30 de noviembre los compromisos de Meta bajo la Ley de Servicios Digitales. Denunciar contenido ilegal en Facebook e Instagram pasará a requerir dos clics, contra los 11 a 20 actuales, con datos precargados y menús por categoría en lugar de explicaciones legales; las apelaciones tendrán un cuadro de texto y hasta tres adjuntos. No hay multa ni admisión de infracción, y Bruselas puede reabrir el caso si Meta incumple. Siguen abiertas otras investigaciones, como las de publicidad engañosa y desinformación."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-11-30",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://captaincompliance.com/news/meta-dsa-commitments-notice-and-action-complaints/",
+     "medio": "Captain Compliance",
+     "titulo": "Meta Commits to Two-Click Reporting on Facebook and Instagram as EU Makes DSA Promises Binding",
+     "fecha_publicacion": "2026-11-30",
+     "consultado": "2026-12-01T05:55:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "spyware-italiano-app-store",
+   "seccion": "tecnologia",
+   "titulo": "Un programa espía usado por el Gobierno italiano estuvo seis meses en el App Store",
+   "bajada": "Se hacía pasar por una app para probar la red; su última versión llegaba a WhatsApp con una falla de iOS ya corregida.",
+   "cuerpo": [
+    "Investigadores de Osservatorio Nessuno, con ayuda de Amnistía Internacional, descubrieron que UltraMob, un programa espía de la empresa italiana Robco vendido a clientes del Gobierno de Italia, estuvo en el App Store de Apple desde abril hasta fines de septiembre disfrazado de MySupport, una supuesta herramienta de prueba de red. Lo reveló 404 Media el 30 de noviembre.",
+    "Una vez activado con un código que se enviaba a cada objetivo, podía grabar el audio ambiente, seguir la ubicación, leer contactos y copiar fotos y videos. Su última versión usaba una falla de iOS, publicada y corregida en agosto, para salir del entorno aislado de la app y leer WhatsApp en iOS 26.0 a 26.6.1. Según Sensor Tower, la instalaron menos de 5.000 personas. Apple la retiró tras el aviso y no respondió consultas. Actualizar a iOS 26.6.2 o posterior cierra la falla."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-11-30",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/",
+     "medio": "404 Media",
+     "titulo": "Government Malware Was Just Sitting on the Apple App Store for Months",
+     "fecha_publicacion": "2026-11-30",
+     "consultado": "2026-12-01T05:55:00-03:00"
+    },
+    {
+     "url": "https://www.macrumors.com/2026/11/30/app-store-spyware-issue/",
+     "medio": "MacRumors",
+     "titulo": "Spyware Disguised as Network Test App Hid in App Store for Months",
+     "fecha_publicacion": "2026-11-30",
+     "consultado": "2026-12-01T05:55:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "aws-quick-docs-sheets-slides",
+   "seccion": "tecnologia",
+   "titulo": "AWS lanza un Office para personas y agentes: Quick Docs, Sheets y Slides",
+   "bajada": "El procesador de textos entra en vista previa en diciembre; la planilla y las presentaciones, en enero.",
+   "cuerpo": [
+    "Amazon Web Services presentó el 30 de noviembre, en su conferencia re:Invent de Las Vegas, tres aplicaciones de oficina dentro de AWS Quick en las que personas y agentes de IA editan el mismo archivo, con un cursor visible para el agente. Quick Docs entra en vista previa este mes, en web y escritorio y en cinco regiones de nube, ninguna en América Latina; Quick Sheets, con más de 500 funciones y tablas dinámicas, y Quick Slides llegan en enero.",
+    "Exportan a los formatos de Word, Excel y PowerPoint y vienen incluidas sin costo adicional en las suscripciones de Quick; el plan individual Plus cuesta US$ 20 por usuario por mes con pago anual. Según IT-Connect, más de 150.000 empleados de Amazon ya usan Docs puertas adentro."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-11-30",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.it-connect.tech/aws-quick-takes-on-microsoft-365-and-google-workspace-with-ai-powered-office-apps/",
+     "medio": "IT-Connect",
+     "titulo": "AWS Quick Takes on Microsoft 365 and Google Workspace with AI-Powered Office Apps",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-01T05:55:00-03:00"
+    },
+    {
+     "url": "https://en.sedaily.com/business/2026/12/01/aws-expands-quick-with-ai-tools-for-docs-spreadsheets-and",
+     "medio": "Seoul Economic Daily",
+     "titulo": "AWS Expands Quick With AI Tools for Docs, Spreadsheets and Slides",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-01T05:55:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "china-licencia-robots-patas",
+   "seccion": "tecnologia",
+   "titulo": "China exigirá licencia para exportar robots con patas desde el 29 de diciembre",
+   "bajada": "Los cuadrúpedos entran por primera vez en la lista de bienes de uso dual; los de una o dos patas quedan casi afuera.",
+   "cuerpo": [
+    "El Ministerio de Comercio chino y la aduana anunciaron el 30 de noviembre que, desde el 29 de diciembre, los robots con patas y los de patas con ruedas pasan a la lista de control de exportaciones de bienes de uso dual. Alcanza a los que cumplan alguna condición: cargar unos 80 kilos con baterías, superar unos 19 km/h, tener unos 14 km de autonomía, funcionar a 55 °C o más o a 30 bajo cero o menos, o comunicarse por radio o satélite. También entran articulaciones de más de 200 newton metro, manos robóticas, cuatro tipos de software y tecnologías como la coordinación de enjambres. Quedan exceptuados los robots de una o dos patas que no puedan armarse en una configuración controlada."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-11-30",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.sofx.com/china-restricts-exports-of-dual-use-robot-dogs-joints-and-swarm-tech-from-dec-29/",
+     "medio": "SOFX",
+     "titulo": "China Restricts Exports of Dual-Use Robot Dogs, Joints and Swarm Tech From Dec. 29",
+     "fecha_publicacion": "2026-11-30",
+     "consultado": "2026-12-01T05:55:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "eero-enterprise",
+   "seccion": "tecnologia",
+   "titulo": "Amazon lleva el wifi de eero a las empresas después de probarlo con 4.000 robots",
+   "bajada": "eero Enterprise se paga por suscripción por equipo y estrena los primeros switches de la marca.",
+   "cuerpo": [
+    "Amazon lanzó el 30 de noviembre eero Enterprise, una red wifi administrada desde la nube para empresas medianas y grandes, que se paga con una suscripción por dispositivo cuyo precio no publicó. Incluye los primeros switches de eero y el Directional 7, un punto de acceso para pasillos angostos, además de soporte permanente. Amazon ya la usa en una docena de sus centros de distribución; en el de Carteret, Nueva Jersey, unos 4.000 robots dependen del wifi para una señal de seguridad que, si se corta, frena todo el piso. También la usan los Boston Celtics y locales de Five Guys."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-11-30",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://thecircuitry.to/article/amazon-launches-eero-enterprise-wi-fi-for-businesses-mx3d9fkj",
+     "medio": "The Circuitry",
+     "titulo": "Amazon launches eero Enterprise Wi-Fi for businesses",
+     "fecha_publicacion": "2026-11-30",
+     "consultado": "2026-12-01T05:55:00-03:00"
+    },
+    {
+     "url": "https://sureno.ai/news/2026-11-30/inside-the-amazon-warehouse-where-4-000-robots-are-stress-testing-your-eeros",
+     "medio": "Sureno",
+     "titulo": "Inside the Amazon warehouse where 4,000 robots are stress-testing your Eeros",
+     "fecha_publicacion": "2026-11-30",
+     "consultado": "2026-12-01T05:55:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "nvidia-israel-200000-gpu",
+   "seccion": "tecnologia",
+   "titulo": "Nvidia y cuatro socios instalarán más de 200.000 GPU en Israel hasta 2030",
+   "cuerpo": [
+    "Nvidia anunció que Crusoe, Highrise AI, Nebius y SDS AI desplegarán en Israel más de 200.000 de sus GPU Blackwell y Rubin en centros de datos para IA que entrarán en funcionamiento por etapas hasta 2030. Sólo SDS AI dio cifras precisas: 30.240 GPU Rubin hasta 2027 y un total de 100.000 para 2029. Nebius habla de más de 200 megavatios contratados y Crusoe, de «decenas de miles» de chips. El comunicado no desglosa el total ni aclara si las 100.000 de SDS están incluidas."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-11-30",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.globenewswire.com/news-release/2026/11/30/3412312/0/en/nvidia-and-partners-power-israel-s-ai-infrastructure-buildout.html",
+     "medio": "GlobeNewswire",
+     "titulo": "NVIDIA and Partners Power Israel's AI Infrastructure Buildout",
+     "fecha_publicacion": "2026-11-30",
+     "consultado": "2026-12-01T05:55:00-03:00"
+    }
+   ]
+  }
+ ],
+ "finanzas": "@datos/finanzas.json",
+ "clima": "@datos/clima.json",
+ "glosario": [
+  {
+   "termino": "Criptografía basada en retículos",
+   "definicion": "Familia de métodos de cifrado cuya seguridad depende de problemas geométricos en redes de puntos de muchas dimensiones; sostiene los estándares poscuánticos.",
+   "nota_relacionada": "anthropic-reticulos-cripto"
+  },
+  {
+   "termino": "Preentrenamiento",
+   "definicion": "Primera y más costosa etapa del entrenamiento de un modelo de lenguaje, en la que aprende a predecir texto a partir de enormes volúmenes de datos.",
+   "nota_relacionada": "anthropic-demora-preentrenamiento"
+  },
+  {
+   "termino": "Modelo de embeddings",
+   "definicion": "Modelo que convierte textos, imágenes o videos en listas de números (vectores) de modo que los contenidos parecidos queden cerca.",
+   "nota_relacionada": "mistral-clipstral"
+  }
+ ],
+ "fe_de_erratas": [],
+ "claude_tip": {
+  "titulo": "Pasale a Claude Code la lista de herramientas en un solo valor",
+  "donde": "Claude Code",
+  "origen": "Visto en Neomanex; confirmado en el registro de cambios oficial",
+  "texto": [
+   "La versión 2.1.333 de Claude Code, del 30 de noviembre, cambió cómo lee las opciones --allowedTools y --tools: si la lista llega partida en varios valores, en algunos casos Claude Code ahora se niega a arrancar. Neomanex lo marcó ese día como lo primero a revisar.",
+   "Importa si usás claude -p en scripts, tareas programadas o GitHub Actions: tras una actualización automática, un flujo que ayer andaba puede quedar parado."
+  ],
+  "pasos": [
+   "Buscá en tus scripts y archivos de CI las llamadas que usan «--allowedTools» o «--tools».",
+   "Reemplazá formas como «--allowedTools Read Edit Write» por un único valor entre comillas: «--allowedTools \"Read,Edit,Write\"».",
+   "Actualizá con «claude update» y corré el script una vez a mano antes de dejarlo solo."
+  ],
+  "fuentes": [
+   {
+    "url": "https://www.claudeupdates.dev/version/2.1.333",
+    "medio": "Claude Updates",
+    "titulo": "Claude Code v2.1.333 Release Notes",
+    "fecha_publicacion": "2026-11-30",
+    "consultado": "2026-12-01T05:55:00-03:00"
+   },
+   {
+    "url": "https://neomanex.com/news/claude-code-2-1-333-allowedtools-one-value-sdk-background-commands-compaction",
+    "medio": "Neomanex",
+    "titulo": "Claude Code 2.1.333: Pass allowedTools as One Value Before You Upgrade CI",
+    "fecha_publicacion": "2026-11-30",
+    "consultado": "2026-12-01T05:55:00-03:00"
+   }
+  ]
+ }
+}
