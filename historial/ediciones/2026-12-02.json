@@ -1,0 +1,159 @@
+{
+  "numero": 36,
+  "fecha": "2026-12-02",
+  "cierre": "2026-12-02T05:44:00-03:00",
+  "temas": [
+    {
+      "seccion": "principal",
+      "titulo": "Nvidia y SpaceX diseñan un servidor de IA para poner centros de datos en órbita",
+      "urls": [
+        "https://www.satellitetoday.com/technology/2026/12/01/nvidia-debuts-computing-platform-for-space-working-with-spacex/",
+        "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+        "https://interestingengineering.com/ai-robotics/nvidia-spacex-kyber-galaxy-orbital-data-centers"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Nvidia anuncia Nemotron 4, su familia de modelos abiertos para agentes que trabajan horas",
+      "urls": [
+        "https://siliconangle.com/2026/12/01/nvidia-previews-new-nemotron-reasoning-decision-models/",
+        "https://finance.yahoo.com/technology/article/nvidia-debuts-nemotron-4-family-of-open-ai-models-at-first-gtc-since-ceo-saga-115427724.html",
+        "https://wccftech.com/nvidia-unveils-nemotron-4-super-open-models-enterprise-robotics-healthcare/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Claude Security ya revisa los pull requests en GitHub y puede frenar una fusión",
+      "urls": [
+        "https://cybersecuritynews.com/claude-security-scans-to-github/",
+        "https://blog.gridinsoft.com/claude-security-github-pull-requests/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Ai2 libera DR Tulu 2, un agente de investigación de 4.000 millones de parámetros que se acerca a GPT-5",
+      "urls": [
+        "https://i10x.ai/news/ai2-dr-tulu-2-open-4b-deep-research-agent-benchmarks-training-cost",
+        "https://alphasignal.ai/news/ai2-s-dr-tulu-2-trains-a-research-agent-for-17-instead-of-4-500"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Un estudio de Microsoft muestra que los modelos que «olvidan» datos todavía los recuerdan",
+      "urls": [
+        "https://ai.info/news/microsoft-ai-unlearning-facts-recoverable-study"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Google quiere que su buscador actúe por el usuario desde 2027",
+      "urls": [
+        "https://www.seroundtable.com/google-search-personal-knowledge-agent-42644.html"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Apple acusa a OpenAI de quedarse con 481 secretos comerciales y dice que es «la punta del iceberg»",
+      "urls": [
+        "https://www.engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/",
+        "https://www.androidheadlines.com/2026/12/apple-openai-481-trade-secrets-lawsuit.html",
+        "https://www.tradingview.com/news/gurufocus:9dc5c9202094b:0-apple-stocks-move-lower-as-openai-lawsuit-expands-to-481-trade-secrets/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Marvell factura un récord de US$ 3.155 millones de la mano de los centros de datos",
+      "urls": [
+        "https://investor.marvell.com/_assets/_ac63ce90d1ff746d1c2ef175708539b7/marvell/news/2026-12-01_Marvell_Technology_Inc_Reports_Third_Quarter_of_1045.pdf",
+        "https://www.heygotrade.com/en/news/marvell-q3-fiscal-2027-revenue-results/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Jensen Huang declara ante el Congreso a una semana de volver al mando de Nvidia",
+      "urls": [
+        "https://www.pbs.org/newshour/politics/nvidias-jensen-huang-appears-for-questioning-on-capitol-hill",
+        "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "MongoDB supera su previsión y sube la meta del año a más de US$ 3.055 millones",
+      "urls": [
+        "https://investors.mongodb.com/news-releases/news-release-details/mongodb-inc-announces-third-quarter-fiscal-2027-financial",
+        "https://trendandticker.com/news/markets/software/2026-12-02/mongodb-mdb-q3-beat-raises-full-year-revenue-guide"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "GitLab crece 20% y tiene su mejor trimestre de contratos",
+      "urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/gitlab-reports-third-quarter-fiscal-210500415.html"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Kepler recauda US$ 430 millones para su red de datos en el espacio",
+      "urls": [
+        "https://payloadspace.com/kepler-raises-430m-series-d-as-sovereign-demand-grows/",
+        "https://newspaceeconomy.ca/2026/11/30/kepler-430-million-series-d-space-data-network/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Hackean el sistema de permisos de exportación militar de Canadá con herramientas de IA",
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+        "https://ca.news.yahoo.com/hackers-stole-least-125-000-181023013.html",
+        "https://www.engadget.com/2332757/hackers-breached-a-canadian-government-permit-system/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Atacan una falla crítica de WP Rocket, el complemento de caché de WordPress",
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+        "https://patchstack.com/articles/critical-wp-rocket-rce-cve-2026-125812-under-active-attack/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Hut 8 alquila un centro de datos a un laboratorio de IA por US$ 7.200 millones y 18 años",
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/tm2630922d1_ex99-1.htm"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Meta vende Muse Charm, un dispositivo de US$ 299 para hablar con su agente de IA sin el teléfono",
+      "urls": [
+        "https://www.macrumors.com/2026/12/01/meta-launches-muse-charm/"
+      ]
+    }
+  ],
+  "glosario": [
+    "Desaprendizaje automático",
+    "Ejecución remota de código (RCE)",
+    "Arrendamiento triple neto"
+  ],
+  "claude_tip": {
+    "titulo": "Elegí cuándo compacta Claude Code con /autocompact",
+    "urls": [
+      "https://dev.classmethod.jp/en/articles/20261202-cc-updates-v2-1-334/",
+      "https://kongchang.com/en/articles/claude-code-v2-1-334-update-search-auto-compact-and-a-batch-of-bug-fixes"
+    ]
+  },
+  "dolar_oficial": {
+    "compra": 1590,
+    "venta": 1640,
+    "fecha": "2026-12-02"
+  },
+  "fuentes_datos": [
+    "SMN vía La Derecha Diario y La Nación",
+    "El Litoral y MinutoYA (DolarApi no respondió)"
+  ],
+  "preflight": {
+    "ok": true,
+    "generado": "2026-12-02T09:00:00.074Z"
+  }
+}

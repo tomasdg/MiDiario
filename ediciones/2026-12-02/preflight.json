@@ -1,0 +1,110 @@
+{
+  "generado": "2026-12-02T09:00:00.074Z",
+  "edicion": {
+    "numero": 36,
+    "fecha": "2026-12-02",
+    "cierre": "2026-12-02T05:44:00-03:00",
+    "lugar": "Villa Urquiza, Buenos Aires",
+    "papel": "A4"
+  },
+  "ok": true,
+  "pasos": {
+    "esquema": {
+      "ok": true,
+      "errores": []
+    },
+    "contenido": {
+      "ok": true,
+      "errores": [],
+      "avisos": [
+        {
+          "tipo": "fuente_ya_usada",
+          "url": "https://patchstack.com/articles/critical-wp-rocket-rce-cve-2026-125812-under-active-attack/",
+          "edicion": "2026-11-28"
+        }
+      ]
+    },
+    "ajuste": {
+      "cuerpos": [
+        8.75,
+        8.5,
+        8.5,
+        9
+      ],
+      "iteraciones": 4
+    },
+    "geometria": {
+      "paginas": 4,
+      "errores": [],
+      "avisos": []
+    },
+    "densidad": [
+      {
+        "pagina": 1,
+        "ocupacion": 0.83,
+        "mayor_rectangulo_vacio": 0.053,
+        "hueco_mm": {
+          "x": 129,
+          "y": 209,
+          "ancho": 57,
+          "alto": 48
+        },
+        "ok": true
+      },
+      {
+        "pagina": 2,
+        "ocupacion": 0.909,
+        "mayor_rectangulo_vacio": 0.027,
+        "hueco_mm": {
+          "x": 129,
+          "y": 248,
+          "ancho": 57,
+          "alto": 24
+        },
+        "ok": true
+      },
+      {
+        "pagina": 3,
+        "ocupacion": 0.95,
+        "mayor_rectangulo_vacio": 0.015,
+        "hueco_mm": {
+          "x": 29,
+          "y": 5,
+          "ancho": 157,
+          "alto": 5
+        },
+        "ok": true
+      },
+      {
+        "pagina": 4,
+        "ocupacion": 0.897,
+        "mayor_rectangulo_vacio": 0.029,
+        "hueco_mm": {
+          "x": 62,
+          "y": 248,
+          "ancho": 62,
+          "alto": 24
+        },
+        "ok": true
+      }
+    ],
+    "paginas": {
+      "esperadas": 4,
+      "renderizadas": 4,
+      "en_rango": true
+    },
+    "revision_visual": {
+      "estado": "aprobada",
+      "hallazgos": [
+        "Primera versión: la página 4 desbordaba (nota del College Board) y la columna de datos excedía 20 px."
+      ],
+      "correcciones": [
+        "Se quitó la nota del College Board y el cuarto término del glosario; las cuatro páginas quedaron sin superposiciones, sin texto cortado y con pie y número de página."
+      ]
+    },
+    "texto_pdf": {
+      "estado": "no_implementado"
+    }
+  },
+  "pdf": "/home/claude/midiario/ediciones/2026-12-02/De-Villa-Urquiza-al-Mundo-N36-2026-12-02.pdf"
+}

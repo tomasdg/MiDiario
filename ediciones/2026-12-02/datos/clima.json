@@ -1,0 +1,36 @@
+{
+  "lugar": "Villa Urquiza",
+  "corte": "2026-12-01T22:00:00Z",
+  "fuente": "SMN vía La Derecha Diario y La Nación",
+  "dias": [
+    {
+      "fecha": "2026-12-02",
+      "codigo_wmo": 2,
+      "max": 25,
+      "min": 16,
+      "rafagas_kmh": 59
+    },
+    {
+      "fecha": "2026-12-03",
+      "codigo_wmo": 2,
+      "max": 24,
+      "min": 14
+    },
+    {
+      "fecha": "2026-12-04",
+      "codigo_wmo": 2,
+      "max": 29,
+      "min": 16
+    },
+    {
+      "fecha": "2026-12-05",
+      "codigo_wmo": 2,
+      "max": 30,
+      "min": 20
+    }
+  ],
+  "previos": [],
+  "cambio_brusco": "Ráfagas del sudeste de hasta 59 km/h hoy; el sábado, 30°",
+  "alertas": null,
+  "no_disponible": []
+}

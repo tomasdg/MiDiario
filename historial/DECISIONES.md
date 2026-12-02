@@ -166,3 +166,10 @@ Origen: este repositorio es un fork de El Diario de Yrigoyen. Se conservan las r
 - Como en ediciones anteriores, WebFetch sólo abrió URLs aparecidas en resultados de WebSearch; las de los resúmenes diarios (blog de OpenAI, NPR, Al Jazeera, CNBC) quedaron bloqueadas y se buscaron fuentes alternativas.
 - Claude Tip: el cambio de --allowedTools/--tools (2.1.333) se verificó en el registro de cambios oficial (code.claude.com), en Claude Updates y en Neomanex. No se cita la URL oficial porque ya se usó el 24/10 (el preflight la marca como tip repetido). Se descartó un tip sobre REVIEW.md en /code-review porque el registro oficial no lo menciona.
 - Se descartaron por espacio las notas de Google (historial sin entrenamiento de IA y verificación por SMS) y el préstamo de Crux AI.
+
+## Datos de respaldo — 2 de diciembre de 2026
+
+- Edición Nº 36: WebFetch otra vez no pudo leer DolarApi, las dos URLs de MET Norway ni el SMN (permiso no concedido a tiempo en la corrida programada). Dólar de cierre del martes 1 según El Litoral ($ 1.590 / $ 1.640), venta coincidente con MinutoYA; +$ 10 contra la Nº 35. Clima: SMN vía La Derecha Diario para los cuatro días; para hoy La Nación (SMN) da 24° de máxima y La Derecha Diario 25° (se usó 25°, que coincide con lo que dieron Canal 26 y A24 ayer). Sin lluvia en mm ni viento salvo las ráfagas de hoy.
+- El cambio de temas del 25/11 ya estaba en el repositorio; no hubo que aplicarlo.
+- Como en ediciones anteriores, WebFetch sólo abrió URLs aparecidas en resultados de WebSearch. Se descartaron: el resultado de OpenAI sobre multiplicación de matrices (es de octubre), la falla de firmware EDK II hallada por Anthropic (publicada en octubre) y la nota del College Board (por espacio).
+- Claude Tip: /autocompact y la fila de /config (2.1.334) se verificaron en el registro de cambios oficial (code.claude.com), en Classmethod y en KongchangAI. Se descartó un tip sobre REVIEW.md por carpeta en /code-review porque la documentación oficial de revisión local dice que no lee REVIEW.md, en contradicción con el registro de cambios.

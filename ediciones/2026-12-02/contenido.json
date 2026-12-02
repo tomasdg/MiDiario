@@ -1,0 +1,641 @@
+{
+ "edicion": {
+  "numero": 36,
+  "fecha": "2026-12-02",
+  "cierre": "2026-12-02T05:44:00-03:00",
+  "lugar": "Villa Urquiza, Buenos Aires",
+  "papel": "A4"
+ },
+ "portada": {
+  "principal": {
+   "id": "nvidia-kyber-galaxy",
+   "seccion": "principal",
+   "titulo": "Nvidia y SpaceX diseñan un servidor de IA para poner centros de datos en órbita",
+   "bajada": "Kyber Galaxy mete 72 GPU Rubin y 36 CPU Vera en un tercio del tamaño de la versión terrestre; el primer despliegue está previsto para 2027.",
+   "cuerpo": [
+    "Nvidia presentó el martes 1 de diciembre, en su conferencia GTC de Washington, Kyber Galaxy: una versión preparada para el espacio de su sistema Vera Rubin NVL72, diseñada junto con SpaceX para los satélites de Starmind, la constelación de centros de datos orbitales que la Comisión Federal de Comunicaciones de Estados Unidos (FCC) aprobó la semana pasada. Cada equipo reúne 72 GPU Rubin y 36 CPU Vera, 108 chips unidos por NVLink, con la bandeja de cómputo endurecida contra la radiación y sin cables.",
+    "Según Nvidia, ofrece la misma densidad de cómputo que el sistema de tierra en un tercio del tamaño; la cifra es de la empresa y no tiene todavía mediciones independientes. Ian Buck, vicepresidente de la compañía, dijo que el rack se rediseñó para entrar como carga útil sin perder rendimiento. Los satélites se alimentarán con paneles solares y disiparán el calor con radiadores desplegables. Nvidia promete publicar una arquitectura de referencia para que la usen otras empresas espaciales y presentó además GeoNeMo, un conjunto abierto de herramientas para modelos geoespaciales.",
+    "TechCrunch hizo las cuentas: cada sistema consumiría unos 220 kW, cerca de lo que producirá una nave de Starmind, y sus chips costarían unos US$ 4 millones, contra US$ 7,8 millones del NVL72 terrestre completo, según estimaciones de Epoch AI. Si SpaceX cumple la meta de Elon Musk de sumar 1 GW de cómputo por año desde fines de 2027, unos 4.500 satélites anuales, pondría en órbita chips por unos US$ 19.000 millones cada año. Kyber Galaxy reemplaza a los chips Vera Rubin Space-1 anunciados en primavera, que nunca salieron; Musk espera los primeros lanzamientos en el tercer trimestre de 2027.",
+    "Las dudas siguen abiertas: la FCC le negó a SpaceX la excepción a las reglas de reingreso, así que deberá sacar de órbita los satélites al final de su vida, y los prestamistas de los US$ 40.000 millones en deuda que, según TechCrunch, busca SpaceX para comprar GPU se preguntan cómo embargarían chips que están en el espacio. Jensen Huang no subió al escenario: ese día declaraba a puertas cerradas ante la Cámara de Representantes (página 3)."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-01",
+   "importancia": 5,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.satellitetoday.com/technology/2026/12/01/nvidia-debuts-computing-platform-for-space-working-with-spacex/",
+     "medio": "Via Satellite",
+     "titulo": "Nvidia Debuts Computing Platform for Space, Working With SpaceX",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-02T06:10:00-03:00"
+    },
+    {
+     "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+     "medio": "TechCrunch",
+     "titulo": "SpaceX is planning to launch $19 billion of chips into space every year",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-02T06:10:00-03:00"
+    },
+    {
+     "url": "https://interestingengineering.com/ai-robotics/nvidia-spacex-kyber-galaxy-orbital-data-centers",
+     "medio": "Interesting Engineering",
+     "titulo": "NVIDIA shrinks 108-chip Vera Rubin system to one-third size for SpaceX satellites",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-02T06:10:00-03:00"
+    }
+   ]
+  },
+  "secundarias": [
+   {
+    "titulo": "Nvidia anuncia Nemotron 4",
+    "resumen": "Su nueva familia de modelos abiertos para agentes llegará a comienzos de 2027 con hasta cinco veces más velocidad, según la propia empresa.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Claude Security, en GitHub",
+    "resumen": "El complemento de Claude Code revisa cada pull request en busca de vulnerabilidades y puede frenar la fusión; está en beta y se paga con la API.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Un agente abierto de 4.000 millones",
+    "resumen": "DR Tulu 2, de Ai2, queda a menos de tres puntos de GPT-5 en sus propias pruebas y se entrenó con buscadores simulados.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Apple suma 481 secretos a su demanda",
+    "resumen": "Acusa a Tang Tan, jefe de hardware de OpenAI, de llevarse decenas de miles de archivos; OpenAI lo niega y contrademandó.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Marvell factura un récord",
+    "resumen": "US$ 3.155 millones en el trimestre, 52% más, con los centros de datos creciendo 75%; la acción subió 6%.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Hackean un sistema militar canadiense",
+    "resumen": "Atacantes con herramientas de IA entraron en NEXCOL, la plataforma de permisos de exportación; se habla de 125.000 archivos robados.",
+    "pagina": 4
+   },
+   {
+    "titulo": "Falla crítica en WP Rocket",
+    "resumen": "Una vulnerabilidad de 9,8 en el complemento de caché de WordPress se ataca desde el 25 de noviembre; hay que actualizar a 3.24.2.",
+    "pagina": 4
+   }
+  ],
+  "agenda": [
+   {
+    "cuando": "2 dic",
+    "texto": "Tim Teter, abogado general de Nvidia, ante comités de la Cámara."
+   },
+   {
+    "cuando": "3 dic",
+    "texto": "Huang, en audiencia pública en el Senado."
+   },
+   {
+    "cuando": "3 dic",
+    "texto": "Meta empieza a enviar el Muse Charm."
+   },
+   {
+    "cuando": "mediados dic",
+    "texto": "Nvidia lanza Nemotron 3.5 Decision."
+   },
+   {
+    "cuando": "2T 2027",
+    "texto": "Hut 8 apunta a terminar su centro de datos de 200 MW."
+   },
+   {
+    "cuando": "3T 2027",
+    "texto": "Musk espera los primeros centros de datos de SpaceX en órbita."
+   }
+  ],
+  "llamadas": [
+   {
+    "etiqueta": "Claude Tips",
+    "texto": "Elegí cuándo compacta Claude Code.",
+    "pagina": 2
+   },
+   {
+    "etiqueta": "Empresas",
+    "texto": "Apple acusa a OpenAI por 481 secretos.",
+    "pagina": 3
+   },
+   {
+    "etiqueta": "Tecnología",
+    "texto": "Hackean un sistema militar de Canadá.",
+    "pagina": 4
+   },
+   {
+    "etiqueta": "Hoy",
+    "texto": "25° y ráfagas de 59 km/h; el sábado, 30°.",
+    "pagina": 4
+   }
+  ],
+  "dato_del_dia": {
+   "etiqueta": "La cifra del día",
+   "titulo": "US$ 19.000 millones",
+   "texto": "Lo que SpaceX pondría en órbita cada año en chips de Nvidia si cumple su meta de 1 GW anual de cómputo espacial, según cálculos de TechCrunch."
+  }
+ },
+ "notas": [
+  {
+   "id": "nvidia-nemotron-4",
+   "seccion": "ia",
+   "titulo": "Nvidia anuncia Nemotron 4, su familia de modelos abiertos para agentes que trabajan horas",
+   "bajada": "La versión Super llegará a comienzos de 2027 con hasta cinco veces más velocidad, según la empresa; Ultra y Lightning no tienen fecha.",
+   "cuerpo": [
+    "En la misma GTC de Washington, Nvidia presentó Nemotron 4, la nueva generación de sus modelos de pesos abiertos, pensada para agentes de programación y de trabajo de oficina que corren durante horas. Viene en tres tamaños: Ultra, Super y Lightning. Sólo Super tiene un horizonte, comienzos de 2027, y por ahora es un anuncio, no un lanzamiento.",
+    "Nvidia dice que Super genera hasta cinco veces más tokens por segundo en pruebas de programación, matemática y varios idiomas, sin aclarar contra qué; SiliconANGLE interpreta que la comparación es con Nemotron 3 Super. Según Yahoo Finanzas, la empresa afirma que socios que lo probaron vieron mejoras de precisión del 60%, sin detallar en qué pruebas. Entre los socios figuran Mistral, Perplexity, Databricks y CrowdStrike.",
+    "Para este mes anunció Nemotron 3.5 Decision, un modelo de 8.000 millones de parámetros que decide si una consulta puede responderla un modelo especializado o debe pasar a uno general o a una persona. También presentó Model Risk Bench, más de 65 evaluaciones de seguridad hechas con Microsoft y otros, y liberó CodonFM 5B, un modelo para investigar ARN. Los modelos actuales de la familia se descargan de Hugging Face y OpenRouter."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-01",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://siliconangle.com/2026/12/01/nvidia-previews-new-nemotron-reasoning-decision-models/",
+     "medio": "SiliconANGLE",
+     "titulo": "Nvidia previews new Nemotron reasoning, decision models",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-02T06:10:00-03:00"
+    },
+    {
+     "url": "https://finance.yahoo.com/technology/article/nvidia-debuts-nemotron-4-family-of-open-ai-models-at-first-gtc-since-ceo-saga-115427724.html",
+     "medio": "Yahoo Finanzas",
+     "titulo": "Nvidia debuts Nemotron 4 family of open AI models at first GTC since CEO saga",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-02T06:10:00-03:00"
+    },
+    {
+     "url": "https://wccftech.com/nvidia-unveils-nemotron-4-super-open-models-enterprise-robotics-healthcare/",
+     "medio": "Wccftech",
+     "titulo": "NVIDIA Unveils Nemotron 4 Super Open Model With 5x Faster Token Generation",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-02T06:10:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "claude-security-github",
+   "seccion": "ia",
+   "titulo": "Claude Security ya revisa los pull requests en GitHub y puede frenar una fusión",
+   "bajada": "El complemento de seguridad de Claude Code corre como GitHub Action, en beta, y se paga con la API, no con la suscripción.",
+   "cuerpo": [
+    "Anthropic llevó el complemento Claude Security de Claude Code a GitHub Actions, según anunció el domingo 30 de noviembre la cuenta ClaudeDevs. Cada pull request se revisa en busca de vulnerabilidades antes de mezclarse; si un hallazgo alcanza el umbral de gravedad configurado, que por defecto cubre los altos y críticos, el chequeo falla y, si el repositorio lo exige en sus reglas de protección, GitHub retiene la fusión. Las fallas que ya existían antes del cambio no lo hacen fallar por sí solas.",
+    "Propone arreglos pero no los aplica: llegan en un trabajo aparte, unos 9 a 13 minutos después en un cambio chico. Requiere un runner Linux alojado por GitHub y credenciales de la API de Anthropic o de un proveedor de nube; la suscripción no alcanza. Anthropic advierte que consume muchos tokens, que los pull requests de forks fallan por defecto y que conviene usarlo sólo donde todos los que pueden subir código son de confianza."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-11-30",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://cybersecuritynews.com/claude-security-scans-to-github/",
+     "medio": "Cyber Security News",
+     "titulo": "Anthropic Brings Claude Security Scans to GitHub Pull Requests",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-02T06:10:00-03:00"
+    },
+    {
+     "url": "https://blog.gridinsoft.com/claude-security-github-pull-requests/",
+     "medio": "Gridinsoft",
+     "titulo": "Claude Security Comes to GitHub Pull Requests",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-02T06:10:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "ai2-dr-tulu-2",
+   "seccion": "ia",
+   "titulo": "Ai2 libera DR Tulu 2, un agente de investigación de 4.000 millones de parámetros que se acerca a GPT-5",
+   "bajada": "Lo entrenó en buscadores simulados: cada corrida le costó US$ 17,52 en búsquedas en vez de US$ 4.548.",
+   "cuerpo": [
+    "El Allen Institute for AI (Ai2) publicó DR Tulu 2, un agente de investigación profunda de pesos abiertos con licencia Apache 2.0, junto con sus datos y código de entrenamiento. Parte de Qwen3.5-4B y se entrenó sólo con aprendizaje por refuerzo dentro de entornos de búsqueda simulados armados a partir de colecciones de documentos.",
+    "En el promedio de diez pruebas marca 49,3 puntos, contra 50,2 de Qwen3.5-397B y 52 de GPT-5; las cifras son del propio Ai2. Supera por 9,7 puntos a Tongyi DeepResearch y lidera entre los agentes abiertos en nueve de las diez. Simular la búsqueda bajó el costo por corrida de US$ 4.548 a US$ 17,52 y la espera por consulta de 186 a 0,8 segundos. Como contracara, su tasa de rechazo a pedidos riesgosos bajó levemente."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-01",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://i10x.ai/news/ai2-dr-tulu-2-open-4b-deep-research-agent-benchmarks-training-cost",
+     "medio": "i10X",
+     "titulo": "Ai2's DR Tulu 2: An Open 4B Research Agent Close to GPT-5 on Benchmarks",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-02T06:10:00-03:00"
+    },
+    {
+     "url": "https://alphasignal.ai/news/ai2-s-dr-tulu-2-trains-a-research-agent-for-17-instead-of-4-500",
+     "medio": "AlphaSignal",
+     "titulo": "Ai2's DR Tulu 2 Trains a Research Agent for $17 Instead of $4,500",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-02T06:10:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "microsoft-desaprendizaje",
+   "seccion": "ia",
+   "titulo": "Un estudio de Microsoft muestra que los modelos que «olvidan» datos todavía los recuerdan",
+   "bajada": "Con preguntas tramposas, los investigadores recuperaron lo borrado en hasta 84% de los intentos.",
+   "cuerpo": [
+    "Microsoft y la Universidad de Massachusetts Amherst probaron seis métodos de desaprendizaje, las técnicas para que un modelo olvide información puntual, sobre Llama-3.2-3B y un conjunto de biografías de autores ficticios. En las métricas habituales, varios parecían funcionar casi a la perfección.",
+    "Con ataques dirigidos, el resultado cambió: cuatro métodos dejaron recuperar los datos «olvidados» en 72,8% a 84,3% de los intentos, cerca del 87,5% de un modelo sin tratar. La inyección de instrucciones fue lo más efectivo. Los autores advierten que olvidar en el comportamiento no garantiza borrar de los parámetros ni cumplir con leyes de privacidad. Es un trabajo sin revisión de pares."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-11-30",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://ai.info/news/microsoft-ai-unlearning-facts-recoverable-study",
+     "medio": "AI.info",
+     "titulo": "Microsoft study finds AI unlearning may leave facts recoverable",
+     "fecha_publicacion": "2026-11-30",
+     "consultado": "2026-12-02T06:10:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "google-busqueda-agente",
+   "seccion": "ia",
+   "titulo": "Google quiere que su buscador actúe por el usuario desde 2027",
+   "bajada": "Un documento interno citado por Business Insider describe un «agente personal de conocimiento» que manda mails, compra y llama a comercios.",
+   "cuerpo": [
+    "Según Business Insider, un documento interno de octubre que Liz Reid, jefa de Búsqueda de Google, compartió con empleados plantea convertir el buscador en un «agente personal de conocimiento» que conozca los intereses del usuario y haga trámites por él: pasar «de encontrar a también hacer». El texto pone a las aplicaciones móviles como el centro de esa etapa. Google no quiso comentar; es un informe de segunda mano sobre un plan interno, no un anuncio."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-11-30",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.seroundtable.com/google-search-personal-knowledge-agent-42644.html",
+     "medio": "Search Engine Roundtable",
+     "titulo": "Report: Google Search To Transform Into Personal Knowledge Agent In 2027",
+     "fecha_publicacion": "2026-11-30",
+     "consultado": "2026-12-02T06:10:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "apple-openai-481-secretos",
+   "seccion": "empresas",
+   "titulo": "Apple acusa a OpenAI de quedarse con 481 secretos comerciales y dice que es «la punta del iceberg»",
+   "bajada": "La demanda ampliada apunta a Tang Tan, jefe de hardware de OpenAI, y llega días después de una contrademanda de la empresa de ChatGPT.",
+   "cuerpo": [
+    "Apple presentó el lunes 30 de noviembre ante un tribunal federal de San José una versión ampliada de su demanda contra OpenAI: ahora sostiene que le sacaron al menos 481 secretos comerciales, contra 104 en el escrito original. Dice que la cifra es «la punta del iceberg» y que espera descubrir más.",
+    "El centro del caso es Tang Tan, exvicepresidente de Apple que cofundó io con Jony Ive, empresa que OpenAI compró por US$ 6.500 millones, y hoy es su jefe de hardware. Según Apple, días antes de irse copió decenas de miles de archivos y su correo laboral a una MacBook Air personal, borró las marcas de confidencialidad y en mayo de 2025 los pasó a un disco externo antes de eliminarlos. Entre los archivos habría maquetas de productos futuros, costos por componente, presentaciones de precios y estrategia y evaluaciones de empleados. Apple afirma que una declaración jurada de Tan, en la que aseguraba haber borrado todo, es falsa.",
+    "OpenAI niega las acusaciones, dice que diseña hardware propio y aceptó no usar los archivos en disputa mientras dure el juicio. El 27 de noviembre contrademandó: acusa a Apple de recibir documentos suyos, entre ellos una guía de inspección de proveedores de 76 páginas, y de presionar a sus proveedores; atribuye las transferencias de Tan a una sincronización accidental de iCloud. La ampliación todavía necesita autorización del tribunal y sigue pendiente el pedido de medida cautelar de Apple. La acción de Apple bajó 0,73% el martes por la mañana, a US$ 351,42."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-11-30",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/",
+     "medio": "Engadget",
+     "titulo": "Apple claims in court filing that OpenAI stole 481 trade secrets",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-02T06:10:00-03:00"
+    },
+    {
+     "url": "https://www.androidheadlines.com/2026/12/apple-openai-481-trade-secrets-lawsuit.html",
+     "medio": "Android Headlines",
+     "titulo": "Apple Says OpenAI Stole 481 Trade Secrets and Calls It Just the Tip of the Iceberg",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-02T06:10:00-03:00"
+    },
+    {
+     "url": "https://www.tradingview.com/news/gurufocus:9dc5c9202094b:0-apple-stocks-move-lower-as-openai-lawsuit-expands-to-481-trade-secrets/",
+     "medio": "GuruFocus, vía TradingView",
+     "titulo": "Apple Stocks Move Lower as OpenAI Lawsuit Expands to 481 Trade Secrets",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-02T06:10:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "marvell-resultados",
+   "seccion": "empresas",
+   "titulo": "Marvell factura un récord de US$ 3.155 millones de la mano de los centros de datos",
+   "bajada": "Los ingresos crecieron 52% y la empresa prevé US$ 3.900 millones para el trimestre que viene; la acción subió 6%.",
+   "cuerpo": [
+    "Marvell Technology informó el martes 1 de diciembre ingresos récord de US$ 3.155 millones en el tercer trimestre de su año fiscal 2027, 52% más que un año antes y apenas por encima del punto medio de su propia previsión. El negocio de centros de datos aportó US$ 2.650 millones, con una suba de 75%, mientras comunicaciones y otros cayó 9%, a US$ 504,8 millones.",
+    "La ganancia ajustada fue de US$ 1,11 por acción, contra US$ 0,76 un año antes. Para el cuarto trimestre espera US$ 3.900 millones, con un margen de 5% hacia arriba o hacia abajo, y volvió a subir su previsión de ingresos para el año fiscal 2028. Sobre la compra de Lumentum, acordada en noviembre con pago en acciones, informó que presentó el formulario S-4 y apunta a cerrarla antes de fines de 2027. La acción terminó el martes en US$ 153,67, con una suba de 6,03%."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-01",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://investor.marvell.com/_assets/_ac63ce90d1ff746d1c2ef175708539b7/marvell/news/2026-12-01_Marvell_Technology_Inc_Reports_Third_Quarter_of_1045.pdf",
+     "medio": "Marvell (comunicado)",
+     "titulo": "Marvell Technology, Inc. Reports Third Quarter of Fiscal Year 2027 Financial Results and Provides Update on Lumentum Transaction",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-02T06:10:00-03:00"
+    },
+    {
+     "url": "https://www.heygotrade.com/en/news/marvell-q3-fiscal-2027-revenue-results/",
+     "medio": "Gotrade",
+     "titulo": "Marvell Q3 Revenue Rises 52% to $3.155 Billion",
+     "fecha_publicacion": "2026-12-02",
+     "consultado": "2026-12-02T06:10:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "huang-congreso",
+   "seccion": "empresas",
+   "titulo": "Jensen Huang declara ante el Congreso a una semana de volver al mando de Nvidia",
+   "bajada": "Bajo juramento y a puertas cerradas, dijo que no creía que Alice Huang fuera una espía china; el jueves lo espera una audiencia pública en el Senado.",
+   "cuerpo": [
+    "El director ejecutivo de Nvidia, Jensen Huang, se sentó el martes 1 de diciembre frente a los comités de Asuntos Exteriores y de China de la Cámara de Representantes, en una entrevista cerrada, bajo juramento y con transcripción, que aceptó bajo amenaza de citación. En el discurso inicial que había preparado, según AP, dijo que no creía que Alice Huang, con quien tuvo una relación, fuera una agente de inteligencia china, que nunca recibió una advertencia oficial sobre ella y pidió disculpas por sus relaciones extramatrimoniales.",
+    "Huang renunció a mediados de noviembre y fue restituido la semana pasada tras la intervención del presidente Donald Trump, una decisión criticada por legisladores de los dos partidos. El demócrata Jim Himes objetó que se excluyera al comité de Inteligencia y el jefe de la minoría, Hakeem Jeffries, lo llamó «obstrucción»; el presidente de la Cámara, Mike Johnson, dijo que la comparecencia era apropiada. El miércoles declara el abogado general de Nvidia, Tim Teter, y el jueves Huang enfrenta preguntas en público en el Comité Bancario del Senado. Los legisladores evalúan endurecer los controles a la exportación de chips en el paquete de defensa de fin de año."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-01",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.pbs.org/newshour/politics/nvidias-jensen-huang-appears-for-questioning-on-capitol-hill",
+     "medio": "PBS NewsHour (AP)",
+     "titulo": "Nvidia's Jensen Huang appears for questioning on Capitol Hill",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-02T06:10:00-03:00"
+    },
+    {
+     "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/",
+     "medio": "CBS News",
+     "titulo": "Congress live updates as Senate Democrats elect leader and Jensen Huang testifies",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-02T06:10:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "mongodb-resultados",
+   "seccion": "empresas",
+   "titulo": "MongoDB supera su previsión y sube la meta del año a más de US$ 3.055 millones",
+   "bajada": "Atlas, la base de datos en la nube, creció 29% y ya es casi cuatro de cada cinco dólares de ingresos.",
+   "cuerpo": [
+    "MongoDB facturó US$ 781,7 millones en el tercer trimestre de su año fiscal 2027, 24% más que un año antes y US$ 20,7 millones por encima del techo de lo que había anticipado en septiembre. Atlas, su servicio en la nube, creció 29% y aportó US$ 605,4 millones, el 77% del total.",
+    "Pasó a ganancia operativa contable, US$ 34,1 millones contra una pérdida de US$ 18,4 millones, y la ganancia ajustada por acción fue de US$ 1,68, sobre una guía de US$ 1,57 a 1,61. Los ingresos comprometidos a futuro crecieron 55%, a US$ 1.539 millones. Elevó la previsión anual a entre US$ 3.055 y 3.060 millones, desde US$ 2.990 a 3.030 millones, y recompró acciones por US$ 125 millones. En noviembre compró Firebolt por unos US$ 164 millones."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-01",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://investors.mongodb.com/news-releases/news-release-details/mongodb-inc-announces-third-quarter-fiscal-2027-financial",
+     "medio": "MongoDB (comunicado)",
+     "titulo": "MongoDB, Inc. Announces Third Quarter Fiscal 2027 Financial Results",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-02T06:10:00-03:00"
+    },
+    {
+     "url": "https://trendandticker.com/news/markets/software/2026-12-02/mongodb-mdb-q3-beat-raises-full-year-revenue-guide",
+     "medio": "Trend & Ticker",
+     "titulo": "MongoDB earnings beat guide as MDB raises full-year outlook",
+     "fecha_publicacion": "2026-12-02",
+     "consultado": "2026-12-02T06:10:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "gitlab-resultados",
+   "seccion": "empresas",
+   "titulo": "GitLab crece 20% y tiene su mejor trimestre de contratos",
+   "cuerpo": [
+    "GitLab informó ingresos de US$ 293,6 millones en el tercer trimestre fiscal, 20,2% más que un año antes y 4,1% sobre su previsión, según su director financiero. La empresa habló de un récord de contratos, con el ARR neto nuevo creciendo 56%, y de una retención neta de 119%. Perdió US$ 19,5 millones en términos contables, pero ganó US$ 0,24 por acción ajustado. Para el año espera entre US$ 1.156 y 1.158 millones."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-01",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/gitlab-reports-third-quarter-fiscal-210500415.html",
+     "medio": "Yahoo Finanzas (Business Wire)",
+     "titulo": "GitLab Reports Third Quarter Fiscal Year 2027 Financial Results",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-02T06:10:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "kepler-serie-d",
+   "seccion": "empresas",
+   "titulo": "Kepler recauda US$ 430 millones para su red de datos en el espacio",
+   "bajada": "La canadiense, que conecta satélites con enlaces ópticos, ya levantó más de US$ 650 millones y tiene a ministerios de Defensa entre sus clientes.",
+   "cuerpo": [
+    "Kepler Communications, de Toronto, cerró una ronda serie D de US$ 430 millones (C$ 615 millones) encabezada por Georgian, con el Canada Infrastructure Bank, Export Development Canada y BDC entre los participantes. La empresa no informó su valuación; BetaKit la ubica por encima de US$ 1.000 millones.",
+    "Kepler lanzó 33 satélites y tiene en operación desde enero el primer tramo de su red óptica, que retransmite datos entre satélites. Dice que este año multiplicó por diez sus ingresos, sin dar la cifra. Cerca de 30% de sus más de 20 clientes son ministerios de Defensa y otro tanto agencias espaciales como la NASA y la ESA. La próxima generación, con terminales pensadas para hasta 100 Gbps, despegará en 2028."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-11-30",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://payloadspace.com/kepler-raises-430m-series-d-as-sovereign-demand-grows/",
+     "medio": "Payload",
+     "titulo": "Kepler Raises $430M Series D as Sovereign Demand Grows",
+     "fecha_publicacion": "2026-11-30",
+     "consultado": "2026-12-02T06:10:00-03:00"
+    },
+    {
+     "url": "https://newspaceeconomy.ca/2026/11/30/kepler-430-million-series-d-space-data-network/",
+     "medio": "New Space Economy",
+     "titulo": "Kepler Raises US$430 Million to Expand Its Space Data Network",
+     "fecha_publicacion": "2026-11-30",
+     "consultado": "2026-12-02T06:10:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "canada-nexcol-hackeo",
+   "seccion": "tecnologia",
+   "titulo": "Hackean el sistema de permisos de exportación militar de Canadá con herramientas de IA",
+   "bajada": "El Gobierno confirmó «algún compromiso de datos»; el National Post habla de al menos 125.000 archivos robados.",
+   "cuerpo": [
+    "Global Affairs Canada, la cancillería canadiense, detectó el 25 de noviembre un ataque a NEXCOL, la plataforma en la que las empresas piden permisos para exportar bienes y tecnologías, sobre todo militares y estratégicos. El sistema estuvo fuera de línea hasta el sábado 28. La oficina del director de Información del Gobierno dijo que la actividad no autorizada se extendió «durante las últimas semanas» e involucró «herramientas habilitadas por IA».",
+    "La canciller Anita Anand confirmó el ataque el lunes sin precisar el alcance, y el primer ministro Mark Carney admitió el martes que hubo «algún compromiso de datos». Según fuentes del National Post, se llevaron al menos 125.000 archivos, una cifra preliminar que el Gobierno no confirmó. En 2025 el sistema tramitó más de 5.700 pedidos, casi 3.500 de municiones. No se identificó a los atacantes. El caso se suma a otros ataques asistidos por IA de las últimas semanas, en la Comisión Europea y en el Departamento de Trabajo británico."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-01",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+     "medio": "BleepingComputer",
+     "titulo": "Canada says AI-driven attack breached its export permit system",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-02T06:10:00-03:00"
+    },
+    {
+     "url": "https://ca.news.yahoo.com/hackers-stole-least-125-000-181023013.html",
+     "medio": "National Post, vía Yahoo Noticias Canadá",
+     "titulo": "Hackers stole at least 125,000 files from sensitive government military export system",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-02T06:10:00-03:00"
+    },
+    {
+     "url": "https://www.engadget.com/2332757/hackers-breached-a-canadian-government-permit-system/",
+     "medio": "Engadget",
+     "titulo": "Hackers breached a Canadian government permit system",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-02T06:10:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "wp-rocket-cve",
+   "seccion": "tecnologia",
+   "titulo": "Atacan una falla crítica de WP Rocket, el complemento de caché de WordPress",
+   "bajada": "Afecta a las versiones anteriores a la 3.24.2 que tengan activadas dos opciones que vienen apagadas.",
+   "cuerpo": [
+    "La falla CVE-2026-125812, con puntaje CVSS de 9,8 sobre 10, permite ejecutar código PHP en el servidor sin iniciar sesión. Afecta a WP Rocket anterior a la versión 3.24.2, publicada el 19 de noviembre, sólo si está activada la carga diferida de imágenes de fondo en CSS o el alojamiento local de fuentes. WP Media dice que el complemento corre en más de 5,6 millones de sitios.",
+    "Patchstack vio el primer intento de ataque el 25 de noviembre y campañas automáticas desde el día siguiente, con decenas de miles de pedidos bloqueados. Si no se puede actualizar, hay que apagar las dos opciones. Actualizar no borra lo que el atacante haya dejado: conviene buscar archivos wp-media-*.php dentro de wp-content."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-11-30",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+     "medio": "BleepingComputer",
+     "titulo": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+     "fecha_publicacion": "2026-11-30",
+     "consultado": "2026-12-02T06:10:00-03:00"
+    },
+    {
+     "url": "https://patchstack.com/articles/critical-wp-rocket-rce-cve-2026-125812-under-active-attack/",
+     "medio": "Patchstack",
+     "titulo": "Critical WP Rocket RCE (CVE-2026-125812) Under Active Attack",
+     "fecha_publicacion": "2026-11-27",
+     "consultado": "2026-12-02T06:10:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "hut8-arrendamiento",
+   "seccion": "tecnologia",
+   "titulo": "Hut 8 alquila un centro de datos a un laboratorio de IA por US$ 7.200 millones y 18 años",
+   "bajada": "No reveló el inquilino; será la primera obra que construye por su cuenta, con 200 MW ya conectados.",
+   "cuerpo": [
+    "Hut 8, que empezó como minera de bitcoin, firmó un arrendamiento triple neto por 18 años y US$ 7.200 millones con «un desarrollador de modelos de IA de frontera» que no identificó. El alquiler sube 3% por año y, con dos renovaciones de diez años, el contrato podría llegar a unos US$ 21.300 millones. Espera un ingreso operativo neto promedio de US$ 400 millones anuales.",
+    "La obra usará unos 200 MW de capacidad eléctrica ya conectada a la red y, por primera vez, la construirá Hut 8 misma, con meta de terminarla en el segundo trimestre de 2027. Con este acuerdo, sus contratos de centros de datos de IA suman US$ 35.400 millones de valor base. La empresa dice que lo financiará a nivel de proyecto, sin emitir acciones."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-01",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/tm2630922d1_ex99-1.htm",
+     "medio": "Hut 8 (comunicado ante la SEC)",
+     "titulo": "Hut 8 Signs 18-Year, $7.2 Billion Lease with a Developer of Frontier AI Models and Launches Its First In-House AI Data Center Build-Out",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-02T06:10:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "meta-muse-charm",
+   "seccion": "tecnologia",
+   "titulo": "Meta vende Muse Charm, un dispositivo de US$ 299 para hablar con su agente de IA sin el teléfono",
+   "cuerpo": [
+    "Meta abrió el martes 1 de diciembre la venta en Estados Unidos de Muse Charm, un colgante con pantalla OLED táctil, dos cámaras, micrófonos, sensor de huellas y 5G de Verizon, que se usa con la voz para hablar con Muse, su agente de IA: tomar notas de reuniones, agendar, recordar, avisar bajas de precio y comprar. Cuesta US$ 299 e incluye 12 meses de datos móviles; después hay que pagar un plan cuyo precio no se informó. Promete 24 horas de batería y empieza a enviarse el jueves 3. No hay fecha para la Argentina."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-01",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.macrumors.com/2026/12/01/meta-launches-muse-charm/",
+     "medio": "MacRumors",
+     "titulo": "Meta Launches $299 Muse Charm",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-02T06:10:00-03:00"
+    }
+   ]
+  }
+ ],
+ "finanzas": "@datos/finanzas.json",
+ "clima": "@datos/clima.json",
+ "glosario": [
+  {
+   "termino": "Desaprendizaje automático",
+   "definicion": "Técnicas para que un modelo ya entrenado deje de usar información puntual, por ejemplo datos personales, sin volver a entrenarlo desde cero.",
+   "nota_relacionada": "microsoft-desaprendizaje"
+  },
+  {
+   "termino": "Ejecución remota de código (RCE)",
+   "definicion": "Falla que permite a un atacante correr sus propios programas en un servidor ajeno a través de la red, sin tener acceso físico.",
+   "nota_relacionada": "wp-rocket-cve"
+  },
+  {
+   "termino": "Arrendamiento triple neto",
+   "definicion": "Alquiler en el que el inquilino paga, además de la renta, los impuestos, el seguro y el mantenimiento del inmueble.",
+   "nota_relacionada": "hut8-arrendamiento"
+  }
+ ],
+ "fe_de_erratas": [],
+ "claude_tip": {
+  "titulo": "Elegí cuándo compacta Claude Code con /autocompact",
+  "donde": "Claude Code",
+  "origen": "Visto en Classmethod DevelopersIO; confirmado en el registro de cambios oficial",
+  "texto": [
+   "La versión 2.1.334 de Claude Code, del 1 de diciembre, cambió el ajuste automático de compactación: en la mayoría de los modelos con contexto de un millón de tokens, ahora resume la conversación cerca de los 400.000, también en claude -p y en el SDK. Sumó además una fila «Auto-compact window» en /config para ver y cambiar ese tamaño.",
+   "Compactar antes ahorra tokens y mantiene la sesión ágil, pero en tareas largas puede hacer perder detalles. Ahora podés elegir el punto según el trabajo."
+  ],
+  "pasos": [
+   "Actualizá con «claude update» y escribí «/autocompact» para ver el tamaño actual.",
+   "Para volver a la ventana completa en una sesión larga, escribí «/autocompact 1M»; también se cambia desde «/config».",
+   "En scripts, pasalo al arrancar: «claude -p --autocompact 1M \"…\"». Ojo: más contexto consume más tokens."
+  ],
+  "fuentes": [
+   {
+    "url": "https://dev.classmethod.jp/en/articles/20261202-cc-updates-v2-1-334/",
+    "medio": "Classmethod DevelopersIO",
+    "titulo": "Key Updates in Claude Code v2.1.334 - Auto-compact Raised to Around 400K and System Prompt Caching for Bedrock",
+    "fecha_publicacion": "2026-12-02",
+    "consultado": "2026-12-02T06:10:00-03:00"
+   },
+   {
+    "url": "https://kongchang.com/en/articles/claude-code-v2-1-334-update-search-auto-compact-and-a-batch-of-bug-fixes",
+    "medio": "KongchangAI",
+    "titulo": "Claude Code v2.1.334 Update: Search, Auto-compact, and a Batch of Bug Fixes",
+    "fecha_publicacion": "2026-12-01",
+    "consultado": "2026-12-02T06:10:00-03:00"
+   }
+  ]
+ }
+}

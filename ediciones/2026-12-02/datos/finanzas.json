@@ -1,0 +1,20 @@
+{
+  "corte": "2026-12-01T18:00:00.000Z",
+  "dolar": [
+    {
+      "casa": "Oficial (BNA)",
+      "clave": "oficial",
+      "compra": 1590,
+      "venta": 1640,
+      "actualizado": "2026-12-01T18:00:00.000Z"
+    }
+  ],
+  "anterior": {
+    "compra": 1580,
+    "venta": 1630,
+    "fecha": "2026-12-01"
+  },
+  "comentario": "Cotización de cierre del martes 1 de diciembre: el mercado de cambios abre a las 10, después del cierre de esta edición.",
+  "fuente": "El Litoral y MinutoYA (DolarApi no respondió)",
+  "no_disponible": []
+}
