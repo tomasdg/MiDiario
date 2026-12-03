@@ -1,0 +1,116 @@
+{
+  "generado": "2026-12-03T09:09:36.688Z",
+  "edicion": {
+    "numero": 37,
+    "fecha": "2026-12-03",
+    "cierre": "2026-12-03T05:45:00-03:00",
+    "lugar": "Villa Urquiza, Buenos Aires",
+    "papel": "A4"
+  },
+  "ok": true,
+  "pasos": {
+    "esquema": {
+      "ok": true,
+      "errores": []
+    },
+    "contenido": {
+      "ok": true,
+      "errores": [],
+      "avisos": [
+        {
+          "tipo": "fuente_ya_usada",
+          "url": "https://www.earningswhispers.com/thedrift/356/tech-and-retail-take-center-stage-as-earnings-parade-rolls-on",
+          "edicion": "2026-11-30"
+        }
+      ]
+    },
+    "ajuste": {
+      "cuerpos": [
+        8.5,
+        8.5,
+        9.25,
+        8.5
+      ],
+      "iteraciones": 4
+    },
+    "geometria": {
+      "paginas": 4,
+      "errores": [],
+      "avisos": []
+    },
+    "densidad": [
+      {
+        "pagina": 1,
+        "ocupacion": 0.832,
+        "mayor_rectangulo_vacio": 0.053,
+        "hueco_mm": {
+          "x": 129,
+          "y": 209,
+          "ancho": 57,
+          "alto": 48
+        },
+        "ok": true
+      },
+      {
+        "pagina": 2,
+        "ocupacion": 0.914,
+        "mayor_rectangulo_vacio": 0.013,
+        "hueco_mm": {
+          "x": 43,
+          "y": 5,
+          "ancho": 143,
+          "alto": 5
+        },
+        "ok": true
+      },
+      {
+        "pagina": 3,
+        "ocupacion": 0.887,
+        "mayor_rectangulo_vacio": 0.032,
+        "hueco_mm": {
+          "x": 129,
+          "y": 243,
+          "ancho": 57,
+          "alto": 29
+        },
+        "ok": true
+      },
+      {
+        "pagina": 4,
+        "ocupacion": 0.881,
+        "mayor_rectangulo_vacio": 0.042,
+        "hueco_mm": {
+          "x": 0,
+          "y": 233,
+          "ancho": 57,
+          "alto": 38
+        },
+        "ok": true
+      }
+    ],
+    "paginas": {
+      "esperadas": 4,
+      "renderizadas": 4,
+      "en_rango": true
+    },
+    "revision_visual": {
+      "estado": "aprobada",
+      "rubrica": "DE_VILLA_URQUIZA_AL_MUNDO.md §6",
+      "hallazgos": [
+        "Sin superposiciones, texto cortado ni páginas sin encabezado o pie en las cuatro páginas.",
+        "Títulos pegados a su texto; tablas de dólar y clima alineadas; iconos de clima visibles.",
+        "Hueco menor al pie de la primera columna de la página 4 (dentro de la tolerancia de densidad).",
+        "Nota de Mint Security decía «la israelí» sin fuente que lo confirme."
+      ],
+      "correcciones": [
+        "Se recortó la nota principal y notas de la página 4 hasta eliminar desbordes e intersecciones con la agenda y la columna de datos.",
+        "Se quitó el breve de Veeam y HFS por espacio.",
+        "Se sacó «israelí» de la nota de Mint Security y se reconstruyó."
+      ]
+    },
+    "texto_pdf": {
+      "estado": "no_implementado"
+    }
+  },
+  "pdf": "/home/claude/midiario/ediciones/2026-12-03/De-Villa-Urquiza-al-Mundo-N37-2026-12-03.pdf"
+}

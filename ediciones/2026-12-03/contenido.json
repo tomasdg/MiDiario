@@ -1,0 +1,648 @@
+{
+ "edicion": {
+  "numero": 37,
+  "fecha": "2026-12-03",
+  "cierre": "2026-12-03T05:45:00-03:00",
+  "lugar": "Villa Urquiza, Buenos Aires",
+  "papel": "A4"
+ },
+ "portada": {
+  "principal": {
+   "id": "cifrado-poscuantico-declaracion",
+   "seccion": "principal",
+   "titulo": "Las grandes de la IA y la NSA piden apurar el cambio a un cifrado que resista a las computadoras cuánticas",
+   "bajada": "Ocho tecnológicas firmaron una declaración conjunta después de que un modelo de Claude hallara un ataque teórico contra los nuevos estándares.",
+   "cuerpo": [
+    "Ocho de las empresas que sostienen buena parte de internet firmaron el miércoles 2 de diciembre a la noche una declaración conjunta: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle piden a organizaciones y gobiernos «acelerar la migración lo antes posible» a la criptografía poscuántica, la familia de algoritmos pensada para resistir a futuras computadoras cuánticas. Que competidores directos firmen un texto común es inusual.",
+    "El mismo día, la Agencia de Seguridad Nacional de Estados Unidos (NSA), la agencia de ciberseguridad CISA y la Oficina del Director Nacional de Ciberseguridad emitieron un mensaje con dos caras. Por un lado, que los avances recientes de la IA no representan una amenaza «inmediata y generalizada» para el cifrado actual. Por el otro, que empresas de IA comunicaron «descubrimientos que afectan la seguridad» de parte de la criptografía en uso. La NSA pidió pasar ya a algoritmos poscuánticos y recordó que hay adversarios que guardan hoy datos cifrados para descifrarlos más adelante.",
+    "El origen está en la investigación que Anthropic publicó el lunes 1: un modelo de Claude todavía sin lanzar encontró una forma nueva de atacar parte de la matemática detrás de dos estándares poscuánticos basados en retículos. Según los expertos consultados por Fortune, no ofrece una manera práctica de romperlos. Noah Stephens-Davidowitz, de Cornell, dijo que ejecutarlo requeriría recursos «de ciencia ficción»; Christopher Peikert, de la Universidad de Michigan, que no hay un ataque mejorado contra los estándares adoptados por el instituto de normas de Estados Unidos (NIST). Anthropic compartió los resultados el 16 de noviembre con investigadores que luego formaron un grupo de revisión de 21 miembros.",
+    "La mezcla de calma oficial y urgencia empresaria desconcertó a los observadores. Matthew Prince, director ejecutivo de Cloudflare, recomendó suponer en riesgo todo lo que use RSA o curvas elípticas, el cifrado que hoy protege la mayoría de las conexiones. Fortune aclara que no está confirmado que el peligro para el cifrado vigente haya llegado antes de lo previsto. Para el usuario común no hay nada que hacer hoy: el cambio depende de navegadores, bancos y proveedores de servicios."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-02",
+   "importancia": 5,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://fortune.com/2026/12/03/amazon-apple-openai-anthropic-and-other-top-ai-and-tech-companies-urge-moving-to-stronger-encryption-as-soon-as-possible-in-rare-joint-statement/",
+     "medio": "Fortune",
+     "titulo": "Amazon, Apple, OpenAI, Anthropic and other top AI and tech companies urge moving to stronger encryption 'as soon as possible' in rare joint statement",
+     "fecha_publicacion": "2026-12-03",
+     "consultado": "2026-12-03T06:05:00-03:00"
+    },
+    {
+     "url": "https://fortune.com/2026/12/02/days-after-anthropics-cryptography-breakthrough-the-nsa-urges-national-security-systems-to-speed-up-quantum-safe-upgrades/",
+     "medio": "Fortune",
+     "titulo": "Days after Anthropic's cryptography breakthrough, the NSA urges national security systems to speed up quantum-safe upgrades",
+     "fecha_publicacion": "2026-12-02",
+     "consultado": "2026-12-03T06:05:00-03:00"
+    }
+   ]
+  },
+  "secundarias": [
+   {
+    "titulo": "Amazon libera Ergo",
+    "resumen": "Su primer modelo de pesos abiertos tiene 1,1 billones de parámetros y cuesta US$ 1 por millón de tokens de entrada en Bedrock; apunta a programar.",
+    "pagina": 2
+   },
+   {
+    "titulo": "La IA de OpenAI supera la prueba británica",
+    "resumen": "GPT-6.2 Astra completó las 12 corridas del campo cibernético más difícil del instituto AISI, con las salvaguardas apagadas y sin red real.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Un modelo abierto para el cáncer",
+    "resumen": "CellGemma, de Google DeepMind, predice cómo responden las células a fármacos y corre en una sola GPU; los resultados son de laboratorio.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Salesforce supera lo esperado",
+    "resumen": "Facturó US$ 11.630 millones en el trimestre, 13% más, y subió en US$ 75 millones el punto medio de su previsión anual.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Snowflake salta 8,6%",
+    "resumen": "Sus ingresos por productos crecieron 45% y elevó su meta del año a US$ 6.232 millones, aunque la ganancia por acción decepcionó.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Chrome cierra 21 fallas críticas",
+    "resumen": "Diez las encontró un investigador de Anthropic; la versión 158 corrige 229 vulnerabilidades y conviene actualizar hoy mismo.",
+    "pagina": 4
+   },
+   {
+    "titulo": "Tap to Share sale del Pixel",
+    "resumen": "La actualización de diciembre de Android deja compartir archivos entre teléfonos de Google, Xiaomi, Oppo y Motorola acercándolos.",
+    "pagina": 4
+   }
+  ],
+  "agenda": [
+   {
+    "cuando": "3 dic",
+    "texto": "DocuSign y Veeva presentan resultados."
+   },
+   {
+    "cuando": "próximamente",
+    "texto": "GPT-6.2 Cyber llega a Bedrock."
+   },
+   {
+    "cuando": "comienzos mar",
+    "texto": "Termina Countershift, la campaña del FBI."
+   },
+   {
+    "cuando": "31 mar 2027",
+    "texto": "Vencen los créditos de OpenAI en Bedrock."
+   },
+   {
+    "cuando": "2S 2027",
+    "texto": "Amazon apunta a lanzar Trainium4."
+   }
+  ],
+  "llamadas": [
+   {
+    "etiqueta": "Claude Tips",
+    "texto": "Sumá un conector a claude.ai desde la terminal.",
+    "pagina": 2
+   },
+   {
+    "etiqueta": "Empresas",
+    "texto": "Salesforce y Snowflake superan lo esperado.",
+    "pagina": 3
+   },
+   {
+    "etiqueta": "Tecnología",
+    "texto": "Chrome corrige 21 fallas críticas.",
+    "pagina": 4
+   },
+   {
+    "etiqueta": "Hoy",
+    "texto": "24° y sin lluvia; el viernes, 30°.",
+    "pagina": 4
+   }
+  ],
+  "dato_del_dia": {
+   "etiqueta": "La cifra del día",
+   "titulo": "62",
+   "texto": "Las vulnerabilidades de Chrome que Anthropic le reportó a Google, todas ya corregidas; diez de las 21 críticas de la versión 158 salieron de ahí."
+  }
+ },
+ "notas": [
+  {
+   "id": "amazon-ergo",
+   "seccion": "ia",
+   "titulo": "Amazon libera Ergo, su primer modelo de pesos abiertos, y lo cobra US$ 1 por millón de tokens",
+   "bajada": "Tiene 1,1 billones de parámetros, un millón de tokens de contexto y apunta a programar; en las pruebas de Amazon queda detrás de Kimi K3.1 Pro.",
+   "cuerpo": [
+    "Amazon presentó el martes 1 de diciembre, en su conferencia re:Invent, Ergo: su primer modelo propio de pesos abiertos, pensado para programación y tareas de agentes. Es un modelo de mezcla de expertos con 1,1 billones de parámetros, de los que se activan 55.000 millones por token, con un millón de tokens de contexto y hasta 128.000 de respuesta. Los pesos se bajan de Hugging Face bajo una licencia propia que permite uso comercial, modificación y redistribución con una política de uso aceptable; AIBase aclara que no es código abierto.",
+    "En Bedrock, la plataforma de modelos de AWS, cuesta US$ 1 por millón de tokens de entrada y US$ 3 por millón de salida; Amazon dice que son precios regulares, no de promoción. Corre a más de 400 tokens por segundo en sus chips Trainium3 y hasta 2.200 en un modo turbo que está en vista previa limitada y sin precio.",
+    "Los números son de la propia Amazon: 74,2% en DeepSWE, por encima de Claude Opus 5.5 (71,3%) y GPT-6 Astra (71,2%) pero debajo de Kimi K3.1 Pro (77,9%). En otra prueba de ingeniería de software, Ergo no superó a Opus 5.5 ni a GPT-6 Astra, aunque resolvió cada tarea en unos 14 minutos y US$ 1,41, una fracción del costo. Funciona con Claude Code, Codex y OpenCode."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-01",
+   "importancia": 5,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://news.aibase.com/news/1090463884927565999",
+     "medio": "AIBase",
+     "titulo": "AWS re:Invent 2026: Amazon Launches Ergo Open-Weight Model, Turbo Mode Hits 2,200 Tokens per Second",
+     "fecha_publicacion": "2026-12-02",
+     "consultado": "2026-12-03T06:30:00-03:00"
+    },
+    {
+     "url": "https://techstartups.com/2026/12/01/amazon-launches-ergo-a-1-1-trillion-parameter-open-weight-ai-model-that-beats-claude-opus-5-5-on-key-coding-benchmarks/",
+     "medio": "Tech Startups",
+     "titulo": "Amazon launches Ergo, a 1.1 trillion-parameter open-weight AI model that beats Claude Opus 5.5 on key coding benchmarks",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-03T06:30:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "aisi-gpt6-astra",
+   "seccion": "ia",
+   "titulo": "Dos modelos de OpenAI completan el campo de tiro cibernético más difícil del instituto británico",
+   "bajada": "GPT-6.2 Astra y GPT-6 Astra resolvieron todas sus corridas de «Zero Energy» con las salvaguardas apagadas; el más rápido tardó 5 horas y 18 minutos.",
+   "cuerpo": [
+    "El Instituto de Seguridad de la IA del Reino Unido (AISI) informó el 1 de diciembre que GPT-6.2 Astra completó las 12 corridas de Zero Energy, su red simulada de ataque más difícil, y GPT-6 Astra las 11 que no se cortaron por problemas técnicos. GPT-5.6 Sol no lo logró en ningún intento. La mejor marca fue de 5 horas y 18 minutos, con un costo estimado de US$ 50; la mediana por resolución fue de US$ 168 para GPT-6.2 Astra y US$ 429 para GPT-6 Astra.",
+    "Las pruebas se hicieron sin las protecciones de ciberseguridad de los modelos, sin internet y con acceso interno extra de entrada. El propio instituto advierte que no prueban el desempeño en una red real: no había equipo de seguridad vigilando ni usuarios, y no muestran si los modelos podrían esconderse o causar daño. Según AISI, los resultados respaldan la evaluación de OpenAI de que ambos alcanzan su umbral «crítico» de capacidad cibernética."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-01",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://ai.info/news/gpt-6-astra-models-aisi-zero-energy-cyber-range",
+     "medio": "AI.info",
+     "titulo": "Two GPT-6 Astra models solve AISI cyber range with safeguards off",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-03T06:30:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "cellgemma",
+   "seccion": "ia",
+   "titulo": "Google DeepMind libera CellGemma, un modelo que predice cómo reaccionan las células a un fármaco",
+   "bajada": "Corre en una sola GPU de estación de trabajo, es abierto y ya ayudó a encontrar fármacos que vuelven vulnerables células de un cáncer de tiroides en el laboratorio.",
+   "cuerpo": [
+    "CellGemma, presentado el 1 de diciembre, se basa en la arquitectura Gemma 4 E4B y se entrenó con más de 564 millones de estados celulares. Predice la respuesta a fármacos, citoquinas y ediciones genéticas con CRISPR. Se publica con licencia Apache 2.0 en Hugging Face y se puede usar desde Colab y AI Studio.",
+    "Con socios académicos, Google corrió más de un millón de simulaciones sobre unos 20.000 genes y 15.000 fármacos. Los candidatos elegidos aumentaron una proteína en células de cáncer de tiroides resistentes, que después fueron eliminadas por células CAR-T, linfocitos modificados para atacar tumores. Fue en líneas celulares, no en pacientes. DeepMind dice que fue el único modelo que superó a la predicción promedio en sus 32 evaluaciones; la comparación es propia."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-01",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://ai.info/news/google-deepmind-cellgemma-cell-drug-response",
+     "medio": "AI.info",
+     "titulo": "Google DeepMind releases CellGemma to predict cell drug responses",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-03T06:30:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "openai-bedrock-cyber",
+   "seccion": "ia",
+   "titulo": "OpenAI lleva sus modelos de ciberseguridad a Bedrock y regala US$ 25 millones en créditos",
+   "bajada": "Las empresas de servicios esenciales pueden pedir hasta US$ 50.000 cada una para usar GPT-6 Cyber en la nube de Amazon hasta el 31 de marzo.",
+   "cuerpo": [
+    "En re:Invent, OpenAI y AWS ampliaron su acuerdo: GPT-6 Cyber, GPT-6 Sol y GPT-6 Luna ya están en Bedrock dentro del programa Daybreak, y GPT-6.2 Cyber llegará pronto. OpenAI financia hasta US$ 25 millones en créditos, US$ 50.000 por cliente de servicios esenciales, que vencen el 31 de marzo de 2027.",
+    "JPMorgan Chase ya usa esos modelos en Bedrock para pruebas de intrusión, según OpenAI, que además dice que sus modelos crecieron allí más rápido que los de cualquier otro proveedor. También entró en vista previa pública un servicio de agentes administrados de OpenAI en Bedrock."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-01",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://ai.info/news/openai-aws-enterprise-cyber-credits-engineering",
+     "medio": "AI.info",
+     "titulo": "OpenAI and AWS offer cyber model credits and joint engineering",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-03T06:30:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "aws-greenlight",
+   "seccion": "ia",
+   "titulo": "AWS prueba Greenlight, que encierra a los agentes en reglas escritas en lenguaje común",
+   "bajada": "Traduce las políticas a reglas verificables y bloquea por defecto; funciona como complemento de Claude Code, Codex y Kiro.",
+   "cuerpo": [
+    "AWS abrió el 1 de diciembre la vista previa de Greenlight, que convierte reglas escritas en lenguaje natural en políticas verificadas con razonamiento automático. Los agentes arrancan sin permisos y la regla se aplica fuera del propio agente, en el portal AgentCore o en Strands Box, un entorno aislado de código abierto. Está en siete regiones, ninguna en América latina, y no tiene precio publicado. Delta Air Lines y Accenture planean usarlo."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-01",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://ai.info/news/aws-greenlight-preview-ai-agent-rules",
+     "medio": "AI.info",
+     "titulo": "AWS Greenlight enters preview to constrain AI agent actions",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-03T06:30:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "meta-mobilellm-r2",
+   "seccion": "breve",
+   "titulo": "Meta publica MobileLLM-R2, un modelo de 2.500 millones de parámetros para la laptop",
+   "cuerpo": [
+    "La versión con instrucciones lee 32.768 tokens de contexto y, comprimida, generó 137 tokens por segundo en una MacBook con M4 Max, según Meta. La licencia es de investigación no comercial."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-01",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://ai.info/news/meta-mobilellm-r2-2-5b-models",
+     "medio": "AI.info",
+     "titulo": "Meta publishes 2.5B-parameter MobileLLM-R2 models",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-03T06:30:00-03:00"
+    }
+   ],
+   "seccion_destino": "ia"
+  },
+  {
+   "id": "salesforce-q3",
+   "seccion": "empresas",
+   "titulo": "Salesforce supera lo esperado y sube otra vez su previsión del año",
+   "bajada": "Facturó US$ 11.630 millones en el trimestre, 13% más, con la compra de Informatica sumando US$ 470 millones.",
+   "cuerpo": [
+    "Salesforce presentó el miércoles 2 de diciembre los resultados del tercer trimestre de su año fiscal 2027, cerrado el 31 de octubre. Los ingresos llegaron a US$ 11.630 millones, 13% más que un año antes, e incluyen US$ 470 millones de Informatica, la empresa de datos que compró. La ganancia por acción ajustada fue de US$ 4,14, un 27% más. Contra el consenso que recopilaba TheStreet antes del anuncio, de US$ 11.460 millones y US$ 3,45 por acción, quedó arriba en las dos líneas.",
+    "Los ingresos comprometidos para los próximos doce meses (cRPO) sumaron US$ 33.600 millones, 14% más. La empresa elevó en US$ 75 millones el punto medio de su previsión anual, que ahora va de US$ 46.250 a 46.400 millones, aunque recortó su margen operativo contable al 20%. Para el cuarto trimestre espera entre US$ 12.140 y 12.290 millones.",
+    "El comunicado no da ingresos de Agentforce, su plataforma de agentes. Sí informa que Slackbot superó los dos millones de usuarios mensuales, 75% más que en el trimestre anterior, y que las llamadas a sus servidores MCP se multiplicaron por más de seis. También terminó una recompra acelerada de US$ 25.000 millones que retiró 133 millones de acciones, 14% de las que había en circulación. El dato flojo fue el flujo de caja libre: US$ 1.500 millones, 33% menos."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-02",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/0001108524/000110852426000258/crm-q3fy27xexhibit991.htm",
+     "medio": "Salesforce (formulario 8-K ante la SEC)",
+     "titulo": "Salesforce Delivers Record Third Quarter Fiscal 2027 Results",
+     "fecha_publicacion": "2026-12-02",
+     "consultado": "2026-12-03T06:30:00-03:00"
+    },
+    {
+     "url": "https://pro.thestreet.com/earnings/week/2026-11-30",
+     "medio": "TheStreet",
+     "titulo": "Earnings, Week of Nov 30 – Dec 4",
+     "fecha_publicacion": "2026-12-03",
+     "consultado": "2026-12-03T06:30:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "snowflake-q3",
+   "seccion": "empresas",
+   "titulo": "Snowflake crece 45% en productos y su acción salta 8,6% fuera de hora",
+   "bajada": "Elevó en US$ 162 millones su meta anual, aunque la ganancia por acción quedó debajo de lo esperado y el margen bruto bajó.",
+   "cuerpo": [
+    "Snowflake informó el 2 de diciembre ingresos por productos de US$ 1.682 millones, 45% más que un año antes y casi US$ 89 millones arriba del techo que había previsto. Los ingresos totales fueron de US$ 1.735 millones, contra US$ 1.650 millones esperados por los analistas que sigue S&P Global. La ganancia ajustada por acción, de US$ 0,57, quedó debajo de los US$ 0,60 previstos.",
+    "Subió su meta anual de ingresos por productos de US$ 6.070 a 6.232 millones, un crecimiento del 39%. El margen bruto ajustado de productos cayó de 75,9% a 72,6%, algo que el comunicado no explica. Tiene 906 clientes que gastan más de US$ 1 millón al año, 32% más, y su asistente CoWork se usa en más de 8.500 cuentas. La acción subió 8,6% después del cierre, a US$ 324,50."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-02",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://stockanalysis.com/news/snow-q3-fy2027-earnings-forecast-raise/",
+     "medio": "StockAnalysis",
+     "titulo": "Snowflake jumps after hours as Q3 product revenue grows 45% and it raises its forecast",
+     "fecha_publicacion": "2026-12-02",
+     "consultado": "2026-12-03T06:30:00-03:00"
+    },
+    {
+     "url": "https://trendandticker.com/news/markets/software/2026-12-03/snowflake-snow-q3-product-revenue-45-percent-raises-target",
+     "medio": "Trend & Ticker",
+     "titulo": "Snowflake (SNOW) grows product revenue 45% and lifts its full-year target by $162 million",
+     "fecha_publicacion": "2026-12-03",
+     "consultado": "2026-12-03T06:30:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "aries-global",
+   "seccion": "empresas",
+   "titulo": "Aries Global consigue US$ 500 millones para comprar empresas de software y rehacerlas con IA",
+   "bajada": "La financiación la lidera un fondo de General Catalyst que cobra con una parte de los ingresos, sin quedarse con acciones.",
+   "cuerpo": [
+    "Aries Global, con sede en Londres, anunció el 1 de diciembre US$ 500 millones del Customer Value Fund de General Catalyst. Según TechCrunch, citado por AI.info, el fondo no toma acciones: se queda con una parte de los ingresos de las empresas que se compren. Aries ya adquirió más de diez compañías, entre ellas la francesa IS Decisions, con facturación anual recurrente de US$ 15 a 20 millones cada una.",
+    "Su director ejecutivo, Michael Mitterlehner, dijo que negocia la compra de una empresa de US$ 250 millones anuales. La cofundó en 2024 con Thibaut Ceyrolle, que armó el negocio europeo de Snowflake, y tiene más de 400 empleados."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-01",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://ai.info/news/aries-global-500-million-general-catalyst-ai-acquisitions",
+     "medio": "AI.info",
+     "titulo": "Aries Global raises $500 million to buy and rebuild tech firms with AI",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-03T06:30:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "ap-apple-siri",
+   "seccion": "empresas",
+   "titulo": "Apple paga para que las noticias de AP lleguen a las respuestas de Siri",
+   "bajada": "La agencia firmó un acuerdo comercial, sin monto público; Siri con IA sigue en beta y no está en la Unión Europea.",
+   "cuerpo": [
+    "The Associated Press informó el 30 de noviembre un acuerdo comercial con Apple para que sus noticias aparezcan en las respuestas de Siri con IA, con enlaces a la fuente. Entre los primeros medios figuran también BBC, CNN, The Atlantic, The Guardian y The Washington Post. El servicio está en beta, funciona en español entre otros cinco idiomas, requiere iOS o macOS 27.2 y no está disponible en la Unión Europea en iPhone."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-11-30",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://ai.info/news/ap-news-available-apple-siri-ai",
+     "medio": "AI.info",
+     "titulo": "AP news becomes available through Apple's Siri AI",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-03T06:30:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "mint-security",
+   "seccion": "empresas",
+   "titulo": "Mint Security sale a la luz con US$ 35 millones para controlar a los agentes de programación",
+   "bajada": "La ronda la lideran Accel y Dell Technologies Capital; su producto vigila Cursor, Claude Code y Claude Cowork.",
+   "cuerpo": [
+    "Mint Security, fundada en 2025 por Or Sagy y Tomer Shanny, anunció el 1 de diciembre US$ 35 millones en total, con una serie A de US$ 27 millones liderada por Accel y Dell Technologies Capital. Tiene unos 30 empleados y varias decenas de clientes, entre ellos McAfee, según el fondo de Dell."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-01",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://ai.info/news/mint-security-35-million-ai-agent-controls",
+     "medio": "AI.info",
+     "titulo": "Mint Security emerges with $35 million for AI agent controls",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-03T06:30:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "petual-serie-a",
+   "seccion": "empresas",
+   "titulo": "Petual levanta US$ 25 millones para automatizar auditorías con agentes",
+   "bajada": "Iconiq encabezó la serie A; la empresa ya suma US$ 45 millones y más de 50 clientes.",
+   "cuerpo": [
+    "Petual, de San Francisco, usa agentes de IA que preparan las pruebas de control interno que exige la ley Sarbanes-Oxley para que los auditores las revisen. Anunció el 1 de diciembre una serie A de US$ 25 millones, aunque Fortune informó que cerró en julio. Andreessen Horowitz y First Round también pusieron dinero. La mejora de eficiencia de 68% a 80% que promete es un dato de la empresa."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-01",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://ai.info/news/petual-raises-25-million-ai-audit-testing",
+     "medio": "AI.info",
+     "titulo": "Petual raises $25 million to expand AI audit testing",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-03T06:30:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "presentan-hoy-docusign",
+   "seccion": "breve",
+   "titulo": "DocuSign y Veeva presentan resultados hoy",
+   "cuerpo": [
+    "DocuSign informa después del cierre del mercado; los analistas esperan US$ 1,17 por acción e ingresos de US$ 888,7 millones, dentro de su propia previsión. Veeva, de software para laboratorios, llega con una estimación de US$ 935 millones."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-03",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.earningswhispers.com/thedrift/356/tech-and-retail-take-center-stage-as-earnings-parade-rolls-on",
+     "medio": "Earnings Whispers",
+     "titulo": "Tech and Retail Take Center Stage as Earnings Parade Rolls On",
+     "fecha_publicacion": "2026-11-29",
+     "consultado": "2026-12-03T06:30:00-03:00"
+    },
+    {
+     "url": "https://pro.thestreet.com/earnings/week/2026-11-30",
+     "medio": "TheStreet",
+     "titulo": "Earnings, Week of Nov 30 – Dec 4",
+     "fecha_publicacion": "2026-12-03",
+     "consultado": "2026-12-03T06:30:00-03:00"
+    }
+   ],
+   "seccion_destino": "empresas"
+  },
+  {
+   "id": "chrome-158-claude",
+   "seccion": "tecnologia",
+   "titulo": "Chrome corrige 21 fallas críticas y diez las encontró un investigador de Anthropic",
+   "bajada": "La versión 158 arregla 229 vulnerabilidades en total; Google no informa ataques activos, pero conviene actualizar ya.",
+   "cuerpo": [
+    "Google publicó el 2 de diciembre una actualización de Chrome que corrige 229 vulnerabilidades, 21 de ellas críticas, una cantidad que según Techzine no se veía de una sola vez desde junio. Diez de las críticas las reportó Xinyang Ge, investigador de Anthropic, presumiblemente con ayuda de un modelo de Claude. En total, Anthropic le pasó a Google 62 fallas, todas corregidas a más tardar en Chrome 156.",
+    "Cinco de las nuevas críticas están en ANGLE, el componente que traduce los gráficos WebGL y OpenGL: desbordes de memoria, escrituras fuera de rango y un uso de memoria ya liberada. Las versiones corregidas son la 158.0.8127.107 y .108 para Windows y macOS, y la 158.0.8127.107 para Linux. Google todavía no publicó detalles, y Microsoft Edge, que usa la misma base, aún esperaba su actualización."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-02",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.techzine.eu/news/security/146229/chrome-patches-21-critical-vulnerabilities-claude-found-10/",
+     "medio": "Techzine",
+     "titulo": "Chrome patches 21 critical vulnerabilities, Claude found 10",
+     "fecha_publicacion": "2026-12-02",
+     "consultado": "2026-12-03T06:30:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "aws-trainium3sr",
+   "seccion": "tecnologia",
+   "titulo": "Amazon parte la inferencia en dos chips con Trainium3SR y anticipa Trainium4",
+   "bajada": "Un chip nuevo de memoria SRAM se ocupa de generar la respuesta; su negocio de chips propios ya factura a un ritmo de US$ 25.000 millones al año.",
+   "cuerpo": [
+    "Trainium3SR, en vista previa limitada desde el 1 de diciembre, combina el Trainium3 con un chip nuevo basado en SRAM, una memoria muy rápida integrada al procesador: el primero procesa la consulta y el segundo genera los tokens de la respuesta. Así Ergo llega a 2.200 tokens por segundo, casi cinco veces su velocidad normal. No tiene precio ni fecha de disponibilidad general.",
+    "Amazon subió las metas de Trainium4, previsto para el segundo semestre de 2027: diez veces el cómputo, cinco veces el ancho de banda de memoria y el doble de capacidad que Trainium3. También lanzó seis servidores con Graviton5 y la tarjeta de red Nitro v7. Dice que Trainium, Graviton y Nitro juntos superaron en el segundo trimestre un ritmo de ingresos de US$ 25.000 millones anuales."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-01",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://ai.info/news/amazon-trainium3sr-inference-limited-preview",
+     "medio": "AI.info",
+     "titulo": "Amazon puts Trainium3SR inference system in limited preview",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-03T06:30:00-03:00"
+    },
+    {
+     "url": "https://news.aibase.com/news/476300825451880529",
+     "medio": "AIBase",
+     "titulo": "Amazon Unveils Ergo Open-Weight Model, Greenlight Guardrails and Trainium3SR at re:Invent 2026",
+     "fecha_publicacion": "2026-12-02",
+     "consultado": "2026-12-03T06:30:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "android-drop-diciembre",
+   "seccion": "tecnologia",
+   "titulo": "Android suma Tap to Share entre marcas y Gemini en Android Auto",
+   "bajada": "La actualización de diciembre deja compartir archivos acercando dos teléfonos de Google, Xiaomi, Oppo y Motorola; Samsung llegará después.",
+   "cuerpo": [
+    "Google anunció el 2 de diciembre su paquete de novedades de diciembre para Android. Tap to Share deja de ser exclusivo de los Pixel: funciona entre un Pixel 6 o posterior y algunos Xiaomi 17 y 18, Oppo Find X10 y Motorola Signature 27, y Samsung figura como «próximamente». No anda con aplicaciones del perfil de trabajo.",
+    "En Android Auto, Gemini resume correos y mueve eventos del calendario por voz donde ambos servicios están disponibles. Gboard suma, en algunos equipos con Android 17, la traducción de lengua de señas estadounidense a texto con la cámara."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-02",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.phonebunch.com/news/google-december-android-drop-2026-features_9853.html",
+     "medio": "PhoneBunch",
+     "titulo": "Google Announces December Android Drop with 7 New Features, Tap to Share, Gemini on Android Auto and More",
+     "fecha_publicacion": "2026-12-02",
+     "consultado": "2026-12-03T06:30:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "aws-vera-rubin-ec2",
+   "seccion": "tecnologia",
+   "titulo": "AWS ya alquila servidores Vera Rubin de Nvidia",
+   "bajada": "Las instancias P7 llegan a la disponibilidad general con 2,3 veces el cómputo de GPU de la generación anterior, según Nvidia.",
+   "cuerpo": [
+    "Desde el 1 de diciembre se pueden contratar en EC2 los UltraServers P7-VeraRubin, con el sistema Vera Rubin NVL72, y las instancias P7-Rubin. Nvidia dice que ofrecen 2,3 y 2,6 veces el cómputo de GPU de sus antecesoras con Blackwell. No hay precios ni regiones informados."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-01",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://ai.info/news/aws-nvidia-vera-rubin-ec2-general-availability",
+     "medio": "AI.info",
+     "titulo": "AWS makes NVIDIA Vera Rubin systems generally available on EC2",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-03T06:30:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "fbi-countershift",
+   "seccion": "tecnologia",
+   "titulo": "El FBI lanza Countershift, una campaña de 90 días contra los ataques hechos con IA",
+   "bajada": "Participan sus 55 oficinas; advierte que con algunas herramientas un intruso llega a privilegios de administrador en menos de tres horas.",
+   "cuerpo": [
+    "La campaña empezó el 30 de noviembre y dura hasta comienzos de marzo. Describe seis cambios en las amenazas y una acción para cada uno, como cortar el acceso de cuentas robadas, revisar actualizaciones antes de instalarlas y verificar la identidad de postulantes y proveedores. El 13 de noviembre el FBI ya había alertado sobre el uso de ARTEX, una herramienta autónoma de pruebas de intrusión, en ataques reales."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-11-30",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://ai.info/news/fbi-countershift-ai-cyberattack-campaign",
+     "medio": "AI.info",
+     "titulo": "FBI starts Countershift campaign against AI-enabled cyberattacks",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-03T06:30:00-03:00"
+    }
+   ]
+  }
+ ],
+ "finanzas": "@datos/finanzas.json",
+ "clima": "@datos/clima.json",
+ "glosario": [
+  {
+   "termino": "Criptografía poscuántica",
+   "definicion": "Algoritmos de cifrado diseñados para resistir ataques de computadoras cuánticas, que podrían romper RSA y las curvas elípticas usadas hoy.",
+   "nota_relacionada": "cifrado-poscuantico-declaracion"
+  },
+  {
+   "termino": "Mezcla de expertos (MoE)",
+   "definicion": "Arquitectura de modelo que reparte el conocimiento entre muchas subredes y activa sólo algunas por token, para que un modelo enorme cueste menos de usar.",
+   "nota_relacionada": "amazon-ergo"
+  },
+  {
+   "termino": "Ingresos comprometidos (cRPO)",
+   "definicion": "Lo que los clientes ya contrataron y la empresa espera facturar en los próximos doce meses; anticipa el crecimiento de una compañía de software.",
+   "nota_relacionada": "salesforce-q3"
+  },
+  {
+   "termino": "Memoria SRAM",
+   "definicion": "Memoria muy rápida y cara que va dentro del chip; guarda poco, pero entrega los datos mucho antes que la memoria externa.",
+   "nota_relacionada": "aws-trainium3sr"
+  }
+ ],
+ "fe_de_erratas": [],
+ "claude_tip": {
+  "titulo": "Sumá un conector a claude.ai desde la terminal",
+  "donde": "Claude Code",
+  "origen": "Visto en Havoptic; confirmado en el registro de cambios oficial",
+  "texto": [
+   "La versión 2.1.335 de Claude Code, del 3 de diciembre, agregó «claude mcp add --web»: registra un servidor MCP remoto como conector de claude.ai sin pasar por la configuración web. Está disponible en los planes pagos.",
+   "Sirve si ya usás un servidor MCP en la terminal y lo querés también en el chat, en la app de escritorio o en el celular, donde aparece entre los conectores con la etiqueta «Personalizado»."
+  ],
+  "pasos": [
+   "Actualizá con «claude update» y revisá las opciones con «claude mcp add --help».",
+   "Agregá «--web» al comando con que sumás el servidor remoto, con su nombre y su URL.",
+   "En claude.ai, activalo en cada chat desde el botón «+», Conectores. Ojo: es un servicio no verificado; revisá qué permisos le das. En planes Team o Enterprise lo agrega un administrador."
+  ],
+  "fuentes": [
+   {
+    "url": "https://www.havoptic.com/whats-new/claude-code",
+    "medio": "Havoptic",
+    "titulo": "What's New in Claude Code — December 2026 Updates",
+    "fecha_publicacion": "2026-12-03",
+    "consultado": "2026-12-03T06:30:00-03:00"
+   },
+   {
+    "url": "https://claude.com/docs/connectors/custom",
+    "medio": "Claude (documentación)",
+    "titulo": "Add a connector that isn't in the directory",
+    "fecha_publicacion": "2026-12-03",
+    "consultado": "2026-12-03T06:30:00-03:00"
+   }
+  ]
+ }
+}

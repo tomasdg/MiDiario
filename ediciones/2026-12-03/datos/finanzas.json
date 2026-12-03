@@ -1,0 +1,20 @@
+{
+  "corte": "2026-12-02T18:00:00.000Z",
+  "dolar": [
+    {
+      "casa": "Oficial (BNA)",
+      "clave": "oficial",
+      "compra": 1590,
+      "venta": 1640,
+      "actualizado": "2026-12-02T18:00:00.000Z"
+    }
+  ],
+  "anterior": {
+    "compra": 1590,
+    "venta": 1640,
+    "fecha": "2026-12-02"
+  },
+  "comentario": "Cotización de cierre del miércoles 2 de diciembre: el mercado de cambios abre a las 10, después del cierre de esta edición.",
+  "fuente": "NegociosAR y Villa Mercedes Info (DolarApi no respondió)",
+  "no_disponible": []
+}

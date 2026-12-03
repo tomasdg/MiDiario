@@ -1,0 +1,172 @@
+{
+  "numero": 37,
+  "fecha": "2026-12-03",
+  "cierre": "2026-12-03T05:45:00-03:00",
+  "temas": [
+    {
+      "seccion": "principal",
+      "titulo": "Las grandes de la IA y la NSA piden apurar el cambio a un cifrado que resista a las computadoras cuánticas",
+      "urls": [
+        "https://fortune.com/2026/12/03/amazon-apple-openai-anthropic-and-other-top-ai-and-tech-companies-urge-moving-to-stronger-encryption-as-soon-as-possible-in-rare-joint-statement/",
+        "https://fortune.com/2026/12/02/days-after-anthropics-cryptography-breakthrough-the-nsa-urges-national-security-systems-to-speed-up-quantum-safe-upgrades/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Amazon libera Ergo, su primer modelo de pesos abiertos, y lo cobra US$ 1 por millón de tokens",
+      "urls": [
+        "https://news.aibase.com/news/1090463884927565999",
+        "https://techstartups.com/2026/12/01/amazon-launches-ergo-a-1-1-trillion-parameter-open-weight-ai-model-that-beats-claude-opus-5-5-on-key-coding-benchmarks/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Dos modelos de OpenAI completan el campo de tiro cibernético más difícil del instituto británico",
+      "urls": [
+        "https://ai.info/news/gpt-6-astra-models-aisi-zero-energy-cyber-range"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Google DeepMind libera CellGemma, un modelo que predice cómo reaccionan las células a un fármaco",
+      "urls": [
+        "https://ai.info/news/google-deepmind-cellgemma-cell-drug-response"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "OpenAI lleva sus modelos de ciberseguridad a Bedrock y regala US$ 25 millones en créditos",
+      "urls": [
+        "https://ai.info/news/openai-aws-enterprise-cyber-credits-engineering"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "AWS prueba Greenlight, que encierra a los agentes en reglas escritas en lenguaje común",
+      "urls": [
+        "https://ai.info/news/aws-greenlight-preview-ai-agent-rules"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "Meta publica MobileLLM-R2, un modelo de 2.500 millones de parámetros para la laptop",
+      "urls": [
+        "https://ai.info/news/meta-mobilellm-r2-2-5b-models"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Salesforce supera lo esperado y sube otra vez su previsión del año",
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/0001108524/000110852426000258/crm-q3fy27xexhibit991.htm",
+        "https://pro.thestreet.com/earnings/week/2026-11-30"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Snowflake crece 45% en productos y su acción salta 8,6% fuera de hora",
+      "urls": [
+        "https://stockanalysis.com/news/snow-q3-fy2027-earnings-forecast-raise/",
+        "https://trendandticker.com/news/markets/software/2026-12-03/snowflake-snow-q3-product-revenue-45-percent-raises-target"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Aries Global consigue US$ 500 millones para comprar empresas de software y rehacerlas con IA",
+      "urls": [
+        "https://ai.info/news/aries-global-500-million-general-catalyst-ai-acquisitions"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Apple paga para que las noticias de AP lleguen a las respuestas de Siri",
+      "urls": [
+        "https://ai.info/news/ap-news-available-apple-siri-ai"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Mint Security sale a la luz con US$ 35 millones para controlar a los agentes de programación",
+      "urls": [
+        "https://ai.info/news/mint-security-35-million-ai-agent-controls"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Petual levanta US$ 25 millones para automatizar auditorías con agentes",
+      "urls": [
+        "https://ai.info/news/petual-raises-25-million-ai-audit-testing"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "DocuSign y Veeva presentan resultados hoy",
+      "urls": [
+        "https://www.earningswhispers.com/thedrift/356/tech-and-retail-take-center-stage-as-earnings-parade-rolls-on",
+        "https://pro.thestreet.com/earnings/week/2026-11-30"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Chrome corrige 21 fallas críticas y diez las encontró un investigador de Anthropic",
+      "urls": [
+        "https://www.techzine.eu/news/security/146229/chrome-patches-21-critical-vulnerabilities-claude-found-10/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Amazon parte la inferencia en dos chips con Trainium3SR y anticipa Trainium4",
+      "urls": [
+        "https://ai.info/news/amazon-trainium3sr-inference-limited-preview",
+        "https://news.aibase.com/news/476300825451880529"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Android suma Tap to Share entre marcas y Gemini en Android Auto",
+      "urls": [
+        "https://www.phonebunch.com/news/google-december-android-drop-2026-features_9853.html"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "AWS ya alquila servidores Vera Rubin de Nvidia",
+      "urls": [
+        "https://ai.info/news/aws-nvidia-vera-rubin-ec2-general-availability"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "El FBI lanza Countershift, una campaña de 90 días contra los ataques hechos con IA",
+      "urls": [
+        "https://ai.info/news/fbi-countershift-ai-cyberattack-campaign"
+      ]
+    }
+  ],
+  "glosario": [
+    "Criptografía poscuántica",
+    "Mezcla de expertos (MoE)",
+    "Ingresos comprometidos (cRPO)",
+    "Memoria SRAM"
+  ],
+  "claude_tip": {
+    "titulo": "Sumá un conector a claude.ai desde la terminal",
+    "urls": [
+      "https://www.havoptic.com/whats-new/claude-code",
+      "https://claude.com/docs/connectors/custom"
+    ]
+  },
+  "dolar_oficial": {
+    "compra": 1590,
+    "venta": 1640,
+    "fecha": "2026-12-03"
+  },
+  "fuentes_datos": [
+    "SMN vía El Cronista (jueves y viernes) y Cadena 3 (sábado y domingo)",
+    "NegociosAR y Villa Mercedes Info (DolarApi no respondió)"
+  ],
+  "preflight": {
+    "ok": true,
+    "generado": "2026-12-03T09:09:36.688Z"
+  }
+}

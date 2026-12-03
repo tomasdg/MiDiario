@@ -173,3 +173,11 @@ Origen: este repositorio es un fork de El Diario de Yrigoyen. Se conservan las r
 - El cambio de temas del 25/11 ya estaba en el repositorio; no hubo que aplicarlo.
 - Como en ediciones anteriores, WebFetch sólo abrió URLs aparecidas en resultados de WebSearch. Se descartaron: el resultado de OpenAI sobre multiplicación de matrices (es de octubre), la falla de firmware EDK II hallada por Anthropic (publicada en octubre) y la nota del College Board (por espacio).
 - Claude Tip: /autocompact y la fila de /config (2.1.334) se verificaron en el registro de cambios oficial (code.claude.com), en Classmethod y en KongchangAI. Se descartó un tip sobre REVIEW.md por carpeta en /code-review porque la documentación oficial de revisión local dice que no lee REVIEW.md, en contradicción con el registro de cambios.
+
+## Datos de respaldo — 3 de diciembre de 2026
+
+- Edición Nº 37: WebFetch otra vez no pudo leer DolarApi, las dos URLs de MET Norway ni el SMN (permiso no concedido a tiempo en la corrida programada). Dólar de cierre del miércoles 2 según NegociosAR y Villa Mercedes Info ($ 1.590 / $ 1.640), igual que el indicador de El Cronista; El Litoral publicó $ 1.595 / $ 1.645. Sin variación contra la Nº 36. Clima: SMN vía El Cronista para jueves y viernes (24°/12° y 30°/15°, 0% de lluvia, viento hasta 22 km/h) y Cadena 3 para sábado y domingo (sin fuente citada). Cadena 3 daba 29° para hoy; se usó el SMN.
+- El cambio de temas del 25/11 ya estaba en el repositorio; no hubo que aplicarlo.
+- Como en ediciones anteriores, WebFetch sólo abrió URLs aparecidas en resultados de WebSearch; varias notas se apoyan sólo en AI.info. Se descartaron por fuentes bloqueadas o sin fecha: la ronda de OpenAI a US$ 1,25 billones, la alianza Nvidia-Cerebras, la financiación de SpaceX y CoreWeave, la falla de Docker Sandboxes y la integración de anteojos Meta en autos Mercedes. El breve de Veeam y HFS salió por espacio.
+- Claude Tip: «claude mcp add --web» (2.1.335) se verificó en el registro de cambios oficial y en Havoptic; la página oficial no se cita por la regla de tip repetido. La sintaxis exacta del comando no figura en las fuentes, así que el tip remite a «claude mcp add --help».
+
