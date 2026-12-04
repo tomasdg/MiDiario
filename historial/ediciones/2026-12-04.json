@@ -1,0 +1,167 @@
+{
+  "numero": 38,
+  "fecha": "2026-12-04",
+  "cierre": "2026-12-04T05:45:00-03:00",
+  "temas": [
+    {
+      "seccion": "principal",
+      "titulo": "Jensen Huang admite ante el Senado que chips de Nvidia llegan a China de contrabando",
+      "urls": [
+        "https://www.bostonglobe.com/2026/12/03/nation/nvidia-jensen-huang-senate-hearing-live-updates/",
+        "https://www.washingtonexaminer.com/news/senate/4822680/elizabeth-warren-considering-criminal-referral-jensen-huang/",
+        "https://www.banking.senate.gov/newsroom/minority/warren-opening-statement-at-jensen-huang-hearing"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Claude ya corre dentro de los centros de datos de los clientes, a través de AWS",
+      "urls": [
+        "https://thenewstack.io/claude-aws-on-prem/",
+        "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Los modelos nuevos resuelven más sin mostrar su razonamiento, advierte el instituto británico",
+      "urls": [
+        "https://cryptobriefing.com/uk-ai-security-institute-models-harder-to-monitor/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "OpenAI abre sus agentes Dots a todos los suscriptores de ChatGPT Plus",
+      "urls": [
+        "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+        "https://analyticsindiamag.com/ai-news/openai-brings-its-dots-personal-ai-agents-to-chatgpt-plus-users-worldwide"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Instagram deja de recomendar el contenido realista hecho con IA que no esté etiquetado",
+      "urls": [
+        "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Bernie Sanders declara a la IA «emergencia nacional» y pide prohibir la superinteligencia",
+      "urls": [
+        "https://decrypt.co/384441/bernie-sanders-ai-national-emergency-demands-ban-superintelligence",
+        "https://www.therundown.ai/news/bernie-sanders-ai-national-emergency-superintelligence-ban"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "Amazon retira la mayoría de los juguetes con chatbot por riesgos para los chicos",
+      "urls": [
+        "https://www.kqed.org/news/12112320/amazon-unlists-most-ai-chatbot-toys-over-child-safety-concerns"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Cognition, la de Devin, levanta US$ 3.000 millones y ya vale US$ 78.000 millones",
+      "urls": [
+        "https://siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform/",
+        "https://kfgo.com/2026/12/03/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "SentinelOne crece 22%, sube su previsión y su acción salta 14% fuera de hora",
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/0001583708/000158370826000062/sentineloneq327exhibit991.htm",
+        "https://www.newsminimalist.com/articles/after-hours-moves-sentinelone-surges-guidewire-slumps-4554e5d0"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "DocuSign factura US$ 897 millones y vuelve a subir su meta del año",
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/0001261333/000126133326000108/q327ex-991er.htm",
+        "https://www.newsminimalist.com/articles/after-hours-moves-sentinelone-surges-guidewire-slumps-4554e5d0"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Business Insider despide a uno de cada cuatro empleados porque la IA le quita lectores",
+      "urls": [
+        "https://gvwire.com/2026/12/02/business-insider-to-cut-around-25-of-staff-as-ai-upends-web-traffic/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "El bitcoin cae a su nivel más bajo en dos años por el temor a la IA que ataca el cifrado",
+      "urls": [
+        "https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Guidewire se hunde 15% y UiPath 9% después de presentar resultados",
+      "urls": [
+        "https://www.newsminimalist.com/articles/after-hours-moves-sentinelone-surges-guidewire-slumps-4554e5d0"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Un agente de IA autónomo intentó robarle credenciales a Perplexity y vulneró a otras dos empresas",
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+        "https://www.helpnetsecurity.com/2026/12/03/perplexity-autonomous-ai-agent-attack/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "HPE corrige 21 fallas en Central On-Premises, dos con la nota máxima",
+      "urls": [
+        "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Una falla crítica de TeamCity dejaba hacerse pasar por un agente de compilación",
+      "urls": [
+        "https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Publican el ataque para una falla grave de vBulletin: conviene parchear los foros",
+      "urls": [
+        "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "La CISA suma una falla del complemento de Acronis para cPanel a la lista de atacadas",
+      "urls": [
+        "https://wisevoter.com/world/us/2026/12/04/cisa-acronis-backup-plugin-flaw-kev"
+      ]
+    }
+  ],
+  "glosario": [
+    "Monitoreo de la cadena de pensamiento",
+    "Ingresos recurrentes anuales (ARR)",
+    "Inferencia local (on-premises)"
+  ],
+  "claude_tip": {
+    "titulo": "Dale más paciencia a WebFetch en páginas lentas",
+    "urls": [
+      "https://www.claudeupdates.dev/version/2.1.336",
+      "https://daily.rclabs.in/i/claude-code-v2-1-336-56d181"
+    ]
+  },
+  "dolar_oficial": {
+    "compra": 1595,
+    "venta": 1645,
+    "fecha": "2026-12-04"
+  },
+  "fuentes_datos": [
+    "SMN vía El Cronista (pronóstico de CABA del 3 y 4/12); MET Norway y SMN no respondieron",
+    "Uno Entre Ríos y El Litoral (DolarApi no respondió)"
+  ],
+  "preflight": {
+    "ok": true,
+    "generado": "2026-12-04T09:11:18.964Z"
+  }
+}

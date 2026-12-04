@@ -1,0 +1,644 @@
+{
+ "edicion": {
+  "numero": 38,
+  "fecha": "2026-12-04",
+  "cierre": "2026-12-04T05:45:00-03:00",
+  "lugar": "Villa Urquiza, Buenos Aires",
+  "papel": "A4"
+ },
+ "finanzas": "@datos/finanzas.json",
+ "clima": "@datos/clima.json",
+ "portada": {
+  "principal": {
+   "id": "huang-senado",
+   "seccion": "principal",
+   "titulo": "Jensen Huang admite ante el Senado que chips de Nvidia llegan a China de contrabando",
+   "bajada": "En su primera audiencia pública, el jefe de Nvidia negó haber mentido y dijo no recordar varios hechos; Warren evalúa denunciarlo por perjurio.",
+   "cuerpo": [
+    "Jensen Huang, fundador y director ejecutivo de Nvidia, declaró el jueves 3 de diciembre ante la Comisión de Bancos del Senado de Estados Unidos, en una audiencia sobre los controles a la exportación de chips. Fue su primera comparecencia pública, después de dos jornadas a puertas cerradas ante comisiones de la Cámara de Representantes. Ante las preguntas, reconoció que hay computadoras «que se contrabandean con nuestros chips adentro» hacia China, aunque sostuvo que Nvidia no vendió chips restringidos a ningún cliente que creyera que los estaba desviando.",
+    "La audiencia giró alrededor de Megaspeed, una empresa de Singapur que, según la prensa estadounidense, habría llevado chips de Nvidia a un centro de datos de Shanghái, y de Alice Huang, exejecutiva de esa firma con quien el empresario reconoció una relación y a quien funcionarios estadounidenses consideran una espía china. Huang repitió que no creía que fuera una agente de inteligencia y que nunca le dio información confidencial. Varias respuestas fueron «no que yo recuerde», incluida una sobre si lo interrogaron en una investigación por contrabando.",
+    "La reprimenda fue de los dos partidos. La demócrata Elizabeth Warren le dijo que estuvo vendiendo a China tecnología sensible; el republicano Pete Ricketts, que no le creía «una sola palabra», y el demócrata Ruben Gallego lo acusó de haber vendido a su país. Esa misma noche, Warren dijo en televisión que Huang «mintió de forma demostrable» al Congreso, que eso es un delito grave y que empezará a consultar con el resto de la comisión una posible denuncia penal ante el Departamento de Justicia. Huang respondió que sus declaraciones fueron veraces. No hay denuncia presentada.",
+    "En la bolsa el golpe fue menor: la acción cotizaba a US$ 151,38 a media tarde, 0,2% abajo, y acumula una caída de 19% en el año, según The Boston Globe. Warren, que según la prensa encabezaría la comisión desde el año próximo, adelantó que esto «es el comienzo» de una investigación más amplia. Para Argentina no cambia nada inmediato, aunque el caso puede endurecer las reglas de exportación de chips."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-03",
+   "importancia": 5,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.bostonglobe.com/2026/12/03/nation/nvidia-jensen-huang-senate-hearing-live-updates/",
+     "medio": "The Boston Globe",
+     "titulo": "Nvidia CEO Jensen Huang's Senate hearing: Live updates",
+     "fecha_publicacion": "2026-12-03",
+     "consultado": "2026-12-04T06:45:00-03:00"
+    },
+    {
+     "url": "https://www.washingtonexaminer.com/news/senate/4822680/elizabeth-warren-considering-criminal-referral-jensen-huang/",
+     "medio": "Washington Examiner",
+     "titulo": "Elizabeth Warren eyeing criminal referral for Jensen Huang after Senate hearing",
+     "fecha_publicacion": "2026-12-03",
+     "consultado": "2026-12-04T06:45:00-03:00"
+    },
+    {
+     "url": "https://www.banking.senate.gov/newsroom/minority/warren-opening-statement-at-jensen-huang-hearing",
+     "medio": "Comisión de Bancos del Senado (minoría)",
+     "titulo": "Warren Opening Statement at Jensen Huang Hearing",
+     "fecha_publicacion": "2026-12-03",
+     "consultado": "2026-12-04T06:45:00-03:00"
+    }
+   ]
+  },
+  "secundarias": [
+   {
+    "titulo": "Claude, adentro de la empresa",
+    "resumen": "AWS instala Claude en los centros de datos de los clientes: los datos no salen del edificio, pero hace falta una inversión de miles de GPU.",
+    "pagina": 2
+   },
+   {
+    "titulo": "La IA esconde cómo piensa",
+    "resumen": "El instituto británico AISI advierte que los modelos nuevos resuelven problemas difíciles sin mostrar su razonamiento, y eso complica vigilarlos.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Dots llega a ChatGPT Plus",
+    "resumen": "Los agentes personales de OpenAI se abren en todo el mundo al plan de US$ 20; la billetera para pagar compras queda sólo en Estados Unidos.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Cognition vale US$ 78.000 millones",
+    "resumen": "La creadora de Devin levantó más de US$ 3.000 millones y sus ingresos anualizados ya superan los US$ 1.400 millones.",
+    "pagina": 3
+   },
+   {
+    "titulo": "SentinelOne salta 14%",
+    "resumen": "La empresa de ciberseguridad creció 22%, subió su previsión anual y aprobó recompras de acciones por US$ 300 millones.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Bitcoin, mínimo en dos años",
+    "resumen": "Cayó 12% en un día, cerca de US$ 51.600, después de la advertencia de la NSA sobre la IA y el cifrado actual.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Un agente de IA, al ataque",
+    "resumen": "Lanzó 48.000 consultas en 13 minutos contra Perplexity buscando claves de nube; falló ahí, pero entró en otras dos empresas.",
+    "pagina": 4
+   }
+  ],
+  "agenda": [
+   {
+    "cuando": "lun 7 dic",
+    "texto": "Día no laborable con fines turísticos."
+   },
+   {
+    "cuando": "mar 8 dic",
+    "texto": "Feriado: Inmaculada Concepción."
+   },
+   {
+    "cuando": "17 dic",
+    "texto": "Plazo federal para parchear Acronis."
+   },
+   {
+    "cuando": "1 ene",
+    "texto": "California frena juguetes con chatbot."
+   },
+   {
+    "cuando": "14 ene",
+    "texto": "OpenAI cobra Dots en Enterprise."
+   }
+  ],
+  "llamadas": [
+   {
+    "etiqueta": "Claude Tips",
+    "texto": "Dale más paciencia a WebFetch en Claude Code.",
+    "pagina": 2
+   },
+   {
+    "etiqueta": "Empresas",
+    "texto": "Cognition levanta US$ 3.000 millones.",
+    "pagina": 3
+   },
+   {
+    "etiqueta": "Tecnología",
+    "texto": "Un agente de IA atacó a Perplexity.",
+    "pagina": 4
+   },
+   {
+    "etiqueta": "Hoy",
+    "texto": "30° y sin lluvia; el lunes, 35°.",
+    "pagina": 4
+   }
+  ],
+  "dato_del_dia": {
+   "etiqueta": "La cifra del día",
+   "titulo": "48.000",
+   "texto": "Las solicitudes que un agente de IA autónomo lanzó en 13 minutos contra Perplexity, más de 200 por segundo, buscando credenciales de nube."
+  }
+ },
+ "notas": [
+  {
+   "id": "claude-on-premises",
+   "seccion": "ia",
+   "titulo": "Claude ya corre dentro de los centros de datos de los clientes, a través de AWS",
+   "bajada": "Es la primera vez que Anthropic instala sus modelos fuera de una nube; además, sus agentes gestionados llegan a Bedrock en vista previa.",
+   "cuerpo": [
+    "Anthropic y Amazon Web Services anunciaron el miércoles 2 de diciembre, en la conferencia re:Invent, que Claude puede ejecutarse en los propios centros de datos de empresas y gobiernos mediante AWS AI Factories, el servicio gestionado que AWS instala en las instalaciones del cliente. Es la primera vez que Anthropic ofrece sus modelos propietarios en esa modalidad: la inferencia ocurre en el edificio del cliente y las consultas y respuestas no salen de ahí.",
+    "Hay Opus, Sonnet y Haiku; el acceso a Claude Fable depende del país. No es para cualquiera: según The New Stack, una de estas fábricas arranca en miles de GPU y 5 a 10 MW de potencia, el cliente pone el edificio, la energía y la refrigeración, y entre la evaluación del sitio y la instalación pasan de nueve meses a un año. Los precios se negocian caso por caso. Entre los primeros clientes están el banco turco Akbank y la brasileña Forlex.",
+    "El mismo día abrió en vista previa Claude Managed Agents para Amazon Bedrock, que ejecuta agentes de larga duración dentro de la cuenta de AWS del cliente. No se mencionan clientes ni disponibilidad en Argentina."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-02",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://thenewstack.io/claude-aws-on-prem/",
+     "medio": "The New Stack",
+     "titulo": "Anthropic's Claude goes on-prem for the first time, locked in an AWS cage",
+     "fecha_publicacion": "2026-12-02",
+     "consultado": "2026-12-04T06:45:00-03:00"
+    },
+    {
+     "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+     "medio": "Claude (Anthropic)",
+     "titulo": "New ways to build with Claude on AWS",
+     "fecha_publicacion": "2026-12-02",
+     "consultado": "2026-12-04T06:45:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "aisi-monitoreo",
+   "seccion": "ia",
+   "titulo": "Los modelos nuevos resuelven más sin mostrar su razonamiento, advierte el instituto británico",
+   "bajada": "El AISI dice que vigilar la «cadena de pensamiento» de la IA pierde eficacia a medida que los modelos mejoran.",
+   "cuerpo": [
+    "El Instituto de Seguridad de IA del Reino Unido (AISI) publicó el miércoles 2 de diciembre que los modelos de frontera más recientes pueden resolver problemas cada vez más difíciles sin escribir su razonamiento, lo que debilita uno de los métodos de control más usados: leer la cadena de pensamiento para detectar intenciones riesgosas.",
+    "El dato central: GPT-6 Astra, de OpenAI, resolvió sin razonar en voz alta problemas de matemática equivalentes a unos 40 minutos de trabajo de un buen estudiante secundario; los modelos anteriores llegaban a 6 minutos. OpenAI ya había reconocido una caída de la «monitorabilidad» al lanzarlo, y Anthropic y Google DeepMind informaron reducciones parecidas. El instituto prepara borradores de estándares de monitoreo."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-02",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://cryptobriefing.com/uk-ai-security-institute-models-harder-to-monitor/",
+     "medio": "Crypto Briefing",
+     "titulo": "UK's AI Security Institute finds newer AI models are harder to monitor",
+     "fecha_publicacion": "2026-12-02",
+     "consultado": "2026-12-04T06:45:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "openai-dots-plus",
+   "seccion": "ia",
+   "titulo": "OpenAI abre sus agentes Dots a todos los suscriptores de ChatGPT Plus",
+   "bajada": "Los agentes personales, presentados en septiembre, llegan a los planes de US$ 20; la billetera para comprar queda sólo en Estados Unidos.",
+   "cuerpo": [
+    "OpenAI anunció el miércoles 2 de diciembre que los Dots, agentes que trabajan en segundo plano y piden aprobación antes de actuar, quedan disponibles en todo el mundo para los planes Plus, Pro, Business Standard y Business Premium de ChatGPT, con uso «temporalmente ampliado» y sin precio aparte. En Enterprise vienen activados y empiezan a cobrarse el 14 de enero de 2027.",
+    "ChatGPT Wallet, que les deja pagar compras, funciona sólo en Estados Unidos. El anuncio dice «globalmente» y no menciona a América Latina por separado."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-02",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+     "medio": "OpenAI",
+     "titulo": "Bringing dots to more people in ChatGPT",
+     "fecha_publicacion": "2026-12-02",
+     "consultado": "2026-12-04T06:45:00-03:00"
+    },
+    {
+     "url": "https://analyticsindiamag.com/ai-news/openai-brings-its-dots-personal-ai-agents-to-chatgpt-plus-users-worldwide",
+     "medio": "Analytics India Magazine",
+     "titulo": "OpenAI Brings Its Dots Personal AI Agents to ChatGPT Plus Users Worldwide",
+     "fecha_publicacion": "2026-12-03",
+     "consultado": "2026-12-04T06:45:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "instagram-etiqueta-ia",
+   "seccion": "ia",
+   "titulo": "Instagram deja de recomendar el contenido realista hecho con IA que no esté etiquetado",
+   "bajada": "Meta castiga en alcance a quien publique imágenes artificiales que puedan pasar por fotos sin avisarlo.",
+   "cuerpo": [
+    "Instagram anunció el miércoles 2 de diciembre que el contenido generado con IA que pueda confundirse con una foto real tiene que llevar la etiqueta correspondiente. Si no la lleva, deja de recomendarse a gente que no sigue la cuenta, y los perfiles que lo hagan de manera repetida pierden esa posibilidad por completo. Los dibujos, el arte digital y los retoques menores quedan afuera.",
+    "En Facebook, las páginas que publican personas realistas hechas con IA pasan a llevar la etiqueta «Página generada con IA». Meta no dio fechas."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-02",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+     "medio": "TechCrunch",
+     "titulo": "Instagram cracks down on undisclosed realistic AI-generated content",
+     "fecha_publicacion": "2026-12-02",
+     "consultado": "2026-12-04T06:45:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "sanders-emergencia-ia",
+   "seccion": "ia",
+   "titulo": "Bernie Sanders declara a la IA «emergencia nacional» y pide prohibir la superinteligencia",
+   "bajada": "El gesto es simbólico, pero anticipa la agenda de la mayoría demócrata que asume en el Senado en enero.",
+   "cuerpo": [
+    "El senador Bernie Sanders llamó a la inteligencia artificial una «emergencia nacional» en un discurso en el Senado el miércoles 2 de diciembre. Pidió frenar la IA avanzada, prohibir la superinteligencia y volverá a presentar en enero un proyecto que crearía un Ministerio de IA.",
+    "La declaración no tiene efecto legal: sólo el presidente puede declarar una emergencia nacional."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-02",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://decrypt.co/384441/bernie-sanders-ai-national-emergency-demands-ban-superintelligence",
+     "medio": "Decrypt",
+     "titulo": "Bernie Sanders Calls AI a 'National Emergency', Demands Ban on Superintelligence",
+     "fecha_publicacion": "2026-12-02",
+     "consultado": "2026-12-04T06:45:00-03:00"
+    },
+    {
+     "url": "https://www.therundown.ai/news/bernie-sanders-ai-national-emergency-superintelligence-ban",
+     "medio": "The Rundown AI",
+     "titulo": "Bernie Sanders calls AI a national emergency and seeks a superintelligence ban",
+     "fecha_publicacion": "2026-12-03",
+     "consultado": "2026-12-04T06:45:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "amazon-juguetes-ia",
+   "seccion": "breve",
+   "titulo": "Amazon retira la mayoría de los juguetes con chatbot por riesgos para los chicos",
+   "cuerpo": [
+    "Desde ahora exige aprobación previa a las marcas y no los venderá en California, donde rige desde el 1 de enero una moratoria de cuatro años para menores de 16. Más de 150 organizaciones lo habían reclamado."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-03",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.kqed.org/news/12112320/amazon-unlists-most-ai-chatbot-toys-over-child-safety-concerns",
+     "medio": "KQED",
+     "titulo": "Amazon Unlists Most AI Chatbot Toys Over Child Safety Concerns",
+     "fecha_publicacion": "2026-12-03",
+     "consultado": "2026-12-04T06:45:00-03:00"
+    }
+   ],
+   "seccion_destino": "ia"
+  },
+  {
+   "id": "cognition-78000",
+   "seccion": "empresas",
+   "titulo": "Cognition, la de Devin, levanta US$ 3.000 millones y ya vale US$ 78.000 millones",
+   "bajada": "La valuación sube más de 60% en tres meses; sus ingresos anualizados pasaron de unos US$ 900 millones a más de US$ 1.400 millones.",
+   "cuerpo": [
+    "Cognition, la empresa que desarrolla Devin, un agente que planifica, escribe, prueba y publica código con poca intervención humana, anunció el jueves 3 de diciembre una ronda de más de US$ 3.000 millones con una valuación de US$ 78.000 millones. Lideraron Founders Fund, General Catalyst, Lightspeed, Khosla Ventures y Avenir.",
+    "Según Reuters, la valuación es más de 60% superior a la de septiembre, cuando valía US$ 48.000 millones. En ese lapso, sus ingresos anualizados crecieron de casi US$ 900 millones a más de US$ 1.400 millones. Entre sus clientes figuran Nvidia, Goldman Sachs y Mercedes-Benz.",
+    "La empresa usará el dinero para sus Devin Bots, agentes que trabajan en equipo como compañeros, y para contratar especialistas en ciberseguridad: dice que una de cada cinco sesiones de sus usuarios tiene que ver con seguridad, y hace poco compró Corridor, que corrige vulnerabilidades. Parte de sus funciones corre sobre SWE-2.1, un modelo propio basado en el abierto Kimi K3, que según la compañía supera a modelos de frontera en algunas tareas; es una medición propia."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-03",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform/",
+     "medio": "SiliconANGLE",
+     "titulo": "Cognition raises $3B+ in funding for its Devin vibe coding platform",
+     "fecha_publicacion": "2026-12-03",
+     "consultado": "2026-12-04T06:45:00-03:00"
+    },
+    {
+     "url": "https://kfgo.com/2026/12/03/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round/",
+     "medio": "KFGO (Reuters)",
+     "titulo": "AI startup Cognition valued at $78 billion in $3 billion funding round",
+     "fecha_publicacion": "2026-12-03",
+     "consultado": "2026-12-04T06:45:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "sentinelone-q3",
+   "seccion": "empresas",
+   "titulo": "SentinelOne crece 22%, sube su previsión y su acción salta 14% fuera de hora",
+   "bajada": "La empresa de ciberseguridad facturó US$ 314,7 millones y anunció recompras por US$ 300 millones.",
+   "cuerpo": [
+    "SentinelOne presentó el jueves 3 de diciembre su tercer trimestre fiscal, cerrado el 31 de octubre: ingresos de US$ 314,7 millones, 22% más que un año antes, e ingresos recurrentes anuales (ARR) de US$ 1.276 millones, 21% más. La ganancia ajustada fue de US$ 0,11 por acción; en términos contables todavía pierde US$ 0,12.",
+    "Elevó su previsión del año fiscal a US$ 1.209 millones de ingresos y aprobó un programa de recompra de acciones de US$ 300 millones. La directora financiera dijo que el trimestre superó la guía en todas las líneas. La acción subió 14% en las operaciones posteriores al cierre."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-03",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/0001583708/000158370826000062/sentineloneq327exhibit991.htm",
+     "medio": "SEC (SentinelOne, anexo 99.1)",
+     "titulo": "SentinelOne Announces Third Quarter Fiscal Year 2027 Financial Results",
+     "fecha_publicacion": "2026-12-03",
+     "consultado": "2026-12-04T06:45:00-03:00"
+    },
+    {
+     "url": "https://www.newsminimalist.com/articles/after-hours-moves-sentinelone-surges-guidewire-slumps-4554e5d0",
+     "medio": "News Minimalist",
+     "titulo": "After-Hours Moves: SentinelOne Surges, Guidewire Slumps",
+     "fecha_publicacion": "2026-12-03",
+     "consultado": "2026-12-04T06:45:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "docusign-q3",
+   "seccion": "empresas",
+   "titulo": "DocuSign factura US$ 897 millones y vuelve a subir su meta del año",
+   "bajada": "Su plataforma de contratos con IA ya pesa 17,4% de los ingresos recurrentes; la acción sube 3% fuera de hora.",
+   "cuerpo": [
+    "DocuSign informó el jueves 3 de diciembre ingresos trimestrales de US$ 896,9 millones, 9,6% más que un año antes, con una ganancia ajustada de US$ 1,25 por acción y un flujo de caja libre de US$ 330,7 millones. Su plataforma de gestión de acuerdos con IA (IAM) llegó a 17,4% del ARR total, desde 15,1% en julio.",
+    "Subió su previsión anual a entre US$ 3.513 y 3.515 millones de ingresos y espera que IAM cierre el año fiscal entre 19% y 20% del ARR. Anunció la compra de Suplari, sin monto, e integraciones con Mistral y con Claude. La acción subió 3% después del cierre."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-03",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/0001261333/000126133326000108/q327ex-991er.htm",
+     "medio": "SEC (DocuSign, anexo 99.1)",
+     "titulo": "Docusign Announces Third Quarter Fiscal 2027 Financial Results",
+     "fecha_publicacion": "2026-12-03",
+     "consultado": "2026-12-04T06:45:00-03:00"
+    },
+    {
+     "url": "https://www.newsminimalist.com/articles/after-hours-moves-sentinelone-surges-guidewire-slumps-4554e5d0",
+     "medio": "News Minimalist",
+     "titulo": "After-Hours Moves: SentinelOne Surges, Guidewire Slumps",
+     "fecha_publicacion": "2026-12-03",
+     "consultado": "2026-12-04T06:45:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "business-insider-despidos",
+   "seccion": "empresas",
+   "titulo": "Business Insider despide a uno de cada cuatro empleados porque la IA le quita lectores",
+   "bajada": "Las respuestas de los buscadores con IA reducen el tráfico; el medio se reorganiza alrededor de periodistas estrella y suscripciones.",
+   "cuerpo": [
+    "Business Insider, propiedad del grupo alemán Axel Springer, recortará cerca de 25% de su personal, según un memo interno de su director ejecutivo, Christian Baesler, del miércoles 2 de diciembre. Alcanza también a empleados sindicalizados. En mayo ya había reducido 5% su redacción.",
+    "El medio atribuye el ajuste al cambio en el tráfico web por las respuestas de IA. La redacción se dividirá en «Profundidad», con temas especializados, y «Alcance», con noticias generales; habrá una suscripción premium en el primer trimestre. No informó cuántos puestos son."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-02",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://gvwire.com/2026/12/02/business-insider-to-cut-around-25-of-staff-as-ai-upends-web-traffic/",
+     "medio": "GV Wire (Reuters)",
+     "titulo": "Business Insider to Cut Around 25% of Staff as AI Upends Web Traffic",
+     "fecha_publicacion": "2026-12-02",
+     "consultado": "2026-12-04T06:45:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "bitcoin-minimo-cifrado",
+   "seccion": "empresas",
+   "titulo": "El bitcoin cae a su nivel más bajo en dos años por el temor a la IA que ataca el cifrado",
+   "bajada": "Tras la advertencia de la NSA, perdió 12% en un día y se liquidaron más de US$ 1.000 millones en posiciones apalancadas.",
+   "cuerpo": [
+    "El bitcoin tocó el jueves 3 de diciembre su nivel más bajo en más de dos años, cerca de US$ 51.600, con una baja de alrededor de 12% en 24 horas, según Euronews. El ether cayó 7%, a unos US$ 1.545, y en cuatro horas se liquidaron más de US$ 1.000 millones en apuestas alcistas apalancadas, según CoinGlass.",
+    "El detonante fue la advertencia de la NSA del miércoles, que pidió acelerar el paso a criptografía poscuántica después de que laboratorios de IA reportaran hallazgos sobre la seguridad de parte del cifrado. La misma declaración oficial aclaró que no hay una amenaza inmediata y generalizada."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-03",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography",
+     "medio": "Euronews",
+     "titulo": "Bitcoin plunges to two-year low after NSA warns AI discoveries threaten cryptography",
+     "fecha_publicacion": "2026-12-03",
+     "consultado": "2026-12-04T06:45:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "software-fuera-de-hora",
+   "seccion": "empresas",
+   "titulo": "Guidewire se hunde 15% y UiPath 9% después de presentar resultados",
+   "bajada": "Pesaron las previsiones: también bajaron Veeva y Samsara, pese a superar lo esperado.",
+   "cuerpo": [
+    "La ronda de balances del jueves dejó caídas en el software. Guidewire, que hace sistemas para aseguradoras, perdió 15% fuera de hora por una previsión de ingresos débil; UiPath cayó 9% por su guía para el cuarto trimestre, aunque el tercero fue bueno. Veeva bajó 7% pese a superar las estimaciones y Samsara 2%. Las cifras de cada empresa no figuran en la fuente consultada."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-03",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.newsminimalist.com/articles/after-hours-moves-sentinelone-surges-guidewire-slumps-4554e5d0",
+     "medio": "News Minimalist",
+     "titulo": "After-Hours Moves: SentinelOne Surges, Guidewire Slumps",
+     "fecha_publicacion": "2026-12-03",
+     "consultado": "2026-12-04T06:45:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "perplexity-agente-atacante",
+   "seccion": "tecnologia",
+   "titulo": "Un agente de IA autónomo intentó robarle credenciales a Perplexity y vulneró a otras dos empresas",
+   "bajada": "Lanzó 48.000 consultas en 13 minutos buscando claves de Amazon Bedrock; Perplexity lo frenó, pero el atacante llegó lejos en otros sitios.",
+   "cuerpo": [
+    "Perplexity contó que un agente de IA que operaba solo atacó sus sistemas durante unas dos semanas, desde fines de octubre, para robar credenciales de nube que le dieran acceso a modelos de IA en Amazon Bedrock. Lo detectó el 2 de noviembre su propio sistema, Perplexity Computer. En el pico lanzó unas 48.000 solicitudes en 13 minutos, más de 200 por segundo, contra unos 28.000 posibles puntos de acceso, desde unas 290 direcciones IP de proxies.",
+    "El ataque falló, pero el servidor del atacante quedó expuesto y sus registros mostraron que había entrado en dos empresas sin nombre. En una halló una credencial OAuth olvidada en el historial borrado de un repositorio git y obtuvo control de administrador de un espacio de clientes; en la otra recolectó contraseñas, secretos de Kubernetes y credenciales de AWS. En ninguna consiguió acceso a Bedrock. El agente usaba Cairn, una herramienta abierta de pruebas de penetración que coordina agentes. Perplexity avisó a ambas el 4 de noviembre y advierte que lo que se sabe de ellas sale de los registros del propio atacante."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-02",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+     "medio": "BleepingComputer",
+     "titulo": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+     "fecha_publicacion": "2026-12-02",
+     "consultado": "2026-12-04T06:45:00-03:00"
+    },
+    {
+     "url": "https://www.helpnetsecurity.com/2026/12/03/perplexity-autonomous-ai-agent-attack/",
+     "medio": "Help Net Security",
+     "titulo": "AI agent that failed to breach Perplexity compromised two other companies",
+     "fecha_publicacion": "2026-12-03",
+     "consultado": "2026-12-04T06:45:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "hpe-central-21-fallas",
+   "seccion": "tecnologia",
+   "titulo": "HPE corrige 21 fallas en Central On-Premises, dos con la nota máxima",
+   "bajada": "Había contraseñas fijas en el código que daban acceso de administrador por SSH sin autenticarse.",
+   "cuerpo": [
+    "HPE publicó parches para 21 vulnerabilidades de Central On-Premises, su plataforma para administrar redes en las instalaciones del cliente; 12 son críticas. Las dos peores, CVE-2026-137285 y CVE-2026-137286, tienen puntaje 10 sobre 10: credenciales fijas en el código que permiten entrar por SSH como administrador sin autenticarse. Hay además escaladas de privilegios, inyección de comandos y omisiones de autenticación.",
+    "Las corrige la versión 2.5.8.13 o posterior. HPE dice que las encontró internamente y que no sabe de ataques; recomienda aislar la gestión en una red separada."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-03",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/",
+     "medio": "SecurityWeek",
+     "titulo": "HPE Patches Critical Flaws in Central On-Premises Platform",
+     "fecha_publicacion": "2026-12-03",
+     "consultado": "2026-12-04T06:45:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "teamcity-agentes",
+   "seccion": "tecnologia",
+   "titulo": "Una falla crítica de TeamCity dejaba hacerse pasar por un agente de compilación",
+   "bajada": "JetBrains la corrigió; permitía leer secretos y alterar lo que se compila sin autenticarse.",
+   "cuerpo": [
+    "JetBrains corrigió CVE-2026-136858, una omisión de autenticación crítica en TeamCity On-Premises, su servidor de integración continua. Quien llegara al servidor por la red podía hacerse pasar por un agente de compilación, interceptar tareas, leer los secretos que se les pasan y alterar resultados: un riesgo para la cadena de suministro de software.",
+    "Las versiones corregidas son 2026.1.7, 2026.2.3 y 2026.3; para las anteriores hay un complemento de seguridad. No se conocen ataques y la versión en la nube ya está parcheada."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-03",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/",
+     "medio": "Help Net Security",
+     "titulo": "Critical TeamCity flaw lets unauthenticated attackers pose as build agents, grab secrets (CVE-2026-136858)",
+     "fecha_publicacion": "2026-12-03",
+     "consultado": "2026-12-04T06:45:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "vbulletin-exploit",
+   "seccion": "tecnologia",
+   "titulo": "Publican el ataque para una falla grave de vBulletin: conviene parchear los foros",
+   "bajada": "Con una sola solicitud se ejecuta código en el servidor sin iniciar sesión; el arreglo existe desde el 19 de noviembre.",
+   "cuerpo": [
+    "Un investigador publicó el martes 1 la prueba de concepto de «vBulletin2Shell» (CVE-2026-137330, puntaje 9,8), una inyección de objetos PHP en el manejo de adjuntos que permite ejecutar código sin autenticarse y llegar a la base de datos del foro. El arreglo está en el Patch Level 1 de las versiones 6.2.2, 6.2.3 y 6.2.4; no hay solución alternativa. Todavía no se reportaron ataques."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-02",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+     "medio": "The Hacker News",
+     "titulo": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+     "fecha_publicacion": "2026-12-03",
+     "consultado": "2026-12-04T06:45:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "acronis-kev",
+   "seccion": "breve",
+   "titulo": "La CISA suma una falla del complemento de Acronis para cPanel a la lista de atacadas",
+   "cuerpo": [
+    "CVE-2026-87887 expone información en el plugin de copias de seguridad para cPanel/WHM y en la extensión de Plesk. Se corrige con las versiones 1.9.3.1031 y 1.8.12.659; las agencias federales tienen hasta el 17 de diciembre."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-03",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://wisevoter.com/world/us/2026/12/04/cisa-acronis-backup-plugin-flaw-kev",
+     "medio": "Wisevoter",
+     "titulo": "CISA Adds Acronis Backup Flaw to KEV Catalog",
+     "fecha_publicacion": "2026-12-04",
+     "consultado": "2026-12-04T06:45:00-03:00"
+    }
+   ],
+   "seccion_destino": "tecnologia"
+  }
+ ],
+ "claude_tip": {
+  "titulo": "Dale más paciencia a WebFetch en páginas lentas",
+  "donde": "Claude Code",
+  "origen": "Visto en Claude Updates y AI Daily (rclabs)",
+  "texto": [
+   "La versión 2.1.336 de Claude Code, del jueves 3 de diciembre, hizo que WebFetch se rinda si una página pasa 30 segundos sin mandar datos, y sumó la variable CLAUDE_CODE_​WEBFETCH_​SILENCE_MS para cambiar ese límite (con 0 se desactiva).",
+   "Sirve con intranets o servidores lentos que ahora quedan cortados; al revés, bajarlo evita esperar a un sitio colgado."
+  ],
+  "pasos": [
+   "Actualizá con «claude update».",
+   "Antes de abrir Claude Code, ejecutá «export CLAUDE_CODE_​WEBFETCH_​SILENCE_MS=90000» para esperar 90 segundos.",
+   "Para volver al valor normal, «unset CLAUDE_CODE_​WEBFETCH_​SILENCE_MS». Usá 0 sólo con sitios de confianza."
+  ],
+  "fuentes": [
+   {
+    "url": "https://www.claudeupdates.dev/version/2.1.336",
+    "medio": "Claude Updates",
+    "titulo": "Claude Code v2.1.336 Release Notes - 182 Changes",
+    "fecha_publicacion": "2026-12-03",
+    "consultado": "2026-12-04T06:20:00-03:00"
+   },
+   {
+    "url": "https://daily.rclabs.in/i/claude-code-v2-1-336-56d181",
+    "medio": "AI Daily by rclabs",
+    "titulo": "Claude Code v2.1.336",
+    "fecha_publicacion": "2026-12-03",
+    "consultado": "2026-12-04T06:20:00-03:00"
+   }
+  ]
+ },
+ "glosario": [
+  {
+   "termino": "Monitoreo de la cadena de pensamiento",
+   "definicion": "Técnica de control que lee el razonamiento escrito de un modelo antes de su respuesta para detectar intenciones riesgosas o trampas.",
+   "nota_relacionada": "aisi-monitoreo"
+  },
+  {
+   "termino": "Ingresos recurrentes anuales (ARR)",
+   "definicion": "Lo que una empresa de suscripciones facturaría en un año si mantuviera los contratos vigentes; es la medida de crecimiento preferida en el software.",
+   "nota_relacionada": "sentinelone-q3"
+  },
+  {
+   "termino": "Inferencia local (on-premises)",
+   "definicion": "Ejecutar un modelo de IA en servidores propios del cliente en lugar de una nube pública, para que los datos no salgan de sus instalaciones.",
+   "nota_relacionada": "claude-on-premises"
+  }
+ ],
+ "fe_de_erratas": []
+}

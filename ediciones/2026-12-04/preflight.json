@@ -1,0 +1,110 @@
+{
+  "generado": "2026-12-04T09:11:18.964Z",
+  "edicion": {
+    "numero": 38,
+    "fecha": "2026-12-04",
+    "cierre": "2026-12-04T05:45:00-03:00",
+    "lugar": "Villa Urquiza, Buenos Aires",
+    "papel": "A4"
+  },
+  "ok": true,
+  "pasos": {
+    "esquema": {
+      "ok": true,
+      "errores": []
+    },
+    "contenido": {
+      "ok": true,
+      "errores": [],
+      "avisos": []
+    },
+    "ajuste": {
+      "cuerpos": [
+        9,
+        8.75,
+        9.25,
+        8.5
+      ],
+      "iteraciones": 4
+    },
+    "geometria": {
+      "paginas": 4,
+      "errores": [],
+      "avisos": []
+    },
+    "densidad": [
+      {
+        "pagina": 1,
+        "ocupacion": 0.824,
+        "mayor_rectangulo_vacio": 0.064,
+        "hueco_mm": {
+          "x": 129,
+          "y": 200,
+          "ancho": 57,
+          "alto": 57
+        },
+        "ok": true
+      },
+      {
+        "pagina": 2,
+        "ocupacion": 0.863,
+        "mayor_rectangulo_vacio": 0.037,
+        "hueco_mm": {
+          "x": 67,
+          "y": 238,
+          "ancho": 57,
+          "alto": 33
+        },
+        "ok": true
+      },
+      {
+        "pagina": 3,
+        "ocupacion": 0.845,
+        "mayor_rectangulo_vacio": 0.042,
+        "hueco_mm": {
+          "x": 129,
+          "y": 233,
+          "ancho": 57,
+          "alto": 38
+        },
+        "ok": true
+      },
+      {
+        "pagina": 4,
+        "ocupacion": 0.837,
+        "mayor_rectangulo_vacio": 0.046,
+        "hueco_mm": {
+          "x": 62,
+          "y": 233,
+          "ancho": 62,
+          "alto": 38
+        },
+        "ok": true
+      }
+    ],
+    "paginas": {
+      "esperadas": 4,
+      "renderizadas": 4,
+      "en_rango": true
+    },
+    "revision_visual": {
+      "estado": "aprobada",
+      "rubrica": "DE_VILLA_URQUIZA_AL_MUNDO.md §6",
+      "hallazgos": [
+        "Sin superposiciones, texto cortado ni páginas sin encabezado o pie en las cuatro páginas.",
+        "Títulos pegados a su texto; tablas de dólar y clima alineadas; iconos de clima visibles.",
+        "En el Claude Tip el nombre de la variable de entorno quedaba sin cortar y desbordaba la columna; ahora se parte en los guiones bajos.",
+        "Huecos menores al pie de la columna de agenda en la portada y de la segunda columna de la página 4, dentro de la tolerancia de densidad."
+      ],
+      "correcciones": [
+        "Se agregaron cortes posibles en CLAUDE_CODE_WEBFETCH_SILENCE_MS.",
+        "Se acortaron la nota principal, la agenda (de seis a cinco fechas) y varias notas de la página 2.",
+        "El glosario quedó en tres términos para que la columna de datos de la página 4 no desborde."
+      ]
+    },
+    "texto_pdf": {
+      "estado": "no_implementado"
+    }
+  },
+  "pdf": "/home/claude/midiario/ediciones/2026-12-04/De-Villa-Urquiza-al-Mundo-N38-2026-12-04.pdf"
+}

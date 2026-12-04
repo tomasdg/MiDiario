@@ -181,3 +181,10 @@ Origen: este repositorio es un fork de El Diario de Yrigoyen. Se conservan las r
 - Como en ediciones anteriores, WebFetch sólo abrió URLs aparecidas en resultados de WebSearch; varias notas se apoyan sólo en AI.info. Se descartaron por fuentes bloqueadas o sin fecha: la ronda de OpenAI a US$ 1,25 billones, la alianza Nvidia-Cerebras, la financiación de SpaceX y CoreWeave, la falla de Docker Sandboxes y la integración de anteojos Meta en autos Mercedes. El breve de Veeam y HFS salió por espacio.
 - Claude Tip: «claude mcp add --web» (2.1.335) se verificó en el registro de cambios oficial y en Havoptic; la página oficial no se cita por la regla de tip repetido. La sintaxis exacta del comando no figura en las fuentes, así que el tip remite a «claude mcp add --help».
 
+
+## Datos de respaldo — 4 de diciembre de 2026
+
+- Edición Nº 38: WebFetch otra vez no pudo leer DolarApi, las dos URLs de MET Norway ni el SMN (permiso no concedido a tiempo en la corrida programada). Dólar de cierre del jueves 3 según Uno Entre Ríos y El Litoral ($ 1.595 / $ 1.645), venta coincidente con MinutoYA; +$ 5 contra la Nº 37. Clima: SMN vía El Cronista (dos notas del 3 y 4/12) para los cuatro días; Minuto Uno daba 29°/19° para el sábado y 20° de mínima para domingo y lunes. Sin lluvia en mm; viento 13 a 22 km/h y ráfagas de 42 a 50 km/h el viernes a la noche.
+- El cambio de temas del 25/11 ya estaba en el repositorio; no hubo que aplicarlo.
+- Como en ediciones anteriores, WebFetch sólo abrió URLs aparecidas en resultados de WebSearch; las que venían de resúmenes diarios quedaron bloqueadas. Se descartaron por fuente inaccesible o fuera de ventana: Gemini 4 Live, MedGemma 2, Crashtral de Mistral, FrontierCS 2, la ronda de Aikido, Discovery Loop, la venta de Character.AI y Claude para Apple Watch (del 1/12). Las caídas de Guidewire, UiPath, Veeva y Samsara se apoyan sólo en News Minimalist.
+- Claude Tip: CLAUDE_CODE_WEBFETCH_SILENCE_MS (2.1.336) se verificó en Claude Updates y en AI Daily (rclabs), que reproduce las notas de la versión de GitHub; la documentación oficial no se pudo abrir.

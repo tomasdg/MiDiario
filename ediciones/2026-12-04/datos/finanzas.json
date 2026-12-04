@@ -1,0 +1,20 @@
+{
+  "corte": "2026-12-03T18:00:00.000Z",
+  "dolar": [
+    {
+      "casa": "Oficial (BNA)",
+      "clave": "oficial",
+      "compra": 1595,
+      "venta": 1645,
+      "actualizado": "2026-12-03T18:00:00.000Z"
+    }
+  ],
+  "anterior": {
+    "compra": 1590,
+    "venta": 1640,
+    "fecha": "2026-12-03"
+  },
+  "comentario": "Cotización de cierre del jueves 3 de diciembre: el mercado de cambios abre a las 10, después del cierre de esta edición.",
+  "fuente": "Uno Entre Ríos y El Litoral (DolarApi no respondió)",
+  "no_disponible": []
+}
