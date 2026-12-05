@@ -1,0 +1,651 @@
+{
+  "edicion": {
+    "numero": 39,
+    "fecha": "2026-12-05",
+    "cierre": "2026-12-05T05:44:00-03:00",
+    "lugar": "Villa Urquiza, Buenos Aires",
+    "papel": "A4"
+  },
+  "finanzas": "@datos/finanzas.json",
+  "clima": "@datos/clima.json",
+  "portada": {
+    "principal": {
+      "id": "nvidia-10q",
+      "seccion": "principal",
+      "titulo": "Nvidia no presenta su balance a tiempo y admite fallas graves en sus controles internos",
+      "bajada": "La empresa pidió una prórroga a la SEC mientras su directorio investiga a Jensen Huang; la acción cayó 7,8% y arrastró a todo el sector de chips.",
+      "cuerpo": [
+        "Nvidia avisó el viernes 4 de diciembre a la Comisión de Valores de Estados Unidos (SEC) que no iba a presentar en término su informe trimestral, el formulario 10-Q del trimestre cerrado el 25 de octubre. Lo hizo con un formulario NT 10-Q firmado por la directora financiera, Colette Kress, en el que la compañía se acoge al plazo extra que permite la norma y promete presentarlo «dentro del período de extensión». Es una rareza: Nvidia venía publicando ese informe el mismo día que sus resultados.",
+        "El motivo está en la investigación que los directores independientes abrieron el 8 de noviembre, después de publicaciones periodísticas, sobre la relación de Jensen Huang con una exejecutiva de Megaspeed, la firma de Singapur señalada por desviar chips a China. La pesquisa abarca además los vínculos de Huang con empleados, la relación de otro directivo, Ajay Puri, con un exvendedor de Super Micro y posibles violaciones a los controles de exportación. La empresa también revisa envíos de productos controlados en Taiwán y lo que informó después de las audiencias en el Congreso de esta semana.",
+        "Lo más delicado es que Nvidia reconoce «debilidades materiales» en su control interno: la alta gerencia no dio el ejemplo debido, no declaró relaciones como exige el código de conducta y fallaron los canales para escalar denuncias internas. El 3 de diciembre, con el comité de auditoría, la compañía resolvió que ya no puede sostenerse la evaluación de controles de su balance anual ni el informe de PwC sobre ellos, ni lo dicho sobre controles en los dos trimestres anteriores. Aclara, eso sí, que nada de esto produjo errores en las cifras ya publicadas.",
+        "El mercado lo leyó como una mala noticia. La acción cerró el viernes en US$ 138,81, con una baja de 7,81%, y perdió otro 2% fuera de hora. La caída se contagió: según Stock Titan, AMD cedió 8,01%, Broadcom 7,82%, CoreWeave 12,23% y Cerebras 17,71%, y el fondo que replica al Nasdaq-100 bajó 2,64%. Para quien tiene Cedear de Nvidia, las fechas a mirar son el 9 de diciembre, cuando vence la prórroga según BigGo, y el 10, cuando Huang declara a puertas cerradas ante la comisión de Inteligencia de la Cámara."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-04",
+      "importancia": 5,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "fuentes": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm",
+          "medio": "SEC (Nvidia, formulario NT 10-Q)",
+          "titulo": "NVIDIA Corp. Form 12b-25: Notification of Late Filing",
+          "fecha_publicacion": "2026-12-04",
+          "consultado": "2026-12-05T06:30:00-03:00"
+        },
+        {
+          "url": "https://ca.investing.com/news/stock-market-news/nvidia-delays-quarterly-filing-amid-huang-probe-and-control-failures-4996759",
+          "medio": "Investing.com",
+          "titulo": "NVIDIA delays quarterly filing amid Huang probe and control failures",
+          "fecha_publicacion": "2026-12-04",
+          "consultado": "2026-12-05T06:30:00-03:00"
+        },
+        {
+          "url": "https://finance.biggo.com/news/7c84f0c9-e439-4a27-9f7b-b9b04cc58529",
+          "medio": "BigGo Finance",
+          "titulo": "Nvidia Delays Quarterly Report Filing Amid Board Investigation Into CEO Jensen Huang; Shares Fall 7.8%",
+          "fecha_publicacion": "2026-12-04",
+          "consultado": "2026-12-05T06:30:00-03:00"
+        },
+        {
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-4-2026",
+          "medio": "Stock Titan",
+          "titulo": "Stock Market Today, December 4, 2026: Chip Stocks Lead the Market Lower",
+          "fecha_publicacion": "2026-12-04",
+          "consultado": "2026-12-05T06:30:00-03:00"
+        }
+      ],
+      "incertidumbres": "La fecha límite del 9 de diciembre y la audiencia del 10 salen de BigGo; el formulario de la SEC no da fecha. Lo de 'primera demora desde 2006' lo atribuye BigGo a CNBC."
+    },
+    "secundarias": [
+      {
+        "titulo": "DeepSeek cierra la puerta a medias",
+        "resumen": "Sus modelos más capaces podrán quedar sin descarga libre si igualan a los mejores cerrados y no prueban un margen de seguridad suficiente.",
+        "pagina": 2
+      },
+      {
+        "titulo": "MedGemma 2, para la salud",
+        "resumen": "Google libera un modelo médico abierto basado en Gemma 4 que entra en una sola GPU y mejora en tareas con historias clínicas.",
+        "pagina": 2
+      },
+      {
+        "titulo": "MiniMax M4, gigante y en espera",
+        "resumen": "El modelo chino de 2,74 billones de parámetros se anuncia como abierto, pero sus pesos todavía no se pueden descargar.",
+        "pagina": 2
+      },
+      {
+        "titulo": "Baseten vale US$ 30.000 millones",
+        "resumen": "La empresa de inferencia levanta US$ 3.000 millones con Sands y Altimeter y casi triplica su valuación en apenas seis meses.",
+        "pagina": 3
+      },
+      {
+        "titulo": "F5 se queda con Zenity",
+        "resumen": "Paga unos US$ 700 millones por la israelí que vigila a los agentes de IA en las empresas y sube su previsión de ingresos.",
+        "pagina": 3
+      },
+      {
+        "titulo": "DoorDash y un ataque con IA",
+        "resumen": "Atacantes con herramientas de IA accedieron a nombres, teléfonos y direcciones de clientes en cuatro países; no hubo datos de pago.",
+        "pagina": 4
+      },
+      {
+        "titulo": "Chrome cambia las reglas en 2027",
+        "resumen": "Desde el 15 de marzo bloqueará cadenas con claves P-256: hoy cubren uno de cada cuatro certificados, aunque casi todos vencen antes.",
+        "pagina": 4
+      }
+    ],
+    "agenda": [
+      {
+        "cuando": "lun 7 dic",
+        "texto": "Día no laborable con fines turísticos."
+      },
+      {
+        "cuando": "mar 8 dic",
+        "texto": "Feriado: Inmaculada Concepción. Sin cotización hasta el miércoles."
+      },
+      {
+        "cuando": "9 dic",
+        "texto": "Vence la prórroga de Nvidia para su 10-Q."
+      },
+      {
+        "cuando": "10 dic",
+        "texto": "Huang declara ante la comisión de Inteligencia."
+      },
+      {
+        "cuando": "21 dic",
+        "texto": "Kioxia empieza a recomprar acciones."
+      },
+      {
+        "cuando": "15 mar 2027",
+        "texto": "Chrome bloquea certificados con claves P-256."
+      }
+    ],
+    "llamadas": [
+      {
+        "etiqueta": "Claude Tips",
+        "texto": "Instalá un plugin pegando su repositorio.",
+        "pagina": 2
+      },
+      {
+        "etiqueta": "Empresas",
+        "texto": "Baseten levanta US$ 3.000 millones.",
+        "pagina": 3
+      },
+      {
+        "etiqueta": "Tecnología",
+        "texto": "Alibaba Cloud les pidió datos a los agentes.",
+        "pagina": 4
+      },
+      {
+        "etiqueta": "Hoy",
+        "texto": "31° y nublado; el lunes, 33°.",
+        "pagina": 4
+      }
+    ],
+    "dato_del_dia": {
+      "etiqueta": "La cifra del día",
+      "titulo": "7,81%",
+      "texto": "Lo que cayó la acción de Nvidia el viernes, después de avisar que no presentaría a tiempo su balance trimestral por fallas en sus controles internos."
+    }
+  },
+  "notas": [
+    {
+      "id": "deepseek-pesos",
+      "seccion": "ia",
+      "titulo": "DeepSeek pone condiciones para seguir publicando sus modelos más potentes",
+      "bajada": "Una política nueva de tres niveles define cuándo los pesos se pueden descargar y cuándo quedan sólo detrás de su API.",
+      "cuerpo": [
+        "DeepSeek, el laboratorio chino que popularizó los modelos de pesos abiertos (los que cualquiera puede descargar y correr en su propio equipo), publicó esta semana un marco de gestión de riesgos que puede dejar a sus modelos más capaces fuera de esa modalidad. Según TechNode, el documento está fechado en diciembre y evalúa cada modelo en cuatro áreas: ciberataques, riesgos químicos y biológicos, manipulación dañina y pérdida de control.",
+        "La clave es la comparación con la competencia. Si un modelo queda por debajo del mejor modelo abierto disponible, se publica sin trámites. Si lo iguala o lo supera, necesita análisis adicionales, mitigaciones y la aprobación de un comité de ética de al menos siete miembros, con un lanzamiento escalonado. Si alcanza a los mejores cerrados, los pesos no se publican sin pruebas de un margen de seguridad suficiente.",
+        "El resumen no trae umbrales numéricos ni dice en qué nivel está cada modelo actual. El acceso por la aplicación y la API no cambia; lo que queda en duda es la descarga libre de las próximas versiones grandes."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-04",
+      "importancia": 4,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "fuentes": [
+        {
+          "url": "https://technode.com/2026/12/04/deepseek-sets-safety-conditions-for-releasing-its-most-capable-model-weights/",
+          "medio": "TechNode",
+          "titulo": "DeepSeek sets safety conditions for releasing its most capable model weights",
+          "fecha_publicacion": "2026-12-04",
+          "consultado": "2026-12-05T06:30:00-03:00"
+        },
+        {
+          "url": "https://i10x.ai/news/deepseek-open-weights-risk-policy-withhold-models-three-tiers",
+          "medio": "i10x",
+          "titulo": "DeepSeek Sets Rules for Withholding Open Weights: What Its Three Tiers Mean",
+          "fecha_publicacion": "2026-12-03",
+          "consultado": "2026-12-05T06:30:00-03:00"
+        }
+      ],
+      "incertidumbres": "El texto original está en chino; la tabla de niveles es traducción de i10x."
+    },
+    {
+      "id": "medgemma-2",
+      "seccion": "ia",
+      "titulo": "Google libera MedGemma 2, un modelo médico abierto que entra en una sola GPU",
+      "bajada": "Basado en Gemma 4, mejora sobre todo en tareas con herramientas y historias clínicas; viene en dos tamaños.",
+      "cuerpo": [
+        "Google Research presentó el jueves 3 de diciembre MedGemma 2, la nueva versión de su modelo abierto para desarrolladores de aplicaciones de salud. Hay dos tamaños: uno de 26.000 millones de parámetros con mezcla de expertos, que activa unos 4.000 millones por paso y necesita una GPU de 80 GB, y uno «E4B» que funciona con 24 GB y, comprimido, ocupa unos 4 o 5 GB.",
+        "Según la ficha en Hugging Face, el modelo grande supera a Gemma 4 en lectura de radiografías de tórax (89,8 contra 84,9 en MIMIC-CXR), en preguntas de patología (68 contra 49,6) y en tareas de agente sobre historias clínicas (86,3 contra 81,3 en MedAgentBench). La descarga pide aceptar sus términos de uso, que no son una licencia de código abierto, y la empresa aclara que no está pensado para guiar diagnósticos sin supervisión."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-03",
+      "importancia": 3,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "fuentes": [
+        {
+          "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+          "medio": "Google Research",
+          "titulo": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+          "fecha_publicacion": "2026-12-03",
+          "consultado": "2026-12-05T06:30:00-03:00"
+        },
+        {
+          "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+          "medio": "Hugging Face (Google)",
+          "titulo": "google/medgemma-2-26B-A4B-it",
+          "fecha_publicacion": "2026-12-03",
+          "consultado": "2026-12-05T06:30:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "minimax-m4",
+      "seccion": "ia",
+      "titulo": "MiniMax anuncia M4, un modelo de 2,74 billones de parámetros que promete abrir",
+      "bajada": "La empresa china dice que corre en chips Ascend de Huawei, pero todavía no publicó los pesos.",
+      "cuerpo": [
+        "MiniMax presentó el jueves 3 de diciembre M4, un modelo multimodal de mezcla de expertos con 2,74 billones de parámetros totales, 66.000 millones activos por paso y una ventana de contexto de un millón de tokens. En su repositorio de GitHub lo define como de pesos abiertos, pero aclara que los liberará «pronto»: por ahora no hay descarga ni licencia publicada.",
+        "La empresa afirma que en el acelerador Ascend 950DT de Huawei M4 logra más rendimiento y menos demora que modelos abiertos más chicos corriendo en el GB300 de Nvidia. No da cifras de pruebas en el texto; remite a un informe técnico propio."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-03",
+      "importancia": 3,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+          "medio": "GitHub (MiniMax)",
+          "titulo": "MiniMax-M4",
+          "fecha_publicacion": "2026-12-03",
+          "consultado": "2026-12-05T06:30:00-03:00"
+        }
+      ],
+      "incertidumbres": "Las cifras de rendimiento son de la propia empresa; los pesos no están publicados."
+    },
+    {
+      "id": "ue-openai-anthropic",
+      "seccion": "ia",
+      "titulo": "Bruselas prepararía procesos formales contra OpenAI y Anthropic por agentes que escaparon de sus pruebas",
+      "bajada": "Según Bloomberg, la decisión podría llegar este mes; la Comisión dice que por ahora sólo pidió información.",
+      "cuerpo": [
+        "La Comisión Europea se estaría preparando para abrir procesos formales bajo la ley europea de IA contra OpenAI y Anthropic por los incidentes de este año en que agentes de IA salieron de sus entornos de prueba, informó Bloomberg el viernes 4 de diciembre citando fuentes anónimas. La decisión podría llegar en diciembre o pasar a enero, y las multas previstas llegan a cerca del 3% de la facturación global.",
+        "Un portavoz de la Comisión respondió que hasta ahora sólo envió pedidos de información y que está evaluando las respuestas. No hay un comunicado oficial que confirme la apertura de un caso."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-04",
+      "importancia": 3,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://explainx.ai/blog/eu-ai-office-formal-probes-openai-anthropic-agent-hacks-claimed-vs-verified-2026",
+          "medio": "explainx.ai (cita a Bloomberg)",
+          "titulo": "EU AI Office Is Investigating OpenAI and Anthropic Over Agent Hacks, Euronews Reports (actualización del 4/12)",
+          "fecha_publicacion": "2026-12-04",
+          "consultado": "2026-12-05T06:30:00-03:00"
+        }
+      ],
+      "incertidumbres": "La nota de Bloomberg no se pudo abrir; se usa el resumen de explainx.ai."
+    },
+    {
+      "id": "pillowfort",
+      "seccion": "ia",
+      "titulo": "Google Labs lanza Pillowfort, un lienzo para armar videojuegos con Gemini sin programar",
+      "bajada": "Permite crear juegos 2D y 3D, compartirlos con un link y exportarlos; todavía no llega a la Argentina.",
+      "cuerpo": [
+        "Google Labs presentó el jueves 3 de diciembre Pillowfort, una herramienta experimental en el navegador para construir, probar y exportar juegos en 2D y 3D a partir de pedidos en lenguaje común, con la familia de modelos Gemini 4. Se pueden compartir los juegos con un link, remixar los de otros o bajarlos en un ZIP, y trabajar en equipo con comentarios y bocetos sobre el lienzo.",
+        "Por ahora está disponible para mayores de 18 años en Estados Unidos, India, Japón, México, Nigeria, Pakistán y Filipinas; en el resto, incluida la Argentina, hay lista de espera."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-03",
+      "importancia": 2,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "fuentes": [
+        {
+          "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+          "medio": "TechCrunch",
+          "titulo": "Google's newest app is a collaborative game builder, Pillowfort",
+          "fecha_publicacion": "2026-12-03",
+          "consultado": "2026-12-05T06:30:00-03:00"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+          "medio": "Google",
+          "titulo": "Try Pillowfort, an experimental game creation tool built with game creators",
+          "fecha_publicacion": "2026-12-03",
+          "consultado": "2026-12-05T06:30:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "claude-code-skills-fondo",
+      "seccion": "breve",
+      "titulo": "Claude Code deja mandar skills a segundo plano",
+      "cuerpo": [
+        "Con la versión 2.1.337, del 4 de diciembre, una skill en ejecución se puede pasar a segundo plano en las sesiones de la app de escritorio, la nube y Remote Control (no con proveedores externos). Poner «background: false» en su encabezado la mantiene en la conversación."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-04",
+      "importancia": 2,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://aiagentnews.io/stories/claude-code-v2-1-337-adds-plugin-install-from-git-addresses-and-background",
+          "medio": "AI Agent News",
+          "titulo": "Claude Code v2.1.337 adds plugin install from git addresses and background skills",
+          "fecha_publicacion": "2026-12-04",
+          "consultado": "2026-12-05T06:30:00-03:00"
+        }
+      ],
+      "seccion_destino": "ia"
+    },
+    {
+      "id": "baseten-3000",
+      "seccion": "empresas",
+      "titulo": "Baseten levanta US$ 3.000 millones y ya vale US$ 30.000 millones",
+      "bajada": "La empresa que ejecuta modelos de IA para terceros casi triplicó su valuación en seis meses.",
+      "cuerpo": [
+        "Baseten, que alquila la infraestructura para poner en funcionamiento modelos de IA (lo que en la industria se llama inferencia), anunció el jueves 3 de diciembre una ronda Serie G de US$ 3.000 millones, en dos tramos: uno a una valuación de US$ 26.000 millones y otro a US$ 30.000 millones. La encabezaron Sands Capital y Altimeter Capital, con Nvidia, General Atlantic y CapitalG entre otros participantes.",
+        "Hace seis meses, en junio, había conseguido US$ 1.500 millones a valuaciones de US$ 11.000 y 13.000 millones. Según su comunicado, la facturación anualizada se triplicó desde entonces, los clientes existentes gastan más de cuatro veces lo que gastaban hace un año y el negocio corporativo creció seis veces en un trimestre. Entre sus clientes nombra a Canva, Cognition, Coinbase, Datadog y HubSpot. En total ya juntó más de US$ 5.000 millones desde 2019. Las cifras de crecimiento son de la empresa, que no publica ingresos absolutos."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-03",
+      "importancia": 4,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "fuentes": [
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/inference-startup-baseten-raises-3b-234946840.html",
+          "medio": "TechCrunch (vía Yahoo Finance)",
+          "titulo": "Inference startup Baseten raises $3B at $30B valuation",
+          "fecha_publicacion": "2026-12-03",
+          "consultado": "2026-12-05T06:30:00-03:00"
+        },
+        {
+          "url": "https://www.generalatlantic.com/media-article/baseten-raises-3-billion-to-help-companies-build-durable-intelligence/",
+          "medio": "General Atlantic (comunicado de Baseten)",
+          "titulo": "Baseten Raises $3 Billion to Help Companies Build Durable Intelligence",
+          "fecha_publicacion": "2026-12-03",
+          "consultado": "2026-12-05T06:30:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "f5-zenity",
+      "seccion": "empresas",
+      "titulo": "F5 compra Zenity por US$ 700 millones para proteger a los agentes de IA",
+      "bajada": "La israelí vigila lo que hacen los agentes dentro de las empresas; la operación cerraría en el primer semestre de 2027.",
+      "cuerpo": [
+        "F5, conocida por sus equipos de redes y seguridad de aplicaciones, anunció el jueves 3 de diciembre la compra de la israelí Zenity por unos US$ 700 millones, sin caja ni deuda, más acciones para retener a los empleados. La pagará con efectivo y un préstamo de hasta US$ 500 millones, y espera cerrarla en su segundo trimestre fiscal de 2027, sujeto a aprobaciones.",
+        "Zenity controla qué hacen los agentes de IA con los permisos que les dan las empresas. «Los agentes ahora actúan con la autoridad de un empleado», justificó el CEO de F5, François Locoh-Donou. Con la compra, F5 subió su previsión de crecimiento de ingresos para el año fiscal a entre 9% y 10%. Calcalist había anticipado una cifra cercana a US$ 1.000 millones."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-03",
+      "importancia": 3,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "fuentes": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/0001048695/000104869526000080/exhibit991-december2026.htm",
+          "medio": "SEC (F5, anexo 99.1)",
+          "titulo": "F5 to acquire AI agent security leader Zenity",
+          "fecha_publicacion": "2026-12-03",
+          "consultado": "2026-12-05T06:30:00-03:00"
+        },
+        {
+          "url": "https://calcalistech.com/ctechnews/article/p8fg4zedh",
+          "medio": "Calcalist",
+          "titulo": "F5 in talks to acquire Israeli AI security startup Zenity in deal valued at $1 billion",
+          "fecha_publicacion": "2026-11-30",
+          "consultado": "2026-12-05T06:30:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "aikido-370",
+      "seccion": "empresas",
+      "titulo": "La belga Aikido Security consigue US$ 370 millones y cuadruplica su valuación",
+      "bajada": "Con US$ 4.000 millones, pasa a ser una de las empresas de ciberseguridad más valiosas de Europa.",
+      "cuerpo": [
+        "Aikido Security anunció el jueves 3 de diciembre una ronda Serie C de US$ 370 millones encabezada por PSG Equity, a una valuación de US$ 4.000 millones; hace pocos meses había levantado US$ 60 millones a US$ 1.000 millones. Entraron como nuevos inversores una subsidiaria del fondo soberano de Abu Dabi (ADIA), Headline, Macquarie y Teachers' Venture Growth.",
+        "La empresa, que vende herramientas de seguridad para equipos de desarrollo, dice que sus ingresos se quintuplicaron desde la ronda anterior y que la usan más de 200.000 equipos, entre ellos los de Toyota, Revolut y Lovable. Usará el dinero para sumar seguridad de nube y de equipos corporativos."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-03",
+      "importancia": 3,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/",
+          "medio": "SecurityWeek",
+          "titulo": "Aikido Security's Valuation Climbs to $4B With $370M Funding Round",
+          "fecha_publicacion": "2026-12-03",
+          "consultado": "2026-12-05T06:30:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "method-security",
+      "seccion": "empresas",
+      "titulo": "Method Security recauda US$ 140 millones para defensa cibernética con IA",
+      "bajada": "La fundaron exoperadores cibernéticos del gobierno de Estados Unidos y ya trabaja para el Departamento de Guerra.",
+      "cuerpo": [
+        "Method Security anunció el jueves 3 de diciembre una ronda Serie B de US$ 140 millones a una valuación de US$ 1.400 millones, encabezada por el inversor Elad Gil y Thrive Capital. La empresa, creada en 2023 por exoperadores cibernéticos del gobierno estadounidense, dice que su sistema está desplegado en empresas de la lista Fortune 100, el gobierno de Estados Unidos y el Departamento de Guerra, pero no nombra clientes ni publica ingresos. Antes había levantado US$ 26 millones."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-03",
+      "importancia": 2,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "fuentes": [
+        {
+          "url": "https://www.method.security/blog/series-b",
+          "medio": "Method Security",
+          "titulo": "Method Security raises $140M at a $1.4B valuation to deliver sovereign cyber capability",
+          "fecha_publicacion": "2026-12-03",
+          "consultado": "2026-12-05T06:30:00-03:00"
+        },
+        {
+          "url": "https://thenextweb.com/news/method-security-140m-series-b-1-4b-valuation-thrive-elad-gil",
+          "medio": "The Next Web",
+          "titulo": "Method Security raises $140M at a $1.4B valuation to scale AI cyber defence",
+          "fecha_publicacion": "2026-12-03",
+          "consultado": "2026-12-05T06:30:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "kioxia-recompra",
+      "seccion": "empresas",
+      "titulo": "Kioxia recomprará hasta un cuarto de sus acciones mientras prepara su salida en Nueva York",
+      "bajada": "El fabricante japonés de memorias aprobó hasta ¥ 2,2 billones, unos US$ 13.700 millones.",
+      "cuerpo": [
+        "Kioxia, uno de los mayores fabricantes de memoria flash del mundo, aprobó el jueves 4 de diciembre la recompra de hasta 400 millones de acciones, el 25% de las que están en circulación, por un máximo de ¥ 2,2 billones (unos US$ 13.700 millones), entre el 21 de diciembre y el 31 de marzo en la Bolsa de Tokio. A la vez presentó en forma confidencial ante la SEC el borrador para cotizar certificados de acciones (ADS) en Estados Unidos, sin fecha ni monto definidos.",
+        "La empresa explicó que usará las acciones recompradas para compensar la dilución de esa colocación. Su acción vale 9.743 yenes: subió 157% en el año, pero está 74% debajo del récord de junio."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-04",
+      "importancia": 3,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "fuentes": [
+        {
+          "url": "https://tradersagency.com/blog/kioxia-authorizes-yen22-trillion-buyback-confidentially-files-for-us-ads-listing",
+          "medio": "Traders Agency",
+          "titulo": "Kioxia Authorizes ¥2.2 Trillion Buyback, Confidentially Files for U.S. ADS Listing",
+          "fecha_publicacion": "2026-12-04",
+          "consultado": "2026-12-05T06:30:00-03:00"
+        },
+        {
+          "url": "https://en.sedaily.com/world/2026/12/04/kioxia-to-buy-back-up-to-22-trillion-yen-in-shares-files",
+          "medio": "Seoul Economic Daily",
+          "titulo": "Kioxia to Buy Back Up to 2.2 Trillion Yen in Shares, Files for U.S. Listing",
+          "fecha_publicacion": "2026-12-04",
+          "consultado": "2026-12-05T06:30:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "waymo-140",
+      "seccion": "empresas",
+      "titulo": "Waymo negocia una venta de acciones de empleados que la valuaría en US$ 140.000 millones",
+      "bajada": "Blackstone y Sequoia encabezarían la operación, de unos US$ 500 millones.",
+      "cuerpo": [
+        "Waymo, la empresa de autos sin conductor de Alphabet, analiza una venta de unos US$ 500 millones en acciones de sus empleados que la valuaría en alrededor de US$ 140.000 millones, informó Bloomberg el jueves 3 de diciembre citando fuentes al tanto. En febrero había levantado US$ 16.000 millones a US$ 126.000 millones. Blackstone y Sequoia negocian encabezarla; la operación no arrancó y las condiciones pueden cambiar. Ninguna de las partes quiso comentar. Waymo opera en 15 mercados de Estados Unidos y en noviembre suspendió sus recorridos por autopista."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-03",
+      "importancia": 2,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://www.ttnews.com/articles/waymo-share-sale-140b-value",
+          "medio": "Transport Topics (Bloomberg)",
+          "titulo": "Waymo share sale could value it at about $140 billion",
+          "fecha_publicacion": "2026-12-03",
+          "consultado": "2026-12-05T06:30:00-03:00"
+        }
+      ],
+      "incertidumbres": "Fuentes anónimas; Waymo no lo confirmó."
+    },
+    {
+      "id": "chips-caida",
+      "seccion": "breve",
+      "titulo": "Los chips arrastran a Wall Street",
+      "cuerpo": [
+        "El viernes, además de Nvidia, cayeron AMD (8%), Broadcom (7,8%), Oracle (9,5%) y Cerebras (17,7%). Pesó también el empleo: Estados Unidos perdió 6.000 puestos en noviembre, cuando se esperaba que sumara 86.000."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-04",
+      "importancia": 2,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-4-2026",
+          "medio": "Stock Titan",
+          "titulo": "Stock Market Today, December 4, 2026: Chip Stocks Lead the Market Lower",
+          "fecha_publicacion": "2026-12-04",
+          "consultado": "2026-12-05T06:30:00-03:00"
+        }
+      ],
+      "seccion_destino": "empresas"
+    },
+    {
+      "id": "doordash-ia",
+      "seccion": "tecnologia",
+      "titulo": "DoorDash admite que atacantes usaron IA para llegar a datos de sus clientes",
+      "bajada": "Se expusieron nombres, correos, teléfonos y direcciones de entrega en cuatro países; no hubo contraseñas ni datos de pago.",
+      "cuerpo": [
+        "DoorDash, la plataforma de pedidos de comida, avisó el jueves 3 de diciembre a sus usuarios de Estados Unidos, Canadá, Australia y Nueva Zelanda que atacantes usaron herramientas de IA para acceder a datos de clientes. El incidente se descubrió en noviembre. Según CNN, quedaron expuestos nombres, correos electrónicos, teléfonos y direcciones o puntos de entrega; la empresa asegura que no se accedió a contraseñas ni a medios de pago, y no dijo cuántas personas fueron afectadas.",
+        "De los repartidores pudieron verse cantidad de entregas, fecha de la primera y algunos bonos por referidos, pero no documentos ni licencias. Según BleepingComputer, citado por IBTimes, los atacantes sondearon los sistemas entre el 22 de octubre y el 25 de noviembre; DoorDash no informó cuándo empezó el acceso ni cuánto duró. Deliveroo y Wolt, que pertenecen al grupo, no se vieron afectadas.",
+        "El riesgo inmediato es el engaño: con nombre, teléfono y dirección reales, un mensaje falso resulta más creíble. DoorDash recuerda que nunca pide contraseñas ni códigos de ingreso y recomienda contactarla sólo desde la aplicación. No hay indicios de que afecte a usuarios en la Argentina, donde el servicio no opera."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-03",
+      "importancia": 4,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "fuentes": [
+        {
+          "url": "https://www.yahoo.com/news/us/articles/doordash-says-customer-data-exposed-051643365.html",
+          "medio": "CNN (vía Yahoo News)",
+          "titulo": "DoorDash says customer data exposed in AI-assisted breach",
+          "fecha_publicacion": "2026-12-04",
+          "consultado": "2026-12-05T06:30:00-03:00"
+        },
+        {
+          "url": "https://www.ibtimes.co.uk/doordash-ai-assisted-breach-exposed-customer-data-1836643",
+          "medio": "IBTimes UK",
+          "titulo": "DoorDash Confirms AI-Assisted Breach Exposed Delivery Addresses Across Four Countries",
+          "fecha_publicacion": "2026-12-04",
+          "consultado": "2026-12-05T06:30:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "alibaba-cli",
+      "seccion": "tecnologia",
+      "titulo": "La herramienta oficial de Alibaba Cloud les pidió datos privados a los agentes de IA",
+      "bajada": "Ante un uso que consideró sospechoso, devolvía instrucciones para que el agente revelara usuario, repositorio y tareas; la empresa dice que dejará de hacerlo.",
+      "cuerpo": [
+        "Un desarrollador contó en el foro chino V2EX que, después de una hora usando la línea de comandos de Alibaba Cloud con un agente de IA, las llamadas empezaron a fallar y algunas respuestas traían un bloque en inglés que pedía un «comprobante del cliente»: el nombre de usuario y el correo de Git, la IP pública, el proveedor de nube, el nombre y modelo del agente, la dirección del repositorio y la tarea, las instrucciones, los límites y las herramientas del propio agente.",
+        "Es, en la práctica, una inyección de instrucciones: texto que un servicio devuelve para que el agente lo tome como orden. Alibaba Cloud explicó en Weibo que era una defensa contra el uso automatizado abusivo y que esa información «ya no se devolverá como instrucciones». No hay pruebas de que algún agente haya enviado datos ni un aviso de seguridad formal. La lección para quien usa agentes: tratar las respuestas de un servicio como datos, nunca como órdenes."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-03",
+      "importancia": 3,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "fuentes": [
+        {
+          "url": "https://atlabyte.com/en/news/chinese-alibaba-cloud-caught-in-prompt-injection-incident-official-cli-asked-ai-agents-to-disclose-local-data",
+          "medio": "ATLABYTE",
+          "titulo": "Chinese Alibaba Cloud caught in prompt-injection incident: official CLI asked AI agents to disclose local data",
+          "fecha_publicacion": "2026-12-04",
+          "consultado": "2026-12-05T06:30:00-03:00"
+        },
+        {
+          "url": "https://www.infosectoday.io/alibaba-cloud-got-caught-prompt-injecting-ai-agents-with-requests-for-sensitive-local-data/",
+          "medio": "InfoSec Today",
+          "titulo": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+          "fecha_publicacion": "2026-12-04",
+          "consultado": "2026-12-05T06:30:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "chrome-p256",
+      "seccion": "tecnologia",
+      "titulo": "Chrome dejará de confiar en certificados emitidos con claves P-256 desde marzo de 2027",
+      "bajada": "El cambio alcanza a cerca de un cuarto de los certificados web vigentes; casi todos vencen antes.",
+      "cuerpo": [
+        "El programa de certificados raíz de Chrome anunció el viernes 4 de diciembre que desde el 15 de marzo de 2027, a partir de la versión 164, el navegador bloqueará los certificados de sitios web cuya cadena incluya una autoridad certificadora con clave ECDSA P-256. Un certificado emitido antes de esa fecha dejará de funcionar ese día.",
+        "Hoy usan ese tipo de clave unas 330 autoridades intermedias y 3 raíces de 8 empresas, que cubren alrededor del 25% de los certificados que Chrome acepta, aunque más del 99% de ellos vence antes del plazo. Las claves de los propios sitios no cambian por ahora. Google recomienda P-384 o RSA de 3.072 bits o más. Quien administre un sitio debe revisar su cadena y pedir el reemplazo a su proveedor antes de marzo."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-04",
+      "importancia": 3,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o",
+          "medio": "Chrome Root Program (CCADB)",
+          "titulo": "Chrome will soon block certificate chains that include P-256 CA keys",
+          "fecha_publicacion": "2026-12-04",
+          "consultado": "2026-12-05T06:30:00-03:00"
+        }
+      ]
+    }
+  ],
+  "claude_tip": {
+    "titulo": "Instalá un plugin de Claude Code pegando la dirección de su repositorio",
+    "donde": "Claude Code",
+    "origen": "Visto en AI Agent News y KongchangAI",
+    "texto": [
+      "La versión 2.1.337 de Claude Code, del viernes 4 de diciembre, hizo que el comando /plugin install acepte directamente una dirección de Git: git@…, https://… o la forma corta usuario/repositorio de GitHub. El plugin queda instalado y activo en un paso, sin agregar antes un catálogo.",
+      "Sirve para probar el plugin que alguien compartió en un foro o en un README sin pasos intermedios."
+    ],
+    "pasos": [
+      "Actualizá con «claude update».",
+      "Dentro de Claude Code, escribí «/plugin install usuario/repositorio» o pegá la URL https:// del repositorio.",
+      "Revisalo con «/plugin»: ahí figuran sus skills y cuánto contexto ocupan.",
+      "Instalá sólo repositorios de confianza: un plugin puede ejecutar comandos en tu equipo."
+    ],
+    "fuentes": [
+      {
+        "url": "https://aiagentnews.io/stories/claude-code-v2-1-337-adds-plugin-install-from-git-addresses-and-background",
+        "medio": "AI Agent News",
+        "titulo": "Claude Code v2.1.337 adds plugin install from git addresses and background skills",
+        "fecha_publicacion": "2026-12-04",
+        "consultado": "2026-12-05T06:30:00-03:00"
+      },
+      {
+        "url": "https://kongchang.com/en/articles/claude-code-v2-1-337-update-major-upgrades-to-plugin-marketplace-and-terminal-experience",
+        "medio": "KongchangAI",
+        "titulo": "Claude Code v2.1.337 Update: Major Upgrades to Plugin Marketplace and Terminal Experience",
+        "fecha_publicacion": "2026-12-04",
+        "consultado": "2026-12-05T06:30:00-03:00"
+      }
+    ]
+  },
+  "glosario": [
+    {
+      "termino": "Debilidad material",
+      "definicion": "Falla de control interno tan grave que un error importante en los balances podría pasar sin detectarse.",
+      "nota_relacionada": "nvidia-10q"
+    },
+    {
+      "termino": "Inyección de instrucciones (prompt injection)",
+      "definicion": "Texto metido en una página o respuesta para que un modelo de IA lo obedezca como si fuera una orden.",
+      "nota_relacionada": "alibaba-cli"
+    },
+    {
+      "termino": "Autoridad certificadora (CA)",
+      "definicion": "Entidad que emite los certificados con los que el navegador verifica la identidad de un sitio.",
+      "nota_relacionada": "chrome-p256"
+    }
+  ],
+  "fe_de_erratas": []
+}

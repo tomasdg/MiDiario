@@ -1,0 +1,107 @@
+{
+  "generado": "2026-12-05T09:04:44.299Z",
+  "edicion": {
+    "numero": 39,
+    "fecha": "2026-12-05",
+    "cierre": "2026-12-05T05:44:00-03:00",
+    "lugar": "Villa Urquiza, Buenos Aires",
+    "papel": "A4"
+  },
+  "ok": true,
+  "pasos": {
+    "esquema": {
+      "ok": true,
+      "errores": []
+    },
+    "contenido": {
+      "ok": true,
+      "errores": [],
+      "avisos": []
+    },
+    "ajuste": {
+      "cuerpos": [
+        8.5,
+        8.5,
+        9.25,
+        8.75
+      ],
+      "iteraciones": 4
+    },
+    "geometria": {
+      "paginas": 4,
+      "errores": [],
+      "avisos": []
+    },
+    "densidad": [
+      {
+        "pagina": 1,
+        "ocupacion": 0.813,
+        "mayor_rectangulo_vacio": 0.042,
+        "hueco_mm": {
+          "x": 129,
+          "y": 219,
+          "ancho": 57,
+          "alto": 38
+        },
+        "ok": true
+      },
+      {
+        "pagina": 2,
+        "ocupacion": 0.87,
+        "mayor_rectangulo_vacio": 0.048,
+        "hueco_mm": {
+          "x": 129,
+          "y": 229,
+          "ancho": 57,
+          "alto": 43
+        },
+        "ok": true
+      },
+      {
+        "pagina": 3,
+        "ocupacion": 0.906,
+        "mayor_rectangulo_vacio": 0.016,
+        "hueco_mm": {
+          "x": 129,
+          "y": 257,
+          "ancho": 57,
+          "alto": 14
+        },
+        "ok": true
+      },
+      {
+        "pagina": 4,
+        "ocupacion": 0.848,
+        "mayor_rectangulo_vacio": 0.086,
+        "hueco_mm": {
+          "x": 62,
+          "y": 200,
+          "ancho": 62,
+          "alto": 71
+        },
+        "ok": true
+      }
+    ],
+    "paginas": {
+      "esperadas": 4,
+      "renderizadas": 4,
+      "en_rango": true
+    },
+    "revision_visual": {
+      "estado": "aprobada",
+      "hallazgos": [
+        "Sin superposiciones, texto cortado ni elementos fuera de página en las cuatro páginas.",
+        "Página 4: queda aire debajo de la nota de Chrome en la segunda columna (dentro de la densidad admitida, 84,8%).",
+        "Página 1: algo de aire bajo las secundarias; la portada pasa la densidad (81,3%)."
+      ],
+      "correcciones": [
+        "Recorte de la página 2 (IA y recuadro Claude Tips) que desbordaba a una columna extra.",
+        "Recorte de la principal (5 px de exceso) y de la columna de cierre de la página 4 (glosario a tres términos, comentarios del dólar y clima más cortos)."
+      ]
+    },
+    "texto_pdf": {
+      "estado": "no_implementado"
+    }
+  },
+  "pdf": "/home/claude/midiario/ediciones/2026-12-05/De-Villa-Urquiza-al-Mundo-N39-2026-12-05.pdf"
+}

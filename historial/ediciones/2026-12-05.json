@@ -1,0 +1,163 @@
+{
+  "numero": 39,
+  "fecha": "2026-12-05",
+  "cierre": "2026-12-05T05:44:00-03:00",
+  "temas": [
+    {
+      "seccion": "principal",
+      "titulo": "Nvidia no presenta su balance a tiempo y admite fallas graves en sus controles internos",
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm",
+        "https://ca.investing.com/news/stock-market-news/nvidia-delays-quarterly-filing-amid-huang-probe-and-control-failures-4996759",
+        "https://finance.biggo.com/news/7c84f0c9-e439-4a27-9f7b-b9b04cc58529",
+        "https://www.stocktitan.net/articles/stock-market-today-live-december-4-2026"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "DeepSeek pone condiciones para seguir publicando sus modelos más potentes",
+      "urls": [
+        "https://technode.com/2026/12/04/deepseek-sets-safety-conditions-for-releasing-its-most-capable-model-weights/",
+        "https://i10x.ai/news/deepseek-open-weights-risk-policy-withhold-models-three-tiers"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Google libera MedGemma 2, un modelo médico abierto que entra en una sola GPU",
+      "urls": [
+        "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+        "https://huggingface.co/google/medgemma-2-26B-A4B-it"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "MiniMax anuncia M4, un modelo de 2,74 billones de parámetros que promete abrir",
+      "urls": [
+        "https://github.com/MiniMax-AI/MiniMax-M4"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Bruselas prepararía procesos formales contra OpenAI y Anthropic por agentes que escaparon de sus pruebas",
+      "urls": [
+        "https://explainx.ai/blog/eu-ai-office-formal-probes-openai-anthropic-agent-hacks-claimed-vs-verified-2026"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Google Labs lanza Pillowfort, un lienzo para armar videojuegos con Gemini sin programar",
+      "urls": [
+        "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+        "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "Claude Code deja mandar skills a segundo plano",
+      "urls": [
+        "https://aiagentnews.io/stories/claude-code-v2-1-337-adds-plugin-install-from-git-addresses-and-background"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Baseten levanta US$ 3.000 millones y ya vale US$ 30.000 millones",
+      "urls": [
+        "https://finance.yahoo.com/technology/ai/articles/inference-startup-baseten-raises-3b-234946840.html",
+        "https://www.generalatlantic.com/media-article/baseten-raises-3-billion-to-help-companies-build-durable-intelligence/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "F5 compra Zenity por US$ 700 millones para proteger a los agentes de IA",
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/0001048695/000104869526000080/exhibit991-december2026.htm",
+        "https://calcalistech.com/ctechnews/article/p8fg4zedh"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "La belga Aikido Security consigue US$ 370 millones y cuadruplica su valuación",
+      "urls": [
+        "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Method Security recauda US$ 140 millones para defensa cibernética con IA",
+      "urls": [
+        "https://www.method.security/blog/series-b",
+        "https://thenextweb.com/news/method-security-140m-series-b-1-4b-valuation-thrive-elad-gil"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Kioxia recomprará hasta un cuarto de sus acciones mientras prepara su salida en Nueva York",
+      "urls": [
+        "https://tradersagency.com/blog/kioxia-authorizes-yen22-trillion-buyback-confidentially-files-for-us-ads-listing",
+        "https://en.sedaily.com/world/2026/12/04/kioxia-to-buy-back-up-to-22-trillion-yen-in-shares-files"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Waymo negocia una venta de acciones de empleados que la valuaría en US$ 140.000 millones",
+      "urls": [
+        "https://www.ttnews.com/articles/waymo-share-sale-140b-value"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "Los chips arrastran a Wall Street",
+      "urls": [
+        "https://www.stocktitan.net/articles/stock-market-today-live-december-4-2026"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "DoorDash admite que atacantes usaron IA para llegar a datos de sus clientes",
+      "urls": [
+        "https://www.yahoo.com/news/us/articles/doordash-says-customer-data-exposed-051643365.html",
+        "https://www.ibtimes.co.uk/doordash-ai-assisted-breach-exposed-customer-data-1836643"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "La herramienta oficial de Alibaba Cloud les pidió datos privados a los agentes de IA",
+      "urls": [
+        "https://atlabyte.com/en/news/chinese-alibaba-cloud-caught-in-prompt-injection-incident-official-cli-asked-ai-agents-to-disclose-local-data",
+        "https://www.infosectoday.io/alibaba-cloud-got-caught-prompt-injecting-ai-agents-with-requests-for-sensitive-local-data/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Chrome dejará de confiar en certificados emitidos con claves P-256 desde marzo de 2027",
+      "urls": [
+        "https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o"
+      ]
+    }
+  ],
+  "glosario": [
+    "Debilidad material",
+    "Inyección de instrucciones (prompt injection)",
+    "Autoridad certificadora (CA)"
+  ],
+  "claude_tip": {
+    "titulo": "Instalá un plugin de Claude Code pegando la dirección de su repositorio",
+    "urls": [
+      "https://aiagentnews.io/stories/claude-code-v2-1-337-adds-plugin-install-from-git-addresses-and-background",
+      "https://kongchang.com/en/articles/claude-code-v2-1-337-update-major-upgrades-to-plugin-marketplace-and-terminal-experience"
+    ]
+  },
+  "dolar_oficial": {
+    "compra": 1595,
+    "venta": 1645,
+    "fecha": "2026-12-05"
+  },
+  "fuentes_datos": [
+    "SMN vía La Nación (pronóstico de CABA del 5/12), coincidente con Crónica; ráfagas del sábado, Perfil. MET Norway y SMN no respondieron",
+    "Ushuaia24 y MinutoYA (DolarApi no respondió)"
+  ],
+  "preflight": {
+    "ok": true,
+    "generado": "2026-12-05T09:04:44.299Z"
+  }
+}
