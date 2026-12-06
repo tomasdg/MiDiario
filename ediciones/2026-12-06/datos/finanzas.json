@@ -1,0 +1,20 @@
+{
+  "corte": "2026-12-04T18:00:00.000Z",
+  "dolar": [
+    {
+      "casa": "Oficial (BNA)",
+      "clave": "oficial",
+      "compra": 1595,
+      "venta": 1645,
+      "actualizado": "2026-12-04T18:00:00.000Z"
+    }
+  ],
+  "anterior": {
+    "compra": 1595,
+    "venta": 1645,
+    "fecha": "2026-12-05"
+  },
+  "comentario": "Cierre del viernes 4 de diciembre: el mercado abre a las 10, después de esta edición. Lunes 7 y martes 8 no opera.",
+  "fuente": "Ushuaia24 y MinutoYA; apertura del 4/12 en DolarHoy (DolarApi no respondió)",
+  "no_disponible": []
+}

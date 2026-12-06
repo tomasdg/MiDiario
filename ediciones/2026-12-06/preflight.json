@@ -1,0 +1,108 @@
+{
+  "generado": "2026-12-06T09:11:06.514Z",
+  "edicion": {
+    "numero": 40,
+    "fecha": "2026-12-06",
+    "cierre": "2026-12-06T05:44:00-03:00",
+    "lugar": "Villa Urquiza, Buenos Aires",
+    "papel": "A4"
+  },
+  "ok": true,
+  "pasos": {
+    "esquema": {
+      "ok": true,
+      "errores": []
+    },
+    "contenido": {
+      "ok": true,
+      "errores": [],
+      "avisos": []
+    },
+    "ajuste": {
+      "cuerpos": [
+        8.5,
+        9,
+        9.25,
+        8.5
+      ],
+      "iteraciones": 4
+    },
+    "geometria": {
+      "paginas": 4,
+      "errores": [],
+      "avisos": []
+    },
+    "densidad": [
+      {
+        "pagina": 1,
+        "ocupacion": 0.849,
+        "mayor_rectangulo_vacio": 0.042,
+        "hueco_mm": {
+          "x": 129,
+          "y": 219,
+          "ancho": 57,
+          "alto": 38
+        },
+        "ok": true
+      },
+      {
+        "pagina": 2,
+        "ocupacion": 0.889,
+        "mayor_rectangulo_vacio": 0.032,
+        "hueco_mm": {
+          "x": 129,
+          "y": 243,
+          "ancho": 57,
+          "alto": 29
+        },
+        "ok": true
+      },
+      {
+        "pagina": 3,
+        "ocupacion": 0.865,
+        "mayor_rectangulo_vacio": 0.058,
+        "hueco_mm": {
+          "x": 129,
+          "y": 219,
+          "ancho": 57,
+          "alto": 52
+        },
+        "ok": true
+      },
+      {
+        "pagina": 4,
+        "ocupacion": 0.893,
+        "mayor_rectangulo_vacio": 0.027,
+        "hueco_mm": {
+          "x": 0,
+          "y": 248,
+          "ancho": 57,
+          "alto": 24
+        },
+        "ok": true
+      }
+    ],
+    "paginas": {
+      "esperadas": 4,
+      "renderizadas": 4,
+      "en_rango": true
+    },
+    "revision_visual": {
+      "estado": "aprobada",
+      "hallazgos": [
+        "Primera maqueta: la página 4 desbordaba (breve de CVE y fuente de TSMC encimados con la columna de dólar) y la portada excedía el alto con la principal de 396 palabras.",
+        "Columna derecha de la página 4 excedida por la lista de medios."
+      ],
+      "correcciones": [
+        "Se sacaron el breve de fallas críticas y la nota de AMD (su dato pasó a la nota de Qwen4); se acortaron TSMC, Woolworths y Artex.",
+        "Principal llevada a 357 palabras y agenda abreviada.",
+        "Nombres de medios abreviados y comentario de finanzas más corto.",
+        "Revisión final de los cuatro PNG: sin superposiciones, texto cortado ni huecos no intencionales; encabezados y pies presentes."
+      ]
+    },
+    "texto_pdf": {
+      "estado": "no_implementado"
+    }
+  },
+  "pdf": "/home/claude/midiario/ediciones/2026-12-06/De-Villa-Urquiza-al-Mundo-N40-2026-12-06.pdf"
+}

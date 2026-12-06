@@ -1,0 +1,593 @@
+{
+ "edicion": {
+  "numero": 40,
+  "fecha": "2026-12-06",
+  "cierre": "2026-12-06T05:44:00-03:00",
+  "lugar": "Villa Urquiza, Buenos Aires",
+  "papel": "A4"
+ },
+ "finanzas": "@datos/finanzas.json",
+ "clima": "@datos/clima.json",
+ "portada": {
+  "principal": {
+   "id": "cripto-2027",
+   "seccion": "principal",
+   "titulo": "Anthropic y OpenAI adelantan a 2027 el cambio de cifrado tras hallar debilidades con modelos sin lanzar",
+   "bajada": "Las dos empresas dicen que sus modelos internos encontraron fallas en la matemática de parte de la criptografía actual, pero no publican cuáles ni cómo.",
+   "cuerpo": [
+    "Anthropic y OpenAI publicaron el sábado 5 de diciembre una declaración conjunta en la que anuncian que terminarán de pasar sus propios sistemas a la criptografía poscuántica en el primer semestre de 2027, con los sistemas críticos antes de esa fecha. Hasta ahora, según Fortune, ambas tenían ese cambio planificado para «dentro de varios años». La criptografía poscuántica es el conjunto de algoritmos estandarizados por el instituto de normas de Estados Unidos (NIST) para reemplazar a los que hoy protegen las conexiones seguras, como RSA y las curvas elípticas.",
+    "La razón del apuro es lo que encontraron sus propios modelos. Cada empresa, por separado, dice haber detectado debilidades en parte de la criptografía en uso mientras probaba modelos que todavía no lanzó. No las halló una computadora cuántica sino la IA, y según el texto están «en la matemática subyacente» y existieron siempre. Las compañías aseguran que no son una amenaza inmediata para el público, que no afectan a los estándares poscuánticos del NIST y que ya informaron los hallazgos al Gobierno estadounidense.",
+    "Lo que no hay son detalles. Las dos firmas restringieron el acceso a los resultados, no publican sus métodos ni cuándo los descubrieron, y dicen estar sumando salvaguardas para que sus modelos no ayuden a atacar la criptografía de uso masivo. Llega tres días después de que la Agencia de Seguridad Nacional (NSA) pidiera pasar de inmediato a algoritmos poscuánticos en sus sistemas, y de otra declaración en el mismo sentido firmada además por Amazon, Apple, Cloudflare, Google, Microsoft y Oracle.",
+    "Gizmodo fue escéptico: recordó que es la segunda declaración de las empresas sobre el tema y señaló que el texto no identifica ninguna debilidad concreta ni sugiere un avance cuántico, y que en la práctica dice que algo ya planificado debe hacerse antes, no que haya una emergencia. Para quien usa bancos, billeteras virtuales o servicios en la nube desde la Argentina no hay nada que hacer hoy más que mantener actualizados el navegador, el sistema y las aplicaciones: el cambio de algoritmos ocurre del lado de los servidores y de los programas. Por ahora, nadie de afuera puede verificar lo que encontraron."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-05",
+   "importancia": 5,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/",
+     "medio": "Fortune",
+     "titulo": "Anthropic and OpenAI speed up plans for new security to 2027 'from several years out' while restricting access to cryptographic research",
+     "fecha_publicacion": "2026-12-05",
+     "consultado": "2026-12-06T06:20:00-03:00"
+    },
+    {
+     "url": "https://gizmodo.com/openai-and-anthropic-are-vagueposting-about-cryptography-again-2000849464",
+     "medio": "Gizmodo",
+     "titulo": "OpenAI and Anthropic Are Vagueposting About Cryptography Again",
+     "fecha_publicacion": "2026-12-05",
+     "consultado": "2026-12-06T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Ninguna fuente detalla qué debilidades se hallaron ni en qué algoritmos; las empresas no publican métodos. Bloomberg informó lo mismo, pero no se pudo abrir."
+  },
+  "secundarias": [
+   {
+    "titulo": "Kaplan contra la pérdida",
+    "resumen": "Anthropic dice que medir sólo el preentrenamiento no alcanza para frenar a tiempo y propone tres indicadores para pautar el avance de los modelos.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Qwen4 llega con pesos abiertos",
+    "resumen": "Alibaba publica un modelo de 35.000 millones de parámetros que activa 3.000 millones, lee video y maneja un millón de tokens.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Una cota escondida en una prueba",
+    "resumen": "Zamir y Williams hallan dentro de un trabajo de OpenAI un resultado de circuitos buscado desde los años setenta, todavía sin verificar.",
+    "pagina": 2
+   },
+   {
+    "titulo": "OpenAI, 20% debajo de su meta",
+    "resumen": "Sus ingresos anualizados quedaron en US$ 50.000 millones desde septiembre, según el WSJ, mientras arrastra compromisos de cómputo por US$ 750.000 millones.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Bonos para el campus de Anthropic",
+    "resumen": "TeraWulf busca US$ 5.000 millones para 401 megavatios en Kentucky, con contratos por US$ 19.000 millones y garantía de Google.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Artex, la IA de los espías",
+    "resumen": "Hackers ligados a China habrían usado un programa abierto para entrar en sistemas de la CIA, el FBI y el Departamento de Agricultura.",
+    "pagina": 4
+   },
+   {
+    "titulo": "Woolworths, 14 millones expuestos",
+    "resumen": "Atacantes accedieron a nombres, fechas de nacimiento, direcciones y teléfonos de clientes australianos; no hubo tarjetas ni contraseñas.",
+    "pagina": 4
+   }
+  ],
+  "agenda": [
+   {
+    "cuando": "lun 7 dic",
+    "texto": "No laborable. Vence el plazo de la CISA para Azure y PingIDM."
+   },
+   {
+    "cuando": "mar 8 dic",
+    "texto": "Feriado. Sin cotización hasta el miércoles."
+   },
+   {
+    "cuando": "9 dic",
+    "texto": "Vence la prórroga de Nvidia para su 10-Q."
+   },
+   {
+    "cuando": "10 dic",
+    "texto": "Huang declara ante la comisión de Inteligencia."
+   },
+   {
+    "cuando": "1 ene 2027",
+    "texto": "California exige atención humana en 15 minutos."
+   },
+   {
+    "cuando": "1.er sem. 2027",
+    "texto": "Anthropic y OpenAI terminan su cambio de cifrado."
+   }
+  ],
+  "llamadas": [
+   {
+    "etiqueta": "Claude Tips",
+    "texto": "Abrí un archivo con un clic en su ruta.",
+    "pagina": 2
+   },
+   {
+    "etiqueta": "Empresas",
+    "texto": "OpenAI queda 20% debajo de su meta.",
+    "pagina": 3
+   },
+   {
+    "etiqueta": "Tecnología",
+    "texto": "Una IA abierta contra la CIA y el FBI.",
+    "pagina": 4
+   },
+   {
+    "etiqueta": "Hoy",
+    "texto": "30° y tormentas a la noche; el lunes, 32°.",
+    "pagina": 4
+   }
+  ],
+  "dato_del_dia": {
+   "etiqueta": "La cifra del día",
+   "titulo": "US$ 50.000 millones",
+   "texto": "Los ingresos anualizados de OpenAI a fines de noviembre: casi lo mismo que en septiembre y cerca de 20% menos de lo que se había fijado como meta, según The Wall Street Journal."
+  }
+ },
+ "notas": [
+  {
+   "id": "kaplan-ritmo",
+   "seccion": "ia",
+   "titulo": "Anthropic le discute a OpenAI cómo medir si la IA avanza demasiado rápido",
+   "bajada": "Jared Kaplan sostiene que la pérdida de preentrenamiento no sirve sola como termómetro y propone tres medidas en su lugar.",
+   "cuerpo": [
+    "Jared Kaplan, director científico de Anthropic, publicó el 4 de diciembre una respuesta a Jakub Pachocki, su par de OpenAI, que el mes pasado propuso usar la función de pérdida del preentrenamiento como indicador común para fijar el ritmo de la frontera. Kaplan dice que ese número ignora el aprendizaje por refuerzo, que hoy explica buena parte de las mejoras.",
+    "Da ejemplos: en el índice de capacidades de Epoch (ECI), los modelos de OpenAI pasaron de 127 con GPT-4o a 149 con o3 con una pérdida apenas menor, y tres versiones de Claude Sonnet con pérdidas casi idénticas marcaron 130, 133 y 140. Además, advierte, ciertas decisiones de entrenamiento suben la pérdida sin debilitar al modelo, así que la cifra es fácil de manipular.",
+    "Como reemplazo propone una medida general de capacidad después del entrenamiento, pruebas de si los modelos logran evadir a sus monitores y una estimación de cuánto acelera la IA la propia investigación. Anthropic también publicó puntajes internos de desalineación (de 1 a 10, menos es mejor): 3,19 para Haiku 5.5, 3,10 para Sonnet 5.5, 2,79 para Opus 5.5 y 2,67 para Fable 5.2. Son cifras propias, no comparables entre laboratorios."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-04",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://aiweekly.co/alerts/anthropic-pushes-back-on-openais-loss-based-pacing-metric",
+     "medio": "AI Weekly",
+     "titulo": "Anthropic Pushes Back on OpenAI's Loss-Based Pacing Metric",
+     "fecha_publicacion": "2026-12-04",
+     "consultado": "2026-12-06T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "La publicación original de Anthropic no se pudo abrir; los datos salen del resumen de AI Weekly."
+  },
+  {
+   "id": "qwen4",
+   "seccion": "ia",
+   "titulo": "Alibaba libera Qwen4-35B-A3B, su primer modelo abierto de la cuarta generación",
+   "bajada": "Lee texto, imágenes y video, maneja un millón de tokens de contexto y se puede descargar con licencia Apache 2.0.",
+   "cuerpo": [
+    "El equipo Qwen de Alibaba publicó el 4 de diciembre en Hugging Face Qwen4-35B-A3B, con licencia Apache 2.0, que permite el uso comercial. Es un modelo de mezcla de expertos: tiene 35.000 millones de parámetros, pero activa sólo unos 3.000 millones por palabra, lo que lo hace liviano para su tamaño. Recibe texto, imágenes y video, responde en texto y trae una ventana de contexto nativa de 1.048.576 tokens.",
+    "Hay versiones en BF16, FP8 y GGUF, y funciona desde el primer día con transformers, llama.cpp, vLLM, SGLang y MLX. Alibaba dice que su atención híbrida acelera la inferencia, pero no publicó cifras de latencia, y los resultados en pruebas como Terminal Bench son propios. Hay una discrepancia: la ficha del modelo habla de 3.000 millones de parámetros activos y el blog de Hugging Face, de unos 3.800 millones. La API oficial llegará «pronto». AMD midió, en pruebas propias y con el modelo cuantizado a 4 bits, 191 tokens por segundo en una placa Radeon AI PRO R9700 y 92 en una PC con Ryzen AI Max+."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-04",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://letsdatascience.com/news/alibaba-qwen-releases-open-weight-qwen4-35b-a3b-under-apache-dfa38350",
+     "medio": "Let's Data Science",
+     "titulo": "Alibaba Qwen releases open-weight Qwen4-35B-A3B under Apache-2.0",
+     "fecha_publicacion": "2026-12-04",
+     "consultado": "2026-12-06T06:20:00-03:00"
+    },
+    {
+     "url": "https://www.amd.com/en/blogs/2026/run-qwen4-35b-a3b-on-amd-ryzen-ai-max-agentic-and-pcs-radeon-gpus.html",
+     "medio": "AMD",
+     "titulo": "Run Qwen4 35B A3B on AMD Ryzen AI Max Agentic PCs and Radeon GPUs",
+     "fecha_publicacion": "2026-12-04",
+     "consultado": "2026-12-06T06:20:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "circuitos-openai",
+   "seccion": "ia",
+   "titulo": "Dos matemáticos encuentran un resultado escondido en una prueba hecha por una IA de OpenAI",
+   "bajada": "La demostración sobre multiplicación de matrices incluye, como paso intermedio, una cota buscada desde los años setenta.",
+   "cuerpo": [
+    "Or Zamir, de la Universidad de Tel Aviv, y Ryan Williams, del MIT, revisaron el trabajo que OpenAI publicó la semana pasada, «El exponente de la multiplicación de matrices es nueve cuartos», atribuido a uno de sus modelos sin lanzar. Según New Scientist, encontraron que antes de llegar a su resultado principal la prueba demuestra una cota inferior superlineal para circuitos booleanos que deciden si una lista tiene elementos repetidos, un problema abierto desde principios de los setenta.",
+    "Zamir describió el texto como «mal escrito, largo y ofuscado». OpenAI verificó partes con el asistente de pruebas Lean, pero no señaló ese lema en su anuncio y no respondió consultas. Todavía nadie reprodujo el resultado ni explicó del todo cómo se obtiene. El hallazgo llegó un día después de que OpenAI difundiera una supuesta refutación de la conjetura de Poincaré suave en cuatro dimensiones, que tampoco está verificada."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-05",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://aiweekly.co/alerts/zamir-and-williams-find-openai-proof-hides-1970s-circuit-bound",
+     "medio": "AI Weekly",
+     "titulo": "Zamir and Williams Find OpenAI Proof Hides 1970s Circuit Bound",
+     "fecha_publicacion": "2026-12-05",
+     "consultado": "2026-12-06T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Fuente secundaria (resumen de New Scientist). La refutación de Poincaré no se pudo contrastar en una fuente primaria."
+  },
+  {
+   "id": "california-humano",
+   "seccion": "ia",
+   "titulo": "California obligará a pasar con una persona en 15 minutos cuando el cliente lo pida",
+   "bajada": "La ley AB 1609 rige desde el 1 de enero y prohíbe hacer pasar un chatbot por humano.",
+   "cuerpo": [
+    "Desde el 1 de enero de 2027, las empresas que facturen al menos US$ 500 millones al año y atiendan a clientes en California tendrán que comunicarlos con una persona dentro de los 15 minutos de pedirlo, o agendar esa atención para el día hábil siguiente. La ley, firmada por Gavin Newsom a fines de septiembre y repasada el 5 de diciembre por Ars Technica, también prohíbe presentar un chatbot como si fuera humano y exige avisar de forma visible que las respuestas son generadas por IA.",
+    "Las multas llegan a US$ 5.000 por la primera infracción y US$ 10.000 por las siguientes. Todavía no está claro cómo se aplicará a las voces sintéticas en los centros de llamadas. Alcanza también a empresas extranjeras con clientes en ese estado."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-05",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://aiweekly.co/alerts/california-ab-1609-gives-customers-a-right-to-a-human-agent",
+     "medio": "AI Weekly",
+     "titulo": "California AB 1609 Gives Customers a Right to a Human Agent",
+     "fecha_publicacion": "2026-12-05",
+     "consultado": "2026-12-06T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "La ley es de septiembre; el hecho nuevo es la cobertura de Ars Technica, leída a través de AI Weekly."
+  },
+  {
+   "id": "openai-ingresos",
+   "seccion": "empresas",
+   "titulo": "OpenAI se estanca en US$ 50.000 millones anuales y queda 20% debajo de su meta",
+   "bajada": "Según The Wall Street Journal, el gasto de consumidores y empresas viene por debajo del plan desde septiembre.",
+   "cuerpo": [
+    "OpenAI terminó noviembre con ingresos anualizados de unos US$ 50.000 millones, prácticamente lo mismo que en septiembre y casi 20% por debajo de lo que esperaba internamente para el cuarto trimestre, según informó The Wall Street Journal el 3 de diciembre. El ingreso anualizado suma las suscripciones vigentes y proyecta a un año el uso reciente; el 10 de noviembre la directora financiera, Sarah Friar, había dicho que la cifra creció 70% en el tercer trimestre.",
+    "El diario atribuye la diferencia a que consumidores y empresas gastan menos de lo previsto desde septiembre, en parte por la recepción dispar de GPT-6.2. Un vocero respondió que la compañía está en una «etapa muy temprana» de aprovechar el potencial económico de la tecnología y destacó la publicidad, que ya genera US$ 3.000 millones anualizados.",
+    "El dato pesa por las cuentas pendientes: OpenAI tiene compromisos de cómputo por unos US$ 750.000 millones contra algo más de US$ 130.000 millones en caja a fines de septiembre, según StockAnalysis, que agrega que le cuesta cerrar una ronda de US$ 20.000 millones con una valuación de US$ 1,25 billones. SoftBank, su mayor inversor, cayó 4,8% en Tokio."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-03",
+   "importancia": 5,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://stockanalysis.com/news/openai-trails-q4-revenue-targets/",
+     "medio": "StockAnalysis",
+     "titulo": "OpenAI trails its internal Q4 revenue targets as annualized revenue stalls at about $50B",
+     "fecha_publicacion": "2026-12-04",
+     "consultado": "2026-12-06T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "La cifra es del WSJ y la empresa no la confirmó. Lo de la ronda de US$ 20.000 millones sale de otra nota de StockAnalysis. Un memo de Greg Brockman sobre nuevas metas de ingresos se mencionó en resúmenes, pero no se pudo verificar."
+  },
+  {
+   "id": "terawulf-anthropic",
+   "seccion": "empresas",
+   "titulo": "TeraWulf sale a buscar US$ 5.000 millones para un centro de datos de Anthropic con garantía de Google",
+   "bajada": "El campus de 401 megavatios en Kentucky tiene alquileres por unos US$ 19.000 millones a 20 años.",
+   "cuerpo": [
+    "TeraWulf, una exminera de bitcoin reconvertida a centros de datos, prepara una emisión de unos US$ 5.000 millones en bonos de alto rendimiento, encabezada por Morgan Stanley, para construir un campus de 401 megavatios en Hawesville, Kentucky, sobre el predio de una vieja fundición de aluminio. Lo informó el Financial Times el 4 de diciembre. La empresa aportará además cerca de US$ 1.000 millones de capital propio.",
+    "El inquilino es Anthropic, con contratos a 20 años por unos US$ 19.000 millones. Google garantiza el alquiler hasta que Anthropic tenga una calificación crediticia de grado de inversión, algo que TeraWulf espera para 2028. La primera sala estaría lista a fines de 2027 y el resto en 2028; el constructor, Fluor, tiene plazos y un tope de costo. La operación todavía no tiene precio ni está cerrada."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-04",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://dealroom.co/news/178900-terawulf-plans-5b-bond-for-anthropic-site-backed-by-google-rent-guarante/",
+     "medio": "Dealroom",
+     "titulo": "TeraWulf plans $5B bond for Anthropic site backed by Google rent guarantee",
+     "fecha_publicacion": "2026-12-04",
+     "consultado": "2026-12-06T06:20:00-03:00"
+    },
+    {
+     "url": "https://aiweekly.co/alerts/terawulf-taps-morgan-stanley-for-5b-bond-sale-to-fund-401mw-kentucky-data",
+     "medio": "AI Weekly",
+     "titulo": "TeraWulf Taps Morgan Stanley for ~$5B Bond Sale to Fund 401MW Kentucky Data Center",
+     "fecha_publicacion": "2026-12-04",
+     "consultado": "2026-12-06T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Dealroom habla de terminar a mediados de 2028 y AI Weekly, a principios de 2028."
+  },
+  {
+   "id": "youtube-trade-desk",
+   "seccion": "empresas",
+   "titulo": "YouTube estudia vender su publicidad a través de rivales como The Trade Desk",
+   "bajada": "La acción de The Trade Desk saltó 8% por un cambio que rompería una regla que YouTube mantiene desde 2015.",
+   "cuerpo": [
+    "YouTube conversa con empresas de tecnología publicitaria, entre ellas The Trade Desk, Yahoo y NBCUniversal, para que puedan comprar sus espacios de anuncios desde sus propias plataformas a partir del primer trimestre de 2027, según The Information. Desde 2015 los anunciantes sólo pueden hacerlo con las herramientas de Google, así que abrir el sistema implicaría compartir ingresos y parte de los datos de segmentación.",
+    "El motivo sería la desaceleración: los anuncios de YouTube crecieron 9% en el tercer trimestre, contra 13% en el segundo. La acción de The Trade Desk subió más de 8% el viernes, hasta unos US$ 16, aunque acumula una caída de 63% en un año y la empresa planea recortar 15% de su plantilla. Las charlas son preliminares y ninguna de las partes comentó."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-04",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.ibtimes.com.au/youtube-ad-platform-report-boosts-trade-desk-shares-1879796",
+     "medio": "IBTimes Australia",
+     "titulo": "Trade Desk Stock Jumps 8% on Report YouTube May Let Outside Ad Platforms Buy Its Video Inventory Next Year",
+     "fecha_publicacion": "2026-12-05",
+     "consultado": "2026-12-06T06:20:00-03:00"
+    },
+    {
+     "url": "https://www.emarketer.com/content/why-youtube-might-give-up-some-ad-revenues-data-court-outside-buyers",
+     "medio": "EMARKETER",
+     "titulo": "Why YouTube might give up some ad revenues and data to court outside buyers",
+     "fecha_publicacion": "2026-12-04",
+     "consultado": "2026-12-06T06:20:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "raw-story-openai",
+   "seccion": "empresas",
+   "titulo": "Un tribunal de apelaciones reabre la demanda de Raw Story contra OpenAI",
+   "bajada": "La Corte del Segundo Circuito permitió reformular el reclamo por haber borrado autores y títulos de las notas usadas para entrenar ChatGPT.",
+   "cuerpo": [
+    "La Corte de Apelaciones del Segundo Circuito de Estados Unidos anuló el 4 de diciembre, por dos votos contra uno, el rechazo de la demanda que Raw Story y AlterNet presentaron contra OpenAI en febrero de 2024. Los medios acusan a la empresa de quitar los datos de autoría, título y condiciones de uso de miles de artículos antes de usarlos para entrenar ChatGPT, lo que la ley de derechos de autor digitales (DMCA) prohíbe.",
+    "La mayoría, con voto del juez Richard Wesley, consideró plausible que las herramientas de extracción de texto de OpenAI hicieran copias no autorizadas, lo que alcanza para que los medios puedan litigar; el juez Dennis Jacobs votó en contra. El fallo no decide si OpenAI violó la ley: el caso vuelve a un juzgado de Nueva York. OpenAI no hizo comentarios."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-04",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.unite.ai/second-circuit-clears-amended-dmca-claim-against-openai-to-proceed/",
+     "medio": "Unite.AI",
+     "titulo": "Second Circuit clears amended DMCA claim against OpenAI to proceed",
+     "fecha_publicacion": "2026-12-04",
+     "consultado": "2026-12-06T06:20:00-03:00"
+    },
+    {
+     "url": "https://www.aichatdaily.com/ai-security/appeals-court-revives-raw-story-alternet-copyright-suit",
+     "medio": "AI Chat Daily",
+     "titulo": "Appeals court revives Raw Story, AlterNet copyright suit",
+     "fecha_publicacion": "2026-12-04",
+     "consultado": "2026-12-06T06:20:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "stepfun-ipo",
+   "seccion": "empresas",
+   "titulo": "Dos empresas chinas de IA frenan su salida a la bolsa de Hong Kong",
+   "bajada": "StepFun e Infinigence suspendieron los planes tras la caída del jefe del Partido Comunista en Shanghái.",
+   "cuerpo": [
+    "StepFun e Infinigence, dos empresas de IA de Shanghái, frenaron sus planes de cotizar en Hong Kong, según dos fuentes citadas por Reuters el 4 de diciembre. La decisión llegó después de que el organismo anticorrupción chino anunciara el 24 de noviembre una investigación contra Chen Jining, jefe del partido en esa ciudad y miembro del Politburó.",
+    "El regulador bursátil revisa las inversiones tecnológicas ligadas a Chen, incluido un fondo municipal de US$ 2.200 millones, y ambas empresas recibieron apoyo de un inversor estatal de Shanghái. Reuters aclara que no encontró irregularidades en ellas; ninguna respondió consultas."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-04",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.thestandard.com.hk/finance/article/350499/Chinese-AI-firms-halt-IPO-plans-after-Shanghai-party-chiefs-downfall",
+     "medio": "The Standard (Reuters)",
+     "titulo": "Chinese AI firms halt IPO plans after Shanghai party chief's downfall",
+     "fecha_publicacion": "2026-12-04",
+     "consultado": "2026-12-06T06:20:00-03:00"
+    },
+    {
+     "url": "https://fourweekmba.com/ai-stepfun-infinigence-halt-hong-kong-ipos-after-probe-report/",
+     "medio": "FourWeekMBA",
+     "titulo": "StepFun, Infinigence Halt Hong Kong IPOs After Probe: Report",
+     "fecha_publicacion": "2026-12-04",
+     "consultado": "2026-12-06T06:20:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "artex-cia",
+   "seccion": "tecnologia",
+   "titulo": "Hackers ligados a China habrían usado una IA de código abierto para entrar en sistemas de la CIA y el FBI",
+   "bajada": "La herramienta Artex automatiza ataques completos; también se habría usado contra el Departamento de Agricultura.",
+   "cuerpo": [
+    "Funcionarios de Estados Unidos sospechan que grupos vinculados a China usaron Artex, un programa de IA de código abierto, para vulnerar una plataforma de análisis de inteligencia no clasificada que usan la CIA y otras agencias, el Centro Nacional de Información Criminal del FBI y sistemas del Departamento de Agricultura. Lo publicó The New York Times el 4 de diciembre. Un funcionario de la oficina del director de Inteligencia Nacional dijo que no hubo interrupciones en capacidades críticas ni en sistemas clasificados; el alcance del robo de datos sigue sin conocerse.",
+    "Artex apareció en GitHub en julio, con interfaz en chino y presentado como herramienta defensiva. Según Microsoft, grupos como Salt Typhoon y Crystal Typhoon, y los norcoreanos Onyx Sleet y Pearl Sleet, lo adoptaron en semanas: pasa del reconocimiento al acceso privilegiado «en minutos». El autor retiró el repositorio en noviembre, pero circulan copias.",
+    "La embajada china lo calificó de desinformación; la CIA no comentó y el FBI no respondió."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-04",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.securityinfowatch.com/cybersecurity/news/55423265/china-linked-hackers-suspected-in-ai-assisted-breaches-of-federal-agencies",
+     "medio": "SecurityInfoWatch",
+     "titulo": "China-Linked Hackers Suspected in AI-Assisted Breaches of Federal Agencies",
+     "fecha_publicacion": "2026-12-04",
+     "consultado": "2026-12-06T06:20:00-03:00"
+    },
+    {
+     "url": "https://www.devdiscourse.com/article/international/4016862-china-linked-hackers-used-ai-to-breach-us-agencies-nyt-reports",
+     "medio": "Devdiscourse (Reuters)",
+     "titulo": "China-linked hackers used AI to breach US agencies, NYT reports",
+     "fecha_publicacion": "2026-12-04",
+     "consultado": "2026-12-06T06:20:00-03:00"
+    },
+    {
+     "url": "https://aiweekly.co/alerts/nyt-china-linked-hackers-used-open-source-ai-framework-artex-to-breach-cia-fbi",
+     "medio": "AI Weekly",
+     "titulo": "NYT: China-Linked Hackers Used Open-Source AI Framework Artex to Breach CIA, FBI and USDA Networks",
+     "fecha_publicacion": "2026-12-04",
+     "consultado": "2026-12-06T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Reuters no pudo verificar en forma independiente los informes del NYT ni del FT."
+  },
+  {
+   "id": "woolworths",
+   "seccion": "tecnologia",
+   "titulo": "Roban una base de Woolworths con datos de hasta 14 millones de australianos",
+   "bajada": "La cadena de supermercados dice que no se filtraron tarjetas ni contraseñas y que no recibió pedido de rescate.",
+   "cuerpo": [
+    "Woolworths, la mayor cadena de supermercados de Australia, informó el 4 de diciembre que atacantes accedieron a una base de clientes con unos 14 millones de registros: nombre, fecha de nacimiento, dirección, correo, teléfono y número de la tarjeta de fidelidad Everyday Rewards. No hay datos de tarjetas de crédito, cuentas bancarias ni contraseñas, y los clientes de Nueva Zelanda no están afectados.",
+    "La directora ejecutiva, Amanda Bardwell, pidió disculpas y dijo que no hubo pedido de rescate. Los 14 millones son el tamaño de la base, no la cifra confirmada de víctimas, y no se sabe cuándo se descubrió el ataque."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-04",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/amp/",
+     "medio": "BleepingComputer",
+     "titulo": "Woolworths discloses data breach affecting 14 million Australians",
+     "fecha_publicacion": "2026-12-04",
+     "consultado": "2026-12-06T06:20:00-03:00"
+    },
+    {
+     "url": "https://thenextweb.com/news/woolworths-data-breach-14-million",
+     "medio": "The Next Web",
+     "titulo": "Woolworths says hackers accessed a database of 14 million customer records",
+     "fecha_publicacion": "2026-12-04",
+     "consultado": "2026-12-06T06:20:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "cisa-azure-ping",
+   "seccion": "tecnologia",
+   "titulo": "Atacan una falla de Azure API Management que daba control de administrador sin contraseña",
+   "bajada": "La CISA sumó también dos fallas de PingIDM a su lista de vulnerabilidades explotadas; el plazo federal vence el lunes 7.",
+   "cuerpo": [
+    "La agencia de ciberseguridad de Estados Unidos (CISA) agregó el 4 de diciembre tres fallas a su catálogo de vulnerabilidades explotadas. La más grave, CVE-2026-139934 (9,8 sobre 10), afecta al nivel Classic de Azure API Management y permite a un atacante sin credenciales hacer operaciones de administrador, incluido el manejo de secretos; los niveles v2 y Consumption no están alcanzados. Microsoft la corrigió en su plataforma el 19 de noviembre, pero advierte que eso no invalida credenciales ya expuestas: hay que rotar los secretos del servicio y los de Key Vault que use.",
+    "Las otras dos, CVE-2026-80325 y CVE-2026-80326, están en PingIDM, de Ping Identity: una deja ejecutar scripts en el servidor y la otra saltear controles de acceso por campo. Las agencias federales tienen hasta el 7 de diciembre para corregirlas."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-04",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+     "medio": "The Hacker News",
+     "titulo": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+     "fecha_publicacion": "2026-12-05",
+     "consultado": "2026-12-06T06:20:00-03:00"
+    },
+    {
+     "url": "https://cvebrief.com/archive/2026/12/05/",
+     "medio": "CVE Brief",
+     "titulo": "CVE Brief - December 5, 2026",
+     "fecha_publicacion": "2026-12-05",
+     "consultado": "2026-12-06T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "The Hacker News da 9,3 de gravedad a las fallas de PingIDM y CVE Brief, 9,5."
+  },
+  {
+   "id": "tsmc-arizona",
+   "seccion": "tecnologia",
+   "titulo": "TSMC empieza la quinta etapa de su complejo de Arizona y admite que no le sobran obleas",
+   "bajada": "Trump encabezó el acto en Phoenix; la inversión prevista en Estados Unidos es de US$ 265.000 millones.",
+   "cuerpo": [
+    "TSMC puso el viernes 4 la piedra fundamental de la quinta etapa de su complejo en Phoenix, Arizona, con la presencia de Donald Trump y de los directores de Apple, AMD, Broadcom y Qualcomm. El plan prevé una docena de plantas de chips y de empaquetado avanzado más un centro de investigación, dentro de una inversión total en Estados Unidos de US$ 265.000 millones. La primera planta produce desde fines de 2024; la segunda arrancaría en el segundo semestre de 2027.",
+    "En el acto, el presidente de TSMC, C. C. Wei, dijo que no tiene obleas de sobra para sus clientes y culpó a la falta de máquinas."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-04",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.ibtimes.co.uk/trump-tsmc-arizona-campus-expansion-1836796",
+     "medio": "IBTimes UK",
+     "titulo": "Trump Marks TSMC's Fifth Arizona Expansion Phase as Company Advances $265 Billion US Investment Pledge",
+     "fecha_publicacion": "2026-12-04",
+     "consultado": "2026-12-06T06:20:00-03:00"
+    },
+    {
+     "url": "https://letsdatascience.com/news/tsmc-breaks-ground-on-fifth-phoenix-fab-phase-with-100b-pled-35113dc1",
+     "medio": "Let's Data Science",
+     "titulo": "TSMC breaks ground on fifth Phoenix fab phase with $100B pledge",
+     "fecha_publicacion": "2026-12-04",
+     "consultado": "2026-12-06T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "No hay acuerdo sobre si los US$ 100.000 millones adicionales se anunciaron en julio o en el acto."
+  }
+ ],
+ "claude_tip": {
+  "titulo": "Hacé clic en una ruta para ver el archivo al lado del chat",
+  "donde": "Claude Code",
+  "origen": "Visto en Claude Updates, Classmethod y AI Daily",
+  "texto": [
+   "La versión 2.1.335 de Claude Code, publicada entre el 2 y el 3 de diciembre, sumó «click to view»: en pantalla completa, fuera de VS Code, dentro de un repositorio Git y con una ventana de al menos 110 columnas, un clic sobre la ruta de un archivo en una respuesta o en una línea de herramienta lo abre junto al chat, en la línea mencionada.",
+   "Sirve para revisar lo que Claude cita o modifica sin cambiar de ventana. La misma versión agregó autocompletado con Tab para los argumentos de /model, /effort y /mcp."
+  ],
+  "pasos": [
+   "Actualizá con «claude update».",
+   "Abrí Claude Code en pantalla completa, dentro de tu repositorio, con la terminal ensanchada a 110 columnas o más.",
+   "Pedí algo como «mostrame dónde se valida el login» y hacé clic en la ruta con número de línea que aparece en la respuesta.",
+   "Si no pasa nada, revisá el ancho: por debajo de 110 columnas o fuera de un repositorio Git la función no se activa."
+  ],
+  "fuentes": [
+   {
+    "url": "https://www.claudeupdates.dev/version/2.1.335",
+    "medio": "Claude Updates",
+    "titulo": "Claude Code v2.1.335 Release Notes - 125 Changes",
+    "fecha_publicacion": "2026-12-03",
+    "consultado": "2026-12-06T06:20:00-03:00"
+   },
+   {
+    "url": "https://dev.classmethod.jp/en/articles/20261203-cc-updates-v2-1-335/",
+    "medio": "Classmethod",
+    "titulo": "Key Updates in Claude Code v2.1.335",
+    "fecha_publicacion": "2026-12-03",
+    "consultado": "2026-12-06T06:20:00-03:00"
+   },
+   {
+    "url": "https://daily.rclabs.in/i/claude-code-v2-1-335-97276f",
+    "medio": "AI Daily (rclabs)",
+    "titulo": "Claude Code v2.1.335",
+    "fecha_publicacion": "2026-12-03",
+    "consultado": "2026-12-06T06:20:00-03:00"
+   }
+  ]
+ },
+ "glosario": [
+  {
+   "termino": "Función de pérdida (loss)",
+   "definicion": "Número que mide cuánto se equivoca un modelo al predecir datos de entrenamiento; cuanto más baja, mejor ajusta.",
+   "nota_relacionada": "kaplan-ritmo"
+  },
+  {
+   "termino": "Cota inferior",
+   "definicion": "Demostración de que ningún método puede resolver un problema usando menos de cierta cantidad de recursos.",
+   "nota_relacionada": "circuitos-openai"
+  },
+  {
+   "termino": "Bono de alto rendimiento (high yield)",
+   "definicion": "Deuda de empresas sin grado de inversión, que paga más interés a cambio de mayor riesgo.",
+   "nota_relacionada": "terawulf-anthropic"
+  },
+  {
+   "termino": "Cuantización",
+   "definicion": "Reducir la precisión de los números de un modelo (por ejemplo, a 4 bits) para que ocupe menos memoria y corra más rápido.",
+   "nota_relacionada": "qwen4"
+  }
+ ],
+ "fe_de_erratas": []
+}

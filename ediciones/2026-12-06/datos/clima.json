@@ -1,0 +1,42 @@
+{
+  "lugar": "Villa Urquiza",
+  "corte": "2026-12-06T07:06:00Z",
+  "fuente": "SMN vía Infobae y Canal 26 (6/12); miércoles, sólo Canal 26. MET Norway y SMN no respondieron",
+  "dias": [
+    {
+      "fecha": "2026-12-06",
+      "codigo_wmo": 3,
+      "max": 30,
+      "min": 17,
+      "prob_precip": 70,
+      "viento_kmh": 31
+    },
+    {
+      "fecha": "2026-12-07",
+      "codigo_wmo": 2,
+      "max": 32,
+      "min": 20,
+      "prob_precip": 40,
+      "viento_kmh": 31
+    },
+    {
+      "fecha": "2026-12-08",
+      "codigo_wmo": 2,
+      "max": 29,
+      "min": 20,
+      "prob_precip": 0,
+      "viento_kmh": 22
+    },
+    {
+      "fecha": "2026-12-09",
+      "codigo_wmo": 63,
+      "max": 27,
+      "min": 21,
+      "prob_precip": 40
+    }
+  ],
+  "previos": [],
+  "cambio_brusco": "Tormentas el domingo a la noche (40 a 70%); el lunes sube a 32°.",
+  "alertas": null,
+  "no_disponible": []
+}

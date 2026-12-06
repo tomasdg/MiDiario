@@ -1,0 +1,143 @@
+{
+  "numero": 40,
+  "fecha": "2026-12-06",
+  "cierre": "2026-12-06T05:44:00-03:00",
+  "temas": [
+    {
+      "seccion": "principal",
+      "titulo": "Anthropic y OpenAI adelantan a 2027 el cambio de cifrado tras hallar debilidades con modelos sin lanzar",
+      "urls": [
+        "https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/",
+        "https://gizmodo.com/openai-and-anthropic-are-vagueposting-about-cryptography-again-2000849464"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Anthropic le discute a OpenAI cómo medir si la IA avanza demasiado rápido",
+      "urls": [
+        "https://aiweekly.co/alerts/anthropic-pushes-back-on-openais-loss-based-pacing-metric"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Alibaba libera Qwen4-35B-A3B, su primer modelo abierto de la cuarta generación",
+      "urls": [
+        "https://letsdatascience.com/news/alibaba-qwen-releases-open-weight-qwen4-35b-a3b-under-apache-dfa38350",
+        "https://www.amd.com/en/blogs/2026/run-qwen4-35b-a3b-on-amd-ryzen-ai-max-agentic-and-pcs-radeon-gpus.html"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Dos matemáticos encuentran un resultado escondido en una prueba hecha por una IA de OpenAI",
+      "urls": [
+        "https://aiweekly.co/alerts/zamir-and-williams-find-openai-proof-hides-1970s-circuit-bound"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "California obligará a pasar con una persona en 15 minutos cuando el cliente lo pida",
+      "urls": [
+        "https://aiweekly.co/alerts/california-ab-1609-gives-customers-a-right-to-a-human-agent"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "OpenAI se estanca en US$ 50.000 millones anuales y queda 20% debajo de su meta",
+      "urls": [
+        "https://stockanalysis.com/news/openai-trails-q4-revenue-targets/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "TeraWulf sale a buscar US$ 5.000 millones para un centro de datos de Anthropic con garantía de Google",
+      "urls": [
+        "https://dealroom.co/news/178900-terawulf-plans-5b-bond-for-anthropic-site-backed-by-google-rent-guarante/",
+        "https://aiweekly.co/alerts/terawulf-taps-morgan-stanley-for-5b-bond-sale-to-fund-401mw-kentucky-data"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "YouTube estudia vender su publicidad a través de rivales como The Trade Desk",
+      "urls": [
+        "https://www.ibtimes.com.au/youtube-ad-platform-report-boosts-trade-desk-shares-1879796",
+        "https://www.emarketer.com/content/why-youtube-might-give-up-some-ad-revenues-data-court-outside-buyers"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Un tribunal de apelaciones reabre la demanda de Raw Story contra OpenAI",
+      "urls": [
+        "https://www.unite.ai/second-circuit-clears-amended-dmca-claim-against-openai-to-proceed/",
+        "https://www.aichatdaily.com/ai-security/appeals-court-revives-raw-story-alternet-copyright-suit"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Dos empresas chinas de IA frenan su salida a la bolsa de Hong Kong",
+      "urls": [
+        "https://www.thestandard.com.hk/finance/article/350499/Chinese-AI-firms-halt-IPO-plans-after-Shanghai-party-chiefs-downfall",
+        "https://fourweekmba.com/ai-stepfun-infinigence-halt-hong-kong-ipos-after-probe-report/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Hackers ligados a China habrían usado una IA de código abierto para entrar en sistemas de la CIA y el FBI",
+      "urls": [
+        "https://www.securityinfowatch.com/cybersecurity/news/55423265/china-linked-hackers-suspected-in-ai-assisted-breaches-of-federal-agencies",
+        "https://www.devdiscourse.com/article/international/4016862-china-linked-hackers-used-ai-to-breach-us-agencies-nyt-reports",
+        "https://aiweekly.co/alerts/nyt-china-linked-hackers-used-open-source-ai-framework-artex-to-breach-cia-fbi"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Roban una base de Woolworths con datos de hasta 14 millones de australianos",
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/amp/",
+        "https://thenextweb.com/news/woolworths-data-breach-14-million"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Atacan una falla de Azure API Management que daba control de administrador sin contraseña",
+      "urls": [
+        "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+        "https://cvebrief.com/archive/2026/12/05/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "TSMC empieza la quinta etapa de su complejo de Arizona y admite que no le sobran obleas",
+      "urls": [
+        "https://www.ibtimes.co.uk/trump-tsmc-arizona-campus-expansion-1836796",
+        "https://letsdatascience.com/news/tsmc-breaks-ground-on-fifth-phoenix-fab-phase-with-100b-pled-35113dc1"
+      ]
+    }
+  ],
+  "glosario": [
+    "Función de pérdida (loss)",
+    "Cota inferior",
+    "Bono de alto rendimiento (high yield)",
+    "Cuantización"
+  ],
+  "claude_tip": {
+    "titulo": "Hacé clic en una ruta para ver el archivo al lado del chat",
+    "urls": [
+      "https://www.claudeupdates.dev/version/2.1.335",
+      "https://dev.classmethod.jp/en/articles/20261203-cc-updates-v2-1-335/",
+      "https://daily.rclabs.in/i/claude-code-v2-1-335-97276f"
+    ]
+  },
+  "dolar_oficial": {
+    "compra": 1595,
+    "venta": 1645,
+    "fecha": "2026-12-06"
+  },
+  "fuentes_datos": [
+    "SMN vía Infobae y Canal 26 (6/12); miércoles, sólo Canal 26. MET Norway y SMN no respondieron",
+    "Ushuaia24 y MinutoYA; apertura del 4/12 en DolarHoy (DolarApi no respondió)"
+  ],
+  "preflight": {
+    "ok": true,
+    "generado": "2026-12-06T09:11:06.514Z"
+  }
+}
