@@ -1,8 +1,8 @@
 # Procedimiento del resumen semanal (NotebookLM y Spotify)
 
-Lo ejecuta la tarea programada "De Villa Urquiza al Mundo · Semanal" los domingos a la mañana, en la nube y sin nadie mirando. No se piden confirmaciones. Arma el material para que Tom haga en NotebookLM el podcast de la semana y lo publique en Spotify como un episodio numerado.
+Lo ejecuta la tarea programada "De Villa Urquiza al Mundo · Semanal" los domingos a la mañana, sin nadie mirando. No se piden confirmaciones. Arma el material de la semana, genera el podcast en NotebookLM y lo publica en Spotify como un episodio numerado.
 
-NotebookLM no tiene conector ni API pública: esa parte la hace Tom a mano (unos 10 minutos). Este procedimiento le deja todo listo para copiar y pegar.
+NotebookLM y Spotify for Creators no tienen conector ni API pública: esos pasos (6 y 7) se hacen con el navegador de la computadora de Tom, con sus sesiones ya iniciadas. Tom pidió el 07/12/2026 no hacerlos más a mano y que se publique sin pedirle confirmación.
 
 ## 1. Preparar
 
@@ -51,7 +51,28 @@ git push origin main
 
 Publicar `semanal/$FECHA/web/index.html` con la herramienta Artifact usando `url` = `entrega.artifact_semanal_url` de `config/edicion.json`, para reemplazar siempre la misma página. Descripción: "Resumen de la semana del <rango>".
 
-## 5. Resumen final (llega por mail y al celular)
+## 5. Podcast en NotebookLM y episodio en Spotify
+
+**Qué episodios hacer.** Todo domingo `semanal/<fecha>/` que tenga `spotify.json` y no tenga `publicado.json` está pendiente, empezando por el más viejo (el primero pendiente es Ep. 5, del 06/12/2026; los anteriores los publicó Tom a mano). Si la tarea corre un día que no es domingo y la carpeta del último domingo ya existe, no se regenera nada: se saltean los pasos 1 a 4 y sólo se hacen los pendientes.
+
+**Navegador.** Hace falta la computadora de Tom (la tarea tiene que tener activado "Require this computer"). Usar Claude in Chrome si sus herramientas (`mcp__claude-in-chrome__*`) están en la sesión, porque ahí están las sesiones de Google y Spotify; si no, el navegador integrado (`mcp__remote-devices__Claude_Browser__*`). Cargar antes la skill del navegador que se use. Si no hay ningún navegador, o una página pide iniciar sesión, **no escribir contraseñas**: dejar el episodio pendiente y decirlo en el resumen (Tom tiene que iniciar sesión en ese navegador).
+
+**NotebookLM** (https://notebooklm.google.com, cuenta personal de Tom), por cada episodio pendiente:
+1. Crear un cuaderno nuevo con el título del episodio (`titulo` de `spotify.json`). Si ya existe uno con ese título (corrida anterior cortada), reusarlo.
+2. Agregar fuente → «Texto copiado» → el contenido completo de `semanal/<fecha>/fuente-notebooklm.md`.
+3. Resumen en audio → Personalizar → pegar `enfoque_notebooklm` de `editorial.json`, idioma español. Generar y esperar a que termine (puede tardar 10 minutos o más; revisar cada un par de minutos).
+4. Descargar el audio.
+
+**Spotify for Creators** (https://creators.spotify.com), mismo podcast de siempre:
+1. Nuevo episodio → subir el audio descargado.
+2. Título: `titulo` de `spotify.json` («Ep. N · titular»). Descripción: `descripcion` de `spotify.json`, completa.
+3. Número de episodio N si el formulario lo pide; tipo «completo»; sin contenido explícito.
+4. Publicar ya (no programar), sin pedir confirmación.
+5. Copiar el link del episodio.
+
+**Registro.** Al publicar, escribir `semanal/<fecha>/publicado.json` con `{ "episodio", "titulo", "publicado": "<fecha y hora>", "spotify_url", "notebooklm_url" }`, hacer commit («Episodio N publicado en Spotify») y push. Si algo falla a mitad de camino (por ejemplo, el audio se generó pero no se pudo subir), no escribir `publicado.json`, dejar lo que se haya hecho (cuaderno, borrador) y contarlo en el resumen: la próxima corrida lo retoma.
+
+## 6. Resumen final (llega por mail y al celular)
 
 ```
 Episodio <número> listo — semana del <rango>
@@ -60,5 +81,9 @@ Episodio <número> listo — semana del <rango>
 
 Ep. <número> · <titular>
 
-Abrí la página, copiá la fuente en NotebookLM y seguí los 5 pasos: <artifact_semanal_url>
+Publicado en Spotify: <spotify_url>   (o: «No se publicó en Spotify: <motivo>»)
+
+Página de la semana: <artifact_semanal_url>
 ```
+
+Si en la corrida se publicó también un episodio pendiente de una semana anterior, agregar una línea por cada uno con su título y link.
