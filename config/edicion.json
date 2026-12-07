@@ -136,9 +136,9 @@
       "formato_titulo": "Ep. {numero} · {titular}",
       "referencia": {
         "numero": 4,
-        "fecha": "2026-11-29"
+        "fecha": "2026-12-06"
       },
-      "nota": "El número de episodio sale de la fecha: Ep. 4 es el domingo 29/11/2026 y suma uno por semana. Lo confirmó el lector el 25/11/2026."
+      "nota": "El número de episodio sale de la fecha y suma uno por semana. El Ep. 4 nunca se subió por separado: el 07/12/2026 el lector pidió fusionar las semanas del 29/11 y del 06/12 en un episodio doble, Ep. 4 (domingo 06/12/2026), y seguir corriendo la numeración: 13/12/2026 = Ep. 5."
     }
   }
 }

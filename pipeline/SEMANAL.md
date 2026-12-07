@@ -31,7 +31,9 @@ NotebookLM y Spotify for Creators no tienen conector ni API pública: esos pasos
 - **excluir** (opcional): lista de `id` de notas a dejar afuera de la fuente: breves de agenda que ya quedaron superados por la nota con el resultado («X presenta hoy») o anticipos de algo que la semana después contó completo.
 - **secciones** (opcional): `{ "id": "seccion" }` para corregir la sección de una nota, sobre todo de las principales, cuya sección se adivina por palabras (p. ej. una falla de seguridad que cae en IA y va en `tecnologia`).
 
-**Número de episodio.** No se escribe: lo calcula `semanal.js` a partir de la fecha con `entrega.podcast.referencia` de `config/edicion.json` (Ep. 4 = domingo 29/11/2026, uno más por semana). Así no depende de que las semanas anteriores se hayan guardado. Si se arma a mano otro día, toma el número del domingo anterior.
+**Número de episodio.** No se escribe: lo calcula `semanal.js` a partir de la fecha con `entrega.podcast.referencia` de `config/edicion.json` (Ep. 4 = domingo 06/12/2026, episodio doble; uno más por semana, así que 13/12/2026 = Ep. 5). Así no depende de que las semanas anteriores se hayan guardado. Si se arma a mano otro día, toma el número del domingo anterior.
+
+**Episodio doble** (opcional): `"dias": 14` en `editorial.json` hace que la fuente cubra 14 días en vez de 7. Se usa sólo si el lector lo pide.
 
 ## 3. Generar y revisar
 
@@ -53,7 +55,7 @@ Publicar `semanal/$FECHA/web/index.html` con la herramienta Artifact usando `url
 
 ## 5. Podcast en NotebookLM y episodio en Spotify
 
-**Qué episodios hacer.** Todo domingo `semanal/<fecha>/` que tenga `spotify.json` y no tenga `publicado.json` está pendiente, empezando por el más viejo (el primero pendiente es Ep. 5, del 06/12/2026; los anteriores los publicó Tom a mano). Si la tarea corre un día que no es domingo y la carpeta del último domingo ya existe, no se regenera nada: se saltean los pasos 1 a 4 y sólo se hacen los pendientes.
+**Qué episodios hacer.** Todo domingo `semanal/<fecha>/` que tenga `spotify.json` y no tenga `publicado.json` ni `fusionado.json` está pendiente, empezando por el más viejo. El primero es el episodio doble Ep. 4 del 06/12/2026, que junta las semanas del 29/11 y del 06/12 (el 29/11 quedó marcado con `fusionado.json`); del Ep. 3 para atrás los publicó Tom a mano. Si la tarea corre un día que no es domingo y la carpeta del último domingo ya existe, no se regenera nada: se saltean los pasos 1 a 4 y sólo se hacen los pendientes.
 
 **Navegador.** Hace falta la computadora de Tom (la tarea tiene que tener activado "Require this computer"). Usar Claude in Chrome si sus herramientas (`mcp__claude-in-chrome__*`) están en la sesión, porque ahí están las sesiones de Google y Spotify; si no, el navegador integrado (`mcp__remote-devices__Claude_Browser__*`). Cargar antes la skill del navegador que se use. Si no hay ningún navegador, o una página pide iniciar sesión, **no escribir contraseñas**: dejar el episodio pendiente y decirlo en el resumen (Tom tiene que iniciar sesión en ese navegador).
 

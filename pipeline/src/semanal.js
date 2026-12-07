@@ -16,7 +16,9 @@ const dirSem = path.join(RAIZ, 'semanal', fecha);
 const editorial = leerJson(path.join(dirSem, 'editorial.json'));
 
 const dia = s => new Date(s + 'T12:00:00-03:00').getTime();
-const desde = new Date(dia(fecha) - 6 * 86400000).toISOString().slice(0, 10);
+// editorial.dias (opcional, por defecto 7): días que cubre el episodio. 14 sirve para un episodio doble que junta dos semanas.
+const dias = Number(editorial.dias) || 7;
+const desde = new Date(dia(fecha) - (dias - 1) * 86400000).toISOString().slice(0, 10);
 const fechas = fs.readdirSync(path.join(RAIZ, 'ediciones')).filter(f => /^\d{4}-\d{2}-\d{2}$/.test(f) && f >= desde && f <= fecha).sort();
 const ediciones = fechas.map(f => {
   const dir = path.join(RAIZ, 'ediciones', f);
@@ -71,10 +73,10 @@ const nEd = ediciones.map(c => c.edicion.numero);
 
 // ---------- Fuente para NotebookLM ----------
 const L = [];
-L.push(`# ${config.nombre}: resumen de la semana del ${rango}`, '');
+L.push(`# ${config.nombre}: resumen ${dias > 7 ? 'de las semanas' : 'de la semana'} del ${rango}`, '');
 L.push(`Este documento reúne lo más importante de ${ediciones.length} ediciones (Nº ${nEd[0]} a ${nEd.at(-1)}) de ${config.nombre}, un diario personal sobre inteligencia artificial, tecnología y empresas de tecnología, armado en Villa Urquiza, Buenos Aires. Cada dato tiene su fuente y su fecha.`, '');
 L.push(`**En una frase:** ${editorial.titulo_semana}`, "");
-L.push('## Las claves de la semana', '');
+L.push(dias > 7 ? '## Las claves de las dos semanas' : '## Las claves de la semana', '');
 editorial.claves.forEach((k, i) => L.push(`${i + 1}. **${k.titulo}.** ${k.texto}`));
 L.push('');
 for (const [sec, nombre] of Object.entries(SECCION)) {
