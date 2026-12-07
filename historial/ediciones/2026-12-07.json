@@ -1,0 +1,148 @@
+{
+  "numero": 41,
+  "fecha": "2026-12-07",
+  "cierre": "2026-12-07T05:45:00-03:00",
+  "temas": [
+    {
+      "seccion": "principal",
+      "titulo": "LG Energy Solution frena todas sus fábricas de baterías del mundo por un ciberataque",
+      "urls": [
+        "https://finance.yahoo.com/technology/articles/south-korean-battery-maker-lg-041400586.html",
+        "https://investinglive.com/stocks/lg-energy-solution-halts-global-battery-production-after-cyberattack-shares-fall-5-5/",
+        "https://shattered.io/lg-energy-solution-cyberattack-global-production-halt-ochang-dec-7/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "El FBI avisa que los atacantes ya usan IA autónoma contra gobiernos e infraestructura",
+      "urls": [
+        "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+        "https://www.thestar.com.my/tech/tech-news/2026/12/07/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets",
+        "https://protect.computer/news/2026-12-06-fbi-psa-super-intelligence-automated-attacks/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "YouTube deja de pagar con la suscripción la música hecha sólo con IA y Tidal la borra desde el miércoles",
+      "urls": [
+        "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+        "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections",
+        "https://www.engadget.com/2326812/tidal-is-banning-ai-generated-music/",
+        "https://www.production-expert.com/production-expert-1/tidal-will-remove-fully-ai-generated-music-from-9-december-deleting-around-29-million-tracks"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Amazon libera Chronos-3, un modelo de pronósticos que se corrige con indicaciones en lenguaje común",
+      "urls": [
+        "https://amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+        "https://huggingface.co/amazon/chronos-3"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Qué encontraron Anthropic y OpenAI en el cifrado: las apuestas apuntan a las curvas elípticas",
+      "urls": [
+        "https://gizmodo.com/here-are-the-best-guesses-about-the-undisclosed-encryption-flaws-found-by-anthropic-and-openai-2000849470"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "SK Hynix abandona su megafábrica de memoria de US$ 45.000 millones en Nueva York",
+      "urls": [
+        "https://www.koreatimes.co.kr/business/20261204/sk-hynix-drops-45-bil-plus-new-york-chip-factory-sources-say",
+        "https://finimize.com/content/solidigm-scraps-its-new-york-nand-factory-plan",
+        "https://www.mobileworldlive.com/network-tech/sk-hynix-scraps-45b-upstate-new-york-chip-plant/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Las acciones de Estados Unidos empiezan a operarse 23 horas por día",
+      "urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/us-stocks-begin-23-hour-023034810.html"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Anything, la plataforma para hacer apps con IA que valía US$ 100 millones, cierra su editor",
+      "urls": [
+        "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+        "https://maccus.fr/en/anything-app-builder-shutdown/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "STMicroelectronics compra la portuguesa PICadvanced para crecer en chips ópticos",
+      "urls": [
+        "https://wearethefrontier.org/world/2026/12/07/stmicroelectronics-acquire-picadvanced-photonics"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Hiverge, la de los algoritmos que se mejoran solos, consigue US$ 40 millones con Nvidia como socio",
+      "urls": [
+        "https://pomegra.io/startups/hiverge-raises-40m-series-a-in-2026-for-ai-algorithms-2026-12-07"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "Broadcom presenta resultados el miércoles",
+      "urls": [
+        "https://www.hl.co.uk/shares/share-research/next-week-on-the-stock-market-07-12-2026",
+        "https://finviz.com/news/429896/the-week-ahead-fed-meeting-broadcom-earnings"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Microsoft avisa que atacan una falla de Exchange que todavía no tiene parche",
+      "urls": [
+        "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Atacan la falla de TeamCity un día después de publicada: hay que actualizar ya",
+      "urls": [
+        "https://defend.network/briefings/artex-ai-teamcity-exploited-liberty-mutual-breach-2026-12-07.html"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Intel reconoce una falla de Hyper-Threading en cuatro generaciones de procesadores y no la va a corregir",
+      "urls": [
+        "https://notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "El sitio aparte de Claude Design cierra el 14 de diciembre",
+      "urls": [
+        "https://releasebot.io/updates/anthropic/claude"
+      ]
+    }
+  ],
+  "glosario": [
+    "Vulnerabilidad de día cero",
+    "Memoria flash NAND",
+    "Serie temporal"
+  ],
+  "claude_tip": {
+    "titulo": "Hacé que Claude Code pase tu linter cada vez que edita un archivo",
+    "urls": [
+      "https://code.claude.com/docs/es/hooks"
+    ]
+  },
+  "dolar_oficial": {
+    "compra": 1595,
+    "venta": 1645,
+    "fecha": "2026-12-07"
+  },
+  "fuentes_datos": [
+    "SMN vía Canal 26 y Panorama País (coincidentes) y La Nación para hoy. MET Norway no respondió",
+    "Ushuaia24 y MinutoYA; Perfil y DolarHoy del 4/12 (DolarApi no respondió)"
+  ],
+  "preflight": {
+    "ok": true,
+    "generado": "2026-12-07T09:17:13.518Z"
+  }
+}

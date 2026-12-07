@@ -1,0 +1,603 @@
+{
+ "edicion": {
+  "numero": 41,
+  "fecha": "2026-12-07",
+  "cierre": "2026-12-07T05:45:00-03:00",
+  "lugar": "Villa Urquiza, Buenos Aires",
+  "papel": "A4"
+ },
+ "finanzas": "@datos/finanzas.json",
+ "clima": "@datos/clima.json",
+ "portada": {
+  "principal": {
+   "id": "lg-energy-ciberataque",
+   "seccion": "principal",
+   "titulo": "LG Energy Solution frena todas sus fábricas de baterías del mundo por un ciberataque",
+   "bajada": "El mayor fabricante de baterías de Corea del Sur, proveedor de Tesla y General Motors, desconectó sus sistemas y no tiene fecha para volver a producir.",
+   "cuerpo": [
+    "LG Energy Solution, el mayor fabricante de baterías de Corea del Sur, suspendió la producción en todas sus plantas del mundo después de detectar un ciberataque externo en la madrugada del domingo 6 de diciembre. Lo informó el lunes en una presentación ante el regulador bursátil surcoreano: dijo que desconectó por precaución sus sistemas en Corea y en el exterior, que armó un equipo de respuesta que trabaja las 24 horas y que avisó a la agencia surcoreana de seguridad informática (KISA) y a otras autoridades.",
+    "La empresa fabrica baterías para autos eléctricos y para almacenamiento de energía, y entre sus clientes están Tesla y General Motors. Tiene dos fábricas en Ochang, en el centro de Corea, y otras en Estados Unidos, China, Polonia y más países. Según Associated Press, las instalaciones alcanzadas por el ataque explicaron casi un tercio de sus ingresos del año pasado, que fueron de 23,6 billones de wones (unos US$ 17.900 millones), aunque la compañía no detalló cuáles fueron afectadas directamente.",
+    "LG Energy Solution dice que ya aplicó medidas de protección y que reanudará la producción por etapas, a medida que termine los controles de seguridad en cada planta. No dio un plazo, no dijo qué datos pudieron quedar expuestos ni quién está detrás. La palabra «ransomware» aparece sólo como sospecha en la cobertura secundaria. LG CNS, la empresa de sistemas del grupo, informó por su parte que detectó una posible intrusión en servicios en la nube que usan algunas empresas de LG y que los apagó; hasta ahora, dijo, no se confirmó la filtración de datos personales ni de clientes.",
+    "En la bolsa de Seúl, la acción llegó a caer 5,5% el lunes, en un día en que el índice Kospi ya bajaba alrededor de 2% tras la caída de las tecnológicas en Wall Street del viernes. No es el primer golpe: hace alrededor de un año la empresa confirmó un ataque de ransomware en una de sus plantas en el exterior. Esta vez el freno es global, y muestra hasta dónde puede llegar un ataque informático en una fábrica conectada: aunque el daño en los sistemas fuera acotado, la decisión de desconectarlo todo para revisar detiene la línea de montaje. Cuánto dure la parada dirá si el problema llega a los clientes."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-06",
+   "importancia": 5,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://finance.yahoo.com/technology/articles/south-korean-battery-maker-lg-041400586.html",
+     "medio": "Associated Press (vía Yahoo Finance)",
+     "titulo": "South Korean battery maker LG Energy Solution shuts down global production following a cyberattack",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-07T06:20:00-03:00"
+    },
+    {
+     "url": "https://investinglive.com/stocks/lg-energy-solution-halts-global-battery-production-after-cyberattack-shares-fall-5-5/",
+     "medio": "investingLive",
+     "titulo": "LG Energy Solution halts global battery production after cyberattack, shares fall 5.5%",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-07T06:20:00-03:00"
+    },
+    {
+     "url": "https://shattered.io/lg-energy-solution-cyberattack-global-production-halt-ochang-dec-7/",
+     "medio": "Shattered",
+     "titulo": "LG Energy Solution Halts All Plants After Dec. 6 Attack",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-07T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "La empresa no identificó al atacante ni el tipo de ataque. Un medio secundario habló de 7 de 15 plantas reanudadas, pero no se pudo abrir y no se usa."
+  },
+  "secundarias": [
+   {
+    "titulo": "El FBI y la IA autónoma",
+    "resumen": "Una alerta del sábado avisa que atacantes usan herramientas como Artex para hacer solas gran parte de las intrusiones contra gobiernos.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Tidal borra 29 millones",
+    "resumen": "Desde el miércoles elimina la música hecha sólo con IA; YouTube, en cambio, deja de pagarla con la suscripción pero no la saca.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Chronos-3, pronósticos con texto",
+    "resumen": "Amazon libera un modelo abierto de series temporales al que se le avisa con palabras de un feriado o una promoción.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Sin fábrica en Nueva York",
+    "resumen": "SK Hynix abandona una inversión de US$ 45.000 millones en memoria porque Washington no le autoriza ampliar su planta china.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Wall Street, 23 horas",
+    "resumen": "Desde este lunes cinco mercados operan acciones estadounidenses casi todo el día, de domingo a viernes, con una pausa diaria.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Exchange, sin parche",
+    "resumen": "Microsoft confirma ataques a una falla que ejecuta código con sólo abrir un correo en Outlook Web Access; hay una mitigación.",
+    "pagina": 4
+   },
+   {
+    "titulo": "TeamCity, ya atacada",
+    "resumen": "La falla que deja hacerse pasar por un agente de compilación se explota desde el día siguiente a su publicación.",
+    "pagina": 4
+   }
+  ],
+  "agenda": [
+   {
+    "cuando": "lun 7 dic",
+    "texto": "No laborable. Vence el plazo de la CISA para PingIDM y Azure."
+   },
+   {
+    "cuando": "mar 8 dic",
+    "texto": "Feriado. Sin cotización hasta el miércoles."
+   },
+   {
+    "cuando": "9 dic",
+    "texto": "Broadcom presenta resultados; Tidal empieza a borrar música de IA."
+   },
+   {
+    "cuando": "10 dic",
+    "texto": "TSMC publica sus ventas de noviembre."
+   },
+   {
+    "cuando": "11 dic",
+    "texto": "Anything apaga su editor de apps."
+   },
+   {
+    "cuando": "14 dic",
+    "texto": "Cierra el sitio aparte de Claude Design."
+   }
+  ],
+  "llamadas": [
+   {
+    "etiqueta": "Claude Tips",
+    "texto": "Que el linter corra solo tras cada edición.",
+    "pagina": 2
+   },
+   {
+    "etiqueta": "Empresas",
+    "texto": "SK Hynix se baja de Nueva York.",
+    "pagina": 3
+   },
+   {
+    "etiqueta": "Tecnología",
+    "texto": "Exchange, atacado y sin parche.",
+    "pagina": 4
+   },
+   {
+    "etiqueta": "Hoy",
+    "texto": "32° y algo nublado; el miércoles, chaparrones.",
+    "pagina": 4
+   }
+  ],
+  "dato_del_dia": {
+   "etiqueta": "La cifra del día",
+   "titulo": "29 millones",
+   "texto": "Las canciones hechas íntegramente con IA que Tidal empieza a borrar el miércoles 9. Según la plataforma, 96% de esos temas nunca tuvo una reproducción."
+  }
+ },
+ "notas": [
+  {
+   "id": "fbi-ia-autonoma",
+   "seccion": "ia",
+   "titulo": "El FBI avisa que los atacantes ya usan IA autónoma contra gobiernos e infraestructura",
+   "bajada": "Una alerta del sábado amplía la advertencia sobre Artex a toda una clase de herramientas que hacen solas gran parte del ataque.",
+   "cuerpo": [
+    "El FBI publicó el sábado 5 de diciembre un aviso público según el cual grupos de atacantes usan marcos de IA autónomos para entrar en sistemas de organismos de gobierno, fuerzas de seguridad, infraestructura crítica y empresas privadas, con campañas observadas desde por lo menos octubre. Las personas eligen los blancos, pero las herramientas hacen buena parte del trabajo. El aviso no nombra víctimas ni da un número de incidentes.",
+    "Amplía la alerta del 13 de noviembre sobre Artex, una herramienta abierta de pruebas de penetración que se publicó en julio y que su autor retiró de GitHub el 8 de octubre. Según The Hacker News, entre el 1 de junio y el 24 de noviembre aparecieron 8.427 consolas de Artex expuestas en internet, y 7.596 surgieron después del retiro; algunas serían de investigadores. La agencia de ciberseguridad CISA ya había nombrado cinco marcos de este tipo: Artex, Cairn, PentAGI, HexStrike y Cyber Strike AI.",
+    "Entre los casos citados, Microsoft atribuye a un grupo alineado con China el uso de Artex en el ataque a ConnectWise, con intentos de entrar en más de 2.250 cuentas en la nube, y CrowdStrike dice que otro grupo apuntó a más de 200 organizaciones e infectó nueve; son datos de las propias empresas. El FBI recomienda vigilar servicios expuestos, portales de empleados y proveedores y la nube, y buscar señales como identificadores con la palabra «artex», cuentas creadas en segundos y pruebas masivas de contraseñas."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-05",
+   "importancia": 5,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+     "medio": "The Hacker News",
+     "titulo": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+     "fecha_publicacion": "2026-12-05",
+     "consultado": "2026-12-07T06:20:00-03:00"
+    },
+    {
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/07/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets",
+     "medio": "The Star (con Bloomberg)",
+     "titulo": "FBI warns AI is helping hackers automate attacks on US targets",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-07T06:20:00-03:00"
+    },
+    {
+     "url": "https://protect.computer/news/2026-12-06-fbi-psa-super-intelligence-automated-attacks/",
+     "medio": "Protect.Computer",
+     "titulo": "FBI Widens ARTEX Warning to AI-Automated Attacks on Government",
+     "fecha_publicacion": "2026-12-06",
+     "consultado": "2026-12-07T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "El aviso del FBI no se abrió directamente; se reconstruye con tres medios que lo citan. El conteo de consolas es de The Hacker News, no del FBI."
+  },
+  {
+   "id": "youtube-tidal-musica-ia",
+   "seccion": "ia",
+   "titulo": "YouTube deja de pagar con la suscripción la música hecha sólo con IA y Tidal la borra desde el miércoles",
+   "bajada": "Las dos plataformas endurecen su trato a las canciones generadas por completo con IA, con caminos distintos.",
+   "cuerpo": [
+    "YouTube anunció el viernes 4 que excluirá de los pagos de suscripción a los temas generados por completo con IA: podrán seguir cobrando por publicidad, pero ya no participarán del fondo que se reparte entre los artistas. Suma una herramienta que detecta imitaciones de la voz cantada de un artista, para que pida retirarlas o las deje, menos recomendaciones de música de IA de baja calidad y una etiqueta en YouTube Music cuando la IA tuvo un papel importante en una canción. No la prohíbe: «no queremos sacar contenido de la plataforma», dijo su responsable de música grabada.",
+    "Tidal va más lejos. Desde el miércoles 9 empieza a eliminar la música hecha íntegramente con IA, unos 29 millones de canciones, y a rechazar nuevas subidas de ese tipo; la asistida por IA se queda. La empresa dice que 43% de lo subido en los últimos 90 días fue marcado como IA, que espera rechazar entre 80.000 y 85.000 temas por día y que 96% de esas canciones no tiene ni una reproducción. No publicó cómo las detecta ni si habrá apelaciones."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-04",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+     "medio": "Blog oficial de YouTube",
+     "titulo": "How we're protecting and rewarding artists as AI changes music",
+     "fecha_publicacion": "2026-12-04",
+     "consultado": "2026-12-07T06:20:00-03:00"
+    },
+    {
+     "url": "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections",
+     "medio": "Axios",
+     "titulo": "YouTube cracks down on AI-generated music",
+     "fecha_publicacion": "2026-12-04",
+     "consultado": "2026-12-07T06:20:00-03:00"
+    },
+    {
+     "url": "https://www.engadget.com/2326812/tidal-is-banning-ai-generated-music/",
+     "medio": "Engadget",
+     "titulo": "Tidal is banning AI-generated music entirely",
+     "fecha_publicacion": "2026-11-24",
+     "consultado": "2026-12-07T06:20:00-03:00"
+    },
+    {
+     "url": "https://www.production-expert.com/production-expert-1/tidal-will-remove-fully-ai-generated-music-from-9-december-deleting-around-29-million-tracks",
+     "medio": "Production Expert",
+     "titulo": "Tidal will remove fully AI-generated music from 9 December, deleting around 29 million tracks",
+     "fecha_publicacion": "2026-11-25",
+     "consultado": "2026-12-07T06:20:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "chronos-3",
+   "seccion": "ia",
+   "titulo": "Amazon libera Chronos-3, un modelo de pronósticos que se corrige con indicaciones en lenguaje común",
+   "bajada": "Se le puede avisar de un feriado o un lanzamiento con texto y ajusta la proyección; viene en cinco tamaños con licencia abierta.",
+   "cuerpo": [
+    "Amazon publicó el 4 de diciembre Chronos-3, la tercera generación de sus modelos base para series temporales: proyectan ventas, demanda o consumo sin entrenarse con los datos de cada cliente. La novedad es que aceptan notas en texto (un feriado, una promoción, un corte de servicio): un modelo de lenguaje las traduce y un codificador de 600 millones de parámetros las convierte en señales para el pronóstico.",
+    "Hay cinco tamaños, de 25 millones a 1.500 millones de parámetros, con licencia Apache 2.0 en Hugging Face, y la ventana de historia sube a 32.768 puntos, cuatro veces la de Chronos-2. Según Amazon, la versión grande queda primera en tres bancos de prueba públicos (fev-bench, GIFT-Eval y TIME) y el texto reduce el error alrededor de 30% en promedio en los casos que lo usan; son mediciones propias. El ajuste fino con datos propios figura como «próximamente»."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-04",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+     "medio": "Amazon Science",
+     "titulo": "Introducing Chronos-3: Steering forecasts with natural language",
+     "fecha_publicacion": "2026-12-04",
+     "consultado": "2026-12-07T06:20:00-03:00"
+    },
+    {
+     "url": "https://huggingface.co/amazon/chronos-3",
+     "medio": "Hugging Face (Amazon)",
+     "titulo": "amazon/chronos-3-base",
+     "fecha_publicacion": "2026-12-04",
+     "consultado": "2026-12-07T06:20:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "cripto-conjeturas",
+   "seccion": "ia",
+   "titulo": "Qué encontraron Anthropic y OpenAI en el cifrado: las apuestas apuntan a las curvas elípticas",
+   "bajada": "Sin datos oficiales, criptógrafos y empresas de bitcoin especulan sobre la falla y se apuran a cambiar de algoritmos.",
+   "cuerpo": [
+    "Como las dos empresas no dijeron qué algoritmos debilitaron sus modelos, Gizmodo reunió el domingo las conjeturas: la mayoría apunta a un ataque clásico, no cuántico, contra la criptografía de curvas elípticas, la que firma las transacciones de bitcoin y protege muchas conexiones. Charles Guillemet, director técnico de Ledger, estimó para un ataque rumoreado unas 2^85 operaciones: US$ 860.000 millones en GPU alquiladas por cada clave, o entre US$ 1.500 y 15.000 millones con chips propios. El propio medio aclara que el rumor no está confirmado.",
+    "Mientras tanto, el bitcoin cayó el viernes por debajo de US$ 50.000 por primera vez desde agosto de 2024 y nueve desarrolladores de bitcoin prometieron propuestas de cambio para fines de enero."
+   ],
+   "tipo": "analisis",
+   "fecha_acontecimiento": "2026-12-06",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://gizmodo.com/here-are-the-best-guesses-about-the-undisclosed-encryption-flaws-found-by-anthropic-and-openai-2000849470",
+     "medio": "Gizmodo",
+     "titulo": "Here Are the Best Guesses About the Undisclosed Encryption Flaws Found by Anthropic and OpenAI",
+     "fecha_publicacion": "2026-12-06",
+     "consultado": "2026-12-07T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Todo es especulación de terceros; ni Anthropic ni OpenAI confirmaron qué algoritmos están afectados."
+  },
+  {
+   "id": "solidigm-nueva-york",
+   "seccion": "empresas",
+   "titulo": "SK Hynix abandona su megafábrica de memoria de US$ 45.000 millones en Nueva York",
+   "bajada": "Solidigm, su filial estadounidense, se bajó del proyecto porque Washington no le autorizó a ampliar su planta en China, que iba a financiarlo.",
+   "cuerpo": [
+    "Solidigm, la filial estadounidense de la surcoreana SK Hynix, abandonó el viernes 4 de diciembre el plan de construir una fábrica de memoria flash NAND en Marcy, en el norte del estado de Nueva York, según dos fuentes citadas por Reuters. Iba a invertir unos US$ 45.000 millones en dos plantas, con la posibilidad de llegar a unos US$ 100.000 millones con el tiempo, y funcionarios locales hablaban de unos 5.000 empleos.",
+    "La decisión llegó tras las demoras de Estados Unidos para autorizar el envío de equipos de fabricación a la planta de SK Hynix en Dalian, China, cuyo negocio iba a ayudar a pagar la inversión. Una tercera fuente dijo que esas licencias seguían sin aprobarse el viernes. Otra fuente sumó como motivo la desaceleración del mercado de memoria NAND: según la consultora TrendForce, los precios bajaron en noviembre en todas las líneas de producto y prevé más oferta que demanda en 2027.",
+    "Una vocera de la gobernadora Kathy Hochul dijo que el estado estaba «decepcionado» y responsabilizó al gobierno de Donald Trump por no despejar el camino. Solidigm dice que analiza ubicaciones en todo el mundo y que no tomó ninguna decisión sobre un lugar concreto. SK Hynix ya había suspendido en octubre la salida a la bolsa estadounidense de la filial, por la volatilidad del mercado. El caso muestra el choque entre dos políticas de Washington: atraer fábricas de chips y, a la vez, limitar la tecnología que llega a China."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-04",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.koreatimes.co.kr/business/20261204/sk-hynix-drops-45-bil-plus-new-york-chip-factory-sources-say",
+     "medio": "The Korea Times (Reuters)",
+     "titulo": "SK hynix drops $45 bil.-plus New York chip factory, sources say",
+     "fecha_publicacion": "2026-12-04",
+     "consultado": "2026-12-07T06:20:00-03:00"
+    },
+    {
+     "url": "https://finimize.com/content/solidigm-scraps-its-new-york-nand-factory-plan",
+     "medio": "Finimize",
+     "titulo": "Solidigm scraps its New York NAND factory plan",
+     "fecha_publicacion": "2026-12-04",
+     "consultado": "2026-12-07T06:20:00-03:00"
+    },
+    {
+     "url": "https://www.mobileworldlive.com/network-tech/sk-hynix-scraps-45b-upstate-new-york-chip-plant/",
+     "medio": "Mobile World Live",
+     "titulo": "SK Hynix scraps $45B upstate New York chip plant",
+     "fecha_publicacion": "2026-12-04",
+     "consultado": "2026-12-07T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Un medio atribuye la frase de decepción a SK Hynix y otro a la vocera de Hochul; se sigue a Reuters. La cifra de 5.000 empleos sale de titulares de resúmenes."
+  },
+  {
+   "id": "wall-street-23-horas",
+   "seccion": "empresas",
+   "titulo": "Las acciones de Estados Unidos empiezan a operarse 23 horas por día",
+   "bajada": "Desde este lunes cinco mercados abren de domingo a viernes con una pausa de una hora diaria.",
+   "cuerpo": [
+    "Con la apertura de los mercados asiáticos de este lunes 7 empezó una nueva etapa para Wall Street: NYSE Arca, Nasdaq, Cboe EDGX, MEMX y 24X operan acciones estadounidenses casi todo el día, desde la noche del domingo hasta el cierre del viernes, con pausas de una hora. Hasta ahora la negociación fuera del horario habitual existía, pero en plataformas alternativas y con poco volumen.",
+    "Los analistas citados por Reuters advierten que al principio habrá poca liquidez: hoy se opera de noche alrededor de 0,9% del volumen diario promedio. Para las tecnológicas que presentan balances después del cierre, como Broadcom el miércoles, la reacción del precio podrá seguirse y operarse durante la noche."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-07",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stocks-begin-23-hour-023034810.html",
+     "medio": "Reuters (vía Yahoo Finance)",
+     "titulo": "US stocks begin 23-hour trading in new era for Wall Street",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-07T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "La aplicación a Broadcom es una inferencia del diario a partir del nuevo horario."
+  },
+  {
+   "id": "anything-cierra",
+   "seccion": "empresas",
+   "titulo": "Anything, la plataforma para hacer apps con IA que valía US$ 100 millones, cierra su editor",
+   "bajada": "Avisó por mail que deja de ser un constructor de apps y recomienda mudarse a Replit; las aplicaciones publicadas se apagan el 4 de enero.",
+   "cuerpo": [
+    "Anything, una empresa de San Francisco de las llamadas de «vibe coding» (programar describiendo lo que uno quiere), avisó a sus usuarios el fin de semana que cerrará su constructor de aplicaciones con IA, poco más de un año después de recaudar US$ 11 millones con una valuación de US$ 100 millones. El editor se desactiva el 11 de diciembre, el alojamiento termina el 4 de enero de 2027 y los proyectos no exportados se borran después del 4 de marzo. Recomienda migrar a Replit.",
+    "También cierra Skydive, su plataforma de agentes lanzada en agosto: los agentes se detienen el 4 de enero y los créditos prepagos se devuelven. Los dominios comprados a través del servicio deben transferirse antes del 28 de diciembre. La empresa no explicó el motivo. En 2025 había dicho tener 1,5 millones de usuarios y US$ 2 millones de ingresos anualizados en dos semanas, y este año Apple la sacó dos veces del App Store. Es el segundo cierre del rubro en pocos días, después del de la india Rocket."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-06",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+     "medio": "TechCrunch",
+     "titulo": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+     "fecha_publicacion": "2026-12-06",
+     "consultado": "2026-12-07T06:20:00-03:00"
+    },
+    {
+     "url": "https://maccus.fr/en/anything-app-builder-shutdown/",
+     "medio": "MACCUS",
+     "titulo": "Anything shuts down its AI app builder and takes users' apps offline",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-07T06:20:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "st-picadvanced",
+   "seccion": "empresas",
+   "titulo": "STMicroelectronics compra la portuguesa PICadvanced para crecer en chips ópticos",
+   "bajada": "Busca más capacidad en fotónica de silicio, la tecnología que mueve datos con luz dentro de los centros de datos de IA.",
+   "cuerpo": [
+    "STMicroelectronics anunció en Ginebra la compra de PICadvanced, una empresa fundada en 2014 en Aveiro, Portugal, que diseña circuitos fotónicos y electrónicos y hace encapsulado óptico, pruebas y prototipos. No informó el precio y prevé cerrar la operación antes de fin de año.",
+    "La compra apunta al negocio de centros de datos para IA, donde la empresa espera facturar unos US$ 1.300 millones en 2026 y planea cuadruplicar para 2027 la capacidad de su línea PIC100 de fotónica de silicio; son previsiones propias."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-03",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://wearethefrontier.org/world/2026/12/07/stmicroelectronics-acquire-picadvanced-photonics",
+     "medio": "We Are The Frontier",
+     "titulo": "STMicroelectronics Agrees to Acquire PICadvanced",
+     "fecha_publicacion": "2026-12-06",
+     "consultado": "2026-12-07T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "El anuncio es del 3 de diciembre; la cobertura que se pudo abrir es del 6. No se abrió el comunicado de ST."
+  },
+  {
+   "id": "hiverge-ronda",
+   "seccion": "empresas",
+   "titulo": "Hiverge, la de los algoritmos que se mejoran solos, consigue US$ 40 millones con Nvidia como socio",
+   "bajada": "La empresa de Cambridge usa IA para reescribir y optimizar algoritmos; entre sus clientes están Airbus y la propia Nvidia.",
+   "cuerpo": [
+    "Hiverge, con sede en Cambridge, Reino Unido, cerró una ronda serie A de US$ 40 millones liderada por el fondo Plural, con Nvidia como nuevo inversor. Suma unos US$ 45 millones con su ronda semilla de 2025. Su plataforma usa IA para buscar versiones mejores de algoritmos: Airbus Defence and Space la aplica a planificar imágenes satelitales y Nvidia la usó para mejorar cuOpt, su biblioteca de optimización. La empresa no informó su valuación."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-03",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://pomegra.io/startups/hiverge-raises-40m-series-a-in-2026-for-ai-algorithms-2026-12-07",
+     "medio": "Pomegra",
+     "titulo": "Hiverge raises $40M Series A in 2026 for AI algorithms",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-07T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Anunciada el 3 de diciembre; sólo se pudo abrir un medio secundario."
+  },
+  {
+   "id": "broadcom-semana",
+   "seccion": "breve",
+   "titulo": "Broadcom presenta resultados el miércoles",
+   "cuerpo": [
+    "Broadcom da a conocer su cuarto trimestre fiscal el miércoles 9. El consenso de analistas que recoge LSEG espera ingresos de unos US$ 34.900 millones y una ganancia por acción de US$ 3,81. En la misma semana presentan Adobe y Ciena, y TSMC publica el jueves 10 sus ventas de noviembre."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-09",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.hl.co.uk/shares/share-research/next-week-on-the-stock-market-07-12-2026",
+     "medio": "Hargreaves Lansdown",
+     "titulo": "Next week on the stock market",
+     "fecha_publicacion": "2026-12-04",
+     "consultado": "2026-12-07T06:20:00-03:00"
+    },
+    {
+     "url": "https://finviz.com/news/429896/the-week-ahead-fed-meeting-broadcom-earnings",
+     "medio": "Finviz (Schaeffer's)",
+     "titulo": "The Week Ahead: Fed Meeting, Broadcom Earnings",
+     "fecha_publicacion": "2026-12-03",
+     "consultado": "2026-12-07T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Las fechas exactas de Adobe y Ciena no figuran en las fuentes abiertas.",
+   "seccion_destino": "empresas"
+  },
+  {
+   "id": "exchange-dia-cero",
+   "seccion": "tecnologia",
+   "titulo": "Microsoft avisa que atacan una falla de Exchange que todavía no tiene parche",
+   "bajada": "Un correo armado puede ejecutar código en el navegador de quien lo abre en Outlook Web Access; Exchange Online no está afectado.",
+   "cuerpo": [
+    "Microsoft advirtió el domingo 6 que atacantes explotan una vulnerabilidad de día cero en Exchange Server, CVE-2026-145693, con un puntaje de gravedad de 9,3 sobre 10. No requiere autenticación: un correo con código JavaScript preparado puede ejecutarlo en el navegador si el usuario lo abre en Outlook Web Access y se dan ciertas condiciones de interacción, lo que permite leer sus correos o enviar mensajes en su nombre. La descubrió Gregory Lesnewich, de Proofpoint.",
+    "Afecta a todas las instalaciones propias de Exchange Server Subscription Edition y a Exchange 2016 y 2019, que ya no tienen soporte y «deben considerarse vulnerables para siempre». No hay parche todavía. La mitigación es la misma que Microsoft usó en mayo para otra falla de día cero: se aplica sola con el servicio de mitigación de emergencia en servidores con parches de junio o posteriores, o a mano con la herramienta EOMT. Microsoft admite que causa problemas operativos y que no protege las sesiones en Internet Explorer ni en el modo IE de Edge."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-06",
+   "importancia": 5,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+     "medio": "SecurityWeek",
+     "titulo": "Microsoft Warns of Exploited Exchange Zero-Day",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-07T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "El aviso de Microsoft (MSRC) no se pudo abrir; los datos salen de SecurityWeek."
+  },
+  {
+   "id": "teamcity-explotada",
+   "seccion": "tecnologia",
+   "titulo": "Atacan la falla de TeamCity un día después de publicada: hay que actualizar ya",
+   "bajada": "La firma watchTowr confirmó ataques contra la vulnerabilidad que deja hacerse pasar por un agente de compilación.",
+   "cuerpo": [
+    "La vulnerabilidad de TeamCity On-Premises que JetBrains publicó el 2 de diciembre, CVE-2026-136858 (9,1 sobre 10), empezó a explotarse alrededor de un día después, según la empresa de seguridad watchTowr, que la reprodujo y la vio usada contra su red de señuelos. Permite a un atacante sin credenciales hacerse pasar por un agente de compilación adivinando su número, interceptar compilaciones con sus claves, alterar resultados y ejecutar código en compilaciones posteriores.",
+    "Está corregida en las versiones 2026.1.7, 2026.2.3 y 2026.3; hay un complemento de parche sin reinicio para 2021.2 en adelante y la versión en la nube ya se actualizó. JetBrains aconseja limitar /app/agents a direcciones de confianza."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-04",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://defend.network/briefings/artex-ai-teamcity-exploited-liberty-mutual-breach-2026-12-07.html",
+     "medio": "Defend Network",
+     "titulo": "ARTEX AI attacks, TeamCity exploited, Liberty Mutual breach",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-07T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Los datos técnicos salen de SecurityWeek («JetBrains TeamCity Vulnerability Exploited One Day After Disclosure», 4/12), leído a partir del resumen de Defend Network."
+  },
+  {
+   "id": "intel-hyperthreading",
+   "seccion": "tecnologia",
+   "titulo": "Intel reconoce una falla de Hyper-Threading en cuatro generaciones de procesadores y no la va a corregir",
+   "bajada": "Un hilo puede demorar al otro en el mismo núcleo; el impacto real todavía no está claro.",
+   "cuerpo": [
+    "Intel agregó en noviembre a la documentación de sus procesadores una errata titulada «comportamiento inesperado del software de sistema con Hyper-Threading activado». Afecta a Alder Lake, Raptor Lake y su actualización, Meteor Lake y algunos Core Ultra 200U: en ciertas condiciones, un hilo lógico puede demorar la ejecución de instrucciones del otro hilo que comparte el núcleo, por instrucciones de larga latencia.",
+    "Intel la marca «sin corrección», aunque dice que el firmware de la placa madre puede mitigarla. No explica qué instrucciones la disparan, con qué frecuencia ni de cuánto son las demoras, así que no se sabe si un usuario común lo va a notar."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-04",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html",
+     "medio": "Notebookcheck",
+     "titulo": "Intel finds Hyper-Threading bug affecting multiple Core CPU generations but has no fix for it",
+     "fecha_publicacion": "2026-12-04",
+     "consultado": "2026-12-07T06:20:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "claude-design-cierra",
+   "seccion": "breve",
+   "titulo": "El sitio aparte de Claude Design cierra el 14 de diciembre",
+   "cuerpo": [
+    "Claude Design ya funciona dentro de Claude, y Anthropic avisa que el sitio independiente claude.ai/design cierra el lunes 14 de diciembre: quien tenga proyectos ahí debe moverlos o descargarlos antes."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-01",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://releasebot.io/updates/anthropic/claude",
+     "medio": "Releasebot",
+     "titulo": "Claude Updates by Anthropic - December 2026",
+     "fecha_publicacion": "2026-12-01",
+     "consultado": "2026-12-07T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Se leyó en el registro de cambios que reproduce Releasebot; no se abrió la nota oficial.",
+   "seccion_destino": "tecnologia"
+  }
+ ],
+ "claude_tip": {
+  "titulo": "Hacé que Claude Code pase tu linter cada vez que edita un archivo",
+  "donde": "Claude Code",
+  "origen": "Visto en la referencia oficial de hooks de Claude Code",
+  "texto": [
+   "Los hooks son comandos que Claude Code ejecuta solo ante ciertos eventos. La referencia oficial, que ya está en español, trae como ejemplo uno que corre después de cada edición (evento PostToolUse, filtrado con «Edit|Write»), justo lo que conviene para no descubrir errores de formato recién al final.",
+   "Sirve porque no depende de que Claude se acuerde de revisar: el control se ejecuta siempre, en tu máquina. Ojo: es un comando de verdad, así que usá un script que conozcas y revisá qué hace antes de activarlo."
+  ],
+  "pasos": [
+   "Escribí un script corto que corra tu linter, por ejemplo «lint-check.sh», y dale permiso de ejecución.",
+   "En «.claude/settings.json» del proyecto agregá: {\"hooks\": {\"PostToolUse\": [{\"matcher\": \"Edit|Write\", \"hooks\": [{\"type\": \"command\", \"command\": \"./lint-check.sh\"}]}]}}.",
+   "Para usarlo en todos tus proyectos, ponelo en «~/.claude/settings.json»; para que no se suba al repositorio, en «.claude/settings.local.json».",
+   "Pedile un cambio chico y fijate que el linter corra después de la edición."
+  ],
+  "fuentes": [
+   {
+    "url": "https://code.claude.com/docs/es/hooks",
+    "medio": "Documentación de Claude Code",
+    "titulo": "Referencia de hooks",
+    "fecha_publicacion": "2026-12-07",
+    "consultado": "2026-12-07T06:20:00-03:00"
+   }
+  ]
+ },
+ "glosario": [
+  {
+   "termino": "Vulnerabilidad de día cero",
+   "definicion": "Falla que los atacantes explotan antes de que el fabricante publique un parche.",
+   "nota_relacionada": "exchange-dia-cero"
+  },
+  {
+   "termino": "Memoria flash NAND",
+   "definicion": "Tipo de memoria que guarda datos sin electricidad; es la de los discos SSD y los celulares.",
+   "nota_relacionada": "solidigm-nueva-york"
+  },
+  {
+   "termino": "Serie temporal",
+   "definicion": "Datos medidos en intervalos regulares (ventas diarias, consumo por hora) que se usan para proyectar el futuro.",
+   "nota_relacionada": "chronos-3"
+  }
+ ],
+ "fe_de_erratas": []
+}

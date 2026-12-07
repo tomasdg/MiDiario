@@ -1,0 +1,42 @@
+{
+  "lugar": "Villa Urquiza",
+  "corte": "2026-12-07T09:10:00Z",
+  "fuente": "SMN vía Canal 26 y Panorama País (coincidentes) y La Nación para hoy. MET Norway no respondió",
+  "dias": [
+    {
+      "fecha": "2026-12-07",
+      "codigo_wmo": 2,
+      "max": 32,
+      "min": 20,
+      "prob_precip": 40,
+      "viento_kmh": 31
+    },
+    {
+      "fecha": "2026-12-08",
+      "codigo_wmo": 2,
+      "max": 29,
+      "min": 20,
+      "prob_precip": 0,
+      "viento_kmh": 22
+    },
+    {
+      "fecha": "2026-12-09",
+      "codigo_wmo": 63,
+      "max": 27,
+      "min": 21,
+      "prob_precip": 40
+    },
+    {
+      "fecha": "2026-12-10",
+      "codigo_wmo": 2,
+      "max": 29,
+      "min": 19,
+      "prob_precip": 0,
+      "viento_kmh": 22
+    }
+  ],
+  "previos": [],
+  "cambio_brusco": "Chaparrones el miércoles a la tarde (hasta 40%); el lunes llega a 32°.",
+  "alertas": null,
+  "no_disponible": []
+}

@@ -1,0 +1,107 @@
+{
+  "generado": "2026-12-07T09:17:13.518Z",
+  "edicion": {
+    "numero": 41,
+    "fecha": "2026-12-07",
+    "cierre": "2026-12-07T05:45:00-03:00",
+    "lugar": "Villa Urquiza, Buenos Aires",
+    "papel": "A4"
+  },
+  "ok": true,
+  "pasos": {
+    "esquema": {
+      "ok": true,
+      "errores": []
+    },
+    "contenido": {
+      "ok": true,
+      "errores": [],
+      "avisos": []
+    },
+    "ajuste": {
+      "cuerpos": [
+        8.5,
+        8.5,
+        9,
+        9
+      ],
+      "iteraciones": 4
+    },
+    "geometria": {
+      "paginas": 4,
+      "errores": [],
+      "avisos": []
+    },
+    "densidad": [
+      {
+        "pagina": 1,
+        "ocupacion": 0.817,
+        "mayor_rectangulo_vacio": 0.064,
+        "hueco_mm": {
+          "x": 129,
+          "y": 200,
+          "ancho": 57,
+          "alto": 57
+        },
+        "ok": true
+      },
+      {
+        "pagina": 2,
+        "ocupacion": 0.889,
+        "mayor_rectangulo_vacio": 0.042,
+        "hueco_mm": {
+          "x": 129,
+          "y": 233,
+          "ancho": 57,
+          "alto": 38
+        },
+        "ok": true
+      },
+      {
+        "pagina": 3,
+        "ocupacion": 0.881,
+        "mayor_rectangulo_vacio": 0.042,
+        "hueco_mm": {
+          "x": 67,
+          "y": 233,
+          "ancho": 57,
+          "alto": 38
+        },
+        "ok": true
+      },
+      {
+        "pagina": 4,
+        "ocupacion": 0.824,
+        "mayor_rectangulo_vacio": 0.098,
+        "hueco_mm": {
+          "x": 62,
+          "y": 190,
+          "ancho": 62,
+          "alto": 81
+        },
+        "ok": true
+      }
+    ],
+    "paginas": {
+      "esperadas": 4,
+      "renderizadas": 4,
+      "en_rango": true
+    },
+    "revision_visual": {
+      "estado": "aprobada",
+      "hallazgos": [
+        "Sin superposiciones, texto cortado ni huecos grandes en las cuatro páginas.",
+        "Página 4: espacio libre moderado bajo el breve de Claude Design en la columna central (ocupación 82%, sobre el mínimo de 74%).",
+        "Página 1: columna de secundarias con algo de aire al pie, dentro de lo admitido."
+      ],
+      "correcciones": [
+        "Se quitó la nota de PingIDM (ya publicada en la Nº 40 con la misma fuente).",
+        "Se recortó el glosario a tres términos para eliminar un desborde vertical de la columna de cierre."
+      ]
+    },
+    "texto_pdf": {
+      "estado": "no_implementado"
+    }
+  },
+  "pdf": "/home/claude/midiario/ediciones/2026-12-07/De-Villa-Urquiza-al-Mundo-N41-2026-12-07.pdf"
+}
