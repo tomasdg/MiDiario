@@ -1,0 +1,197 @@
+{
+  "numero": 42,
+  "fecha": "2026-12-08",
+  "cierre": "2026-12-08T05:44:00-03:00",
+  "temas": [
+    {
+      "seccion": "principal",
+      "titulo": "Nvidia no encuentra piso: Citi le baja el precio objetivo y aparece un acuerdo reservado con Pekín",
+      "urls": [
+        "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout/",
+        "https://digestai.news/story/citi-cuts-nvidia-price-target-to-190-amid-governance-and-export-concer",
+        "https://news.bloombergtax.com/financial-accounting/nvidia-slides-after-openai-fears-slow-10-q-add-to-anxiety-1",
+        "https://ai.info/news/huang-house-testimony-transcript-recall-responses",
+        "https://digestai.news/story/nvidias-2020-mellanox-deal-may-let-chinese-firms-sidestep-us-export-co"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "OpenAI dice que una IA suya refutó la conjetura de Poincaré en cuatro dimensiones, y falta que alguien lo confirme",
+      "urls": [
+        "https://letsdatascience.com/news/openai-posts-preprint-claiming-disproof-of-smooth-4d-poincar-eb5de7ce",
+        "https://pasqualepillitteri.it/en/news/39335/openai-4d-poincare-conjecture-disproof-claim"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "MiniMax restringe el criptoanálisis de M4 y posterga la publicación de sus pesos",
+      "urls": [
+        "https://digestai.news/story/minimax-limits-m4-cryptanalysis-access-and-delays-open-weights-release",
+        "https://explainx.ai/catch-up-on-ai/2026-12-07"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "El ARC Prize entrega por primera vez su gran premio: un sistema resolvió 91% de los acertijos privados",
+      "urls": [
+        "https://digg.com/ai/rldr7oev",
+        "https://arcprize.org/competitions/2026/arc-agi-2",
+        "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Cohere libera Transcribe 2 y una versión Nano para pasar audio a texto",
+      "urls": [
+        "https://docs.cohere.com/docs/transcribe",
+        "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "OpenText vende Carbonite y Webroot a Securonix por US$ 800 millones",
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/0001002638/000100263826000105/exhibit991-pressreleasedec.htm",
+        "https://www.stocktitan.net/news/today"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Samsung ultima la compra de Modexus por US$ 15.000 millones y la acción de la estadounidense salta 37%",
+      "urls": [
+        "https://valueaddvc.com/pulse/samsung-modexus-15b-acquisition-talks-data-center-cooling-2026",
+        "https://aiweekly.co/alerts/samsung-nears-15b-all-cash-deal-for-data-center-cooling-maker-modexus",
+        "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Jane Street pone US$ 3.000 millones más en CoreWeave",
+      "urls": [
+        "https://digestai.news/story/jane-street-invests-an-additional-3b-in-coreweave",
+        "https://www.stocktitan.net/news/today"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "AMD compra la polaca Robotec.ai para simular robots",
+      "urls": [
+        "https://digestai.news/story/amd-acquires-robotec-ai-to-boost-robotics-simulation-capabilities"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "The New York Times se queda con Letterboxd, la red social de cinéfilos",
+      "urls": [
+        "https://www.stocktitan.net/news/today",
+        "https://mezha.ua/en/news/new-york-times-letterboxd-316936/"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "Thomson Reuters compra la brasileña Qive",
+      "urls": [
+        "https://www.stocktitan.net/news/today"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "DatologyAI levanta US$ 100 millones",
+      "urls": [
+        "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/",
+        "https://digestai.news/week/2026-W50"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "Accenture cambia al jefe de su negocio en América",
+      "urls": [
+        "https://www.stocktitan.net/news/today"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "La publicidad mundial crecerá 11% este año y la búsqueda con IA ya mueve miles de millones",
+      "urls": [
+        "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/",
+        "https://ai.info/daily/2026-12-07"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "GoDaddy sale a buscar US$ 2.000 millones en bonos convertibles",
+      "urls": [
+        "https://www.stocktitan.net/news/today"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "El fundador de EPAM deja el directorio",
+      "urls": [
+        "https://www.stocktitan.net/news/today"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Pipedream apaga su servicio tras un robo de claves y Perplexity desconecta sus integraciones",
+      "urls": [
+        "https://ai.info/news/pipedream-offline-api-key-breach",
+        "https://www.drweb.de/pipedream-angriff-api-schluessel/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Cerebras instala en San Pablo su primer centro de inferencia de IA en Brasil",
+      "urls": [
+        "https://www.stocktitan.net/news/today",
+        "https://www.remio.ai/es/post/cerebras-brazil-expansion-report-points-to-sao-paulo-es"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Las escuelas de Nueva York apagan la IA del buscador de Google",
+      "urls": [
+        "https://digestai.news/story/nyc-schools-block-ai-features-in-google-search-amid-standoff-with-tech"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Google construye un campus de centros de datos de US$ 17.000 millones en Georgia",
+      "urls": [
+        "https://ai.info/news/google-17-billion-columbia-county-georgia-data-center"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "Drones autónomos para Defensa",
+      "urls": [
+        "https://www.stocktitan.net/news/today"
+      ]
+    }
+  ],
+  "glosario": [
+    "Esfera exótica",
+    "Tasa de error por palabra (WER)",
+    "Clave de API estática"
+  ],
+  "claude_tip": {
+    "titulo": "Elegí la subcarpeta del proyecto al abrir una sesión de Remote Control",
+    "urls": [
+      "https://github.com/anthropics/claude-code/releases",
+      "https://code.claude.com/docs/en/remote-control"
+    ]
+  },
+  "dolar_oficial": {
+    "compra": 1595,
+    "venta": 1645,
+    "fecha": "2026-12-08"
+  },
+  "fuentes_datos": [
+    "SMN vía La Nación (hoy) y La Derecha Diario (miércoles a viernes). MET Norway no respondió",
+    "Perfil y DolarHoy del 4/12; cierre registrado en la Nº 39 (DolarApi no respondió)"
+  ],
+  "preflight": {
+    "ok": true,
+    "generado": "2026-12-08T09:08:50.109Z"
+  }
+}

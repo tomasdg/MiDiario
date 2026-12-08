@@ -123,7 +123,16 @@
     "casas": [
       "oficial"
     ],
-    "nota": "Al lector le interesa el dólar oficial. La tabla muestra compra, venta y variación contra la edición anterior."
+    "nota": "Al lector le interesa el dólar oficial. La tabla muestra compra, venta y variación contra la edición anterior.",
+    "dias_sin_mercado": [
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-31",
+      "2027-01-01"
+    ],
+    "nota_dias_sin_mercado": "Feriados y días no laborables en que no opera el mercado de cambios: no cuentan para la antigüedad del dólar en el preflight (igual que sábados y domingos)."
   },
   "entrega": {
     "repo_github": "tomasdg/midiario",

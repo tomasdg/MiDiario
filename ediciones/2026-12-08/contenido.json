@@ -1,0 +1,795 @@
+{
+ "edicion": {
+  "numero": 42,
+  "fecha": "2026-12-08",
+  "cierre": "2026-12-08T05:44:00-03:00",
+  "lugar": "Villa Urquiza, Buenos Aires",
+  "papel": "A4"
+ },
+ "finanzas": "@datos/finanzas.json",
+ "clima": "@datos/clima.json",
+ "portada": {
+  "principal": {
+   "id": "nvidia-citi-pekin",
+   "seccion": "principal",
+   "titulo": "Nvidia no encuentra piso: Citi le baja el precio objetivo y aparece un acuerdo reservado con Pekín",
+   "bajada": "La acción cayó cerca de 6% el lunes, después de perder 7,8% el viernes, mientras crecen las dudas sobre sus controles internos y su relación con China.",
+   "cuerpo": [
+    "Nvidia, la empresa que fabrica la mayoría de los chips con los que se entrena la inteligencia artificial, tuvo otro lunes malo en Wall Street. A media sesión del 7 de diciembre su acción perdía 5,8% y cotizaba cerca de US$ 131, según The Motley Fool, y arrastraba al índice Nasdaq, que bajaba 1,6%. Venía de caer 7,8% el viernes, hasta US$ 138,81, su peor día desde el 20 de noviembre, de acuerdo con Bloomberg. Nvidia también se negocia en Buenos Aires como Cedear, así que el golpe llega a carteras argentinas.",
+    "El disparador del lunes fue Citigroup. Su analista Atif Malik bajó el precio objetivo de la acción de US$ 240 a US$ 190, aunque mantuvo la recomendación de compra. Pasó a valuarla en 12 veces la ganancia esperada para 2027, en lugar de 15, y recortó entre 6% y 7% su estimación de ventas para 2028 y alrededor de 10% la de ganancia por acción. Como motivos citó los problemas de gobierno corporativo y la posibilidad de que Estados Unidos restrinja más la exportación de chips de IA.",
+    "Los problemas de gobierno vienen de la semana pasada. Nvidia no presentó a tiempo, el 4 de diciembre, su informe trimestral ante la SEC (el regulador bursátil) y admitió «debilidades materiales» en sus controles financieros. El directorio investiga los vínculos personales de su fundador, Jensen Huang, con una empleada y con una ex ejecutiva de Megaspeed, un cliente de Singapur sospechado de pasar chips de contrabando a China. En la transcripción de su declaración del 1 de diciembre ante dos comités de la Cámara de Representantes, publicada el 4, Huang respondió «no recuerdo» 138 veces y «no sé» otras 122.",
+    "El frente chino se amplió el fin de semana. Huang mencionó ante los legisladores un «acuerdo no público» con el gobierno de China, firmado cuando Nvidia compró la israelí Mellanox por US$ 6.900 millones. Según TechCrunch, permitiría a empresas chinas acceder a ciertas tecnologías de Mellanox; CBS News había informado que DeepSeek usó sus conexiones InfiniBand para compensar los límites de los chips H800 al entrenar su modelo V3. Los presidentes de los comités piden aprobar una ley de control de exportaciones antes de fin de año, y el miércoles la Reserva Federal anuncia su decisión de tasas."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-07",
+   "importancia": 5,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout/",
+     "medio": "The Motley Fool",
+     "titulo": "Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    },
+    {
+     "url": "https://digestai.news/story/citi-cuts-nvidia-price-target-to-190-amid-governance-and-export-concer",
+     "medio": "Digest AI (sobre Yahoo Finance)",
+     "titulo": "Citi cuts Nvidia price target to $190 amid governance and export concerns",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    },
+    {
+     "url": "https://news.bloombergtax.com/financial-accounting/nvidia-slides-after-openai-fears-slow-10-q-add-to-anxiety-1",
+     "medio": "Bloomberg",
+     "titulo": "Nvidia Slides After OpenAI Fears, Slow 10-Q Add to Anxiety",
+     "fecha_publicacion": "2026-12-04",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    },
+    {
+     "url": "https://ai.info/news/huang-house-testimony-transcript-recall-responses",
+     "medio": "AI.info",
+     "titulo": "Huang House testimony transcript: 'I do not recall' 138 times",
+     "fecha_publicacion": "2026-12-06",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    },
+    {
+     "url": "https://digestai.news/story/nvidias-2020-mellanox-deal-may-let-chinese-firms-sidestep-us-export-co",
+     "medio": "Digest AI (sobre TechCrunch)",
+     "titulo": "Nvidia's Mellanox deal may let Chinese firms sidestep US export controls",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "El recorte de Citi se conoce por resúmenes de Digest AI sobre Yahoo Finance; la nota original no se abrió. Las fuentes no coinciden en si el acuerdo con Mellanox es de 2019 (anuncio) o 2020 (cierre). La variación del lunes es a media sesión, no de cierre."
+  },
+  "secundarias": [
+   {
+    "titulo": "Poincaré, en duda",
+    "resumen": "OpenAI publica seis manuscritos de una IA interna que refutarían la conjetura en cuatro dimensiones; ningún especialista lo confirmó todavía.",
+    "pagina": 2
+   },
+   {
+    "titulo": "MiniMax pone llave",
+    "resumen": "Restringe el criptoanálisis de su modelo M4 a investigadores calificados y posterga la publicación de los pesos abiertos.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Gran premio del ARC",
+    "resumen": "Un sistema resolvió 91,25% de los acertijos privados de ARC-AGI-2; cuatro equipos pasaron el 85% exigido.",
+    "pagina": 2
+   },
+   {
+    "titulo": "OpenText se achica",
+    "resumen": "Vende Carbonite, Webroot y Zix a Securonix por US$ 800 millones: la mitad en efectivo y la otra mitad en un pagaré.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Samsung y el frío",
+    "resumen": "Negocia comprar Modexus por US$ 15.000 millones, el doble de su valor en bolsa, para enfriar centros de datos de IA.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Pipedream, apagado",
+    "resumen": "Un atacante robó claves de API de clientes; Perplexity desconectó sus integraciones y recomienda renovar las claves fijas.",
+    "pagina": 4
+   },
+   {
+    "titulo": "Cerebras en San Pablo",
+    "resumen": "Su primer centro de inferencia en Brasil usará 32,5 megavatios del campus Tamboré de Scala Data Centers.",
+    "pagina": 4
+   }
+  ],
+  "agenda": [
+   {
+    "cuando": "mar 8 dic",
+    "texto": "Feriado. Sin cotización del dólar hasta el miércoles."
+   },
+   {
+    "cuando": "9 dic",
+    "texto": "Vuelve el mercado de cambios; la Reserva Federal decide tasas."
+   },
+   {
+    "cuando": "9 dic",
+    "texto": "Cierra la colocación de acciones de CoreWeave."
+   },
+   {
+    "cuando": "11 dic",
+    "texto": "Anything apaga su editor de apps."
+   },
+   {
+    "cuando": "14 dic",
+    "texto": "Cierra el sitio aparte de Claude Design."
+   },
+   {
+    "cuando": "AF 2027",
+    "texto": "OpenText prevé cerrar la venta a Securonix."
+   }
+  ],
+  "llamadas": [
+   {
+    "etiqueta": "Claude Tips",
+    "texto": "Remote Control: elegí la carpeta desde la web.",
+    "pagina": 2
+   },
+   {
+    "etiqueta": "Empresas",
+    "texto": "Samsung va por Modexus.",
+    "pagina": 3
+   },
+   {
+    "etiqueta": "Tecnología",
+    "texto": "Pipedream, fuera de línea tras un robo de claves.",
+    "pagina": 4
+   },
+   {
+    "etiqueta": "Hoy",
+    "texto": "27° y nublado; el miércoles, chaparrones.",
+    "pagina": 4
+   }
+  ],
+  "dato_del_dia": {
+   "etiqueta": "La cifra del día",
+   "titulo": "138",
+   "texto": "Las veces que Jensen Huang respondió «no recuerdo» en su declaración ante la Cámara de Representantes, según la transcripción publicada el 4 de diciembre."
+  }
+ },
+ "notas": [
+  {
+   "id": "openai-poincare-4d",
+   "seccion": "ia",
+   "titulo": "OpenAI dice que una IA suya refutó la conjetura de Poincaré en cuatro dimensiones, y falta que alguien lo confirme",
+   "bajada": "Publicó seis manuscritos y una prueba formal parcial; ningún topólogo validó todavía el resultado.",
+   "cuerpo": [
+    "OpenAI subió el 4 de diciembre a su repositorio público de matemática, openai/math en GitHub, un conjunto de trabajos titulado «Exotic four-spheres detected by Khovanov homology». Afirma que encontró esferas exóticas de cuatro dimensiones: objetos que tienen la forma de una esfera desde el punto de vista topológico pero no desde el de la geometría diferencial. Si es así, quedaría refutada la versión suave de la conjetura de Poincaré en cuatro dimensiones, el último caso abierto de un problema famoso. La de tres dimensiones, que resolvió Grigori Perelman, no se ve afectada.",
+    "Son seis manuscritos con 465 páginas en total; el principal tiene 177. El material salió de un modelo interno de OpenAI que no tiene nombre ni está disponible, y la propia empresa lo describe como «datos de investigación en bruto». Viene acompañado de una prueba formal en Lean, un lenguaje que permite que una computadora verifique cada paso, pero cubre sólo un enunciado de existencia, y según la cobertura especializada las verificaciones automáticas de esa entrega no se corrieron.",
+    "El repositorio cataloga 736 manuscritos en 376 familias, sobre unos 4.000 problemas, con un promedio de tres horas de cómputo por resultado. Nada de esto pasó por revisión de pares y, al cierre, ningún especialista en topología lo había confirmado en público."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-04",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://letsdatascience.com/news/openai-posts-preprint-claiming-disproof-of-smooth-4d-poincar-eb5de7ce",
+     "medio": "Let's Data Science",
+     "titulo": "OpenAI Posts Preprint Claiming Disproof of Smooth 4D Poincaré Conjecture",
+     "fecha_publicacion": "2026-12-05",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    },
+    {
+     "url": "https://pasqualepillitteri.it/en/news/39335/openai-4d-poincare-conjecture-disproof-claim",
+     "medio": "Pasquale Pillitteri",
+     "titulo": "OpenAI claims a disproof of the 4D Poincaré conjecture, still unverified",
+     "fecha_publicacion": "2026-12-05",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "Hecho del 4/12, fuera de la ventana de 48 horas; se admite porque lo siguen discutiendo y la nota de Nature del 7/12 no se pudo abrir. La afirmación es de OpenAI y no está verificada."
+  },
+  {
+   "id": "minimax-m4-cripto",
+   "seccion": "ia",
+   "titulo": "MiniMax restringe el criptoanálisis de M4 y posterga la publicación de sus pesos",
+   "bajada": "La empresa china dice que su modelo rompió algoritmos presentados al NIST y sólo dará esa capacidad a investigadores calificados.",
+   "cuerpo": [
+    "La china MiniMax, que el viernes presentó M4, un modelo de 2,74 billones de parámetros que prometía liberar, limitó el lunes el acceso a sus capacidades avanzadas de criptoanálisis (el estudio de cómo romper cifrados) a investigadores e instituciones calificados. Una versión especial, «Cyber edition», irá sólo a algunos organismos de investigación en seguridad. La publicación de los pesos abiertos queda demorada hasta terminar evaluaciones internas y de terceros.",
+    "Según el South China Morning Post, M4 vulneró varios algoritmos presentados al NIST, el instituto de normas de Estados Unidos, aunque no los que hoy protegen internet. Atum Li, nuevo jefe de seguridad de IA de la empresa, dijo que sus capacidades están por detrás de las de OpenAI. Son afirmaciones de MiniMax sin confirmación externa. La acción subió 11,8% el lunes en Hong Kong, a HK$ 173,80, por su ingreso al índice Hang Seng China Enterprises."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-07",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://digestai.news/story/minimax-limits-m4-cryptanalysis-access-and-delays-open-weights-release",
+     "medio": "Digest AI (sobre South China Morning Post)",
+     "titulo": "MiniMax limits M4 cryptanalysis access and delays open-weights release",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    },
+    {
+     "url": "https://explainx.ai/catch-up-on-ai/2026-12-07",
+     "medio": "explainx.ai",
+     "titulo": "AI News December 7, 2026",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "La nota original del SCMP no se abrió; los datos vienen de dos resúmenes. Las capacidades criptográficas son declaradas por la empresa."
+  },
+  {
+   "id": "arc-prize-2026",
+   "seccion": "ia",
+   "titulo": "El ARC Prize entrega por primera vez su gran premio: un sistema resolvió 91% de los acertijos privados",
+   "bajada": "Cuatro equipos pasaron el 85% en ARC-AGI-2 con límites de cómputo; el premio de la versión 3 quedó vacante.",
+   "cuerpo": [
+    "La fundación ARC Prize dio a conocer los ganadores de su competencia 2026, que mide si un sistema puede resolver acertijos visuales nuevos con poco cómputo, algo que a las personas les resulta fácil y a los modelos no. Yi-Chia Chen, con el sistema Fields Model, ganó el gran premio de ARC-AGI-2 con 91,25% en el conjunto privado de pruebas y cobra US$ 427.500. Segundo quedó Tufa Labs, con 90%, y tercero un equipo con 87,22%.",
+    "Cuatro equipos superaron el 85% que exigía el gran premio, entregado por primera vez. En total se repartieron unos US$ 945.000, y los ganadores deben publicar sus soluciones como código abierto. El premio mayor de ARC-AGI-3, la versión más nueva y difícil, quedó sin ganador."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-05",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://digg.com/ai/rldr7oev",
+     "medio": "Digg (sobre ARC Prize)",
+     "titulo": "ARC Prize 2026 results",
+     "fecha_publicacion": "2026-12-05",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    },
+    {
+     "url": "https://arcprize.org/competitions/2026/arc-agi-2",
+     "medio": "ARC Prize",
+     "titulo": "ARC-AGI-2 Competition",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    },
+    {
+     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/",
+     "medio": "The Neuron",
+     "titulo": "Everything That Happened in AI Today, December 7",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "El análisis oficial de resultados no se pudo abrir; la fecha exacta del anuncio no figura en las fuentes."
+  },
+  {
+   "id": "cohere-transcribe-2",
+   "seccion": "ia",
+   "titulo": "Cohere libera Transcribe 2 y una versión Nano para pasar audio a texto",
+   "bajada": "Los dos modelos son abiertos, reconocen 14 idiomas y bajan la tasa de error de la versión de marzo.",
+   "cuerpo": [
+    "Cohere publicó el lunes Transcribe 2, un modelo de reconocimiento de voz de 2.000 millones de parámetros, y una variante Nano de 450 millones, la cuarta parte del tamaño. Ambos tienen licencia Apache 2.0, que permite usarlos y modificarlos con fines comerciales, reconocen 14 idiomas, detectan solos cuál se habla y marcan el momento exacto de cada palabra.",
+    "En las pruebas en inglés que publica la empresa, Transcribe 2 equivoca 4,39% de las palabras y Nano 5,22%, contra 6,26% del modelo de marzo. Cohere asegura que procesan audio miles de veces más rápido que el tiempo real. Se pueden probar gratis por API con límite de uso; el pago por uso a través de OpenRouter llega «pronto». La documentación no detalla precios."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-07",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://docs.cohere.com/docs/transcribe",
+     "medio": "Documentación de Cohere",
+     "titulo": "Transcribe",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    },
+    {
+     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/",
+     "medio": "The Neuron",
+     "titulo": "Everything That Happened in AI Today, December 8",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "Las cifras de error y velocidad son de la propia Cohere. Las fuentes abiertas no listan los 14 idiomas."
+  },
+  {
+   "id": "opentext-securonix",
+   "seccion": "empresas",
+   "titulo": "OpenText vende Carbonite y Webroot a Securonix por US$ 800 millones",
+   "bajada": "La canadiense se desprende de su negocio de ciberseguridad para pymes y consumidores, y usará la plata para bajar deuda.",
+   "cuerpo": [
+    "OpenText, la empresa canadiense de software de gestión de información, anunció el lunes 7 de diciembre que vende su negocio de ciberseguridad para pequeñas empresas y consumidores a Securonix, una compañía de la cartera del fondo Vista Equity Partners. El precio es de US$ 800 millones antes de impuestos, comisiones y ajustes, según el comunicado que presentó ante la SEC.",
+    "El negocio incluye marcas conocidas: Carbonite, de copias de seguridad en la nube; Webroot, de antivirus, y Zix, de correo seguro. OpenText las había sumado en sucesivas compras y ahora las considera ajenas a su núcleo. La forma de pago es particular: al cierre recibirá US$ 400 millones en efectivo y un pagaré por otros US$ 400 millones aproximadamente, emitido por Securonix o una afiliada. La propia empresa advierte, entre sus riesgos, que el comprador podría no pagar ese documento a su vencimiento.",
+    "La mayor parte de lo que cobre irá a reducir deuda. La operación debería cerrarse dentro del año fiscal 2027 de OpenText y necesita aprobaciones regulatorias. Asesoran Barclays y Perella Weinberg, y el comunicado incluye declaraciones del director ejecutivo, Ayman Antoun. Para los clientes de Carbonite y Webroot, los productos pasarán a manos de Securonix cuando se cierre la operación."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-07",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/0001002638/000100263826000105/exhibit991-pressreleasedec.htm",
+     "medio": "OpenText (8-K ante la SEC)",
+     "titulo": "OpenText to divest non-core Cybersecurity SMB/C business for US$800 million",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    },
+    {
+     "url": "https://www.stocktitan.net/news/today",
+     "medio": "Stock Titan",
+     "titulo": "Stock market news today",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se informó cuántos clientes ni empleados pasan a Securonix."
+  },
+  {
+   "id": "samsung-modexus",
+   "seccion": "empresas",
+   "titulo": "Samsung ultima la compra de Modexus por US$ 15.000 millones y la acción de la estadounidense salta 37%",
+   "bajada": "Sería la mayor compra en el exterior de una empresa surcoreana, para entrar de lleno en el enfriamiento de centros de datos.",
+   "cuerpo": [
+    "Samsung Electronics está en negociaciones avanzadas para comprar Modexus Solutions, el ex fabricante de radiadores Modine reconvertido a equipos de enfriamiento para centros de datos, por unos US$ 15.000 millones en efectivo, según informó Bloomberg el jueves 4. Es casi el doble de lo que valía la empresa en la bolsa al cierre de ese día, unos US$ 7.600 millones. El lunes la acción subió 37%, según The Motley Fool, y el anuncio podría llegar esta misma semana.",
+    "Superaría los US$ 8.000 millones que Samsung pagó por Harman en 2017. El atractivo es el calor de la IA: las ventas de la división de centros de datos de Modexus crecieron 95% en su último trimestre, a US$ 439,7 millones. Bloomberg aclara que no hay decisión final y que la charla puede cambiar o caerse."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-07",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://valueaddvc.com/pulse/samsung-modexus-15b-acquisition-talks-data-center-cooling-2026",
+     "medio": "ValueAdd VC (sobre Bloomberg)",
+     "titulo": "Samsung Nears $15B Cash Deal For Modexus",
+     "fecha_publicacion": "2026-12-04",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    },
+    {
+     "url": "https://aiweekly.co/alerts/samsung-nears-15b-all-cash-deal-for-data-center-cooling-maker-modexus",
+     "medio": "AI Weekly (sobre Bloomberg)",
+     "titulo": "Samsung Nears $15B All-Cash Deal for Data Center Cooling Maker Modexus",
+     "fecha_publicacion": "2026-12-05",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    },
+    {
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout/",
+     "medio": "The Motley Fool",
+     "titulo": "Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "La información de Bloomberg cita fuentes anónimas; el trato no está firmado. La suba del lunes es a media sesión."
+  },
+  {
+   "id": "coreweave-jane-street",
+   "seccion": "empresas",
+   "titulo": "Jane Street pone US$ 3.000 millones más en CoreWeave",
+   "bajada": "La nube de GPU busca cubrir la plata que necesita para su cartera de contratos hasta 2027.",
+   "cuerpo": [
+    "La firma de trading Jane Street invirtió US$ 3.000 millones adicionales en CoreWeave, el proveedor de nube especializado en chips para IA, después de haber puesto US$ 1.000 millones en abril, según Unite.AI y Bloomberg. CoreWeave dice que los fondos sostendrán su cartera de contratos hasta fines de 2027. La empresa también informó una colocación de acciones por US$ 3.000 millones con cierre previsto para el miércoles 9 y un plan de financiamiento de más de US$ 9.500 millones; las fuentes no aclaran si la inversión de Jane Street es parte de esa colocación."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-07",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://digestai.news/story/jane-street-invests-an-additional-3b-in-coreweave",
+     "medio": "Digest AI (sobre Unite.AI y Bloomberg)",
+     "titulo": "Jane Street invests an additional $3B in CoreWeave",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    },
+    {
+     "url": "https://www.stocktitan.net/news/today",
+     "medio": "Stock Titan",
+     "titulo": "Stock market news today",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se abrió el comunicado de CoreWeave; no hay precio por acción ni valuación."
+  },
+  {
+   "id": "amd-robotec",
+   "seccion": "empresas",
+   "titulo": "AMD compra la polaca Robotec.ai para simular robots",
+   "cuerpo": [
+    "AMD compró Robotec.ai, una empresa de Varsovia que hace software para probar robots en entornos virtuales y conectar controladores reales a sensores simulados. No informó el precio. La idea es que los equipos de robótica puedan comparar cómo corre su código en distintos procesadores de AMD antes de cerrar el diseño del hardware. Llega después de la compra de World Labs, la empresa de Fei-Fei Li, por US$ 8.200 millones."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-07",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://digestai.news/story/amd-acquires-robotec-ai-to-boost-robotics-simulation-capabilities",
+     "medio": "Digest AI (sobre The Robot Report)",
+     "titulo": "AMD acquires Robotec.ai to boost robotics simulation capabilities",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "Una sola fuente secundaria."
+  },
+  {
+   "id": "nyt-letterboxd",
+   "seccion": "empresas",
+   "titulo": "The New York Times se queda con Letterboxd, la red social de cinéfilos",
+   "cuerpo": [
+    "La canadiense Tiny anunció el lunes un acuerdo para venderle Letterboxd a The New York Times Company por 471 millones de dólares canadienses. El diario ya había informado que negociaba en exclusiva por unos US$ 330 millones, más de 20 veces la ganancia operativa que se espera para este año. Tiny había comprado 60% en 2023, cuando el sitio valía US$ 50 a 60 millones. Los cofundadores seguirán al frente. Es otra apuesta del Times por productos fuera de las noticias, como sus juegos y The Athletic."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-07",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.stocktitan.net/news/today",
+     "medio": "Stock Titan",
+     "titulo": "Tiny announces agreement to sell Letterboxd to The New York Times",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    },
+    {
+     "url": "https://mezha.ua/en/news/new-york-times-letterboxd-316936/",
+     "medio": "Mezha",
+     "titulo": "New York Times in talks to acquire Letterboxd",
+     "fecha_publicacion": "2026-12-04",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "El comunicado de Tiny no se abrió; el monto sale del titular del anuncio. No se sabe la fecha de cierre."
+  },
+  {
+   "id": "tr-qive",
+   "seccion": "breve",
+   "titulo": "Thomson Reuters compra la brasileña Qive",
+   "cuerpo": [
+    "Thomson Reuters firmó un acuerdo para comprar Qive, una plataforma brasileña de gestión de facturas electrónicas, para reforzar su negocio fiscal en Brasil. El anuncio del lunes no trascendió con precio en las fuentes consultadas."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-07",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.stocktitan.net/news/today",
+     "medio": "Stock Titan",
+     "titulo": "Thomson Reuters signs agreement to acquire Brazilian e-invoicing platform Qive",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "Sólo el titular del comunicado; no se abrió el texto.",
+   "seccion_destino": "empresas"
+  },
+  {
+   "id": "datology-ronda",
+   "seccion": "breve",
+   "titulo": "DatologyAI levanta US$ 100 millones",
+   "cuerpo": [
+    "DatologyAI, que selecciona y limpia los datos con los que se entrenan los modelos, consiguió US$ 100 millones en una ronda serie B que la valúa en US$ 1.000 millones. La encabezaron Bain Capital Ventures y New Enterprise Associates."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-07",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/",
+     "medio": "The Neuron",
+     "titulo": "Everything That Happened in AI Today, December 8",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    },
+    {
+     "url": "https://digestai.news/week/2026-W50",
+     "medio": "Digest AI",
+     "titulo": "AI news, week of 7 December 2026",
+     "fecha_publicacion": "2026-12-08",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "La nota original de Investing.com no se pudo abrir.",
+   "seccion_destino": "empresas"
+  },
+  {
+   "id": "accenture-americas",
+   "seccion": "breve",
+   "titulo": "Accenture cambia al jefe de su negocio en América",
+   "cuerpo": [
+    "Accenture nombró a Manish Sharma director ejecutivo para América, con efecto inmediato, tras la salida de John Walsh. Sharma conserva su cargo de director de estrategia."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-07",
+   "importancia": 1,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.stocktitan.net/news/today",
+     "medio": "Stock Titan",
+     "titulo": "Accenture appoints Manish Sharma CEO, Americas",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "Resumen del sitio; el comunicado no se abrió.",
+   "seccion_destino": "empresas"
+  },
+  {
+   "id": "wpp-publicidad-ia",
+   "seccion": "empresas",
+   "titulo": "La publicidad mundial crecerá 11% este año y la búsqueda con IA ya mueve miles de millones",
+   "bajada": "WPP Media subió su pronóstico y calcula que los avisos en buscadores generativos se duplicarán con creces en 2027.",
+   "cuerpo": [
+    "WPP Media, la división de medios del mayor grupo publicitario del mundo, elevó su pronóstico de crecimiento de la inversión publicitaria mundial para 2026 de 8,9% a 11%, sin contar la publicidad política de Estados Unidos, con lo que el mercado llegaría a US$ 1,3 billones. Según The Wall Street Journal, la IA explica buena parte de la mejora.",
+    "El informe dedica un capítulo a la publicidad en búsquedas generativas, como las respuestas de ChatGPT o los resúmenes de Google: estima que moverá US$ 9.800 millones este año, US$ 22.900 millones en 2027 y más de US$ 120.000 millones hacia 2030. En la misma línea, la directora financiera de OpenAI, Sarah Friar, contó que el ritmo anualizado de US$ 3.000 millones en avisos de ChatGPT que se citó la semana pasada salió de un solo día, el Cyber Monday. Son proyecciones de la industria, no datos auditados."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-07",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/",
+     "medio": "The Neuron (sobre WPP Media y WSJ)",
+     "titulo": "Everything That Happened in AI Today, December 8",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    },
+    {
+     "url": "https://ai.info/daily/2026-12-07",
+     "medio": "AI.info",
+     "titulo": "The Daily, Monday 7 December 2026",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "El informe de WPP Media y la nota del WSJ no se abrieron; las cifras vienen del resumen de The Neuron. Lo de Friar sale de un titular de AI.info."
+  },
+  {
+   "id": "godaddy-bonos",
+   "seccion": "breve",
+   "titulo": "GoDaddy sale a buscar US$ 2.000 millones en bonos convertibles",
+   "cuerpo": [
+    "GoDaddy, la empresa de dominios y alojamiento web, propuso colocar en forma privada US$ 1.200 millones en bonos convertibles a 2032 y US$ 800 millones a 2033, con opciones por hasta US$ 300 millones más."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-07",
+   "importancia": 1,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.stocktitan.net/news/today",
+     "medio": "Stock Titan",
+     "titulo": "GoDaddy announces proposed convertible senior notes offering",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "Resumen del sitio; el comunicado no se abrió.",
+   "seccion_destino": "empresas"
+  },
+  {
+   "id": "epam-dobkin",
+   "seccion": "breve",
+   "titulo": "El fundador de EPAM deja el directorio",
+   "cuerpo": [
+    "Arkadiy Dobkin, fundador de EPAM Systems, la empresa de servicios de software, dejará el directorio después de más de 33 años en la compañía, según anunció el lunes."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-07",
+   "importancia": 1,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.stocktitan.net/news/today",
+     "medio": "Stock Titan",
+     "titulo": "EPAM announces principal founder Arkadiy Dobkin to step down from board",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "Sólo el titular del comunicado; no se informó la fecha efectiva.",
+   "seccion_destino": "empresas"
+  },
+  {
+   "id": "pipedream-ataque",
+   "seccion": "tecnologia",
+   "titulo": "Pipedream apaga su servicio tras un robo de claves y Perplexity desconecta sus integraciones",
+   "bajada": "La plataforma que conecta agentes de IA con miles de aplicaciones sigue fuera de línea mientras revisa qué se llevó el atacante.",
+   "cuerpo": [
+    "Pipedream, una plataforma que conecta flujos de trabajo y agentes de IA con más de 3.000 aplicaciones, desconectó todo su servicio el 4 de diciembre después de detectar un ataque. Según la cronología de la empresa, el 2 el intruso entró a su entorno de desarrollo y copió parte del código; el 3 aprovechó una falla en las invitaciones a espacios de trabajo para meterse en algunos de ellos y sacar claves de API estáticas de un número limitado de clientes; el 4 hubo más intentos de acceso. También llegó a hacer llamadas a servicios de terceros en nombre de algunos usuarios.",
+    "El cliente más visible es Perplexity, cuyo agente Computer usa Pipedream para conectarse con otras herramientas. Desactivó esas integraciones y, según Dr. Web, confirmó que los atacantes llegaron a claves de Slack de un pequeño número de sus clientes; dice que no hay indicios de que se hayan afectado los permisos OAuth de los usuarios. Pipedream contrató peritos externos y al cierre seguía sin servicio.",
+    "La recomendación para quien haya usado Pipedream es renovar las claves de API fijas en el servicio que las emitió y revocar los permisos de acceso desde la aplicación conectada, no sólo desde Pipedream. El caso se suma a la advertencia que la agencia CISA hizo el 30 de noviembre sobre herramientas de ataque que se apoyan en agentes."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-05",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://ai.info/news/pipedream-offline-api-key-breach",
+     "medio": "AI.info",
+     "titulo": "Pipedream takes service offline after API key breach",
+     "fecha_publicacion": "2026-12-06",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    },
+    {
+     "url": "https://www.drweb.de/pipedream-angriff-api-schluessel/",
+     "medio": "Dr. Web",
+     "titulo": "Pipedream-Angriff: API-Schlüssel kompromittiert",
+     "fecha_publicacion": "2026-12-05",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "Hechos del 2 al 5/12. No se sabe cuántas cuentas fueron afectadas ni quién está detrás."
+  },
+  {
+   "id": "cerebras-scala-brasil",
+   "seccion": "tecnologia",
+   "titulo": "Cerebras instala en San Pablo su primer centro de inferencia de IA en Brasil",
+   "bajada": "Usará 32,5 megavatios del campus Tamboré de Scala Data Centers.",
+   "cuerpo": [
+    "La operadora brasileña Scala Data Centers alojará el primer despliegue de inferencia de IA de Cerebras en ese país: 32,5 megavatios de capacidad crítica en su campus Tamboré, en el área metropolitana de San Pablo. Lo anunciaron el lunes. En noviembre ya se había informado que Cerebras había alquilado más de 30 megavatios cerca de San Pablo.",
+    "Cerebras fabrica chips del tamaño de una oblea entera, pensados para responder rápido, y vende ese servicio a empresas como OpenAI. Para la región significa capacidad de cómputo de IA más cerca de los usuarios. No se informó fecha de puesta en marcha."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-07",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.stocktitan.net/news/today",
+     "medio": "Stock Titan",
+     "titulo": "Scala Data Centers to host Cerebras' first AI inference deployment in Brazil",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    },
+    {
+     "url": "https://www.remio.ai/es/post/cerebras-brazil-expansion-report-points-to-sao-paulo-es",
+     "medio": "Remio (sobre BNamericas)",
+     "titulo": "Cerebras en Brasil: un informe apunta a San Pablo",
+     "fecha_publicacion": "2026-11-17",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "El comunicado no se abrió; los datos salen del resumen de Stock Titan."
+  },
+  {
+   "id": "nyc-escuelas-google",
+   "seccion": "tecnologia",
+   "titulo": "Las escuelas de Nueva York apagan la IA del buscador de Google",
+   "cuerpo": [
+    "El sistema escolar de la ciudad de Nueva York desactivó las funciones de IA del buscador de Google en las computadoras que entrega a sus alumnos, informó el canciller escolar Kamar Samuels. Según la cobertura, Google no ofrece una versión del buscador sin IA, así que el distrito usó un recurso técnico que no quiso detallar, y estudia buscadores alternativos aunque depende mucho de Google Classroom. Los Ángeles, Chicago y el condado de Fairfax ya bloquean herramientas de IA de Google, y padres de ocho estados demandaron en Texas para sacar a Gemini de los productos educativos."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-07",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://digestai.news/story/nyc-schools-block-ai-features-in-google-search-amid-standoff-with-tech",
+     "medio": "Digest AI (sobre Chalkbeat y The City)",
+     "titulo": "NYC schools block AI features in Google Search amid standoff with tech",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "Una sola fuente secundaria; Google no fue citado."
+  },
+  {
+   "id": "google-georgia",
+   "seccion": "tecnologia",
+   "titulo": "Google construye un campus de centros de datos de US$ 17.000 millones en Georgia",
+   "cuerpo": [
+    "Google confirmó un campus de centros de datos de US$ 17.000 millones en el condado de Columbia, Georgia, sobre 1.360 hectáreas junto a la ruta I-20. Promete 450 puestos permanentes y miles en la construcción, que ya empezó y llevará años. Según la eléctrica Georgia Power, Google pagará la energía y la infraestructura que necesite. Suma US$ 1 millón para formar electricistas y US$ 7,5 millones para organizaciones locales. El condado todavía revisa reglas que podrían agregar límites de ruido."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-02",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://ai.info/news/google-17-billion-columbia-county-georgia-data-center",
+     "medio": "AI.info",
+     "titulo": "Google commits $17 billion to Columbia County, Georgia data center",
+     "fecha_publicacion": "2026-12-06",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "El anuncio de Google es del 2/12; se reportó el 6. 1.360 hectáreas es la conversión de 3.358 acres."
+  },
+  {
+   "id": "exyn-argentina",
+   "seccion": "breve",
+   "titulo": "Drones autónomos para Defensa",
+   "cuerpo": [
+    "La estadounidense Exyn Technologies anunció que ganó una licitación pública del Ministerio de Defensa argentino para proveer drones autónomos. El anuncio del lunes no detalla montos ni cantidades en las fuentes consultadas."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-07",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.stocktitan.net/news/today",
+     "medio": "Stock Titan",
+     "titulo": "Exyn Technologies wins public tender from Argentina's Ministry of Defense",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-08T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "Sólo el titular del comunicado; el Ministerio no lo informó en las fuentes consultadas.",
+   "seccion_destino": "tecnologia"
+  }
+ ],
+ "claude_tip": {
+  "titulo": "Elegí la subcarpeta del proyecto al abrir una sesión de Remote Control",
+  "donde": "Claude Code",
+  "origen": "Visto en los pedidos de la comunidad en el repositorio de Claude Code",
+  "texto": [
+   "Usuarios de Remote Control, que deja manejar desde claude.ai/code una sesión de Claude Code que corre en tu computadora, pedían publicar una carpeta madre y elegir después el proyecto. La versión 2.1.339, del 7 de diciembre, sumó un selector de carpetas al crear una sesión en la web.",
+   "Así alcanza con un servidor sobre «~/proyectos» para abrir sesiones en cualquier subcarpeta sin volver a la terminal. Ojo: Claude toca tus archivos reales y la computadora debe quedar prendida."
+  ],
+  "pasos": [
+   "Actualizá con «claude update» (hace falta la 2.1.339 o posterior).",
+   "En la carpeta que agrupa tus proyectos corré «claude rc».",
+   "En claude.ai/code, creá una sesión en esa máquina y elegí la subcarpeta.",
+   "Para varias a la vez, usá «claude rc --spawn worktree»: cada una tendrá su propia copia de git."
+  ],
+  "fuentes": [
+   {
+    "url": "https://github.com/anthropics/claude-code/releases",
+    "medio": "GitHub (Anthropic)",
+    "titulo": "Claude Code releases: v2.1.339",
+    "fecha_publicacion": "2026-12-07",
+    "consultado": "2026-12-08T06:15:00-03:00"
+   },
+   {
+    "url": "https://code.claude.com/docs/en/remote-control",
+    "medio": "Documentación de Claude Code",
+    "titulo": "Remote Control",
+    "fecha_publicacion": "2026-12-07",
+    "consultado": "2026-12-08T06:15:00-03:00"
+   }
+  ]
+ },
+ "glosario": [
+  {
+   "termino": "Esfera exótica",
+   "definicion": "Objeto que se deforma en una esfera de manera continua pero no suave.",
+   "nota_relacionada": "openai-poincare-4d"
+  },
+  {
+   "termino": "Tasa de error por palabra (WER)",
+   "definicion": "Porcentaje de palabras mal transcriptas, omitidas o agregadas.",
+   "nota_relacionada": "cohere-transcribe-2"
+  },
+  {
+   "termino": "Clave de API estática",
+   "definicion": "Contraseña fija para que un programa use un servicio; no vence sola.",
+   "nota_relacionada": "pipedream-ataque"
+  }
+ ],
+ "fe_de_erratas": []
+}

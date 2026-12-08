@@ -1,0 +1,106 @@
+{
+  "generado": "2026-12-08T09:08:50.109Z",
+  "edicion": {
+    "numero": 42,
+    "fecha": "2026-12-08",
+    "cierre": "2026-12-08T05:44:00-03:00",
+    "lugar": "Villa Urquiza, Buenos Aires",
+    "papel": "A4"
+  },
+  "ok": true,
+  "pasos": {
+    "esquema": {
+      "ok": true,
+      "errores": []
+    },
+    "contenido": {
+      "ok": true,
+      "errores": [],
+      "avisos": []
+    },
+    "ajuste": {
+      "cuerpos": [
+        8.5,
+        9,
+        8.5,
+        8.75
+      ],
+      "iteraciones": 4
+    },
+    "geometria": {
+      "paginas": 4,
+      "errores": [],
+      "avisos": []
+    },
+    "densidad": [
+      {
+        "pagina": 1,
+        "ocupacion": 0.805,
+        "mayor_rectangulo_vacio": 0.069,
+        "hueco_mm": {
+          "x": 129,
+          "y": 195,
+          "ancho": 57,
+          "alto": 62
+        },
+        "ok": true
+      },
+      {
+        "pagina": 2,
+        "ocupacion": 0.905,
+        "mayor_rectangulo_vacio": 0.027,
+        "hueco_mm": {
+          "x": 129,
+          "y": 248,
+          "ancho": 57,
+          "alto": 24
+        },
+        "ok": true
+      },
+      {
+        "pagina": 3,
+        "ocupacion": 0.922,
+        "mayor_rectangulo_vacio": 0.016,
+        "hueco_mm": {
+          "x": 129,
+          "y": 257,
+          "ancho": 57,
+          "alto": 14
+        },
+        "ok": true
+      },
+      {
+        "pagina": 4,
+        "ocupacion": 0.889,
+        "mayor_rectangulo_vacio": 0.023,
+        "hueco_mm": {
+          "x": 62,
+          "y": 252,
+          "ancho": 62,
+          "alto": 19
+        },
+        "ok": true
+      }
+    ],
+    "paginas": {
+      "esperadas": 4,
+      "renderizadas": 4,
+      "en_rango": true
+    },
+    "revision_visual": {
+      "estado": "aprobada",
+      "rubrica": "DE_VILLA_URQUIZA_AL_MUNDO.md §6",
+      "hallazgos": [
+        "Sin superposiciones, texto cortado ni huecos no intencionales en las cuatro páginas; títulos pegados a su texto; tabla de clima alineada; iconos visibles; encabezado, pie y número de página presentes."
+      ],
+      "correcciones": [
+        "Antes del PDF: se sacó la nota del Assure Act y se acortó el Claude Tip porque desbordaban la página 2; se acortaron glosario y principal por desbordes de la portada y de la columna de datos."
+      ],
+      "fecha": "2026-12-08T06:50:00-03:00"
+    },
+    "texto_pdf": {
+      "estado": "no_implementado"
+    }
+  },
+  "pdf": "/home/claude/midiario/ediciones/2026-12-08/De-Villa-Urquiza-al-Mundo-N42-2026-12-08.pdf"
+}

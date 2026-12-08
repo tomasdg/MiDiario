@@ -1,0 +1,40 @@
+{
+  "lugar": "Villa Urquiza",
+  "corte": "2026-12-08T09:20:00Z",
+  "fuente": "SMN vía La Nación (hoy) y La Derecha Diario (miércoles a viernes). MET Norway no respondió",
+  "dias": [
+    {
+      "fecha": "2026-12-08",
+      "codigo_wmo": 3,
+      "max": 27,
+      "min": 19,
+      "prob_precip": 10,
+      "viento_kmh": 22
+    },
+    {
+      "fecha": "2026-12-09",
+      "codigo_wmo": 63,
+      "max": 27,
+      "min": 21,
+      "prob_precip": 40
+    },
+    {
+      "fecha": "2026-12-10",
+      "codigo_wmo": 2,
+      "max": 29,
+      "min": 19,
+      "prob_precip": 0
+    },
+    {
+      "fecha": "2026-12-11",
+      "codigo_wmo": 3,
+      "max": 29,
+      "min": 22,
+      "prob_precip": 0
+    }
+  ],
+  "previos": [],
+  "cambio_brusco": "Chaparrones desde la madrugada del miércoles (SMN: hasta 40% a la tarde; Meteored da 70% de tormentas).",
+  "alertas": null,
+  "no_disponible": []
+}

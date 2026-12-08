@@ -67,7 +67,8 @@ export function verificarContenido(contenido, config) {
   let diasFinde = 0;
   for (let t = corteFin + 24 * 3600 * 1000; t <= cierre; t += 24 * 3600 * 1000) {
     const dia = new Date(t - 3 * 3600 * 1000).getUTCDay();
-    if (dia === 0 || dia === 6) diasFinde++;
+    const iso = new Date(t - 3 * 3600 * 1000).toISOString().slice(0, 10);
+    if (dia === 0 || dia === 6 || ((config.dolar && config.dolar.dias_sin_mercado) || []).includes(iso)) diasFinde++;
   }
   const limiteDolarMs = (36 + 24 * diasFinde) * 3600 * 1000;
   if (contenido.finanzas.dolar.length && cierre - corteFin > limiteDolarMs) errores.push({ tipo: 'dolar_corte_viejo', horas: Math.round((cierre - corteFin) / 3600000) });
