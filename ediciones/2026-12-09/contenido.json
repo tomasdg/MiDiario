@@ -1,0 +1,637 @@
+{
+ "edicion": {
+  "numero": 43,
+  "fecha": "2026-12-09",
+  "cierre": "2026-12-09T05:44:00-03:00",
+  "lugar": "Villa Urquiza, Buenos Aires",
+  "papel": "A4"
+ },
+ "finanzas": "@datos/finanzas.json",
+ "clima": "@datos/clima.json",
+ "portada": {
+  "principal": {
+   "id": "microsoft-ley-ia",
+   "seccion": "principal",
+   "titulo": "Microsoft le pide al Congreso una ley que permita frenar el lanzamiento de modelos de IA peligrosos",
+   "bajada": "Brad Smith propone cinco pasos, quiere la ley aprobada en el primer semestre de 2027 y escribe que la IA «se nos está yendo de las manos».",
+   "cuerpo": [
+    "Microsoft, socia histórica de OpenAI y uno de los mayores inversores en centros de datos para inteligencia artificial, pidió el martes 8 de diciembre que el gobierno de Estados Unidos tenga autoridad legal explícita para frenar o demorar el lanzamiento de los modelos más avanzados. Lo planteó su presidente, Brad Smith, en un artículo titulado «La seguridad de la IA no puede esperar», acompañado por un documento de 65 páginas. Le pide al Congreso una ley amplia, votada por ambos partidos, en el primer semestre de 2027.",
+    "La propuesta tiene cinco pasos. Primero, límites legales a las capacidades más peligrosas: Smith menciona la IA hecha para romper cifrados y la automejora autónoma con cómputo ilimitado, que no deberían quedar en manos de empresas privadas. Segundo, evaluaciones del gobierno a los modelos de frontera antes de salir, con poder para detenerlos. Tercero, que los proveedores de nube sepan quién usa los modelos y quién compra cómputo de alto riesgo. Cuarto, respuesta a incidentes: las empresas tendrían 72 horas para avisar a un organismo público de un incidente grave. Quinto, un acuerdo internacional que Smith compara con el Convenio de Chicago de 1944, que creó la Organización de Aviación Civil Internacional.",
+    "Las pruebas previas alcanzarían sólo a la «verdadera frontera»; los modelos de pesos abiertos quedarían afuera y se controlarían por el lado de la nube. El texto no dice qué organismo tendría la facultad de frenar un modelo, ni dónde empieza la frontera, ni qué sanciones habría: no es un proyecto de ley sino una lista de pedidos. Según el Financial Times, citado por The Next Web, la administración Trump se opone a regular la IA.",
+    "El pedido llega en una semana cargada de propuestas de freno. El lunes, la senadora demócrata Elissa Slotkin pidió una pausa temporal al desarrollo de modelos de frontera y a la construcción de centros de datos. Y el fin de semana Dario Amodei, jefe de Anthropic, escribió que apoyaría una pausa global y verificable sólo si incluye a China, aunque cree que las chances de lograrla son «muy bajas». Para Argentina no hay efecto directo, pero las reglas que fije Washington terminarán marcando qué modelos llegan y cuándo."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-08",
+   "importancia": 5,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://thenextweb.com/news/microsoft-ai-safety-law-halt-frontier-models-brad-smith",
+     "medio": "The Next Web",
+     "titulo": "Microsoft asks Congress for power to halt dangerous AI model releases",
+     "fecha_publicacion": "2026-12-08",
+     "consultado": "2026-12-09T05:55:00-03:00"
+    },
+    {
+     "url": "https://aiweekly.co/alerts/microsofts-brad-smith-pushes-ai-safety-law-by-mid-2027",
+     "medio": "AI Weekly",
+     "titulo": "Microsoft's Brad Smith Pushes AI Safety Law by Mid-2027",
+     "fecha_publicacion": "2026-12-08",
+     "consultado": "2026-12-09T05:55:00-03:00"
+    },
+    {
+     "url": "https://explainx.ai/blog/microsoft-brad-smith-ai-safety-cant-wait-congress-first-half-2027-five-steps-december-2026",
+     "medio": "explainx.ai",
+     "titulo": "Microsoft Asks Congress for an AI Safety Law in 2027: Brad Smith's Five Steps",
+     "fecha_publicacion": "2026-12-08",
+     "consultado": "2026-12-09T05:55:00-03:00"
+    },
+    {
+     "url": "https://thenextweb.com/news/amodei-global-ai-pause-only-if-china-joins",
+     "medio": "The Next Web",
+     "titulo": "Anthropic's Dario Amodei backs a global AI pause, but only if China joins",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-09T05:55:00-03:00"
+    }
+   ],
+   "incertidumbres": "Los detalles salen de tres coberturas del artículo de Microsoft; el original en blogs.microsoft.com no se abrió y las coberturas dan dos direcciones distintas para él."
+  },
+  "secundarias": [
+   {
+    "titulo": "Contexto que viaja",
+    "resumen": "OpenAI, Microsoft, Nvidia y Notion se comprometen a que instrucciones y skills pasen de un agente a otro; Anthropic y Google no firmaron.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Más proyectos, igual papers",
+    "resumen": "En un ensayo de Anthropic con 960 investigadores, Claude Code hizo arrancar 14% más proyectos sin sumar artículos presentados.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Nano Banana 3",
+    "resumen": "El nuevo modelo de imágenes de Google separa capas, cambia colores por código y exporta con fondo transparente.",
+    "pagina": 2
+   },
+   {
+    "titulo": "El Times contra Grok",
+    "resumen": "Demanda a la empresa de IA de SpaceX por entrenar con sus artículos y pide destruir los modelos del chatbot.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Synopsys, en récord",
+    "resumen": "Facturó US$ 9.774 millones en el año, 39% más con Ansys, y proyecta hasta US$ 11.200 millones para 2027.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Parche gigante",
+    "resumen": "Microsoft corrige 1.329 fallas en diciembre, pero la de Exchange que ya se explota sigue dependiendo de una mitigación.",
+    "pagina": 4
+   },
+   {
+    "titulo": "Hienas a la caza",
+    "resumen": "Agentes de IA de Microsoft hallaron 225 fallas nuevas en Windows, aunque menos de un cuarto de sus alertas fue real.",
+    "pagina": 4
+   }
+  ],
+  "agenda": [
+   {
+    "cuando": "hoy 9 dic",
+    "texto": "Vuelve el mercado de cambios a las 10, tras el fin de semana largo."
+   },
+   {
+    "cuando": "11 dic",
+    "texto": "Anthropic entraría al Russell 1000 después del cierre."
+   },
+   {
+    "cuando": "14 dic",
+    "texto": "Cierra el sitio aparte de Claude Design."
+   },
+   {
+    "cuando": "17 dic",
+    "texto": "Claude Desktop deja de aceptar cuatro ajustes de administración."
+   },
+   {
+    "cuando": "21 dic",
+    "texto": "Anthropic se suma al Nasdaq-100."
+   },
+   {
+    "cuando": "1T 2027",
+    "texto": "D-Wave prevé cerrar la compra de Davidson."
+   },
+   {
+    "cuando": "1S 2027",
+    "texto": "Plazo que Microsoft le pide al Congreso para una ley de seguridad de IA."
+   }
+  ],
+  "llamadas": [
+   {
+    "etiqueta": "Claude Tips",
+    "texto": "Autorizá «mv» si Claude Code trabaja solo.",
+    "pagina": 2
+   },
+   {
+    "etiqueta": "Empresas",
+    "texto": "El Times va contra Grok.",
+    "pagina": 3
+   },
+   {
+    "etiqueta": "Tecnología",
+    "texto": "Un parche récord de Microsoft.",
+    "pagina": 4
+   },
+   {
+    "etiqueta": "Hoy",
+    "texto": "27° y lluvias; mañana, 29° y nubes.",
+    "pagina": 4
+   }
+  ],
+  "dato_del_dia": {
+   "etiqueta": "La cifra del día",
+   "titulo": "1.329",
+   "texto": "Las vulnerabilidades que Microsoft corrigió en su actualización de diciembre, la más grande de su historia; 107 son críticas."
+  }
+ },
+ "notas": [
+  {
+   "id": "contexto-interoperable",
+   "seccion": "ia",
+   "titulo": "OpenAI, Microsoft, Nvidia y Notion se comprometen a que el contexto de un agente pueda pasar a otro",
+   "bajada": "Una carta conjunta toma como base MCP, AGENTS.md y las Agent Skills; las memorias y el historial de cada usuario pueden seguir siendo privados.",
+   "cuerpo": [
+    "OpenAI, Microsoft, Nvidia y Notion firmaron el lunes 7 una carta pública, «Interoperable Context», en la que se comprometen a ampliar los estándares que permiten llevar el contexto de trabajo de un agente de IA a otro. Por contexto entienden documentos, instrucciones, habilidades (skills) y complementos: lo que hace falta para que un asistente sepa cómo trabaja un equipo. La idea, según la carta, es que la gente pueda «cambiar de herramienta cuando cambian sus necesidades».",
+    "La base son estándares que ya existen: MCP, el protocolo para conectar modelos con datos y herramientas; AGENTS.md, el archivo de instrucciones para agentes de programación; y los formatos Agent Skills y Agent Plugins. Las firmantes se comprometen a adoptarlos, extenderlos y escribir otros juntas donde no haya. Bloomberg informó primero la iniciativa.",
+    "Hay dos límites. Las conversaciones, las memorias y la personalización de cada agente «pueden» quedar privadas, y cada empresa puede reservarse detalles de sus modelos. Y faltan nombres: Anthropic, que creó MCP y el formato de skills, no firmó, y Google tampoco. El grupo invita a sumarse por correo. Por ahora es un compromiso, no una especificación terminada."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-07",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://thenextweb.com/news/interoperable-context-letter-ai-agent-memories-private",
+     "medio": "The Next Web",
+     "titulo": "OpenAI, Microsoft and Nvidia's letter lets AI memories stay private",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-09T05:55:00-03:00"
+    },
+    {
+     "url": "https://www.unite.ai/openai-commits-to-interoperable-context-standards-for-ai-agents/",
+     "medio": "Unite.AI",
+     "titulo": "OpenAI, Microsoft, NVIDIA and Notion Commit to Interoperable Agent Context",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-09T05:55:00-03:00"
+    }
+   ],
+   "incertidumbres": "La carta original (interoperable-context.org) no se pudo abrir; los datos vienen de dos coberturas coincidentes."
+  },
+  {
+   "id": "anthropic-ensayo-claude-code",
+   "seccion": "ia",
+   "titulo": "Un ensayo de Anthropic con 960 investigadores: Claude Code hizo arrancar más proyectos, no escribir más papers",
+   "bajada": "Quienes recibieron Claude Max gratis empezaron 14% más trabajos empíricos, pero a los seis meses no presentaron más artículos.",
+   "cuerpo": [
+    "Anthropic publicó el lunes 7 lo que describe como la primera evaluación aleatorizada de cómo el acceso sostenido a una herramienta de IA cambia el trabajo de los investigadores. Reclutó 1.208 científicos sociales cuantitativos, descartó a 248 que ya usaban agentes de programación y sorteó a los 960 restantes: 400 recibieron dos meses gratis de Claude Max, con Claude Code, desde marzo; 560 quedaron como grupo de control.",
+    "El grupo tratado empezó 14% más proyectos empíricos y usó más la IA para limpiar datos (34% contra 25%) y hacer pruebas de robustez (39% contra 28%). Pero seis meses después no había presentado más papers que el de control, y un evaluador automático puntuó sus trabajos apenas 0,02 desvíos estándar arriba, una diferencia no significativa. Los que ya usaban estas herramientas antes del ensayo produjeron 27% más artículos, aunque los autores aclaran que eso no se puede atribuir a la herramienta. Al terminar la prueba, 31% de los tratados pagó la suscripción, contra 14% del control."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-07",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://aiweekly.co/alerts/anthropic-rct-claude-code-raises-project-starts-14-not-papers",
+     "medio": "AI Weekly",
+     "titulo": "Anthropic RCT: Claude Code Raises Project Starts 14%, Not Papers",
+     "fecha_publicacion": "2026-12-08",
+     "consultado": "2026-12-09T05:55:00-03:00"
+    }
+   ],
+   "incertidumbres": "Las cifras salen del resumen de AI Weekly; el estudio original (anthropic.com/research/social-science-rct) no se pudo abrir."
+  },
+  {
+   "id": "nano-banana-3",
+   "seccion": "ia",
+   "titulo": "Google lanza Nano Banana 3: capas, colores por código y fondos transparentes",
+   "bajada": "El nuevo modelo de imágenes llega desde hoy a Gemini, al buscador y a la API paga.",
+   "cuerpo": [
+    "Google presentó el martes 8 Nano Banana 3, su nuevo modelo para generar y editar imágenes. Permite aislar un objeto tocándolo, dibujando o escribiendo; separar una imagen en capas (fondo, objetos y texto); cambiar colores con códigos hexadecimales; pedir el texto en una tipografía por nombre y exportar con fondo transparente. En la API y en Google Flow también entrega SVG, un formato vectorial con texto editable. Genera a 1K y 2K y amplía hasta 4K y 8K.",
+    "Está disponible para todos los usuarios de la app de Gemini, el buscador y Gemini Notebook; los abonados a AI Pro y Ultra lo tienen además en Docs, Slides, Drive y Google Pics. Para desarrolladores, llega a la API de Gemini en el plan pago y a AI Studio. Cada imagen lleva la marca de agua SynthID y credenciales C2PA, que indican su origen. Google no publicó precios por imagen ni benchmarks comparativos en el anuncio, y aclara que algunas funciones son sólo para mayores de 18 años."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-08",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+     "medio": "Google (blog oficial)",
+     "titulo": "Nano Banana 3 brings precise creative control to your images",
+     "fecha_publicacion": "2026-12-08",
+     "consultado": "2026-12-09T05:55:00-03:00"
+    }
+   ],
+   "incertidumbres": "Fuente única, pero primaria. Google no informó precio por imagen ni disponibilidad específica por país."
+  },
+  {
+   "id": "slotkin-pausa",
+   "seccion": "ia",
+   "titulo": "La senadora Slotkin propone pausar la IA de frontera y cobrar hasta 10% de los ingresos a las empresas",
+   "bajada": "Su plan suma una agencia de seguridad, un comité del Congreso al estilo del de energía atómica y un derecho a hablar con una persona.",
+   "cuerpo": [
+    "La senadora demócrata Elissa Slotkin, de Michigan, presentó el lunes 7 un plan sobre IA que pide una pausa temporal en tres frentes: el desarrollo de modelos de frontera y la automejora recursiva, la construcción de centros de datos hasta que cada estado tenga sus resguardos, y la venta a China de los chips de IA más potentes. Propone una agencia independiente que pruebe los modelos antes de salir y que las empresas respondan por los daños de sus productos.",
+    "También plantea un impuesto de hasta 10% de los ingresos de las empresas de IA para un fondo de capacitación laboral, un comité bicameral inspirado en el de Energía Atómica de 1946 y una «carta de derechos» con el derecho a hablar con una persona en la atención al cliente. Citó que en noviembre se anunciaron casi 21.000 despidos atribuidos a la IA, contra 1.265 en octubre. No es un proyecto de ley y no representa una postura de todo su partido."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-07",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.michiganpublic.org/politics-government/2026-12-07/elissa-slotkin-ai-moratorium",
+     "medio": "Michigan Public",
+     "titulo": "US Sen. Elissa Slotkin calls for moratorium on advanced AI projects",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-09T05:55:00-03:00"
+    },
+    {
+     "url": "https://www.ibtimes.co.uk/elissa-slotkin-ai-revenue-tax-workforce-fund-1837155",
+     "medio": "International Business Times UK",
+     "titulo": "Senator Elissa Slotkin Wants AI Firms To Pay up to 10% of Revenue",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-09T05:55:00-03:00"
+    }
+   ],
+   "incertidumbres": "Michigan Public no da la tasa del impuesto; el 10% sale de IBTimes, sobre una entrevista con TIME."
+  },
+  {
+   "id": "nyt-spacexsi",
+   "seccion": "empresas",
+   "titulo": "The New York Times demanda a la empresa de IA de SpaceX y pide destruir los modelos de Grok",
+   "bajada": "Acusa a SpaceX Super Intelligence de entrenar a Grok con sus artículos y de hacer que el chatbot los recite casi textuales.",
+   "cuerpo": [
+    "The New York Times presentó el lunes 7 una demanda por violación de derechos de autor contra SpaceX Super Intelligence (SpaceXSI), la unidad de inteligencia artificial de SpaceX que desarrolla el chatbot Grok. La causa quedó en el tribunal federal del Distrito Norte de California, en San Francisco. Según la demanda, Grok «recita contenido del Times textualmente, lo resume de cerca e imita su estilo».",
+    "El diario invoca dos normas: la ley de derechos de autor y la de derechos de autor digitales (DMCA), por haber quitado de sus textos la información que identifica al titular. Pide daños sin cifra precisa, aunque la cobertura habla de miles de millones de dólares; la entrega de las ganancias obtenidas; una orden que prohíba seguir usando sus textos; y la destrucción de los modelos de Grok y de los datos de entrenamiento que los contengan. Pide juicio por jurado.",
+    "El Times dice tener más de 10 millones de obras registradas, publicar unas 350 piezas originales por día y contar con 13,8 millones de suscriptores. Sostiene que el repositorio Common Crawl, usado para entrenar modelos, contiene al menos 16 millones de registros suyos. Es la primera demanda de un medio estadounidense contra SpaceXSI por entrenamiento de IA; el diario mantiene otra contra OpenAI y Microsoft desde 2023. SpaceX no había respondido al cierre de las coberturas."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-07",
+   "importancia": 5,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://medianama.com/2026/12/223-new-york-times-spacex-copyright-infringement-grok",
+     "medio": "MediaNama",
+     "titulo": "The New York Times sues SpaceX over alleged copyright infringement by Grok",
+     "fecha_publicacion": "2026-12-09",
+     "consultado": "2026-12-09T05:55:00-03:00"
+    },
+    {
+     "url": "https://finance.yahoo.com/technology/ai/articles/nyt-sues-spacexsi-over-grok-073541898.html",
+     "medio": "Yahoo Finance (Investing.com)",
+     "titulo": "NYT sues SpaceXSI over Grok, seeks billions for alleged copyright infringement",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-09T05:55:00-03:00"
+    }
+   ],
+   "incertidumbres": "El monto reclamado no figura como cifra exacta; «miles de millones» es la descripción de Investing.com."
+  },
+  {
+   "id": "synopsys-resultados",
+   "seccion": "empresas",
+   "titulo": "Synopsys cierra un año récord con Ansys y espera vender US$ 11.150 millones en 2027",
+   "bajada": "En el cuarto trimestre facturó US$ 2.612 millones, 16% más, y ganó US$ 4,42 por acción ajustada, arriba de lo esperado.",
+   "cuerpo": [
+    "Synopsys, la mayor fabricante de software para diseñar chips, presentó el martes 8 sus resultados del cuarto trimestre fiscal, cerrado el 31 de octubre. Los ingresos fueron US$ 2.612 millones, contra US$ 2.255 millones un año antes. La ganancia ajustada por acción fue US$ 4,42, frente a US$ 4,12 que esperaban los analistas; con normas contables estándar (GAAP) fue de US$ 0,84, por los costos de la compra de Ansys.",
+    "En todo el año fiscal facturó US$ 9.774 millones, 39% más, de los cuales US$ 3.030 millones aportó Ansys, la empresa de simulación que compró en 2025. La cartera de contratos firmados llegó a un récord de unos US$ 14.000 millones, más de US$ 3.000 millones arriba del trimestre anterior. El flujo de caja libre fue de US$ 3.036 millones.",
+    "Para el año fiscal 2027 proyecta ingresos de entre US$ 11.100 y 11.200 millones y una ganancia ajustada de US$ 19,04 a 19,12 por acción. El presidente ejecutivo, Sassine Ghazi, dijo que la empresa quedó posicionada para la «transformación de la ingeniería por la IA»."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-08",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/0000883241/000119312526491035/d165275dex991.htm",
+     "medio": "Synopsys (SEC, 8-K)",
+     "titulo": "Synopsys Posts Financial Results for Fourth Quarter and Fiscal Year 2026",
+     "fecha_publicacion": "2026-12-08",
+     "consultado": "2026-12-09T05:55:00-03:00"
+    },
+    {
+     "url": "https://www.everhint.com/earnings-hints-reports-december-08-2026-evening-update-last-24-hours-pacific-time/",
+     "medio": "EverHint",
+     "titulo": "Earnings Hints & Reports — December 08, 2026",
+     "fecha_publicacion": "2026-12-08",
+     "consultado": "2026-12-09T05:55:00-03:00"
+    }
+   ],
+   "incertidumbres": "La estimación de los analistas (US$ 4,12) sale de EverHint y TipRanks; las cifras propias, del comunicado ante la SEC."
+  },
+  {
+   "id": "zeta-tealium",
+   "seccion": "empresas",
+   "titulo": "Zeta Global cierra la compra de Tealium por US$ 525 millones",
+   "bajada": "Paga US$ 175 millones en efectivo y el resto en acciones, con hasta US$ 200 millones más atados a metas.",
+   "cuerpo": [
+    "Zeta Global, empresa de software de marketing basado en datos, informó el martes 8 ante la SEC que completó la compra de Tealium, especialista en plataformas de datos de clientes. El precio es de US$ 525 millones: US$ 175 millones en efectivo y unos 10,2 millones de acciones de Zeta por US$ 350 millones. Además habrá un pago contingente de hasta US$ 200 millones en acciones si se cumplen metas de ingresos y rentabilidad entre 2027 y 2029.",
+    "Tealium suma unos US$ 170 millones de ingresos, en su mayoría recurrentes. Zeta espera que la compra mejore sus resultados desde el primer día y prevé integrarla en 12 meses; repartirá US$ 40 millones en acciones por desempeño entre hasta 150 empleados de Tealium."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-08",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://secwatch.observer/filing/0001193125-26-491004",
+     "medio": "SecWatch (sobre 8-K de Zeta en la SEC)",
+     "titulo": "Zeta closes $525M Tealium acquisition",
+     "fecha_publicacion": "2026-12-08",
+     "consultado": "2026-12-09T05:55:00-03:00"
+    }
+   ],
+   "incertidumbres": "Los datos salen del resumen automático de SecWatch sobre el formulario 8-K; el documento de la SEC no se abrió directamente."
+  },
+  {
+   "id": "dwave-davidson",
+   "seccion": "empresas",
+   "titulo": "D-Wave compra Davidson Technologies, contratista de defensa de Alabama",
+   "bajada": "La empresa de computación cuántica suma una firma que factura más de US$ 100 millones; no informó el precio.",
+   "cuerpo": [
+    "D-Wave Quantum, la fabricante de computadoras cuánticas de recocido, comunicó el martes 8 que firmó el 4 de diciembre un acuerdo para comprar Davidson Technologies, de Huntsville, Alabama, que trabaja para el Departamento de Defensa, la comunidad de inteligencia y la industria aeroespacial. Davidson factura más de US$ 100 millones en 2026 y tiene ganancia operativa positiva. El cierre se espera para el primer trimestre de 2027.",
+    "Las dos empresas trabajan juntas desde 2022 y una computadora Advantage2 de D-Wave funciona en la sede de Davidson desde noviembre de 2025. Con la compra, D-Wave gana personal con autorización de seguridad para contratos militares. El precio no figura en la presentación."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-08",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://secwatch.observer/filing/0001907982-26-000194",
+     "medio": "SecWatch (sobre 8-K de D-Wave en la SEC)",
+     "titulo": "D-Wave to acquire Davidson Technologies",
+     "fecha_publicacion": "2026-12-08",
+     "consultado": "2026-12-09T05:55:00-03:00"
+    }
+   ],
+   "incertidumbres": "Resumen automático de SecWatch sobre el 8-K; el precio no aparece en lo consultado."
+  },
+  {
+   "id": "blue-origin-ronda",
+   "seccion": "empresas",
+   "titulo": "Blue Origin consigue más de US$ 10.000 millones en su primera ronda externa y vale US$ 140.000 millones",
+   "bajada": "Entran Coatue, Amazon, Nvidia y OpenAI; la plata irá a más lanzamientos y a constelaciones para centros de datos en órbita.",
+   "cuerpo": [
+    "Blue Origin, la empresa espacial de Jeff Bezos, cerró su primera ronda de inversión con capital de terceros: más de US$ 10.000 millones a una valuación de US$ 140.000 millones, según CNBC. La encabezaron el propio Bezos, con US$ 2.000 millones, y el fondo Coatue, con unos US$ 4.000 millones. Participan Amazon, Nvidia, OpenAI, Accel, Fidelity, Goldman Sachs y JPMorgan.",
+    "El dinero irá a lanzar con más frecuencia el cohete New Glenn y a sus constelaciones TerraWave, de 5.408 satélites, y Project Sunrise, de 51.600, pensada para centros de datos de IA en órbita y todavía pendiente de aprobación. La presencia de Nvidia y OpenAI muestra cuánto pesa esa apuesta."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-07",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://aiweekly.co/alerts/blue-origin-raises-10b-at-140b-in-first-outside-round",
+     "medio": "AI Weekly (sobre CNBC)",
+     "titulo": "Blue Origin Raises $10B+ at $140B in First Outside Round",
+     "fecha_publicacion": "2026-12-08",
+     "consultado": "2026-12-09T05:55:00-03:00"
+    }
+   ],
+   "incertidumbres": "La nota de CNBC no se pudo abrir. Las fuentes difieren sobre cuánto puso Bezos en total desde la fundación (más de US$ 28.000 millones o US$ 30.000 a 32.000 millones)."
+  },
+  {
+   "id": "viktor-serie-b",
+   "seccion": "empresas",
+   "titulo": "Viktor, el «empleado» de IA que vive en Slack, levanta US$ 100 millones y vale US$ 2.000 millones",
+   "bajada": "La ronda la lidera DST Global, siete meses después de una Serie A de US$ 75 millones.",
+   "cuerpo": [
+    "Viktor, una empresa con base en Varsovia que vende un agente de IA que trabaja como un compañero más dentro de Slack y Teams, levantó el lunes 7 una Serie B de US$ 100 millones a una valuación de US$ 2.000 millones. La lideró DST Global, con Accel, Balderton y otros fondos. En mayo había levantado US$ 75 millones.",
+    "La empresa dice que llegó a US$ 50 millones de ingresos anualizados en septiembre, siete meses después de lanzar, con más de 80.000 equipos registrados y poco más de 50 empleados. Con el dinero lanza Viktor Jobs, para encargar trabajos más largos y autónomos."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-07",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://thenextweb.com/news/viktor-ai-employee-100m-series-b-2b-valuation-dst-global",
+     "medio": "The Next Web",
+     "titulo": "viktor.com raises $100M at a $2B valuation and launches Viktor Jobs",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-09T05:55:00-03:00"
+    },
+    {
+     "url": "https://siliconangle.com/2026/12/07/ai-employee-startup-viktor-bags-100m-in-fresh-funding/",
+     "medio": "SiliconANGLE",
+     "titulo": "AI employee startup Viktor bags $100M in fresh funding",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-09T05:55:00-03:00"
+    }
+   ],
+   "incertidumbres": "Las cifras de ingresos y usuarios son de la empresa."
+  },
+  {
+   "id": "patch-tuesday-dic",
+   "seccion": "tecnologia",
+   "titulo": "Microsoft corrige 1.329 fallas en un mes récord, pero la de Exchange que ya atacan sigue sin arreglo completo",
+   "bajada": "El último parche del año incluye 107 fallas críticas y dos ya explotadas; para Exchange hay que seguir usando la mitigación de emergencia.",
+   "cuerpo": [
+    "Microsoft publicó el martes 8 su actualización de seguridad de diciembre, la más grande que se recuerde: 1.329 vulnerabilidades, de las cuales 107 son críticas y 79 permiten ejecutar código a distancia. Otros contadores dan cifras algo distintas según qué entradas incluyen.",
+    "Dos fallas ya se explotaban. La CVE-2026-145693, de Outlook en la web en Exchange Server Subscription Edition (gravedad 9,3), entró el 7 al catálogo de fallas explotadas de la agencia estadounidense CISA; según Daily CyberSecurity, la actualización no la corrige y hay que mantener la mitigación de emergencia. La otra, en Azure API Management Classic (9,8), ya estaba cerrada del lado de Microsoft, pero los clientes expuestos deben cambiar sus credenciales. Para Windows 11, el paquete es el KB5135566."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-08",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://securityonline.info/december-2026-patch-tuesday/",
+     "medio": "Daily CyberSecurity",
+     "titulo": "Microsoft Dec 2026 Update Fixes 1,329 Flaws",
+     "fecha_publicacion": "2026-12-08",
+     "consultado": "2026-12-09T05:55:00-03:00"
+    },
+    {
+     "url": "https://startupfortune.com/microsofts-record-patch-tuesday-leaves-an-exploited-exchange-flaw-without-a-full-fix/",
+     "medio": "Startup Fortune",
+     "titulo": "Microsoft's record Patch Tuesday leaves an exploited Exchange flaw without a full fix",
+     "fecha_publicacion": "2026-12-09",
+     "consultado": "2026-12-09T05:55:00-03:00"
+    }
+   ],
+   "incertidumbres": "BleepingComputer, que daba 1.541 fallas y cuatro de día cero, no se pudo abrir; según Startup Fortune ese medio informa que sí salió un arreglo formal para la falla de Exchange."
+  },
+  {
+   "id": "microsoft-hyenas",
+   "seccion": "tecnologia",
+   "titulo": "Los agentes «Hyenas» de Microsoft encontraron 225 fallas nuevas en Windows",
+   "bajada": "El sistema, hecho con dos universidades, registró 266 vulnerabilidades; tres de cada cuatro graves o críticas.",
+   "cuerpo": [
+    "Microsoft, junto con la Universidad Estatal de Arizona y la de California en San Diego, describió Hyenas, un sistema de agentes de IA que revisa código dentro de su cadena de compilación. Elige hasta cinco especialistas de una biblioteca de 151 y un agente «probador» escribe y repite pruebas de concepto. Encontró 266 vulnerabilidades en Windows, el núcleo de Linux y proyectos abiertos, 225 de ellas nuevas en Windows; 196 (73,7%) fueron calificadas críticas o altas. Todas están corregidas.",
+    "Dos permitían ejecutar código sin autenticarse, en tcpip.sys y en el módulo de IKEv2. Los agentes usan GPT-5.4 y Claude 4.6. La precisión es baja: detectó 60,7% de 294 fallas conocidas, pero sólo 22,9% de sus reportes resultó real. Cada corrida cuesta unos US$ 4.718."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-08",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://aiweekly.co/alerts/microsoft-hyenas-agents-log-225-new-windows-cves-in-build-pipeline",
+     "medio": "AI Weekly (sobre Help Net Security)",
+     "titulo": "Microsoft Hyenas agents log 225 new Windows CVEs in build pipeline",
+     "fecha_publicacion": "2026-12-08",
+     "consultado": "2026-12-09T05:55:00-03:00"
+    }
+   ],
+   "incertidumbres": "La nota de Help Net Security no se pudo abrir; los datos vienen del resumen de AI Weekly."
+  },
+  {
+   "id": "apple-watch-escucha",
+   "seccion": "tecnologia",
+   "titulo": "New Hampshire revisa las funciones del Apple Watch que escuchan todo el día",
+   "bajada": "Live Rewind y Siri Recap, todavía en beta, grabaron conversaciones de las que el usuario no participaba.",
+   "cuerpo": [
+    "La unidad de privacidad del Departamento de Justicia de New Hampshire revisa dos funciones en beta del Apple Watch Series 12 y Ultra 4, según 404 Media. Live Rewind transcribe los últimos 15 segundos con una doble pulsación; Siri Recap resume el día sin identificar quién habla. En pruebas registraron charlas ajenas al usuario. La fiscalía de Illinois pidió a los consumidores que presenten quejas."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-07",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://aiweekly.co/alerts/apple-watchs-always-listening-ai-draws-state-ag-scrutiny",
+     "medio": "AI Weekly (sobre 404 Media)",
+     "titulo": "Apple Watch's Always-Listening AI Draws State AG Scrutiny",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-09T05:55:00-03:00"
+    }
+   ],
+   "incertidumbres": "La nota original de 404 Media no se pudo abrir."
+  },
+  {
+   "id": "grok-build-multijugador",
+   "seccion": "tecnologia",
+   "titulo": "Grok Build, el ex Cursor, deja que un equipo entero guíe al mismo agente desde Slack o Jira",
+   "bajada": "Los agentes en la nube pasan a cuentas de servicio del equipo y cualquiera con acceso al repositorio puede corregirles el rumbo.",
+   "cuerpo": [
+    "Grok Build, el editor de código que hasta hace dos semanas se llamaba Cursor, hizo «multijugador» a sus agentes en la nube el lunes 7. Mencionando «@Build» en Slack o Teams, o «@cursor» en GitHub, varios compañeros pueden sumar contexto o corregir a un agente en marcha; también desde Linear y Jira. Corren con cuentas de servicio del equipo y el costo va a quien lo guía."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-07",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://cursor.com/changelog/multiplayer-slack",
+     "medio": "Grok Build (registro de cambios)",
+     "titulo": "Multiplayer Agents Everywhere you Work",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-09T05:55:00-03:00"
+    },
+    {
+     "url": "https://aiweekly.co/alerts/grok-build-opens-multiplayer-cloud-agents-across-slack-and-jira",
+     "medio": "AI Weekly",
+     "titulo": "Grok Build opens multiplayer cloud agents across Slack and Jira",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-09T05:55:00-03:00"
+    }
+   ],
+   "incertidumbres": ""
+  },
+  {
+   "id": "meta-muse-ue",
+   "seccion": "tecnologia",
+   "titulo": "Meta lleva su agente Muse a la Unión Europea",
+   "bajada": "Es gratis con límites, para mayores de 18 años, y llegó dos semanas después que al Reino Unido.",
+   "cuerpo": [
+    "Meta habilitó el lunes 7 en la Unión Europea a Muse, su agente personal que reserva viajes, maneja correo y calendario, completa formularios y reclama reembolsos. Funciona en iOS, Android y la web y debe pedir permiso antes de enviar mensajes o confirmar compras. Es gratis con límites; los planes pagos europeos aún no tienen precio."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-07",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://9to5mac.com/2026/12/07/metas-muse-ai-agent-expands-to-the-eu-following-us-charm-hardware-release/",
+     "medio": "9to5Mac",
+     "titulo": "Meta just expanded its Muse AI agent",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-09T05:55:00-03:00"
+    },
+    {
+     "url": "https://next.ink/272591/meta-lance-son-agent-ia-muse-en-europe/",
+     "medio": "Next",
+     "titulo": "Meta lance son agent IA Muse en Europe",
+     "fecha_publicacion": "2026-12-07",
+     "consultado": "2026-12-09T05:55:00-03:00"
+    }
+   ],
+   "incertidumbres": "Ninguna fuente lista los países ni dice si llegará a América Latina."
+  }
+ ],
+ "claude_tip": {
+  "titulo": "Autorizá «mv» si dejás a Claude Code trabajando solo",
+  "donde": "Claude Code",
+  "origen": "Visto en las notas de la versión 2.1.340 que difundió la comunidad",
+  "texto": [
+   "Desde la versión 2.1.340, del 8 de diciembre, el modo que acepta ediciones sin preguntar ya no deja pasar los comandos «mv»: pide permiso antes de cada uno. En las corridas sin pantalla, en segundo plano o programadas, donde nadie contesta, el movimiento de archivos queda trabado salvo que haya una regla que lo autorice.",
+   "Si tenés tareas programadas que ordenan o renombran archivos, conviene agregar la regla antes de que fallen en silencio. Ojo: «mv» puede pisar un archivo existente; si podés, acotá la regla a una carpeta."
+  ],
+  "pasos": [
+   "Actualizá con «claude update» y revisá la versión con «claude --version».",
+   "En «.claude/settings.json» del proyecto agregá a «permissions.allow» la regla «Bash(mv *)».",
+   "Si alcanza con una carpeta, acotala: por ejemplo, «Bash(mv informes/*)».",
+   "Probá la tarea con «claude -p» y fijate que no se detenga a pedir permiso."
+  ],
+  "fuentes": [
+   {
+    "url": "https://freedom.tech/posts/2026-12-08-claude-code-2-1-340/",
+    "medio": "Freedom Tech",
+    "titulo": "Claude Code 2.1.340",
+    "fecha_publicacion": "2026-12-08",
+    "consultado": "2026-12-09T05:55:00-03:00"
+   },
+   {
+    "url": "https://daily.rclabs.in/i/claude-code-v2-1-340-f1ebec",
+    "medio": "AI Daily (rclabs)",
+    "titulo": "Claude Code v2.1.340",
+    "fecha_publicacion": "2026-12-08",
+    "consultado": "2026-12-09T05:55:00-03:00"
+   }
+  ]
+ },
+ "glosario": [
+  {
+   "termino": "Conozca a su cliente (KYC)",
+   "definicion": "Obligación de identificar a quien contrata un servicio antes de prestárselo.",
+   "nota_relacionada": "microsoft-ley-ia"
+  },
+  {
+   "termino": "Ensayo aleatorizado",
+   "definicion": "Estudio que sortea quién recibe un tratamiento para medir su efecto contra un grupo de control.",
+   "nota_relacionada": "anthropic-ensayo-claude-code"
+  },
+  {
+   "termino": "Pago contingente (earnout)",
+   "definicion": "Parte del precio de una compra que se paga sólo si la empresa comprada cumple metas.",
+   "nota_relacionada": "zeta-tealium"
+  }
+ ],
+ "fe_de_erratas": []
+}

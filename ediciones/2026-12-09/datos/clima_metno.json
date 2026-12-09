@@ -1,0 +1,5 @@
+{"updated_at": "2026-12-09T03:06:00Z", "dias": [
+ {"fecha": "2026-12-09", "max_c": 27, "min_c": 21, "prob_precip": 70, "viento_max_kmh": 22, "symbol_code": "thunder"},
+ {"fecha": "2026-12-10", "max_c": 29, "min_c": 18, "symbol_code": "partlycloudy_day"},
+ {"fecha": "2026-12-11", "max_c": 29, "min_c": 20, "symbol_code": "cloudy"},
+ {"fecha": "2026-12-12", "max_c": 30, "min_c": 20, "symbol_code": "cloudy"}]}

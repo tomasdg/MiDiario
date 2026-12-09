@@ -1,0 +1,20 @@
+{
+  "corte": "2026-12-04T18:00:00.000Z",
+  "dolar": [
+    {
+      "casa": "Oficial (BNA)",
+      "clave": "oficial",
+      "compra": 1595,
+      "venta": 1645,
+      "actualizado": "2026-12-04T18:00:00.000Z"
+    }
+  ],
+  "anterior": {
+    "compra": 1595,
+    "venta": 1645,
+    "fecha": "2026-12-08"
+  },
+  "comentario": "Cotización de cierre del viernes 4 de diciembre: lunes 7 y martes 8 el mercado de cambios no operó; hoy miércoles vuelve a abrir a las 10, después del cierre de esta edición.",
+  "fuente": "cierre del 4/12 (Nº 39); DolarApi no respondió",
+  "no_disponible": []
+}

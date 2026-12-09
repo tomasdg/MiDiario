@@ -1,0 +1,155 @@
+{
+  "numero": 43,
+  "fecha": "2026-12-09",
+  "cierre": "2026-12-09T05:44:00-03:00",
+  "temas": [
+    {
+      "seccion": "principal",
+      "titulo": "Microsoft le pide al Congreso una ley que permita frenar el lanzamiento de modelos de IA peligrosos",
+      "urls": [
+        "https://thenextweb.com/news/microsoft-ai-safety-law-halt-frontier-models-brad-smith",
+        "https://aiweekly.co/alerts/microsofts-brad-smith-pushes-ai-safety-law-by-mid-2027",
+        "https://explainx.ai/blog/microsoft-brad-smith-ai-safety-cant-wait-congress-first-half-2027-five-steps-december-2026",
+        "https://thenextweb.com/news/amodei-global-ai-pause-only-if-china-joins"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "OpenAI, Microsoft, Nvidia y Notion se comprometen a que el contexto de un agente pueda pasar a otro",
+      "urls": [
+        "https://thenextweb.com/news/interoperable-context-letter-ai-agent-memories-private",
+        "https://www.unite.ai/openai-commits-to-interoperable-context-standards-for-ai-agents/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Un ensayo de Anthropic con 960 investigadores: Claude Code hizo arrancar más proyectos, no escribir más papers",
+      "urls": [
+        "https://aiweekly.co/alerts/anthropic-rct-claude-code-raises-project-starts-14-not-papers"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Google lanza Nano Banana 3: capas, colores por código y fondos transparentes",
+      "urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "La senadora Slotkin propone pausar la IA de frontera y cobrar hasta 10% de los ingresos a las empresas",
+      "urls": [
+        "https://www.michiganpublic.org/politics-government/2026-12-07/elissa-slotkin-ai-moratorium",
+        "https://www.ibtimes.co.uk/elissa-slotkin-ai-revenue-tax-workforce-fund-1837155"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "The New York Times demanda a la empresa de IA de SpaceX y pide destruir los modelos de Grok",
+      "urls": [
+        "https://medianama.com/2026/12/223-new-york-times-spacex-copyright-infringement-grok",
+        "https://finance.yahoo.com/technology/ai/articles/nyt-sues-spacexsi-over-grok-073541898.html"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Synopsys cierra un año récord con Ansys y espera vender US$ 11.150 millones en 2027",
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/0000883241/000119312526491035/d165275dex991.htm",
+        "https://www.everhint.com/earnings-hints-reports-december-08-2026-evening-update-last-24-hours-pacific-time/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Zeta Global cierra la compra de Tealium por US$ 525 millones",
+      "urls": [
+        "https://secwatch.observer/filing/0001193125-26-491004"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "D-Wave compra Davidson Technologies, contratista de defensa de Alabama",
+      "urls": [
+        "https://secwatch.observer/filing/0001907982-26-000194"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Blue Origin consigue más de US$ 10.000 millones en su primera ronda externa y vale US$ 140.000 millones",
+      "urls": [
+        "https://aiweekly.co/alerts/blue-origin-raises-10b-at-140b-in-first-outside-round"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Viktor, el «empleado» de IA que vive en Slack, levanta US$ 100 millones y vale US$ 2.000 millones",
+      "urls": [
+        "https://thenextweb.com/news/viktor-ai-employee-100m-series-b-2b-valuation-dst-global",
+        "https://siliconangle.com/2026/12/07/ai-employee-startup-viktor-bags-100m-in-fresh-funding/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Microsoft corrige 1.329 fallas en un mes récord, pero la de Exchange que ya atacan sigue sin arreglo completo",
+      "urls": [
+        "https://securityonline.info/december-2026-patch-tuesday/",
+        "https://startupfortune.com/microsofts-record-patch-tuesday-leaves-an-exploited-exchange-flaw-without-a-full-fix/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Los agentes «Hyenas» de Microsoft encontraron 225 fallas nuevas en Windows",
+      "urls": [
+        "https://aiweekly.co/alerts/microsoft-hyenas-agents-log-225-new-windows-cves-in-build-pipeline"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "New Hampshire revisa las funciones del Apple Watch que escuchan todo el día",
+      "urls": [
+        "https://aiweekly.co/alerts/apple-watchs-always-listening-ai-draws-state-ag-scrutiny"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Grok Build, el ex Cursor, deja que un equipo entero guíe al mismo agente desde Slack o Jira",
+      "urls": [
+        "https://cursor.com/changelog/multiplayer-slack",
+        "https://aiweekly.co/alerts/grok-build-opens-multiplayer-cloud-agents-across-slack-and-jira"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Meta lleva su agente Muse a la Unión Europea",
+      "urls": [
+        "https://9to5mac.com/2026/12/07/metas-muse-ai-agent-expands-to-the-eu-following-us-charm-hardware-release/",
+        "https://next.ink/272591/meta-lance-son-agent-ia-muse-en-europe/"
+      ]
+    }
+  ],
+  "glosario": [
+    "Conozca a su cliente (KYC)",
+    "Ensayo aleatorizado",
+    "Pago contingente (earnout)"
+  ],
+  "claude_tip": {
+    "titulo": "Autorizá «mv» si dejás a Claude Code trabajando solo",
+    "urls": [
+      "https://freedom.tech/posts/2026-12-08-claude-code-2-1-340/",
+      "https://daily.rclabs.in/i/claude-code-v2-1-340-f1ebec"
+    ]
+  },
+  "dolar_oficial": {
+    "compra": 1595,
+    "venta": 1645,
+    "fecha": "2026-12-09"
+  },
+  "fuentes_datos": [
+    "SMN vía La Nación (hoy, 9/12) y Canal 26 (jueves a sábado, 7/12). MET Norway y SMN no respondieron",
+    "cierre del 4/12 (Nº 39); DolarApi no respondió"
+  ],
+  "preflight": {
+    "ok": true,
+    "generado": "2026-12-09T09:01:43.184Z"
+  }
+}

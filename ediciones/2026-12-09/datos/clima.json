@@ -1,0 +1,37 @@
+{
+  "lugar": "Villa Urquiza",
+  "corte": "2026-12-09T03:06:00Z",
+  "fuente": "SMN vía La Nación (hoy, 9/12) y Canal 26 (jueves a sábado, 7/12). MET Norway y SMN no respondieron",
+  "dias": [
+    {
+      "fecha": "2026-12-09",
+      "codigo_wmo": 95,
+      "max": 27,
+      "min": 21,
+      "prob_precip": 70,
+      "viento_kmh": 22
+    },
+    {
+      "fecha": "2026-12-10",
+      "codigo_wmo": 2,
+      "max": 29,
+      "min": 18
+    },
+    {
+      "fecha": "2026-12-11",
+      "codigo_wmo": 3,
+      "max": 29,
+      "min": 20
+    },
+    {
+      "fecha": "2026-12-12",
+      "codigo_wmo": 3,
+      "max": 30,
+      "min": 20
+    }
+  ],
+  "previos": [],
+  "cambio_brusco": "Lluvias y tormenta débil hoy; desde el jueves, nubosidad variable y máximas de 29 a 30°.",
+  "alertas": "Alertas por tormentas en provincias vecinas; la Ciudad no está incluida.",
+  "no_disponible": []
+}
