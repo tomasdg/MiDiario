@@ -1,0 +1,170 @@
+{
+  "numero": 44,
+  "fecha": "2026-12-10",
+  "cierre": "2026-12-10T05:44:00-03:00",
+  "temas": [
+    {
+      "seccion": "principal",
+      "titulo": "Anthropic prohíbe usar Claude para buscar formas nuevas de romper el cifrado que protege internet",
+      "urls": [
+        "https://www.theregister.com/ai-and-ml/2026/12/08/anthropic-forbids-claude-from-being-used-to-conjure-hostile-math/5315434",
+        "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+        "https://www.engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography/",
+        "https://www.implicator.ai/anthropic-bans-claude-cryptanalysis-research/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Criptógrafos advierten que la regla de Anthropic puede enfriar la investigación abierta",
+      "urls": [
+        "https://www.implicator.ai/anthropic-bans-claude-cryptanalysis-research/",
+        "https://www.theregister.com/ai-and-ml/2026/12/08/anthropic-forbids-claude-from-being-used-to-conjure-hostile-math/5315434"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "ChatGPT advertirá, cortará la charla o pausará la cuenta de quien se obsesione con la violencia",
+      "urls": [
+        "https://aiweekly.co/alerts/openai-adds-chatgpt-violence-interventions-with-moonshot"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "OpenAI calcula cuánta luz y agua gasta cada consulta: 0,33 Wh en la mediana",
+      "urls": [
+        "https://particle.news/story/openai-publishes-querylevel-report-on-chatgpt-and-codex-energy-water-and-emissions"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Alibaba lanza HappyWan, que genera videos de 45 segundos con sonido en una sola pasada",
+      "urls": [
+        "https://thenextweb.com/news/alibaba-happywan-wan-4-45-second-ai-video-fal",
+        "https://www.cryptopolitan.com/alibabas-happywan-generates-45-second-ai-videos-in-a-single-pass/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Claude suma Explore, un catálogo para compartir y copiar artifacts, y herramientas asincrónicas en la API",
+      "urls": [
+        "https://dev.to/paullovelace/claude-async-tools-are-now-generally-available-and-explore-turns-artifacts-into-a-shared-library-2kk"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Broadcom casi duplica sus ventas y espera US$ 26.000 millones de chips de IA en un solo trimestre",
+      "urls": [
+        "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026",
+        "https://www.morningstar.com/news/pr-newswire/20261209ny15424/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Samsung firma la compra de Modexus por US$ 14.500 millones, la mayor adquisición coreana en el exterior",
+      "urls": [
+        "https://finance.yahoo.com/technology/ai/articles/samsung-bets-14-5-billion-041700318.html",
+        "https://hdfcsky.com/news/earnings-lift-aerovironment-30percent-chewy-29percent-nu-skin-surges-42percent-on-buyout-buyback-boosts-micron-9percent-dec-10-2026"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Exa, el buscador hecho para agentes de IA, levanta US$ 500 millones y ya vale US$ 7.000 millones",
+      "urls": [
+        "https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d",
+        "https://www.unite.ai/exa-raises-500m-series-d-at-7b-valuation-to-move-beyond-web-search/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Micron sube 9% al quedar libre para recomprar acciones por más de US$ 35.000 millones",
+      "urls": [
+        "https://hdfcsky.com/news/earnings-lift-aerovironment-30percent-chewy-29percent-nu-skin-surges-42percent-on-buyout-buyback-boosts-micron-9percent-dec-10-2026"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "AeroVironment, la de los drones militares, salta 30% tras duplicar la ganancia esperada",
+      "urls": [
+        "https://hdfcsky.com/news/earnings-lift-aerovironment-30percent-chewy-29percent-nu-skin-surges-42percent-on-buyout-buyback-boosts-micron-9percent-dec-10-2026"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Perimeter Compute consigue US$ 41 millones para poner servidores de IA en edificios que ya existen",
+      "urls": [
+        "https://www.unite.ai/perimeter-compute-raises-41m-seed-to-deploy-ai-inference-hubs/"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "Oracle presenta resultados el lunes 14",
+      "urls": [
+        "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "Photronics cae casi 20% por una previsión débil",
+      "urls": [
+        "https://hdfcsky.com/news/earnings-lift-aerovironment-30percent-chewy-29percent-nu-skin-surges-42percent-on-buyout-buyback-boosts-micron-9percent-dec-10-2026"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Atacan NemesIIS, la falla de .NET que da control de servidores web sin contraseña, horas después del parche",
+      "urls": [
+        "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+        "https://www.rescana.com/post/microsoft-net-framework-nemesiis-cve-2026-142748-exploited-to-run-code-on-iis-servers-patch-and-restart-now",
+        "https://finance.biggo.com/news/8720a546-cafe-4f46-a4af-bcfa7fbe96d0"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Fortinet avisa que atacan una falla de FortiManager que deja ejecutar comandos sin iniciar sesión",
+      "urls": [
+        "https://securityonline.info/cve-2026-147577-fortinet-fortimanager-rce-exploited/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Australia convoca de urgencia a sus grandes empresas tras una ola de ciberataques",
+      "urls": [
+        "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258",
+        "https://www.abc.net.au/news/2026-12-09/woolworths-australia-post-data-breach-asx-markets-live-updates/107477420"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "App Store, Apple Music y Apple TV estuvieron caídos más de 13 horas",
+      "urls": [
+        "https://9to5mac.com/2026/12/08/apple-confirms-ongoing-outage-affecting-apple-tv-apple-music-app-store-more/",
+        "https://beinsure.com/news/cloudflare-outage-reports-surge-as-apple-services-fail-and-net-stock-drops/"
+      ]
+    }
+  ],
+  "glosario": [
+    "Criptoanálisis",
+    "Prima de adquisición",
+    "Recompra de acciones",
+    "Mediana"
+  ],
+  "claude_tip": {
+    "titulo": "Corregí el plan de Claude Code sin rechazarlo",
+    "urls": [
+      "https://freedom.tech/posts/2026-12-09-claude-code-2-1-341/"
+    ]
+  },
+  "dolar_oficial": {
+    "compra": 1600,
+    "venta": 1650,
+    "fecha": "2026-12-10"
+  },
+  "fuentes_datos": [
+    "SMN vía Perfil y Canal 26; MET Norway y SMN no respondieron",
+    "cierre del 9/12 (El Litoral, Enterate Noticias); DolarApi no respondió"
+  ],
+  "preflight": {
+    "ok": true,
+    "generado": "2026-12-10T09:07:46.818Z"
+  }
+}

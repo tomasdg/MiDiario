@@ -1,0 +1,691 @@
+{
+  "edicion": {
+    "numero": 44,
+    "fecha": "2026-12-10",
+    "cierre": "2026-12-10T05:44:00-03:00",
+    "lugar": "Villa Urquiza, Buenos Aires",
+    "papel": "A4"
+  },
+  "finanzas": "@datos/finanzas.json",
+  "clima": "@datos/clima.json",
+  "portada": {
+    "principal": {
+      "id": "anthropic-prohibe-criptoanalisis",
+      "seccion": "principal",
+      "titulo": "Anthropic prohíbe usar Claude para buscar formas nuevas de romper el cifrado que protege internet",
+      "bajada": "La regla rige desde el martes para todos los clientes, incluidos los investigadores de seguridad verificados, y llega tres días después de que Anthropic y OpenAI admitieran haber hallado debilidades con modelos sin lanzar.",
+      "cuerpo": [
+        "Anthropic cambió el martes 8 de diciembre su política de uso: desde ese día no se puede usar Claude para «desarrollar métodos nuevos o mejorados para romper la criptografía de uso masivo, o para resolver los problemas matemáticos en los que se apoya su seguridad». La nueva sección, titulada «No desarrollar ataques criptográficos», cubre los algoritmos estándar, sus reemplazos poscuánticos y también el diseño de protocolos de comunicación segura. Los filtros ya funcionan en Claude Opus 5.5, Fable 5.2 y Mythos 5.2.",
+        "La prohibición alcanza a todos los clientes. No hay excepción ni para los miembros del Cyber Verification Program, el registro de investigadores de seguridad verificados. Sigue permitido aprender, enseñar o explicar trabajos ya publicados, agregar cifrado a una aplicación, buscar errores de implementación o reemplazar suites de cifrado viejas. La empresa calcula que la regla afectará a menos de 0,006% de las sesiones de Opus y reconoce que puede bloquear trabajo legítimo; en Claude Code los falsos positivos se reportan con «/feedback».",
+        "El cambio cierra una semana intensa. El 3 de diciembre nueve empresas, entre ellas Amazon, Apple, Google, Microsoft, OpenAI y la propia Anthropic, pidieron acelerar el paso a la criptografía poscuántica. El 5, Anthropic y OpenAI informaron que sus modelos todavía no lanzados habían encontrado, cada uno por su lado, debilidades en parte del cifrado de internet. Según Reuters, citada por The Register, la Agencia de Seguridad Nacional de Estados Unidos (NSA) evalúa restricciones amplias a la investigación criptográfica hecha con IA. Google Chrome y Microsoft Edge dejarán de confiar en certificados con claves P-256 desde el 15 de marzo de 2027.",
+        "El cofundador Sam McCandlish resumió el objetivo: que Claude sea «lo más difícil posible de usar mal». Varios criptógrafos advirtieron que la regla puede frenar la investigación abierta (ver página 2), y ni OpenAI ni Google dijeron si harán algo parecido. La regla rige igual en Argentina: es parte de la política de uso, no de un plan o una región."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-08",
+      "importancia": 5,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "fuentes": [
+        {
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/08/anthropic-forbids-claude-from-being-used-to-conjure-hostile-math/5315434",
+          "medio": "The Register",
+          "titulo": "Anthropic forbids Claude from being used to conjure hostile math",
+          "fecha_publicacion": "2026-12-08",
+          "consultado": "2026-12-10T06:00:00-03:00"
+        },
+        {
+          "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+          "medio": "The Hacker News",
+          "titulo": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+          "fecha_publicacion": "2026-12-09",
+          "consultado": "2026-12-10T06:00:00-03:00"
+        },
+        {
+          "url": "https://www.engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography/",
+          "medio": "Engadget",
+          "titulo": "Anthropic bans using Claude to break widely used cryptography",
+          "fecha_publicacion": "2026-12-08",
+          "consultado": "2026-12-10T06:00:00-03:00"
+        },
+        {
+          "url": "https://www.implicator.ai/anthropic-bans-claude-cryptanalysis-research/",
+          "medio": "Implicator.ai",
+          "titulo": "Anthropic Bans Claude From Cryptanalysis Research",
+          "fecha_publicacion": "2026-12-09",
+          "consultado": "2026-12-10T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "Las cifras de sesiones afectadas son de Anthropic. La posible restricción de la NSA se conoce por Reuters (vía The Register e Implicator); no hay medida oficial."
+    },
+    "secundarias": [
+      {
+        "titulo": "Críticas a la prohibición",
+        "resumen": "Criptógrafos de Michigan y Lovaina advierten que la regla de Anthropic puede enfriar la investigación abierta; una prueba muestra que Gemini casi no rechaza esos pedidos.",
+        "pagina": 2
+      },
+      {
+        "titulo": "ChatGPT frente a la violencia",
+        "resumen": "OpenAI advertirá, cortará la conversación o pausará 24 horas la cuenta de quien muestre fijación con dañar a otros, con un sistema diseñado junto a Moonshot.",
+        "pagina": 2
+      },
+      {
+        "titulo": "Videos de 45 segundos",
+        "resumen": "Alibaba lanza HappyWan, que genera video con diálogo y música en una sola pasada y acepta hasta 70 referencias por pedido, desde US$ 0,05 el segundo.",
+        "pagina": 2
+      },
+      {
+        "titulo": "Broadcom se duplica",
+        "resumen": "Vendió US$ 35.442 millones en el trimestre, 97% más, y espera US$ 26.000 millones de chips de IA entre noviembre y enero; sube 11% el dividendo.",
+        "pagina": 3
+      },
+      {
+        "titulo": "Samsung firma con Modexus",
+        "resumen": "Paga US$ 14.500 millones en efectivo por la fabricante de refrigeración para centros de datos, la mayor compra de una empresa coreana fuera de su país.",
+        "pagina": 3
+      },
+      {
+        "titulo": "Un buscador para agentes",
+        "resumen": "Exa levanta US$ 500 millones y triplica su valuación en siete meses, hasta US$ 7.000 millones, con más de US$ 100 millones de ingresos anuales.",
+        "pagina": 3
+      },
+      {
+        "titulo": "Parche y ataque el mismo día",
+        "resumen": "Explotan NemesIIS, la falla de .NET que da control de servidores IIS sin contraseña; hay que actualizar y reiniciar. Windows Server 2012 queda sin arreglo.",
+        "pagina": 4
+      }
+    ],
+    "agenda": [
+      {
+        "cuando": "hoy 10 dic",
+        "texto": "Xiaomi presenta el Xiaomi 18 en China, a las 8 hora argentina."
+      },
+      {
+        "cuando": "12 dic",
+        "texto": "Vence el plazo de la CISA para que los organismos federales corrijan NemesIIS."
+      },
+      {
+        "cuando": "14 dic",
+        "texto": "Oracle presenta su segundo trimestre fiscal, después del cierre del mercado."
+      },
+      {
+        "cuando": "14 dic",
+        "texto": "Termina el descuento de 50% de fal para generar video con HappyWan."
+      },
+      {
+        "cuando": "31 dic",
+        "texto": "Broadcom paga su dividendo de US$ 0,72 por acción."
+      },
+      {
+        "cuando": "15 mar 2027",
+        "texto": "Chrome y Edge dejan de confiar en certificados con claves P-256."
+      }
+    ],
+    "llamadas": [
+      {
+        "etiqueta": "Claude Tips",
+        "texto": "Corregí un plan sin rechazarlo.",
+        "pagina": 2
+      },
+      {
+        "etiqueta": "Empresas",
+        "texto": "Broadcom vende el doble.",
+        "pagina": 3
+      },
+      {
+        "etiqueta": "Tecnología",
+        "texto": "Atacan NemesIIS: parchear y reiniciar.",
+        "pagina": 4
+      },
+      {
+        "etiqueta": "Hoy",
+        "texto": "29° y mejora; mañana, 29° y nubes.",
+        "pagina": 4
+      }
+    ],
+    "dato_del_dia": {
+      "etiqueta": "La cifra del día",
+      "titulo": "245%",
+      "texto": "Lo que crecieron en un año las ventas de chips de IA de Broadcom: US$ 22.300 millones en un solo trimestre."
+    }
+  },
+  "notas": [
+    {
+      "id": "criptografos-critican",
+      "seccion": "ia",
+      "titulo": "Criptógrafos advierten que la regla de Anthropic puede enfriar la investigación abierta",
+      "bajada": "Un profesor de Michigan dice que la prohibición «le hiela la sangre» y una prueba muestra que Gemini casi no rechaza los mismos pedidos.",
+      "cuerpo": [
+        "La reacción de los especialistas a la nueva política de Anthropic (ver portada) llegó el mismo martes. Paul Grubbs, de la Universidad de Michigan, escribió que el anuncio «le hiela la sangre»: al incluir «el diseño de protocolos de comunicación segura», la regla alcanza también a quien construye cifrado, no sólo a quien lo ataca. Para él, la NSA podría ganar la próxima «guerra de las criptos» sin disparar un tiro.",
+        "El belga Bart Preneel dijo que puede ser «el principio del fin» de la investigación criptográfica abierta. El analista Zvi Mowshowitz, en cambio, apoyó que sea el gobierno el que decida.",
+        "Matthew Green, de Johns Hopkins, publicó una prueba casera: Claude rechazó pedidos sobre curvas elípticas, retículos, AES-128 y factorización; GPT-6.2 Astra, de OpenAI, tuvo rechazos «más limitados», y Gemini 4 Carbon, de Google, «casi ninguno». Es una muestra informal, no un estudio."
+      ],
+      "tipo": "analisis",
+      "fecha_acontecimiento": "2026-12-08",
+      "importancia": 4,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "fuentes": [
+        {
+          "url": "https://www.implicator.ai/anthropic-bans-claude-cryptanalysis-research/",
+          "medio": "Implicator.ai",
+          "titulo": "Anthropic Bans Claude From Cryptanalysis Research",
+          "fecha_publicacion": "2026-12-09",
+          "consultado": "2026-12-10T06:00:00-03:00"
+        },
+        {
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/08/anthropic-forbids-claude-from-being-used-to-conjure-hostile-math/5315434",
+          "medio": "The Register",
+          "titulo": "Anthropic forbids Claude from being used to conjure hostile math",
+          "fecha_publicacion": "2026-12-08",
+          "consultado": "2026-12-10T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "Las opiniones se citan según Implicator y The Register; la prueba de Green es una captura publicada en redes, sin metodología."
+    },
+    {
+      "id": "openai-violencia-chatgpt",
+      "seccion": "ia",
+      "titulo": "ChatGPT advertirá, cortará la charla o pausará la cuenta de quien se obsesione con la violencia",
+      "bajada": "OpenAI diseñó las intervenciones con Moonshot, un grupo de prevención, y dice que habrían actuado antes en 60% de los casos revisados.",
+      "cuerpo": [
+        "OpenAI anunció el miércoles 9 un sistema de intervenciones tempranas en ChatGPT para usuarios que muestran fijación con hacer daño a otros. Según el resumen de AI Weekly sobre la nota de CNBC, el asistente primero advierte, después puede terminar la conversación y, en algunos casos, pausar la cuenta por 24 horas; la desactivación permanente queda para los casos más graves. El diseño se hizo con Moonshot, una organización dedicada a prevenir el extremismo violento.",
+        "Las cifras son de OpenAI: alrededor de 60% de las cuentas que llegaron a revisión de expertos habrían recibido antes una advertencia, un corte o una pausa, y las cuentas alcanzadas mandaron 43% menos mensajes de riesgo para terceros.",
+        "El anuncio llega un día después de una demanda en California por el tiroteo de Tumbler Ridge, que OpenAI discute. No se informó en qué países ni planes rige."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-09",
+      "importancia": 4,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://aiweekly.co/alerts/openai-adds-chatgpt-violence-interventions-with-moonshot",
+          "medio": "AI Weekly (sobre CNBC)",
+          "titulo": "OpenAI Adds ChatGPT Violence Interventions With Moonshot",
+          "fecha_publicacion": "2026-12-10",
+          "consultado": "2026-12-10T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "La nota de CNBC y el anuncio de OpenAI no se pudieron abrir; se usa el resumen de AI Weekly. Las cifras de eficacia son de la empresa."
+    },
+    {
+      "id": "openai-agua-energia",
+      "seccion": "ia",
+      "titulo": "OpenAI calcula cuánta luz y agua gasta cada consulta: 0,33 Wh en la mediana",
+      "bajada": "El informe cubre ChatGPT y Codex en Estados Unidos y deja afuera el entrenamiento, la API y la fabricación de chips.",
+      "cuerpo": [
+        "OpenAI publicó el miércoles 9 un informe con el consumo de electricidad y agua por consulta a ChatGPT y Codex en sus centros de datos de Estados Unidos. La mediana es de 0,33 vatios hora y 0,002 mililitros de agua usada en el lugar; el promedio sube a unos 2,9 vatios hora y casi 1 mililitro, porque las consultas largas y de razonamiento pesan mucho más.",
+        "Según la empresa, entre marzo y julio de 2026 la electricidad promedio por consulta bajó 27% y el agua, 49%.",
+        "El recorte es estrecho: es una foto de un solo mes, abarca algo más de un cuarto de su capacidad de inferencia y no incluye entrenamiento, tráfico de la API, construcción de edificios ni fabricación de chips."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-09",
+      "importancia": 3,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://particle.news/story/openai-publishes-querylevel-report-on-chatgpt-and-codex-energy-water-and-emissions",
+          "medio": "Particle",
+          "titulo": "OpenAI Publishes Query-Level Report on ChatGPT and Codex Energy, Water and Emissions",
+          "fecha_publicacion": "2026-12-09",
+          "consultado": "2026-12-10T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "El informe original de OpenAI no se pudo abrir; las cifras salen del resumen de Particle."
+    },
+    {
+      "id": "happywan-video",
+      "seccion": "ia",
+      "titulo": "Alibaba lanza HappyWan, que genera videos de 45 segundos con sonido en una sola pasada",
+      "bajada": "Acepta hasta 70 referencias por pedido y cobra desde US$ 0,05 por segundo; un video de 45 segundos en 1080p cuesta unos US$ 9.",
+      "cuerpo": [
+        "HappyWan, el nuevo modelo de video del grupo Alibaba, salió el lunes 7 a través de fal, una plataforma que aloja modelos generativos, y de QwenCloud. Genera hasta 45 segundos de video con diálogo, música y efectos en una sola pasada, contra 30 segundos de la versión anterior y de rivales como Kling 4.0 o Seedance 2.5. Fal lo presenta como Wan 4.0.",
+        "Cada pedido admite hasta 70 referencias: 50 imágenes, 10 videos y 10 audios, útiles para mantener personajes y estilo. Los diálogos y la música funcionan en más de 30 idiomas y dialectos. El precio es el mismo de Wan 3.0: US$ 0,05 por segundo en 480p, US$ 0,10 en 720p y US$ 0,20 en 1080p; fal hace 50% de descuento hasta el 14 de diciembre.",
+        "Las capacidades no fueron medidas por terceros."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-07",
+      "importancia": 3,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "fuentes": [
+        {
+          "url": "https://thenextweb.com/news/alibaba-happywan-wan-4-45-second-ai-video-fal",
+          "medio": "The Next Web",
+          "titulo": "Alibaba's Wan 4.0 makes 45-second AI videos, up from 30 seconds",
+          "fecha_publicacion": "2026-12-07",
+          "consultado": "2026-12-10T06:00:00-03:00"
+        },
+        {
+          "url": "https://www.cryptopolitan.com/alibabas-happywan-generates-45-second-ai-videos-in-a-single-pass/",
+          "medio": "Cryptopolitan",
+          "titulo": "Alibaba's HappyWan generates 45-second AI videos in a single pass",
+          "fecha_publicacion": "2026-12-07",
+          "consultado": "2026-12-10T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "The Next Web dice que Alibaba no publicó un anuncio propio; Cryptopolitan cita un posteo de Alibaba Cloud. El lanzamiento es del lunes, al borde de la ventana."
+    },
+    {
+      "id": "claude-explore-async",
+      "seccion": "ia",
+      "titulo": "Claude suma Explore, un catálogo para compartir y copiar artifacts, y herramientas asincrónicas en la API",
+      "bajada": "En la API, una herramienta lenta ya no frena al modelo: Claude sigue trabajando y recibe el resultado después.",
+      "cuerpo": [
+        "Anthropic lanzó el miércoles 9 dos novedades, según un resumen publicado en DEV Community. Explore, en beta en la web y la app de escritorio, es un directorio para buscar, compartir y copiar artifacts; en Team y Enterprise muestra lo que se comparte dentro de la empresa. La página pública no está disponible en la Unión Europea ni en el Reino Unido.",
+        "Para desarrolladores, las herramientas asincrónicas pasan a disponibilidad general en la API de Mensajes: si una herramienta propia tarda, la aplicación responde enseguida que está «en curso» y manda el resultado más tarde, mientras Claude sigue con otra cosa. Requiere Claude Opus 4.8 o posterior."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-09",
+      "importancia": 3,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://dev.to/paullovelace/claude-async-tools-are-now-generally-available-and-explore-turns-artifacts-into-a-shared-library-2kk",
+          "medio": "DEV Community (toolsdig)",
+          "titulo": "Claude Async Tools Are Now Generally Available, and Explore Turns Artifacts Into a Shared Library",
+          "fecha_publicacion": "2026-12-10",
+          "consultado": "2026-12-10T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "Una sola fuente secundaria; las notas oficiales de versión no se pudieron abrir."
+    },
+    {
+      "id": "broadcom-resultados",
+      "seccion": "empresas",
+      "titulo": "Broadcom casi duplica sus ventas y espera US$ 26.000 millones de chips de IA en un solo trimestre",
+      "bajada": "Facturó US$ 35.442 millones entre agosto y octubre, 97% más que un año antes, y sube 11% el dividendo.",
+      "cuerpo": [
+        "Broadcom, el fabricante de chips y software que diseña los aceleradores a medida de varias de las grandes de la IA, presentó el miércoles 9 los resultados de su cuarto trimestre fiscal, cerrado el 1 de noviembre. Los ingresos fueron US$ 35.442 millones, 97% más que un año antes. La división de semiconductores vendió US$ 26.534 millones (+140%) y la de software de infraestructura, US$ 8.908 millones (+28%).",
+        "El motor es la IA. Los ingresos por semiconductores para inteligencia artificial llegaron a US$ 22.300 millones, 245% más que un año antes, y el director ejecutivo, Hock Tan, anticipó US$ 26.000 millones para el trimestre que termina en enero. Para ese período la empresa espera ventas totales de unos US$ 38.700 millones, el doble que un año antes, con un margen operativo ajustado cercano a 66%.",
+        "La ganancia neta fue de US$ 15.719 millones (+85%) y la ganancia ajustada por acción, de US$ 3,91. El flujo de caja libre sumó US$ 13.344 millones, 38% de los ingresos. En todo el año fiscal Broadcom facturó US$ 106.531 millones, 67% más.",
+        "El dividendo trimestral sube a US$ 0,72 por acción, 11% más; se paga el 31 de diciembre a quienes tengan acciones el 21. Además aprobó recomprar hasta US$ 20.000 millones en acciones hasta fines de 2027. El comunicado no menciona clientes por nombre."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-09",
+      "importancia": 5,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "fuentes": [
+        {
+          "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026",
+          "medio": "Broadcom (relación con inversores)",
+          "titulo": "Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend",
+          "fecha_publicacion": "2026-12-09",
+          "consultado": "2026-12-10T06:00:00-03:00"
+        },
+        {
+          "url": "https://www.morningstar.com/news/pr-newswire/20261209ny15424/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend",
+          "medio": "Morningstar (PR Newswire)",
+          "titulo": "Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend",
+          "fecha_publicacion": "2026-12-09",
+          "consultado": "2026-12-10T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "No se pudieron abrir CNBC ni Benzinga, así que no hay comparación con lo que esperaban los analistas ni la reacción de la acción."
+    },
+    {
+      "id": "samsung-firma-modexus",
+      "seccion": "empresas",
+      "titulo": "Samsung firma la compra de Modexus por US$ 14.500 millones, la mayor adquisición coreana en el exterior",
+      "bajada": "Paga US$ 267,35 por acción en efectivo, 87,5% más que antes de que trascendiera la negociación, para sumar refrigeración de centros de datos.",
+      "cuerpo": [
+        "Samsung Electronics firmó la compra de Modexus Solutions, la ex Modine Manufacturing, una fabricante estadounidense de equipos de refrigeración para centros de datos. Los directorios de las dos empresas aprobaron el acuerdo, que según TheStreet es la mayor adquisición de una empresa surcoreana fuera de su país. Samsung paga US$ 267,35 por acción en efectivo, unos US$ 14.500 millones, con fondos propios y sin condición de financiamiento.",
+        "La prima es de 87,5% sobre el cierre del 4 de diciembre, antes de que se conocieran las conversaciones. Modexus vendió US$ 439,7 millones a centros de datos en el trimestre a septiembre, 95% más que un año antes. Conservará su gerencia y su sede en Wisconsin.",
+        "Faltan la aprobación de dos tercios de los accionistas, la de los reguladores de competencia y la del comité que revisa inversiones extranjeras en Estados Unidos (CFIUS). El cierre se espera para mediados de 2027. Si se cae en ciertos casos, hay una multa de US$ 525 millones. La acción de Modexus subió casi 23% el miércoles."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-09",
+      "importancia": 4,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "fuentes": [
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/samsung-bets-14-5-billion-041700318.html",
+          "medio": "Yahoo Finance (TheStreet)",
+          "titulo": "Samsung bets $14.5 billion on the next big AI opportunity",
+          "fecha_publicacion": "2026-12-10",
+          "consultado": "2026-12-10T06:00:00-03:00"
+        },
+        {
+          "url": "https://hdfcsky.com/news/earnings-lift-aerovironment-30percent-chewy-29percent-nu-skin-surges-42percent-on-buyout-buyback-boosts-micron-9percent-dec-10-2026",
+          "medio": "HDFC Sky",
+          "titulo": "Earnings lift AeroVironment 30%, Chewy 29%; Nu Skin surges 42% on buyout; buyback boosts Micron 9%",
+          "fecha_publicacion": "2026-12-10",
+          "consultado": "2026-12-10T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "La edición del 8/12 informó que la compra estaba por cerrarse; el hecho nuevo es la firma y sus condiciones."
+    },
+    {
+      "id": "exa-serie-d",
+      "seccion": "empresas",
+      "titulo": "Exa, el buscador hecho para agentes de IA, levanta US$ 500 millones y ya vale US$ 7.000 millones",
+      "bajada": "La valuación se triplicó en siete meses; la ronda la encabezó Menlo Ventures.",
+      "cuerpo": [
+        "Exa, una empresa que hace un motor de búsqueda pensado para que lo consulten los agentes de IA y no las personas, consiguió US$ 500 millones en una ronda serie D que la valúa en US$ 7.000 millones, informó Fortune el miércoles 9. Lideró Menlo Ventures, con TCV, Tiger Global, Evantic Capital y Sapphire Ventures. Siete meses antes había levantado US$ 250 millones a una valuación de US$ 2.200 millones.",
+        "Según Menlo, Exa supera los US$ 100 millones de ingresos recurrentes anuales tras crecer más de diez veces en cada uno de los últimos tres años. Entre sus clientes nombra a Amazon Web Services, Cognition, Firefox, Vercel y Mercor; dice tener más de un millón de desarrolladores. «Somos el primer buscador para que lo usen las IA», resumió el cofundador Will Bryk."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-09",
+      "importancia": 3,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "fuentes": [
+        {
+          "url": "https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d",
+          "medio": "Fortune",
+          "titulo": "Exclusive: Exa, the search engine built for AI agents, secures $500 million Series D",
+          "fecha_publicacion": "2026-12-09",
+          "consultado": "2026-12-10T06:00:00-03:00"
+        },
+        {
+          "url": "https://www.unite.ai/exa-raises-500m-series-d-at-7b-valuation-to-move-beyond-web-search/",
+          "medio": "Unite.AI",
+          "titulo": "Exa Raises $500M Series D at $7B Valuation to Move Beyond Web Search",
+          "fecha_publicacion": "2026-12-09",
+          "consultado": "2026-12-10T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "Fortune habla de más de 7.000 clientes y Unite.AI de 8.000 empresas; pueden ser métricas distintas. Los ingresos los informa el inversor."
+    },
+    {
+      "id": "micron-recompra",
+      "seccion": "empresas",
+      "titulo": "Micron sube 9% al quedar libre para recomprar acciones por más de US$ 35.000 millones",
+      "bajada": "Venció la restricción de dos años atada a los subsidios de la ley de chips de Estados Unidos.",
+      "cuerpo": [
+        "La acción de Micron, el mayor fabricante estadounidense de memorias, subió 9,3% el miércoles 9 hasta US$ 726,83. El motivo: ya puede usar el programa de recompra de acciones de más de US$ 35.000 millones que amplió en octubre. Hasta ahora no podía, por una restricción de dos años ligada a los cerca de US$ 6.200 millones que recibió de la ley de chips (CHIPS Act). Recomprar acciones reduce las que circulan y suele sostener el precio."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-09",
+      "importancia": 3,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://hdfcsky.com/news/earnings-lift-aerovironment-30percent-chewy-29percent-nu-skin-surges-42percent-on-buyout-buyback-boosts-micron-9percent-dec-10-2026",
+          "medio": "HDFC Sky",
+          "titulo": "Earnings lift AeroVironment 30%, Chewy 29%; Nu Skin surges 42% on buyout; buyback boosts Micron 9%",
+          "fecha_publicacion": "2026-12-10",
+          "consultado": "2026-12-10T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "Dato de una sola fuente secundaria; el precio es de media sesión, no de cierre."
+    },
+    {
+      "id": "aerovironment-resultados",
+      "seccion": "empresas",
+      "titulo": "AeroVironment, la de los drones militares, salta 30% tras duplicar la ganancia esperada",
+      "bajada": "Facturó US$ 549,5 millones y subió su previsión anual hasta US$ 2.275 millones.",
+      "cuerpo": [
+        "AeroVironment, fabricante estadounidense de drones y sistemas autónomos de defensa, presentó el miércoles 9 su segundo trimestre fiscal con ingresos de US$ 549,5 millones, contra US$ 510,6 millones que esperaban los analistas, y una ganancia ajustada de US$ 0,89 por acción, más del doble de los US$ 0,42 previstos. Subió su previsión de ingresos anuales a entre US$ 2.175 y 2.275 millones. La acción ganó 30,5% durante la sesión, hasta US$ 136,52."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-09",
+      "importancia": 3,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://hdfcsky.com/news/earnings-lift-aerovironment-30percent-chewy-29percent-nu-skin-surges-42percent-on-buyout-buyback-boosts-micron-9percent-dec-10-2026",
+          "medio": "HDFC Sky",
+          "titulo": "Earnings lift AeroVironment 30%, Chewy 29%; Nu Skin surges 42% on buyout; buyback boosts Micron 9%",
+          "fecha_publicacion": "2026-12-10",
+          "consultado": "2026-12-10T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "Una sola fuente secundaria; precio de media sesión."
+    },
+    {
+      "id": "perimeter-compute",
+      "seccion": "empresas",
+      "titulo": "Perimeter Compute consigue US$ 41 millones para poner servidores de IA en edificios que ya existen",
+      "bajada": "Usa la electricidad y la refrigeración que sobran en edificios comerciales en lugar de levantar centros de datos nuevos.",
+      "cuerpo": [
+        "Perimeter Compute, fundada por ex integrantes de la nube de GPU Lambda, levantó US$ 41 millones en una ronda semilla liderada por Prelude Ventures, con Jane Street y Constellation Technology Ventures entre los participantes. Su idea es instalar equipos de inferencia de IA dentro de edificios comerciales con capacidad eléctrica y de refrigeración ociosa: la empresa paga la instalación y la energía, y el dueño fija los límites. Promete tener cómputo en semanas, contra años de obra de un centro de datos nuevo; es una promesa propia."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-09",
+      "importancia": 2,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://www.unite.ai/perimeter-compute-raises-41m-seed-to-deploy-ai-inference-hubs/",
+          "medio": "Unite.AI",
+          "titulo": "Perimeter Compute Raises $41M Seed to Deploy AI Inference Hubs",
+          "fecha_publicacion": "2026-12-09",
+          "consultado": "2026-12-10T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "Unite.AI dice que Fortune (Term Sheet) confirma la ronda; esa nota no se abrió. No se informó valuación."
+    },
+    {
+      "id": "oracle-lunes",
+      "seccion": "breve",
+      "titulo": "Oracle presenta resultados el lunes 14",
+      "bajada": "",
+      "cuerpo": [
+        "Oracle dará a conocer su segundo trimestre fiscal 2027 el lunes 14 de diciembre, después del cierre del mercado, con conferencia a las 16 hora de Texas. Será la próxima prueba para el negocio de nube para IA."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-07",
+      "importancia": 2,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx",
+          "medio": "Oracle (relación con inversores)",
+          "titulo": "Oracle Sets the Date for its Second Quarter Fiscal Year 2027 Earnings Announcement",
+          "fecha_publicacion": "2026-12-07",
+          "consultado": "2026-12-10T06:00:00-03:00"
+        }
+      ],
+      "seccion_destino": "empresas"
+    },
+    {
+      "id": "photronics-cae",
+      "seccion": "breve",
+      "titulo": "Photronics cae casi 20% por una previsión débil",
+      "bajada": "",
+      "cuerpo": [
+        "Photronics, que fabrica las máscaras fotográficas con las que se graban los chips, perdió 19,8% el miércoles 9 después de prever ingresos de entre US$ 203 y 223 millones para su primer trimestre fiscal 2027."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-09",
+      "importancia": 2,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://hdfcsky.com/news/earnings-lift-aerovironment-30percent-chewy-29percent-nu-skin-surges-42percent-on-buyout-buyback-boosts-micron-9percent-dec-10-2026",
+          "medio": "HDFC Sky",
+          "titulo": "Earnings lift AeroVironment 30%, Chewy 29%; Nu Skin surges 42% on buyout; buyback boosts Micron 9%",
+          "fecha_publicacion": "2026-12-10",
+          "consultado": "2026-12-10T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "Una sola fuente secundaria.",
+      "seccion_destino": "empresas"
+    },
+    {
+      "id": "nemesiis-atacada",
+      "seccion": "tecnologia",
+      "titulo": "Atacan NemesIIS, la falla de .NET que da control de servidores web sin contraseña, horas después del parche",
+      "bajada": "Tiene nota 9,8 sobre 10; la encontró un investigador con ayuda de OpenAI y los servidores Windows 2012 quedan sin arreglo.",
+      "cuerpo": [
+        "Los atacantes empezaron a explotar la CVE-2026-142748, bautizada NemesIIS, pocas horas después de que Microsoft la corrigiera en su actualización del martes 8. Es una falla de inyección de código en la compilación en tiempo de ejecución de ASP.NET sobre .NET Framework 3.5 y 4.6.2 a 4.8.1, servido con IIS. Permite ejecutar código a distancia sin usuario ni contraseña y tiene nota 9,8 de 10. No afecta a ASP.NET Core ni a .NET 5 en adelante.",
+        "La encontró Adam Kues, de Searchlight Cyber, y la reportó el 2 de diciembre junto con OpenAI, que usó Codex para seguirla hasta Exchange (donde se explota sin cuenta) y SharePoint (donde hace falta una cuenta con permiso de edición). WatchTowr, GreyNoise, Huntress y Rapid7 vieron ataques; Huntress contó más de 532 servidores afectados entre los que vigila, y hay código de prueba público.",
+        "La agencia de ciberseguridad de Estados Unidos (CISA) la sumó a su lista de fallas atacadas y les dio a los organismos federales hasta el 12 de diciembre para corregirla. Hay que instalar la actualización de .NET Framework y reiniciar. Windows Server 2012 y 2012 R2 no tienen parche: el soporte extendido terminó en octubre."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-09",
+      "importancia": 5,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "fuentes": [
+        {
+          "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+          "medio": "SecurityWeek",
+          "titulo": "Microsoft 'NemesIIS' Vulnerability Exploited in the Wild",
+          "fecha_publicacion": "2026-12-09",
+          "consultado": "2026-12-10T06:00:00-03:00"
+        },
+        {
+          "url": "https://www.rescana.com/post/microsoft-net-framework-nemesiis-cve-2026-142748-exploited-to-run-code-on-iis-servers-patch-and-restart-now",
+          "medio": "Rescana",
+          "titulo": "Microsoft .NET Framework Flaw NemesIIS Exploited to Run Code on IIS Servers: Patch and Restart Now",
+          "fecha_publicacion": "2026-12-09",
+          "consultado": "2026-12-10T06:00:00-03:00"
+        },
+        {
+          "url": "https://finance.biggo.com/news/8720a546-cafe-4f46-a4af-bcfa7fbe96d0",
+          "medio": "BigGo Finance",
+          "titulo": "Microsoft's .NET Hit by Critical Vulnerability, Exploitation Confirmed Hours After Patch Release",
+          "fecha_publicacion": "2026-12-10",
+          "consultado": "2026-12-10T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "La cifra de servidores es de Huntress y sólo cubre a sus clientes."
+    },
+    {
+      "id": "fortimanager-atacada",
+      "seccion": "tecnologia",
+      "titulo": "Fortinet avisa que atacan una falla de FortiManager que deja ejecutar comandos sin iniciar sesión",
+      "bajada": "Es una de 17 fallas corregidas en diciembre; hay que pasar a 8.0.3 o 7.6.9.",
+      "cuerpo": [
+        "Fortinet advirtió el miércoles 9 que la CVE-2026-147577, en FortiManager y FortiAnalyzer, ya se usa en ataques reales. La falla permite saltear la autenticación y llegar a ejecutar comandos sin iniciar sesión; tiene nota 9,8 de 10. Afecta a FortiManager, FortiAnalyzer y sus versiones en la nube 8.0.1 a 8.0.2 y 7.6.8; las ramas 7.4 y 7.2 no están alcanzadas.",
+        "La solución es actualizar a 8.0.3 o 7.6.9. Quien no pueda hacerlo ya puede limitar el acceso de administración a equipos de confianza o desactivar la administración por HTTP y HTTPS. Las otras 16 fallas del paquete de diciembre no tienen ataques confirmados."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-09",
+      "importancia": 4,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://securityonline.info/cve-2026-147577-fortinet-fortimanager-rce-exploited/",
+          "medio": "Daily CyberSecurity",
+          "titulo": "CVE-2026-147577: FortiManager RCE Actively Exploited",
+          "fecha_publicacion": "2026-12-10",
+          "consultado": "2026-12-10T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "Una sola fuente secundaria; el aviso de Fortinet (FG-IR-26-290) no se abrió. Los rangos de versiones difieren en partes del artículo."
+    },
+    {
+      "id": "australia-ciberataques",
+      "seccion": "tecnologia",
+      "titulo": "Australia convoca de urgencia a sus grandes empresas tras una ola de ciberataques",
+      "bajada": "Woolworths sigue sin tienda en línea tras un segundo ataque, y el banco NAB y la cadena McPherson's también reportaron incidentes.",
+      "cuerpo": [
+        "Los reguladores financieros australianos citaron el jueves 10 a cientos de empresas a una reunión de emergencia con la Dirección de Señales de Australia, el organismo de ciberdefensa. Lo hicieron tras una seguidilla de ataques: según el ABC, en el último mes Woolworths, Coles, Australia Post, Monash IVF y otras empresas informaron intrusiones. No está probado que estén conectadas.",
+        "Woolworths, la mayor cadena de supermercados del país, apagó su sitio, su aplicación y su programa de puntos después de detectar un segundo ataque. Su directora ejecutiva, Amanda Bardwell, dijo que no hay fecha para restablecerlos; la acción cayó 3,6% el miércoles. El banco NAB atribuyó a un ciberataque la caída de su banca en línea del miércoles, y McPherson's detectó ese día una intrusión que le impide despachar pedidos."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-09",
+      "importancia": 4,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "fuentes": [
+        {
+          "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258",
+          "medio": "ABC News (Australia)",
+          "titulo": "Banks, corporations called to briefing with ASD, several companies report hacks",
+          "fecha_publicacion": "2026-12-10",
+          "consultado": "2026-12-10T06:00:00-03:00"
+        },
+        {
+          "url": "https://www.abc.net.au/news/2026-12-09/woolworths-australia-post-data-breach-asx-markets-live-updates/107477420",
+          "medio": "ABC News (Australia)",
+          "titulo": "Woolworths has no timeframe for restoration of services after cyber attack",
+          "fecha_publicacion": "2026-12-09",
+          "consultado": "2026-12-10T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "Woolworths no confirmó cuántos clientes están afectados ni la causa. La edición del 6/12 informó el primer robo de datos."
+    },
+    {
+      "id": "apple-cloudflare-caida",
+      "seccion": "tecnologia",
+      "titulo": "App Store, Apple Music y Apple TV estuvieron caídos más de 13 horas",
+      "bajada": "Apple no explicó la causa; Cloudflare tuvo problemas al mismo tiempo, pero no se probó que estén relacionados.",
+      "cuerpo": [
+        "Apple reconoció a las 21:37 hora argentina del martes 8 una caída que afectó a parte de los usuarios de App Store, Apple Music, Apple TV, iTunes Store y Podcasts, además de servicios para desarrolladores como las compras dentro de las apps, App Store Connect y TestFlight. Dio todo por resuelto el miércoles 9 a las 11:04. Es la segunda caída grande en tres semanas. Esa misma noche Cloudflare tuvo una falla de configuración y la acción perdió más de 4% fuera de hora, pero nadie mostró un vínculo."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-09",
+      "importancia": 3,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "fuentes": [
+        {
+          "url": "https://9to5mac.com/2026/12/08/apple-confirms-ongoing-outage-affecting-apple-tv-apple-music-app-store-more/",
+          "medio": "9to5Mac",
+          "titulo": "Apple confirms ongoing outage affecting Apple TV, Apple Music, App Store, more",
+          "fecha_publicacion": "2026-12-09",
+          "consultado": "2026-12-10T06:00:00-03:00"
+        },
+        {
+          "url": "https://beinsure.com/news/cloudflare-outage-reports-surge-as-apple-services-fail-and-net-stock-drops/",
+          "medio": "Beinsure",
+          "titulo": "Cloudflare outage status: network now operating normally as Apple services fail",
+          "fecha_publicacion": "2026-12-09",
+          "consultado": "2026-12-10T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "Las horas se convirtieron desde la hora del este de Estados Unidos."
+    }
+  ],
+  "claude_tip": {
+    "titulo": "Corregí el plan de Claude Code sin rechazarlo",
+    "donde": "Claude Code",
+    "origen": "Visto en las notas de la versión 2.1.341 que difundió la comunidad",
+    "texto": [
+      "La versión 2.1.341, del 9 de diciembre, cambió la pantalla de aprobación del modo plan: si con la opción «Sí» marcada empezás a escribir, lo que tipeás le llega a Claude como comentario sobre el plan. Antes había que rechazarlo o aprobarlo y corregir después.",
+      "Sirve para los ajustes chicos que aparecen al leer un plan: una carpeta que no hay que tocar, una prueba que falta, un paso que conviene hacer primero. Leé siempre el plan completo antes de confirmar, sobre todo si incluye borrar o mover archivos."
+    ],
+    "pasos": [
+      "Actualizá con «claude update» y confirmá la versión con «claude --version».",
+      "Entrá al modo plan con Shift+Tab y pedí la tarea.",
+      "Cuando aparezca la aprobación, con «Sí» marcado escribí tu ajuste, por ejemplo «no toques la carpeta legacy», y enviá.",
+      "Revisá cómo quedó el plan antes de dejarlo avanzar."
+    ],
+    "fuentes": [
+      {
+        "url": "https://freedom.tech/posts/2026-12-09-claude-code-2-1-341/",
+        "medio": "Freedom Tech",
+        "titulo": "Claude Code 2.1.341",
+        "fecha_publicacion": "2026-12-09",
+        "consultado": "2026-12-10T06:00:00-03:00"
+      }
+    ]
+  },
+  "glosario": [
+    {
+      "termino": "Criptoanálisis",
+      "definicion": "Estudio de métodos para descifrar o debilitar un cifrado sin tener la clave.",
+      "nota_relacionada": "anthropic-prohibe-criptoanalisis"
+    },
+    {
+      "termino": "Prima de adquisición",
+      "definicion": "Lo que paga un comprador por acción por encima del precio previo en bolsa.",
+      "nota_relacionada": "samsung-firma-modexus"
+    },
+    {
+      "termino": "Recompra de acciones",
+      "definicion": "Compra de acciones propias que reduce las que circulan en el mercado.",
+      "nota_relacionada": "micron-recompra"
+    },
+    {
+      "termino": "Mediana",
+      "definicion": "Valor que deja la mitad de los casos abajo y la mitad arriba; no la mueven los extremos.",
+      "nota_relacionada": "openai-agua-energia"
+    }
+  ],
+  "fe_de_erratas": []
+}

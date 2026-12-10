@@ -1,0 +1,107 @@
+{
+  "generado": "2026-12-10T09:07:46.818Z",
+  "edicion": {
+    "numero": 44,
+    "fecha": "2026-12-10",
+    "cierre": "2026-12-10T05:44:00-03:00",
+    "lugar": "Villa Urquiza, Buenos Aires",
+    "papel": "A4"
+  },
+  "ok": true,
+  "pasos": {
+    "esquema": {
+      "ok": true,
+      "errores": []
+    },
+    "contenido": {
+      "ok": true,
+      "errores": [],
+      "avisos": []
+    },
+    "ajuste": {
+      "cuerpos": [
+        8.75,
+        8.5,
+        8.5,
+        8.75
+      ],
+      "iteraciones": 4
+    },
+    "geometria": {
+      "paginas": 4,
+      "errores": [],
+      "avisos": []
+    },
+    "densidad": [
+      {
+        "pagina": 1,
+        "ocupacion": 0.872,
+        "mayor_rectangulo_vacio": 0.053,
+        "hueco_mm": {
+          "x": 129,
+          "y": 209,
+          "ancho": 57,
+          "alto": 48
+        },
+        "ok": true
+      },
+      {
+        "pagina": 2,
+        "ocupacion": 0.887,
+        "mayor_rectangulo_vacio": 0.023,
+        "hueco_mm": {
+          "x": 0,
+          "y": 252,
+          "ancho": 62,
+          "alto": 19
+        },
+        "ok": true
+      },
+      {
+        "pagina": 3,
+        "ocupacion": 0.901,
+        "mayor_rectangulo_vacio": 0.027,
+        "hueco_mm": {
+          "x": 129,
+          "y": 248,
+          "ancho": 57,
+          "alto": 24
+        },
+        "ok": true
+      },
+      {
+        "pagina": 4,
+        "ocupacion": 0.903,
+        "mayor_rectangulo_vacio": 0.023,
+        "hueco_mm": {
+          "x": 62,
+          "y": 252,
+          "ancho": 62,
+          "alto": 19
+        },
+        "ok": true
+      }
+    ],
+    "paginas": {
+      "esperadas": 4,
+      "renderizadas": 4,
+      "en_rango": true
+    },
+    "revision_visual": {
+      "estado": "aprobada",
+      "rubrica": "DE_VILLA_URQUIZA_AL_MUNDO.md §6",
+      "hallazgos": [
+        "Página 4: la línea de fuente de la nota de Fortinet quedaba sola al tope de la segunda columna."
+      ],
+      "correcciones": [
+        "Se acortó el segundo párrafo de la nota de Fortinet y se reconstruyó; la fuente quedó al pie de su nota."
+      ],
+      "revisado": "2026-12-10T06:25:00-03:00",
+      "nota": "Sin superposiciones, texto cortado ni huecos no intencionales en las cuatro páginas; encabezados, pies y números de página presentes."
+    },
+    "texto_pdf": {
+      "estado": "no_implementado"
+    }
+  },
+  "pdf": "/home/claude/midiario/ediciones/2026-12-10/De-Villa-Urquiza-al-Mundo-N44-2026-12-10.pdf"
+}

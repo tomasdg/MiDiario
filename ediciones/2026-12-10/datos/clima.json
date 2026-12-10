@@ -1,0 +1,36 @@
+{
+  "lugar": "Villa Urquiza",
+  "corte": "2026-12-10T01:00:00Z",
+  "fuente": "SMN vía Perfil y Canal 26; MET Norway y SMN no respondieron",
+  "dias": [
+    {
+      "fecha": "2026-12-10",
+      "codigo_wmo": 2,
+      "max": 29,
+      "min": 18,
+      "viento_kmh": 31
+    },
+    {
+      "fecha": "2026-12-11",
+      "codigo_wmo": 3,
+      "max": 29,
+      "min": 21
+    },
+    {
+      "fecha": "2026-12-12",
+      "codigo_wmo": 2,
+      "max": 28,
+      "min": 20
+    },
+    {
+      "fecha": "2026-12-13",
+      "codigo_wmo": 3,
+      "max": 28,
+      "min": 20
+    }
+  ],
+  "previos": [],
+  "cambio_brusco": "Lluvias aisladas a la madrugada y mejora; máximas de 28 a 29° hasta el domingo.",
+  "alertas": "Alerta naranja por tormentas en el centro y sur bonaerense; no incluye a la Ciudad.",
+  "no_disponible": []
+}
