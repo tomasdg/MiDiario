@@ -1,0 +1,20 @@
+{
+  "corte": "2026-12-10T18:00:00.000Z",
+  "dolar": [
+    {
+      "casa": "Oficial (BNA)",
+      "clave": "oficial",
+      "compra": 1605,
+      "venta": 1655,
+      "actualizado": "2026-12-10T18:00:00.000Z"
+    }
+  ],
+  "anterior": {
+    "compra": 1600,
+    "venta": 1650,
+    "fecha": "2026-12-10"
+  },
+  "comentario": "Cotización de cierre del jueves 10 de diciembre: el mercado de cambios abre a las 10, después del cierre de esta edición.",
+  "fuente": "cierre del 10/12 (El Litoral; venta coincidente en TodoJujuy y MinutoYA); DolarApi no respondió",
+  "no_disponible": []
+}

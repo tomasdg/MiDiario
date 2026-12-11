@@ -1,0 +1,189 @@
+{
+  "numero": 45,
+  "fecha": "2026-12-11",
+  "cierre": "2026-12-11T05:44:00-03:00",
+  "temas": [
+    {
+      "seccion": "principal",
+      "titulo": "Anthropic sube dos de sus alarmas de riesgo y posterga hasta enero el entrenamiento de su próximo modelo",
+      "urls": [
+        "https://www.anthropic.com/news/risk-report-updates",
+        "https://longbridge.com/en/news/308407944"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Google lleva su agente de trabajo a todo el mundo y deja elegir Claude como cerebro",
+      "urls": [
+        "https://futurumgroup.com/insights/google-gemini-agent-goes-global-can-it-win-outside-workspace/",
+        "https://nglobenews.com/en/article/google-gemini-agent-workspace-global-rollout-minis-2026-12-10"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Anthropic encuentra en los textos de entrenamiento una causa de que los modelos se desvíen",
+      "urls": [
+        "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+        "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-10-2026-google-ships-agent-coworkers-nvidias-damaging-10-q-codex-gec"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Time elige a Dario Amodei como Persona del Año",
+      "urls": [
+        "https://abcnews.com/US/anthropics-dario-amodei-named-times-2026-person-year/story?id=138815382"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Mazda prueba agentes de OpenAI para diseñar piezas y bajar la resistencia al aire",
+      "urls": [
+        "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Un modelo abierto ayuda a los médicos a acertar más diagnósticos de enfermedades raras",
+      "urls": [
+        "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "El Reino Unido propone prácticas voluntarias para la IA de frontera",
+      "urls": [
+        "https://dev.to/autonomous/ai-news-2026-12-10-4ecm"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Wall Street cae 3% un día después de la suba de tasas y con dudas sobre cómo se pagan los centros de datos",
+      "urls": [
+        "https://www.hngn.com/articles/274106/20261210/dow-sinks-1587-points-trump-calls-fed-policy-insane.htm",
+        "https://www.foxbusiness.com/markets/stocks-12-10-2026",
+        "https://firstfeednews.com/2026/12/10/market-after-hours-dec-10-2026/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Adobe supera lo esperado, pero prevé que sus ingresos recurrentes crezcan apenas 3% en 2027",
+      "urls": [
+        "https://last10k.com/sec-filings/adbe/0000796343-26-000177.htm",
+        "https://za.investing.com/news/stock-market-news/earnings-call-transcript-adobe-beats-q4-2026-estimates-but-stock-falls-93CH-4620737"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Nvidia entrega su balance con 48 minutos de margen y admite que sus controles internos fallaron",
+      "urls": [
+        "https://www.unite.ai/nvidia-files-delayed-10-q-with-reporting-controls-still-ineffective/",
+        "https://fourweekmba.com/ai-nvidia-files-10-q-48-minutes-before-deadline-no-restatement/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Planet Labs crece 32% pero se hunde 17% por una previsión más corta",
+      "urls": [
+        "https://wisevoter.com/world/us/2026/12/11/planet-labs-third-quarter-results-stock-falls",
+        "https://firstfeednews.com/2026/12/10/market-after-hours-dec-10-2026/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Conduct consigue US$ 100 millones para modernizar sistemas de gestión con IA",
+      "urls": [
+        "https://siliconangle.com/2026/12/10/conduct-raises-100m-at-1-35b-valuation-to-speed-up-erp-upgrades/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Valkai, que usa IA para desarrollar fármacos, ya vale US$ 1.500 millones",
+      "urls": [
+        "https://jawlah.co/en/69778"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "Astrocade levanta US$ 60 millones para juegos hechos con IA",
+      "urls": [
+        "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "World Mechanics nace con US$ 30 millones para mirar dentro de la IA de los robots",
+      "urls": [
+        "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "Ciena gana menos de lo esperado y cae antes de la apertura",
+      "urls": [
+        "https://www.everhint.com/earnings-reports-december-10-2026-evening-update-last-10-hours-pacific-time/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Microsoft saca un parche de emergencia para una falla de IIS que ya se usa en ataques",
+      "urls": [
+        "https://www.tenable.com/blog/cve-2026-105519-frequently-asked-questions-about-microsoft-iis-zero-day-vulnerability-patched",
+        "https://www.thurrott.com/windows/344755/microsoft-releases-emergency-windows-updates-to-fix-actively-exploited-iis-vulnerability",
+        "https://www.zerodayinitiative.com/blog/2026/12/8/the-december-2026-security-update-review"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Nscale frena un campus de centros de datos en Virginia Occidental por falta de financiación",
+      "urls": [
+        "https://www.hngn.com/articles/274106/20261210/dow-sinks-1587-points-trump-calls-fed-policy-insane.htm",
+        "https://www.foxbusiness.com/markets/stocks-12-10-2026"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "HP confirma la primera fecha para los procesadores móviles Zen 6 de AMD: el verano boreal de 2027",
+      "urls": [
+        "https://tomshardware.com/pc-components/cpus/hp-confirms-next-gen-amd-zen-6-mobile-processors-will-arrive-by-summer-next-year-elitebook-x-g3-launches-with-amd-and-intel-nova-lake-in-2027"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Synthesia ofrece gratis un detector de sus propios videos hechos con IA",
+      "urls": [
+        "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Xiaomi prepararía un teléfono con el coprocesador de IA de Qualcomm",
+      "urls": [
+        "https://mezha.net/eng/news/mezha-6c8df86918bfe79bb57cf734_xiaomi_reportedly_developing"
+      ]
+    }
+  ],
+  "glosario": [
+    "Desalineación",
+    "Filtrado de datos de entrenamiento",
+    "Corrección bursátil"
+  ],
+  "claude_tip": {
+    "titulo": "Retomá un workflow que falló sin repetir lo que ya terminó",
+    "urls": [
+      "https://dev.classmethod.jp/articles/20261211-cc-updates-v2-1-345/"
+    ]
+  },
+  "dolar_oficial": {
+    "compra": 1605,
+    "venta": 1655,
+    "fecha": "2026-12-11"
+  },
+  "fuentes_datos": [
+    "SMN vía La Nación (viernes) y Meteored vía Crónica (sábado a lunes); MET Norway y SMN no respondieron",
+    "cierre del 10/12 (El Litoral; venta coincidente en TodoJujuy y MinutoYA); DolarApi no respondió"
+  ],
+  "preflight": {
+    "ok": true,
+    "generado": "2026-12-11T09:00:01.682Z"
+  }
+}

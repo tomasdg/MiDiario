@@ -1,0 +1,753 @@
+{
+  "edicion": {
+    "numero": 45,
+    "fecha": "2026-12-11",
+    "cierre": "2026-12-11T05:44:00-03:00",
+    "lugar": "Villa Urquiza, Buenos Aires",
+    "papel": "A4"
+  },
+  "finanzas": "@datos/finanzas.json",
+  "clima": "@datos/clima.json",
+  "portada": {
+    "principal": {
+      "id": "anthropic-riesgos-enero",
+      "seccion": "principal",
+      "titulo": "Anthropic sube dos de sus alarmas de riesgo y posterga hasta enero el entrenamiento de su próximo modelo",
+      "bajada": "La empresa admite que ya no puede descartar que la IA acelere sola la investigación en IA y que su mejor modelo interno vuelve más difícil medir si se porta bien.",
+      "cuerpo": [
+        "Anthropic publicó el jueves 10 de diciembre dos actualizaciones de su Informe de Riesgos de agosto. En la primera, el riesgo catastrófico por desalineación, es decir, que un modelo persiga fines distintos de los que le fijaron, pasa de «muy bajo» a «bajo». En la segunda, el riesgo de que la investigación en IA se automatice deja de ser «bajo» y pasa a «incierto». La empresa aclara que «incierto» no equivale a medio ni a alto: significa que ya no tiene elementos para sostener que es bajo.",
+        "Según el documento, el cambio no responde a ningún incidente interno. Lo que movió la aguja es que su mejor modelo actual, al que llama «Model 7», es mucho más capaz que los anteriores, y eso vuelve más difícil evaluarlo; Anthropic reconoce que la nueva calificación se apoya en parte en juicios subjetivos. Sobre la investigación automatizada, cuenta que ya hubo casos en que un modelo hizo de punta a punta una mejora lo bastante buena para usarse en producción, aunque la automatización completa no llegó. La seguridad informática es otro motivo: ningún laboratorio de frontera tiene todavía defensas capaces de frenar a los atacantes más sofisticados que quieran robar los pesos de un modelo.",
+        "Las medidas son concretas. El preentrenamiento de su próximo modelo de frontera, la etapa en que aprende de grandes volúmenes de texto, queda postergado hasta enero. Además prueba una espera de 14 días antes de usar un modelo nuevo para investigar capacidades, armó clústeres de cómputo restringidos para guardar los pesos y agrega evaluaciones de riesgo antes de preentrenar y antes de cada lanzamiento externo, con aprobación obligatoria de su responsable de escalamiento.",
+        "El anuncio coincidió con la elección de Dario Amodei como Persona del Año de la revista Time y con una semana de reglas más estrictas sobre criptoanálisis. Anthropic ya cotiza en el Nasdaq, así que cualquier demora en sus modelos pesa también en la bolsa. Para quien usa Claude en Argentina no cambia nada por ahora: los modelos disponibles siguen siendo los mismos."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-10",
+      "importancia": 5,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "fuentes": [
+        {
+          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "medio": "Anthropic",
+          "titulo": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+          "fecha_publicacion": "2026-12-10",
+          "consultado": "2026-12-11T06:00:00-03:00"
+        },
+        {
+          "url": "https://longbridge.com/en/news/308407944",
+          "medio": "Longbridge (sobre Wallstreetcn y Bloomberg)",
+          "titulo": "Anthropic Upgrades Two Core AI Risk Ratings, Delays Next-Generation Model Pre-training to January Next Year",
+          "fecha_publicacion": "2026-12-11",
+          "consultado": "2026-12-11T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "Los documentos completos de cada evaluación no se abrieron; se usa el anuncio de Anthropic. La empresa no precisó qué modelo es «Model 7» ni la fecha exacta de enero."
+    },
+    "secundarias": [
+      {
+        "titulo": "Time elige a Amodei",
+        "resumen": "El jefe de Anthropic es la Persona del Año 2026; la revista lo llama «autor de este momento vertiginoso». La acción subió casi 24% desde la salida a bolsa.",
+        "pagina": 2
+      },
+      {
+        "titulo": "El agente de Gemini sale al mundo",
+        "resumen": "Google abre su agente de trabajo en todos los países, suma «minis» especializados con cuenta propia y deja elegir Claude como modelo.",
+        "pagina": 2
+      },
+      {
+        "titulo": "Los datos que desalinean",
+        "resumen": "Anthropic muestra que filtrar 3% de los textos de entrenamiento baja a menos de la mitad las conductas desalineadas espontáneas, sin perder rendimiento en programación.",
+        "pagina": 2
+      },
+      {
+        "titulo": "Wall Street cae 3%",
+        "resumen": "El Dow perdió 1.587 puntos un día después de la suba de tasas de la Reserva Federal, con las tecnológicas y los chips a la cabeza.",
+        "pagina": 3
+      },
+      {
+        "titulo": "Adobe crece pero asusta",
+        "resumen": "Facturó US$ 6.870 millones y superó lo esperado, pero prevé que sus ingresos recurrentes crezcan apenas 3% el año próximo.",
+        "pagina": 3
+      },
+      {
+        "titulo": "Nvidia entrega su balance",
+        "resumen": "Presentó el trimestre con 48 minutos de margen: no corrige números, pero admite controles internos fallidos y fija en US$ 1 el sueldo de Huang.",
+        "pagina": 3
+      },
+      {
+        "titulo": "Parche urgente para IIS",
+        "resumen": "Microsoft corrige fuera de calendario una falla del servidor web que ya se usa en ataques; hay que instalar y reiniciar.",
+        "pagina": 4
+      }
+    ],
+    "agenda": [
+      {
+        "cuando": "13 dic",
+        "texto": "Vence el plazo de la CISA para que los organismos federales corrijan la falla de IIS."
+      },
+      {
+        "cuando": "14 dic",
+        "texto": "Oracle presenta su segundo trimestre fiscal, después del cierre del mercado."
+      },
+      {
+        "cuando": "próx. semana",
+        "texto": "Los modelos de OpenAI entran en prueba dentro del agente de Gemini."
+      },
+      {
+        "cuando": "5 ene 2027",
+        "texto": "AMD abre la feria CES con su conferencia en Las Vegas."
+      },
+      {
+        "cuando": "enero 2027",
+        "texto": "Anthropic retoma el preentrenamiento de su próximo modelo de frontera."
+      },
+      {
+        "cuando": "verano 2027",
+        "texto": "HP lanza la EliteBook X G3a con procesador AMD de nueva generación."
+      }
+    ],
+    "llamadas": [
+      {
+        "etiqueta": "Claude Tips",
+        "texto": "Retomá un workflow sin repetirlo.",
+        "pagina": 2
+      },
+      {
+        "etiqueta": "Empresas",
+        "texto": "Wall Street cae 3% tras la Fed.",
+        "pagina": 3
+      },
+      {
+        "etiqueta": "Tecnología",
+        "texto": "IIS: parche urgente y reinicio.",
+        "pagina": 4
+      },
+      {
+        "etiqueta": "Hoy",
+        "texto": "29° y nubes; el lunes, tormentas.",
+        "pagina": 4
+      }
+    ],
+    "dato_del_dia": {
+      "etiqueta": "La cifra del día",
+      "titulo": "95%",
+      "texto": "Las acciones del S&P 500 que cerraron en baja el jueves, en la peor jornada de Wall Street desde el 5 de noviembre."
+    }
+  },
+  "notas": [
+    {
+      "id": "gemini-agente-global",
+      "seccion": "ia",
+      "titulo": "Google lleva su agente de trabajo a todo el mundo y deja elegir Claude como cerebro",
+      "bajada": "El agente de Gemini para Workspace suma «minis», asistentes especializados que pueden tener su propia cuenta de correo dentro de la empresa.",
+      "cuerpo": [
+        "Google empezó el miércoles 9 de diciembre a habilitar en todos los países el agente de Gemini para el trabajo, que Thomas Kurian, jefe de Google Cloud, presentó como un «agente universal». Los primeros en recibirlo son los clientes que contratan solos los planes Business Standard y Business Plus, en la web y el celular; la aplicación de escritorio llegará «pronto» y los clientes corporativos se suman en las próximas semanas.",
+        "La novedad son los «minis»: agentes especializados que trabajan con la identidad del usuario o, en el caso de los minis de equipo, con una cuenta de Workspace y una dirección de correo propias. Están en vista previa y se habilitan en unos diez días. El agente se conecta con BigQuery, Jira, Microsoft 365, Salesforce, ServiceNow y SharePoint.",
+        "Funciona sobre Gemini 4, pero los administradores ya pueden activar Claude Opus 5.5 y Sonnet 5.5 de Anthropic, que vienen apagados; los modelos de OpenAI entran en prueba la semana próxima. Google dice que los agentes apoyados en su Knowledge Catalog son casi cuatro veces más precisos y gastan hasta 75% menos tokens: son cifras propias. No publicó precios para los minis ni para los planes de equipo."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-09",
+      "importancia": 4,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "fuentes": [
+        {
+          "url": "https://futurumgroup.com/insights/google-gemini-agent-goes-global-can-it-win-outside-workspace/",
+          "medio": "Futurum Group",
+          "titulo": "Google Gemini Agent Goes Global. Can It Win Outside Workspace?",
+          "fecha_publicacion": "2026-12-10",
+          "consultado": "2026-12-11T06:00:00-03:00"
+        },
+        {
+          "url": "https://nglobenews.com/en/article/google-gemini-agent-workspace-global-rollout-minis-2026-12-10",
+          "medio": "N Globe",
+          "titulo": "Google rolls Gemini work agent out worldwide, adds Claude and OpenAI models and 'minis'",
+          "fecha_publicacion": "2026-12-10",
+          "consultado": "2026-12-11T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "Los blogs de Google no se pudieron abrir. Una fuente fecha el anuncio el 10 y no el 9. Las cifras de precisión son de Google."
+    },
+    {
+      "id": "anthropic-datos-desalineacion",
+      "seccion": "ia",
+      "titulo": "Anthropic encuentra en los textos de entrenamiento una causa de que los modelos se desvíen",
+      "bajada": "Sacar 3% de los documentos más riesgosos redujo a menos de la mitad las conductas desalineadas espontáneas en sus modelos de investigación.",
+      "cuerpo": [
+        "El equipo de ciencia de alineación de Anthropic publicó el miércoles 9 un estudio sobre el papel de los datos de preentrenamiento en la desalineación. Probó dos filtros: uno estrecho, que quita 0,15% de los tokens, y otro amplio, que quita 3%, en cinco categorías como inyección de instrucciones, envenenamiento de datos, evaluaciones de seguridad y transcripciones de IA.",
+        "Con el filtro amplio, la tasa de conductas desalineadas espontáneas bajó de 1% a 2% a entre 0,3% y 0,9%; el estrecho casi no movió la aguja. Los modelos filtrados quedaron cerca de los originales en pruebas de programación, aunque las evaluaciones con agentes no mostraron mejoras consistentes.",
+        "La empresa advierte que el filtrado es una mitigación parcial y que el preentrenamiento no es la única causa. Según el texto, estos resultados la llevaron a crear un equipo dedicado a la alineación desde el preentrenamiento."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-09",
+      "importancia": 4,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "fuentes": [
+        {
+          "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+          "medio": "Anthropic Alignment Science Blog",
+          "titulo": "Pretraining Data Can Play a Large Role in Misalignment",
+          "fecha_publicacion": "2026-12-09",
+          "consultado": "2026-12-11T06:00:00-03:00"
+        },
+        {
+          "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-10-2026-google-ships-agent-coworkers-nvidias-damaging-10-q-codex-gec",
+          "medio": "DEV Community",
+          "titulo": "AI Daily Digest December 10, 2026",
+          "fecha_publicacion": "2026-12-10",
+          "consultado": "2026-12-11T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "Las tasas vienen de pruebas provocadas a propósito, no del uso cotidiano. El anuncio del equipo nuevo figura en la parte del texto que se leyó resumida."
+    },
+    {
+      "id": "amodei-time",
+      "seccion": "ia",
+      "titulo": "Time elige a Dario Amodei como Persona del Año",
+      "bajada": "La revista distingue al cofundador y jefe de Anthropic, que salió a la bolsa en noviembre.",
+      "cuerpo": [
+        "La revista Time nombró el jueves 10 a Dario Amodei, de 43 años, cofundador y director ejecutivo de Anthropic, Persona del Año 2026. Su director, Sam Jacobs, lo describió como «el autor de este momento vertiginoso».",
+        "Anthropic empezó a cotizar en el Nasdaq el 19 de noviembre a US$ 111,50 por acción y, según ABC News, acumula una suba de casi 24% desde entonces. La elección coincidió con la actualización de los informes de riesgo de la empresa (ver portada)."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-10",
+      "importancia": 3,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://abcnews.com/US/anthropics-dario-amodei-named-times-2026-person-year/story?id=138815382",
+          "medio": "ABC News",
+          "titulo": "Anthropic's Dario Amodei named TIME's 2026 Person of the Year",
+          "fecha_publicacion": "2026-12-10",
+          "consultado": "2026-12-11T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "La nota de Time no se abrió. La suba de la acción no tiene fecha de corte."
+    },
+    {
+      "id": "mazda-openai-diseno",
+      "seccion": "ia",
+      "titulo": "Mazda prueba agentes de OpenAI para diseñar piezas y bajar la resistencia al aire",
+      "bajada": "Los resultados son de simulación y la propia automotriz encontró que una de las mejoras empeoraba el conjunto.",
+      "cuerpo": [
+        "Mazda y OpenAI mostraron pruebas de diseño asistido con Astra dentro de Codex. Una pieza para absorber choques, rediseñada por la IA, absorbió casi el doble de energía en simulación con la misma fuerza máxima. Cuatro equipos de cuatro agentes trabajaron sobre una Mazda CX-5 2017 y estimaron una reducción de 9,3% de la resistencia aerodinámica.",
+        "Un cambio en el panel frontal bajó 12,8% una pérdida local de energía del aire, pero la simulación detallada de Mazda mostró que empeoraba la resistencia total. Son experimentos, no piezas en producción."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-10",
+      "importancia": 3,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/",
+          "medio": "The Neuron (sobre OpenAI)",
+          "titulo": "Everything That Happened in AI Today Thursday, December 10",
+          "fecha_publicacion": "2026-12-10",
+          "consultado": "2026-12-11T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "El texto de OpenAI no se pudo abrir; se usa el resumen de The Neuron. La fecha exacta del anuncio no figura."
+    },
+    {
+      "id": "radar-enfermedades-raras",
+      "seccion": "ia",
+      "titulo": "Un modelo abierto ayuda a los médicos a acertar más diagnósticos de enfermedades raras",
+      "bajada": "En un ensayo aleatorizado, quienes usaron RaDaR acertaron 21,4 puntos más que quienes sólo buscaban en internet.",
+      "cuerpo": [
+        "Nature Medicine publicó RaDaR, un modelo de razonamiento de código abierto para orientar el diagnóstico de enfermedades poco frecuentes. En un ensayo aleatorizado, los médicos que lo usaron tuvieron una precisión 21,4 puntos porcentuales mayor que los que se apoyaron sólo en búsquedas en internet.",
+        "En un estudio retrospectivo, el modelo incluyó entre sus cinco primeras sugerencias el diagnóstico final en 61,1% de los casos en que los médicos recién lo sospecharon más tarde."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-10",
+      "importancia": 2,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/",
+          "medio": "The Neuron (sobre Nature Medicine)",
+          "titulo": "Everything That Happened in AI Today Thursday, December 10",
+          "fecha_publicacion": "2026-12-10",
+          "consultado": "2026-12-11T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "El artículo de Nature Medicine no se abrió; la fecha de publicación es aproximada."
+    },
+    {
+      "id": "aisi-practicas-voluntarias",
+      "seccion": "breve",
+      "seccion_destino": "ia",
+      "titulo": "El Reino Unido propone prácticas voluntarias para la IA de frontera",
+      "bajada": "",
+      "cuerpo": [
+        "El Instituto de Seguridad de IA británico publicó el jueves 10 borradores de tres prácticas técnicas voluntarias para los modelos más avanzados, antes de la cumbre del G20. Son guías, no una ley nueva."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-10",
+      "importancia": 2,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://dev.to/autonomous/ai-news-2026-12-10-4ecm",
+          "medio": "DEV Community (sobre gov.uk)",
+          "titulo": "AI News — 2026-12-10",
+          "fecha_publicacion": "2026-12-11",
+          "consultado": "2026-12-11T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "El comunicado de gov.uk no se abrió y la fuente no nombra las tres prácticas."
+    },
+    {
+      "id": "wall-street-cae-fed",
+      "seccion": "empresas",
+      "titulo": "Wall Street cae 3% un día después de la suba de tasas y con dudas sobre cómo se pagan los centros de datos",
+      "bajada": "El Dow perdió 1.587 puntos, el índice de semiconductores 4,69% y el S&P 500 quedó a un paso de la corrección.",
+      "cuerpo": [
+        "La bolsa de Nueva York tuvo el jueves 10 de diciembre su peor jornada desde el 5 de noviembre. El Dow Jones cerró en 49.148,59 puntos, con una baja de 1.587 (3,13%), y quedó debajo de 50.000; el S&P 500 cayó 2,91%, hasta 7.046,57, y el Nasdaq 3,03%, hasta 23.334,34, con lo que su ganancia del año se reduce a 0,4%. El índice de semiconductores de Filadelfia bajó 4,69% y casi 95% de las acciones del S&P 500 terminaron en rojo.",
+        "El día anterior la Reserva Federal, que preside Kevin Warsh, había subido la tasa un cuarto de punto, a una banda de 4% a 4,25%, la segunda suba del año, y sus proyecciones anticipan dos más en 2027. Pero los rendimientos de los bonos casi no se movieron: el golpe vino del lado de la IA. Nvidia advirtió en su balance que sus socios de centros de datos tienen problemas para conseguir financiación, terreno y energía, y Nscale frenó un campus en Virginia Occidental por falta de fondos (ver página 4).",
+        "Nvidia cayó más de 5% y quedó cerca de su mínimo del año; AMD e Intel perdieron alrededor de 7%, CoreWeave 6% y Nebius casi 10%. Microsoft, Amazon y Apple bajaron cerca de 3%. El S&P 500 quedó 9,9% debajo de su récord del 6 de octubre, al borde de lo que el mercado llama corrección.",
+        "Donald Trump culpó a la Fed: escribió que «acaba de tirar la bolsa 1.500 puntos» y que su política de tasas es «una locura». La inflación de noviembre, publicada el mismo jueves, fue de 3,7% anual."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-10",
+      "importancia": 5,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "fuentes": [
+        {
+          "url": "https://www.hngn.com/articles/274106/20261210/dow-sinks-1587-points-trump-calls-fed-policy-insane.htm",
+          "medio": "HNGN",
+          "titulo": "Dow Sinks 1,587 Points as Trump Calls Fed Policy 'Insane'",
+          "fecha_publicacion": "2026-12-10",
+          "consultado": "2026-12-11T06:00:00-03:00"
+        },
+        {
+          "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026",
+          "medio": "Fox Business",
+          "titulo": "Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",
+          "fecha_publicacion": "2026-12-10",
+          "consultado": "2026-12-11T06:00:00-03:00"
+        },
+        {
+          "url": "https://firstfeednews.com/2026/12/10/market-after-hours-dec-10-2026/",
+          "medio": "FirstFeed News",
+          "titulo": "Market After Hours, Dec. 10",
+          "fecha_publicacion": "2026-12-10",
+          "consultado": "2026-12-11T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "Los cierres son de HNGN y coinciden con FirstFeed; Fox Business publicó cifras de media tarde. CNN y The Hill no se pudieron abrir."
+    },
+    {
+      "id": "adobe-resultados",
+      "seccion": "empresas",
+      "titulo": "Adobe supera lo esperado, pero prevé que sus ingresos recurrentes crezcan apenas 3% en 2027",
+      "bajada": "La acción cayó más de 6% fuera de hora en el primer informe del nuevo director ejecutivo, Anil Chakravarthy.",
+      "cuerpo": [
+        "Adobe facturó US$ 6.870 millones en el trimestre cerrado el 27 de noviembre, 11% más que un año antes y algo por encima de los US$ 6.830 millones que esperaba el mercado. La ganancia ajustada por acción fue de US$ 6,38. En el año fiscal vendió US$ 26.640 millones, 12% más, y los ingresos por productos nativos de IA superaron los US$ 450 millones.",
+        "El problema fue la mirada hacia adelante. Los ingresos recurrentes anuales terminaron en US$ 28.100 millones, con una suba de 9,5% contra una meta de 10,2%, y para 2027 la empresa anticipa un crecimiento de apenas 3%, con el área creativa «relativamente plana». Prevé facturar entre US$ 27.900 y 28.100 millones.",
+        "Fue el primer informe de Chakravarthy, que asumió el 1 de diciembre. Anunció una alianza de varios años con Disney y otra ampliada con OpenAI para llevar Adobe a ChatGPT, sin cifras. Según Investing.com, la acción cerró el miércoles en US$ 208,10 y bajó 6,19% después del cierre."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-09",
+      "importancia": 4,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "fuentes": [
+        {
+          "url": "https://last10k.com/sec-filings/adbe/0000796343-26-000177.htm",
+          "medio": "Adobe, formulario 8-K (vía Last10K)",
+          "titulo": "Adobe Inc. (ADBE) 8-K Earnings Release - Dec 2026",
+          "fecha_publicacion": "2026-12-09",
+          "consultado": "2026-12-11T06:00:00-03:00"
+        },
+        {
+          "url": "https://za.investing.com/news/stock-market-news/earnings-call-transcript-adobe-beats-q4-2026-estimates-but-stock-falls-93CH-4620737",
+          "medio": "Investing.com",
+          "titulo": "Earnings call transcript: Adobe beats Q4 2026 estimates but stock falls",
+          "fecha_publicacion": "2026-12-10",
+          "consultado": "2026-12-11T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "El consenso de ganancia por acción difiere según la fuente (US$ 6,33 o US$ 6,09). La caída fuera de hora va de 6% a 7% según el medio."
+    },
+    {
+      "id": "nvidia-presenta-10q",
+      "seccion": "empresas",
+      "titulo": "Nvidia entrega su balance con 48 minutos de margen y admite que sus controles internos fallaron",
+      "bajada": "No corrige números pasados, pero pide no confiar en sus evaluaciones de control anteriores y fija en US$ 1 el sueldo de Jensen Huang.",
+      "cuerpo": [
+        "Nvidia presentó el miércoles 9, a las 16:41 hora de Nueva York, el informe trimestral que se le había atrasado, unos 48 minutos antes de que venciera la prórroga. Los directivos concluyeron que los controles no fueron efectivos al 25 de octubre: la alta gerencia no dio el ejemplo en materia de cumplimiento ni informó relaciones alcanzadas por el código de conducta.",
+        "No hay errores en los estados contables: la facturación fue de US$ 115.800 millones, 103% más, con una ganancia de US$ 65.300 millones. La investigación del directorio, abierta el 8 de noviembre, sigue en curso, igual que las de la SEC y el Departamento de Justicia, y se revisan entregas a Taiwán de productos con control de exportación. Huang cobrará US$ 1 de sueldo, sin bonos ni acciones nuevas en el próximo ciclo."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-09",
+      "importancia": 4,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "fuentes": [
+        {
+          "url": "https://www.unite.ai/nvidia-files-delayed-10-q-with-reporting-controls-still-ineffective/",
+          "medio": "Unite.AI",
+          "titulo": "Nvidia files delayed 10-Q with reporting controls still ineffective",
+          "fecha_publicacion": "2026-12-09",
+          "consultado": "2026-12-11T06:00:00-03:00"
+        },
+        {
+          "url": "https://fourweekmba.com/ai-nvidia-files-10-q-48-minutes-before-deadline-no-restatement/",
+          "medio": "FourWeekMBA",
+          "titulo": "Nvidia Files 10-Q With 48 Minutes to Spare; No Restatement",
+          "fecha_publicacion": "2026-12-09",
+          "consultado": "2026-12-11T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "El formulario de la SEC no se abrió. Los datos de sueldo salen de la parte resumida de FourWeekMBA."
+    },
+    {
+      "id": "planet-labs-cae",
+      "seccion": "empresas",
+      "titulo": "Planet Labs crece 32% pero se hunde 17% por una previsión más corta",
+      "bajada": "La empresa de imágenes satelitales espera vender menos de lo que calculaba el mercado en el último trimestre del año.",
+      "cuerpo": [
+        "Planet Labs facturó US$ 107,1 millones en su tercer trimestre fiscal, 32% más y por encima de los US$ 104,3 millones esperados, con una ganancia de US$ 0,01 por acción contra una pérdida prevista. Pero proyectó entre US$ 113 y 118 millones para el cuarto trimestre, contra US$ 123,5 millones esperados, y la acción cayó 17% fuera de hora el jueves, a US$ 10,25."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-10",
+      "importancia": 3,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "fuentes": [
+        {
+          "url": "https://wisevoter.com/world/us/2026/12/11/planet-labs-third-quarter-results-stock-falls",
+          "medio": "WiseVoter (sobre Benzinga Pro)",
+          "titulo": "Planet Labs Beats Q3 Estimates, Shares Fall After Hours",
+          "fecha_publicacion": "2026-12-10",
+          "consultado": "2026-12-11T06:00:00-03:00"
+        },
+        {
+          "url": "https://firstfeednews.com/2026/12/10/market-after-hours-dec-10-2026/",
+          "medio": "FirstFeed News",
+          "titulo": "Market After Hours, Dec. 10",
+          "fecha_publicacion": "2026-12-10",
+          "consultado": "2026-12-11T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": ""
+    },
+    {
+      "id": "conduct-serie-b",
+      "seccion": "empresas",
+      "titulo": "Conduct consigue US$ 100 millones para modernizar sistemas de gestión con IA",
+      "bajada": "La empresa, que ayuda a migrar programas viejos de planificación empresarial, ya vale US$ 1.350 millones.",
+      "cuerpo": [
+        "Conduct levantó US$ 100 millones en una ronda serie B liderada por ICONIQ, con Index Ventures y Creandum, a una valuación de US$ 1.350 millones. Seis meses antes había conseguido US$ 60 millones.",
+        "Usa IA para mapear el código a medida de los sistemas de planificación empresarial (ERP) antes de actualizarlos. Dice que multiplicó por 25 sus ingresos en el año, sin dar la base, y que reduce 80% el tiempo de relevamiento; entre sus clientes están DHL, Daimler Truck y Continental."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-10",
+      "importancia": 2,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://siliconangle.com/2026/12/10/conduct-raises-100m-at-1-35b-valuation-to-speed-up-erp-upgrades/",
+          "medio": "SiliconANGLE",
+          "titulo": "Conduct raises $100M at $1.35B valuation to speed up ERP upgrades",
+          "fecha_publicacion": "2026-12-10",
+          "consultado": "2026-12-11T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "Las cifras de crecimiento y ahorro son de la empresa."
+    },
+    {
+      "id": "valkai-valuacion",
+      "seccion": "empresas",
+      "titulo": "Valkai, que usa IA para desarrollar fármacos, ya vale US$ 1.500 millones",
+      "bajada": "La empresa no informó el monto de su ronda serie B.",
+      "cuerpo": [
+        "Valkai cerró una ronda serie B que la lleva a una valuación de US$ 1.500 millones, menos de dos años después de fundada. Index Ventures figura al frente de la ronda; Sequoia y Andreessen Horowitz ya eran inversores. La empresa dice haber reunido más de US$ 250 millones en total."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-10",
+      "importancia": 2,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://jawlah.co/en/69778",
+          "medio": "Jawlah",
+          "titulo": "AI drug-development firm Valkai raises funding, lifting its valuation to $1.5 billion",
+          "fecha_publicacion": "2026-12-10",
+          "consultado": "2026-12-11T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "La fuente también dice en un párrafo que el fundador lideró la ronda, lo que contradice el papel de Index Ventures."
+    },
+    {
+      "id": "astrocade-ronda",
+      "seccion": "breve",
+      "seccion_destino": "empresas",
+      "titulo": "Astrocade levanta US$ 60 millones para juegos hechos con IA",
+      "bajada": "",
+      "cuerpo": [
+        "La plataforma para crear videojuegos con IA consiguió US$ 60 millones con Sequoia y Peak XV al frente. Dice tener 15 millones de usuarios por mes, el triple que en mayo."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-09",
+      "importancia": 2,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/",
+          "medio": "The Neuron (sobre TechCrunch)",
+          "titulo": "Everything That Happened in AI Today Thursday, December 10",
+          "fecha_publicacion": "2026-12-10",
+          "consultado": "2026-12-11T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "La nota de TechCrunch no se abrió."
+    },
+    {
+      "id": "world-mechanics-ronda",
+      "seccion": "breve",
+      "seccion_destino": "empresas",
+      "titulo": "World Mechanics nace con US$ 30 millones para mirar dentro de la IA de los robots",
+      "bajada": "",
+      "cuerpo": [
+        "La nueva empresa, dedicada a la interpretabilidad de los modelos que controlan robots, arrancó con US$ 30 millones de capital inicial liderados por Andreessen Horowitz."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-09",
+      "importancia": 2,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/",
+          "medio": "The Neuron (sobre TechCrunch)",
+          "titulo": "Everything That Happened in AI Today Thursday, December 10",
+          "fecha_publicacion": "2026-12-10",
+          "consultado": "2026-12-11T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "La nota de TechCrunch no se abrió."
+    },
+    {
+      "id": "ciena-previa",
+      "seccion": "breve",
+      "seccion_destino": "empresas",
+      "titulo": "Ciena gana menos de lo esperado y cae antes de la apertura",
+      "bajada": "",
+      "cuerpo": [
+        "La fabricante de equipos de redes ópticas ganó US$ 1,89 por acción en su cuarto trimestre, contra US$ 2,08 esperados, aunque superó lo previsto en ventas. La acción bajaba 6,5% antes de la apertura del jueves."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-10",
+      "importancia": 2,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://www.everhint.com/earnings-reports-december-10-2026-evening-update-last-10-hours-pacific-time/",
+          "medio": "EverHint",
+          "titulo": "Earnings Reports — December 10, 2026",
+          "fecha_publicacion": "2026-12-10",
+          "consultado": "2026-12-11T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "No se abrió el comunicado de Ciena ni se informó el monto de ventas."
+    },
+    {
+      "id": "iis-parche-urgente",
+      "seccion": "tecnologia",
+      "titulo": "Microsoft saca un parche de emergencia para una falla de IIS que ya se usa en ataques",
+      "bajada": "Afecta a todas las versiones con soporte de Windows y Windows Server; la protección recién rige después de reiniciar.",
+      "cuerpo": [
+        "Microsoft publicó el jueves 10 de diciembre, fuera de su calendario mensual, una corrección para CVE-2026-105519, una falla de Internet Information Services (IIS), su servidor web, que ya se explota contra servidores expuestos a internet. Tiene una gravedad de 8,1 sobre 10 y la empresa la califica de crítica. Ese mismo día la CISA, la agencia de ciberseguridad de Estados Unidos, la sumó a su lista de fallas atacadas y les dio plazo hasta el domingo 13 a los organismos federales.",
+        "El problema está en cómo IIS resuelve rutas equivalentes: permite saltear las restricciones de acceso de aplicaciones ASP.NET que usan autenticación por formularios sin iniciar sesión. Hay actualizaciones para Windows 10 y 11 y para Windows Server 2016 a 2025; por ejemplo, KB5143579 para Windows 11 24H2 a 26H2 y KB5143580 para Server 2025. Microsoft advierte que el equipo no queda protegido hasta reiniciarlo, y sugiere revisar y cambiar las claves de máquina expuestas en aplicaciones ASP.NET clásicas.",
+        "Según Tenable y la Zero Day Initiative, es una falla distinta de NemesIIS, la de .NET corregida el martes 8. Una regla de firewall de aplicaciones en Azure Front Door sirve sólo como paliativo."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-10",
+      "importancia": 4,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "fuentes": [
+        {
+          "url": "https://www.tenable.com/blog/cve-2026-105519-frequently-asked-questions-about-microsoft-iis-zero-day-vulnerability-patched",
+          "medio": "Tenable",
+          "titulo": "CVE-2026-105519: Frequently asked questions about Microsoft IIS zero-day vulnerability",
+          "fecha_publicacion": "2026-12-10",
+          "consultado": "2026-12-11T06:00:00-03:00"
+        },
+        {
+          "url": "https://www.thurrott.com/windows/344755/microsoft-releases-emergency-windows-updates-to-fix-actively-exploited-iis-vulnerability",
+          "medio": "Thurrott",
+          "titulo": "Microsoft Releases Emergency Windows Updates to Fix Actively Exploited IIS Vulnerability",
+          "fecha_publicacion": "2026-12-10",
+          "consultado": "2026-12-11T06:00:00-03:00"
+        },
+        {
+          "url": "https://www.zerodayinitiative.com/blog/2026/12/8/the-december-2026-security-update-review",
+          "medio": "Zero Day Initiative",
+          "titulo": "The December 2026 Security Update Review",
+          "fecha_publicacion": "2026-12-10",
+          "consultado": "2026-12-11T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "El aviso de Microsoft no se abrió directamente. La Zero Day Initiative menciona KB5143583 en general, pero Tenable lo asigna sólo a Windows 10 21H2 y 22H2."
+    },
+    {
+      "id": "nscale-frena-campus",
+      "seccion": "tecnologia",
+      "titulo": "Nscale frena un campus de centros de datos en Virginia Occidental por falta de financiación",
+      "bajada": "El proyecto estaba vinculado a Anthropic y su pausa encendió las dudas sobre la deuda detrás de la infraestructura de IA.",
+      "cuerpo": [
+        "La británica Nscale pausó la construcción de un campus de centros de datos en Virginia Occidental hasta conseguir financiación, según HNGN y Fox Business. HNGN lo describe como un proyecto ligado a Anthropic.",
+        "La noticia llegó el mismo día en que Nvidia advirtió en su informe trimestral que varios de sus socios tienen problemas para conseguir créditos, terrenos y energía. Los analistas citados ubican el riesgo en las empresas que se endeudaron mucho para construir centros de datos, como CoreWeave y Nebius, que cayeron 6% y casi 10% el jueves (ver página 3)."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-10",
+      "importancia": 3,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "fuentes": [
+        {
+          "url": "https://www.hngn.com/articles/274106/20261210/dow-sinks-1587-points-trump-calls-fed-policy-insane.htm",
+          "medio": "HNGN",
+          "titulo": "Dow Sinks 1,587 Points as Trump Calls Fed Policy 'Insane'",
+          "fecha_publicacion": "2026-12-10",
+          "consultado": "2026-12-11T06:00:00-03:00"
+        },
+        {
+          "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026",
+          "medio": "Fox Business",
+          "titulo": "Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",
+          "fecha_publicacion": "2026-12-10",
+          "consultado": "2026-12-11T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "No se abrió un comunicado de Nscale; no hay datos de tamaño ni de inversión del campus."
+    },
+    {
+      "id": "hp-zen6-elitebook",
+      "seccion": "tecnologia",
+      "titulo": "HP confirma la primera fecha para los procesadores móviles Zen 6 de AMD: el verano boreal de 2027",
+      "bajada": "La EliteBook X G3a los traerá antes de mitad de año; la versión con Intel Nova Lake todavía no tiene fecha.",
+      "cuerpo": [
+        "HP anunció que su notebook EliteBook X G3a tendrá un «procesador AMD de nueva generación» a más tardar en el verano del hemisferio norte de 2027, la primera fecha confirmada para los chips móviles Zen 6. También confirmó una EliteBook X G3i con Intel Nova Lake y una unidad de procesamiento neuronal de 70 billones de operaciones por segundo, sin fecha.",
+        "No hubo precios. AMD dará su conferencia de apertura de la feria CES el 5 de enero en Las Vegas."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-10",
+      "importancia": 2,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://tomshardware.com/pc-components/cpus/hp-confirms-next-gen-amd-zen-6-mobile-processors-will-arrive-by-summer-next-year-elitebook-x-g3-launches-with-amd-and-intel-nova-lake-in-2027",
+          "medio": "Tom's Hardware",
+          "titulo": "HP confirms next-gen AMD Zen 6 mobile processors will arrive by summer next year",
+          "fecha_publicacion": "2026-12-10",
+          "consultado": "2026-12-11T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "Parte de la nota de Tom's Hardware se leyó resumida; la fecha de CES sale de esa parte."
+    },
+    {
+      "id": "synthesia-detector",
+      "seccion": "tecnologia",
+      "titulo": "Synthesia ofrece gratis un detector de sus propios videos hechos con IA",
+      "bajada": "Sólo reconoce lo generado en su plataforma: un resultado negativo no prueba que un video sea real.",
+      "cuerpo": [
+        "Synthesia lanzó un detector gratuito, en la web y por API, que comprueba si un video salió de su plataforma. Usa registros de origen firmados y una marca de agua invisible basada en TrustMark, de Adobe. La herramienta web no pide cuenta.",
+        "La limitación es clara: sólo reconoce los identificadores de Synthesia, así que no sirve para saber si un video de otra herramienta es falso."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-10",
+      "importancia": 2,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/",
+          "medio": "The Neuron (sobre Synthesia)",
+          "titulo": "Everything That Happened in AI Today Thursday, December 10",
+          "fecha_publicacion": "2026-12-10",
+          "consultado": "2026-12-11T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "El anuncio de Synthesia no se abrió; la fecha exacta no figura."
+    },
+    {
+      "id": "xiaomi-coprocesador",
+      "seccion": "tecnologia",
+      "titulo": "Xiaomi prepararía un teléfono con el coprocesador de IA de Qualcomm",
+      "bajada": "Es una versión no confirmada por ninguna de las dos empresas.",
+      "cuerpo": [
+        "Según una exclusiva de Notebookcheck recogida por Mezha, Xiaomi desarrolla un teléfono, con nombre en clave «Leeds», que combinaría el Snapdragon 8 Elite Extreme Gen 6 con el coprocesador de IA CPN3050 «Firewheel» de Qualcomm. Ese chip consume 8 W y, en una simulación de Qualcomm, llevó el teléfono de referencia a su límite de temperatura en 86 segundos. Ni Xiaomi ni Qualcomm lo confirmaron."
+      ],
+      "tipo": "analisis",
+      "fecha_acontecimiento": "2026-12-10",
+      "importancia": 2,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://mezha.net/eng/news/mezha-6c8df86918bfe79bb57cf734_xiaomi_reportedly_developing",
+          "medio": "Mezha (sobre Notebookcheck)",
+          "titulo": "Xiaomi reportedly developing first phone with Qualcomm's HBM-class AI chip",
+          "fecha_publicacion": "2026-12-10",
+          "consultado": "2026-12-11T06:00:00-03:00"
+        }
+      ],
+      "incertidumbres": "Versión periodística sin confirmación oficial; las cifras del chip son proyecciones previas a su fabricación."
+    }
+  ],
+  "claude_tip": {
+    "titulo": "Retomá un workflow que falló sin repetir lo que ya terminó",
+    "donde": "Claude Code",
+    "origen": "Visto en Classmethod, blog de desarrolladores que repasa cada versión",
+    "texto": [
+      "La versión 2.1.345 de Claude Code, del 10 de diciembre, agregó una forma de reanudar los workflows, las tareas largas que reparten trabajo entre varios agentes, cuando fallan o cuando los frenaste vos. Según el registro de cambios oficial, los agentes que ya habían terminado no vuelven a correr.",
+      "Ahorra tiempo y uso: si un workflow de diez agentes se cae en el octavo, ya no hay que pagar de nuevo los siete primeros. Antes de reanudar, revisá qué dejó a medias el agente que falló, sobre todo si estaba modificando archivos."
+    ],
+    "pasos": [
+      "Actualizá con «claude update» y confirmá con «claude --version» que tenés la 2.1.345 o posterior; si todavía no te llega, esperá a que pase al canal estable.",
+      "Escribí «/workflows» para ver la lista de workflows de la sesión.",
+      "Elegí el que falló o detuviste y apretá la tecla «p» para reanudarlo."
+    ],
+    "fuentes": [
+      {
+        "url": "https://dev.classmethod.jp/articles/20261211-cc-updates-v2-1-345/",
+        "medio": "Classmethod",
+        "titulo": "Claude Code v2.1.345 の主要アップデート",
+        "fecha_publicacion": "2026-12-11",
+        "consultado": "2026-12-11T06:00:00-03:00"
+      }
+    ]
+  },
+  "glosario": [
+    {
+      "termino": "Desalineación",
+      "definicion": "Cuando un modelo de IA persigue objetivos distintos de los que le fijaron sus creadores.",
+      "nota_relacionada": "anthropic-riesgos-enero"
+    },
+    {
+      "termino": "Filtrado de datos de entrenamiento",
+      "definicion": "Quitar del material con que aprende un modelo los documentos considerados riesgosos.",
+      "nota_relacionada": "anthropic-datos-desalineacion"
+    },
+    {
+      "termino": "Corrección bursátil",
+      "definicion": "Caída de 10% o más de un índice desde su último máximo.",
+      "nota_relacionada": "wall-street-cae-fed"
+    }
+  ],
+  "fe_de_erratas": []
+}

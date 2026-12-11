@@ -1,0 +1,104 @@
+{
+  "generado": "2026-12-11T09:00:01.682Z",
+  "edicion": {
+    "numero": 45,
+    "fecha": "2026-12-11",
+    "cierre": "2026-12-11T05:44:00-03:00",
+    "lugar": "Villa Urquiza, Buenos Aires",
+    "papel": "A4"
+  },
+  "ok": true,
+  "pasos": {
+    "esquema": {
+      "ok": true,
+      "errores": []
+    },
+    "contenido": {
+      "ok": true,
+      "errores": [],
+      "avisos": []
+    },
+    "ajuste": {
+      "cuerpos": [
+        8.5,
+        8.5,
+        8.5,
+        8.5
+      ],
+      "iteraciones": 4
+    },
+    "geometria": {
+      "paginas": 4,
+      "errores": [],
+      "avisos": []
+    },
+    "densidad": [
+      {
+        "pagina": 1,
+        "ocupacion": 0.833,
+        "mayor_rectangulo_vacio": 0.053,
+        "hueco_mm": {
+          "x": 129,
+          "y": 209,
+          "ancho": 57,
+          "alto": 48
+        },
+        "ok": true
+      },
+      {
+        "pagina": 2,
+        "ocupacion": 0.888,
+        "mayor_rectangulo_vacio": 0.048,
+        "hueco_mm": {
+          "x": 129,
+          "y": 229,
+          "ancho": 57,
+          "alto": 43
+        },
+        "ok": true
+      },
+      {
+        "pagina": 3,
+        "ocupacion": 0.922,
+        "mayor_rectangulo_vacio": 0.021,
+        "hueco_mm": {
+          "x": 129,
+          "y": 252,
+          "ancho": 57,
+          "alto": 19
+        },
+        "ok": true
+      },
+      {
+        "pagina": 4,
+        "ocupacion": 0.908,
+        "mayor_rectangulo_vacio": 0.016,
+        "hueco_mm": {
+          "x": 0,
+          "y": 257,
+          "ancho": 57,
+          "alto": 14
+        },
+        "ok": true
+      }
+    ],
+    "paginas": {
+      "esperadas": 4,
+      "renderizadas": 4,
+      "en_rango": true
+    },
+    "revision_visual": {
+      "estado": "aprobada",
+      "hallazgos": [
+        "Primera maqueta: la columna de datos de la página 4 desbordaba 78 px (fuera del área útil)."
+      ],
+      "correcciones": [
+        "Glosario reducido a tres términos y textos de clima acortados; reconstruida sin errores. Los cuatro PNG revisados: sin superposiciones ni texto cortado, títulos junto a su texto, tabla del clima alineada, iconos visibles, pie y número en todas las páginas."
+      ]
+    },
+    "texto_pdf": {
+      "estado": "no_implementado"
+    }
+  },
+  "pdf": "/home/claude/midiario/ediciones/2026-12-11/De-Villa-Urquiza-al-Mundo-N45-2026-12-11.pdf"
+}
