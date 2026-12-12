@@ -220,7 +220,7 @@ p { margin: 0 0 0.55em; text-align: justify; hyphens: auto; -webkit-hyphens: aut
 .tip .tit { font-size: 1.25em; }
 .tip p { margin-bottom: 0.45em; }
 .tip ol { margin: 0 0 0.5em; padding-left: 4mm; }
-.tip li { margin-bottom: 0.25em; text-align: left; }
+.tip li { margin-bottom: 0.25em; text-align: left; overflow-wrap: anywhere; }
 .masthead h1 { font-size: 32pt; }
 /* La portada no puede crecer sobre las llamadas: si no entra, el preflight lo marca como overflow. */
 .portada-main { min-height: 0; }

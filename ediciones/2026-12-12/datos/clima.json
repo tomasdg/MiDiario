@@ -1,0 +1,42 @@
+{
+  "lugar": "Villa Urquiza",
+  "corte": "2026-12-11T22:00:00Z",
+  "fuente": "SMN vía La Nación y El Cronista; MET Norway no respondió",
+  "dias": [
+    {
+      "fecha": "2026-12-12",
+      "codigo_wmo": 2,
+      "max": 28,
+      "min": 20,
+      "prob_precip": 10,
+      "viento_kmh": 31,
+      "rafagas_kmh": 50
+    },
+    {
+      "fecha": "2026-12-13",
+      "codigo_wmo": 2,
+      "max": 27,
+      "min": 20,
+      "prob_precip": 10,
+      "viento_kmh": 22
+    },
+    {
+      "fecha": "2026-12-14",
+      "codigo_wmo": 63,
+      "max": 27,
+      "min": 21,
+      "prob_precip": 40
+    },
+    {
+      "fecha": "2026-12-15",
+      "codigo_wmo": 2,
+      "max": 28,
+      "min": 16,
+      "prob_precip": 0
+    }
+  ],
+  "previos": [],
+  "cambio_brusco": "Lunes con chaparrones a la tarde.",
+  "alertas": "Sin alertas para la Ciudad.",
+  "no_disponible": []
+}

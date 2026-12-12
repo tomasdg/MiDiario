@@ -1,0 +1,176 @@
+{
+  "numero": 46,
+  "fecha": "2026-12-12",
+  "cierre": "2026-12-12T05:35:00-03:00",
+  "temas": [
+    {
+      "seccion": "principal",
+      "titulo": "Claude Duet deja la lista de espera y se abre en más de 150 países",
+      "urls": [
+        "https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries",
+        "https://www.testingcatalog.com/anthropic-takes-claude-duet-out-of-research-preview.md",
+        "https://www.iclarified.com/104319/anthropic-drops-claude-duet-waitlist-expands-access-to-over-150-countries",
+        "https://www.anthropic.com/supported-countries?m=10"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Google lanza dos modelos para pasar audio a texto, uno en vivo y otro para grabaciones de hasta ocho horas",
+      "urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+        "https://www.testingcatalog.com/google-launches-gemini-transcribe-1-and-transcribe-live-1/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "OpenAI pone a prueba a su modelo científico en la reconstrucción de moléculas con microscopio",
+      "urls": [
+        "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+        "https://www.unite.ai/openai-benchmarks-gpt-6-2-astra-on-molecular-reconstruction/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Getty pierde la apelación en Londres: los pesos de un modelo no son una copia de las imágenes",
+      "urls": [
+        "https://www.lawsociety.ie/gazette/top-stories/2026/december/london-court-rejects-getty-copyright-appeal/",
+        "https://www.unite.ai/getty-images-loses-uk-copyright-appeal-over-model-weights/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Virginia quiere poder cortarle el cómputo a un modelo de IA peligroso en una emergencia",
+      "urls": [
+        "https://virginiamercury.com/2026/12/10/spanberger-seeks-power-to-restrict-dangerous-ai-models-in-emergencies/",
+        "https://virginiabusiness.com/spanberger-unveils-ai-enforcement-agenda-including-1m-daily-fine-on-companies/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Midjourney lanza V9 con vista previa mientras se escribe y ampliación a 4K",
+      "urls": [
+        "https://www.tutkit.com/en/news/1384-midjourney-v9-live-preview-4k",
+        "https://alphasignal.ai/news/midjourney-v9-ships-4k-upscaling-live-previews-and-thinking-mode"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Nvidia dejará de vender chips a nubes regionales: los alquilará y seguirá siendo su dueña",
+      "urls": [
+        "https://axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion",
+        "https://www.opb.org/article/2026/12/10/nvidia-says-it-will-overhaul-chip-sales-outside-the-u-s/",
+        "https://gvwire.com/2026/12/10/closed-door-nvidia-ceo-hearing-exposes-counterintelligence-catastrophe/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Rogo, la IA de los bancos de inversión, levanta US$ 400 millones y ya vale US$ 3.750 millones",
+      "urls": [
+        "https://dealroom.co/news/180843-rogo-raises-400m-series-e-at-3-75b-as-ai-revenue-tops-100m/",
+        "https://www.bvp.com/news/rogo-the-ai-powered-os-for-finance"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "DeepSeek apunta a valer US$ 250.000 millones en su salida a la bolsa de Shanghái",
+      "urls": [
+        "https://stockanalysis.com/news/deepseek-weighs-250b-ipo-valuation/",
+        "https://techstartups.com/2026/12/10/deepseek-eyes-250-billion-ipo-valuation-just-two-months-after-raising-15-billion/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Salesforce negocia comprar la israelí Noma, que cuida a los agentes de IA, por hasta US$ 1.700 millones",
+      "urls": [
+        "https://www.calcalistech.com/ctechnews/article/ankmtuatz",
+        "https://dealroom.co/news/180861-salesforce-in-talks-to-buy-israeli-ai-agent-security-startup-noma-for-up/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Palo Alto Networks compra tres empresas israelíes de seguridad en un día",
+      "urls": [
+        "https://www.timesofisrael.com/palo-alto-networks-buys-3-israeli-startups-to-bolster-its-ai-cybersecurity-platform/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Black Forest Labs, la de los modelos FLUX, compra una empresa suiza de manos robóticas",
+      "urls": [
+        "https://www.theneuron.ai/news/black-forest-labs-acquires-mimic-robotics/"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "Brain Co. levanta US$ 150 millones y llega a US$ 1.000 millones de valuación",
+      "urls": [
+        "https://fintech.global/2026/12/11/a-total-of-1-6bn-raised-across-15-deals-this-week/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "GitLab esconde en cada página de tareas instrucciones para los agentes de IA",
+      "urls": [
+        "https://ecosistemastartup.com/gitlab-inyecta-instrucciones-ocultas-en-cada-issue/",
+        "https://luongnv.com/news/reports/2026-12-11-morning.html"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Xiaomi vende en China sus anteojos con IA que filman en 4K y siguen la mirada",
+      "urls": [
+        "https://vr.org/articles/xiaomi-ai-glasses-pro-2799-yuan-4k-video-eye-tracking-nose-pads-2026",
+        "https://notebookcheck.net/Xiaomi-debuts-new-AI-Glasses-Pro-with-4K-video-recording-and-16-hours-of-battery-life.1474123.0.html"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Perplexity le da un navegador a los agentes que se arman con su API",
+      "urls": [
+        "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+        "https://www.unite.ai/perplexity-adds-chromium-browser-control-to-its-agent-api/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Meta le pone precio a Edits: US$ 4,99 por mes con 200 GB y más IA",
+      "urls": [
+        "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
+        "https://www.thenews.com.pk/latest/1427179-meta-rolls-out-499-edits-plus-subscription-for-content-creators"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "El agente Grok Bot llega al Apple Watch",
+      "urls": [
+        "https://gadgetsandwearables.com/2026/12/10/grok-bot-apple-watch-app/"
+      ]
+    }
+  ],
+  "glosario": [
+    "Criomicroscopía electrónica (crio-EM)",
+    "Pesos de un modelo",
+    "Árbol de accesibilidad",
+    "Seguimiento ocular"
+  ],
+  "claude_tip": {
+    "titulo": "Mirá en la terminal qué hace Claude Code en cada turno",
+    "urls": [
+      "https://dev.classmethod.jp/articles/20261212-cc-updates-v2-1-346/",
+      "https://code.claude.com/docs/en/monitoring-usage"
+    ]
+  },
+  "dolar_oficial": {
+    "compra": 1605,
+    "venta": 1655,
+    "fecha": "2026-12-12"
+  },
+  "fuentes_datos": [
+    "SMN vía La Nación y El Cronista; MET Norway no respondió",
+    "cierre del 11/12 según MinutoYA, TN y TodoJujuy; DolarApi no respondió"
+  ],
+  "preflight": {
+    "ok": true,
+    "generado": "2026-12-12T09:01:50.031Z"
+  }
+}

@@ -1,0 +1,5 @@
+{"updated_at": "2026-12-11T22:00:00Z", "dias": [
+ {"fecha": "2026-12-12", "max_c": 28, "min_c": 20, "viento_max_kmh": 31, "rafagas_kmh": 50, "prob_precip": 10, "symbol_code": "partlycloudy_day"},
+ {"fecha": "2026-12-13", "max_c": 27, "min_c": 20, "viento_max_kmh": 22, "prob_precip": 10, "symbol_code": "partlycloudy_day"},
+ {"fecha": "2026-12-14", "max_c": 27, "min_c": 21, "prob_precip": 40, "symbol_code": "rainshowers_day"},
+ {"fecha": "2026-12-15", "max_c": 28, "min_c": 16, "prob_precip": 0, "symbol_code": "partlycloudy_day"}]}

@@ -1,0 +1,110 @@
+{
+  "generado": "2026-12-12T09:01:50.031Z",
+  "edicion": {
+    "numero": 46,
+    "fecha": "2026-12-12",
+    "cierre": "2026-12-12T05:35:00-03:00",
+    "lugar": "Villa Urquiza, Buenos Aires",
+    "papel": "A4"
+  },
+  "ok": true,
+  "pasos": {
+    "esquema": {
+      "ok": true,
+      "errores": []
+    },
+    "contenido": {
+      "ok": true,
+      "errores": [],
+      "avisos": []
+    },
+    "ajuste": {
+      "cuerpos": [
+        9,
+        8.5,
+        8.5,
+        8.5
+      ],
+      "iteraciones": 4
+    },
+    "geometria": {
+      "paginas": 4,
+      "errores": [],
+      "avisos": []
+    },
+    "densidad": [
+      {
+        "pagina": 1,
+        "ocupacion": 0.821,
+        "mayor_rectangulo_vacio": 0.074,
+        "hueco_mm": {
+          "x": 129,
+          "y": 190,
+          "ancho": 57,
+          "alto": 67
+        },
+        "ok": true
+      },
+      {
+        "pagina": 2,
+        "ocupacion": 0.902,
+        "mayor_rectangulo_vacio": 0.019,
+        "hueco_mm": {
+          "x": 71,
+          "y": 252,
+          "ancho": 52,
+          "alto": 19
+        },
+        "ok": true
+      },
+      {
+        "pagina": 3,
+        "ocupacion": 0.908,
+        "mayor_rectangulo_vacio": 0.015,
+        "hueco_mm": {
+          "x": 24,
+          "y": 5,
+          "ancho": 162,
+          "alto": 5
+        },
+        "ok": true
+      },
+      {
+        "pagina": 4,
+        "ocupacion": 0.889,
+        "mayor_rectangulo_vacio": 0.027,
+        "hueco_mm": {
+          "x": 0,
+          "y": 248,
+          "ancho": 57,
+          "alto": 24
+        },
+        "ok": true
+      }
+    ],
+    "paginas": {
+      "esperadas": 4,
+      "renderizadas": 4,
+      "en_rango": true
+    },
+    "revision_visual": {
+      "estado": "aprobada",
+      "rubrica": "DE_VILLA_URQUIZA_AL_MUNDO.md §6",
+      "hallazgos": [
+        "Página 2: las variables de entorno del Claude Tip desbordaban la columna del recuadro (palabras sin cortes).",
+        "Páginas 2, 3 y 4: desbordes de columna en la primera maquetación.",
+        "Página 1: aire bajo las secundarias en la columna derecha, dentro del límite de densidad."
+      ],
+      "correcciones": [
+        "Se agregó overflow-wrap: anywhere a .tip li en diario.css para que las cadenas largas se corten dentro del recuadro.",
+        "Se recortaron notas de las páginas 2, 3 y 4 y se sacó el breve de Setpoint.",
+        "Se acortaron las líneas de fuente de dólar y clima en la columna de cierre."
+      ],
+      "fecha": "2026-12-12T06:05:00-03:00"
+    },
+    "texto_pdf": {
+      "estado": "no_implementado"
+    }
+  },
+  "pdf": "/home/claude/midiario/ediciones/2026-12-12/De-Villa-Urquiza-al-Mundo-N46-2026-12-12.pdf"
+}
