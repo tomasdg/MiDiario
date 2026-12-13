@@ -1,0 +1,40 @@
+{
+  "lugar": "Villa Urquiza",
+  "corte": "2026-12-12T22:00:00Z",
+  "fuente": "SMN vía La Nación y Canal 26 (hoy) y El Cronista (lunes a miércoles); MET Norway y el SMN no respondieron",
+  "dias": [
+    {
+      "fecha": "2026-12-13",
+      "codigo_wmo": 3,
+      "max": 27,
+      "min": 20,
+      "prob_precip": 40,
+      "viento_kmh": 22
+    },
+    {
+      "fecha": "2026-12-14",
+      "codigo_wmo": 63,
+      "max": 27,
+      "min": 21,
+      "prob_precip": 40
+    },
+    {
+      "fecha": "2026-12-15",
+      "codigo_wmo": 2,
+      "max": 28,
+      "min": 16,
+      "prob_precip": 0
+    },
+    {
+      "fecha": "2026-12-16",
+      "codigo_wmo": 1,
+      "max": 30,
+      "min": 17,
+      "prob_precip": 0
+    }
+  ],
+  "previos": [],
+  "cambio_brusco": "Lunes con chaparrones aislados a la tarde; miércoles llega a 30°.",
+  "alertas": "Sin alertas para la Ciudad.",
+  "no_disponible": []
+}

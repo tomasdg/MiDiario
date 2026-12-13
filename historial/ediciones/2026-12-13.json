@@ -1,0 +1,172 @@
+{
+  "numero": 47,
+  "fecha": "2026-12-13",
+  "cierre": "2026-12-13T05:44:00-03:00",
+  "temas": [
+    {
+      "seccion": "principal",
+      "titulo": "OpenAI lanza GPT-6.3 Astra y dice que iguala a Claude Fable 5.2 por una fracción del costo",
+      "urls": [
+        "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
+        "https://xenospectrum.com/en/gpt-6-3-astra-performance-pricing/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "La ficha de seguridad de GPT-6.3 Astra: entra en Chrome nueve de cada diez veces",
+      "urls": [
+        "https://thenextweb.com/news/openai-gpt-6-3-astra-system-card-chrome-exploits",
+        "https://openai.com/index/introducing-gpt-6-3-astra/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "El instituto británico de seguridad de IA publica sus primeras reglas técnicas para los grandes laboratorios",
+      "urls": [
+        "https://aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+        "https://www.resultsense.com/news/2026-12-11-aisi-frontier-ai-technical-best-practices/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Trump ordena a los organismos federales usar IA para defender sus redes",
+      "urls": [
+        "https://www.axios.com/2026/12/11/trump-orders-agencies-ai-cyber-defense",
+        "https://www.cybersecuritydive.com/news/trump-cybersecurity-memorandum-ai-networks-grants-incident-response/877160/",
+        "https://fedscoop.com/trump-memo-agency-ai-security-threats-si/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Alibaba muestra Qwen-SVG, que dibuja, anima y hasta pone sonido escribiendo código",
+      "urls": [
+        "https://www.alibabacloud.com/blog/qwen-svg-unified-vision-language-audio-generation-via-pure-code-representation_603875",
+        "https://cryptobriefing.com/alibaba-qwen-svg-ai-model-code"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "El detector de Google ahora también lee las credenciales de origen de fotos, videos y audios",
+      "urls": [
+        "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
+        "https://www.unite.ai/google-adds-c2pa-checks-to-synthid-and-launches-verify-ai-for-images"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Un cofundador de Anthropic regala una acción a cada chico estadounidense nacido entre 2022 y 2026",
+      "urls": [
+        "https://fortune.com/2026/12/11/dad-little-money-savings-anthropic-cofounder-tom-brown-stock-20-million-kids/",
+        "https://sfstandard.com/2026/12/11/tom-brown-anthropic-shares-donate-kids-trump-accounts/",
+        "https://www.unite.ai/tom-brown-pledges-anthropic-shares-to-nearly-20-million-children/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Nscale firmó contratos por US$ 106.000 millones, pero sólo cobra US$ 6.400 millones",
+      "urls": [
+        "https://dealroom.co/news/181165-nscale-s-ai-contracts-hit-106b-but-only-6-4b-is-live/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Oura cierra la compra de Counsel Health y suma médicos con IA a su anillo",
+      "urls": [
+        "https://thenextweb.com/news/oura-completes-counsel-health-acquisition",
+        "https://www.unite.ai/oura-closes-counsel-health-deal-to-connect-ai-guidance-with-physicians/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "El Ejército de EE.UU. le encarga a Carnegie Robotics camiones de carga que manejan solos",
+      "urls": [
+        "https://breakingdefense.com/2026/12/army-awards-carnegie-robotics-606m-to-develop-autonomous-logistics-vehicles/",
+        "https://news.clearancejobs.com/2026/12/10/army-awards-606m-autonomous-transport-vehicle-contract-to-carnegie-robotics/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Auterion, el software de 100.000 drones militares, levanta US$ 150 millones",
+      "urls": [
+        "https://tech.eu/2026/12/10/auterion-raises-150m-series-c-to-tackle-vendor-lock-in-in-autonomous-defence-systems/",
+        "https://dronexl.co/2026/12/10/auterion-150m-series-c-1-75b-valuation-100000-drones/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Hitachi y Sakana AI se asocian para que una IA arregle fallas en trenes, centrales y fábricas",
+      "urls": [
+        "https://www.hitachi.com/en/press/articles/2026/12/1211a/",
+        "https://thenextweb.com/news/hitachi-sakana-ai-alliance-cyber-defence-sovereign-ai"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "Kaon sale a la luz con US$ 265 millones para traducir en palabras las señales del cerebro",
+      "urls": [
+        "https://www.fiercebiotech.com/medtech/kaon-emerges-stealth-265m-decipher-brains-neural-code",
+        "https://dealroom.co/news/180395-kaon-launches-with-265m-to-decode-the-brain-s-neural-code/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Un investigador con ayuda de IA encuentra claves de HDCP en el firmware de 303 monitores",
+      "urls": [
+        "https://korben.info/en/hdcp-2x-leak-not-enough-to-record-netflix.html",
+        "https://www.mobiflip.de/hdcp-geknackt-ein-ki-agent-findet-geheime-schluessel/",
+        "https://zeli.app/es/story/50846306"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Maryland declara la emergencia por ataques con ayuda de IA a los portales de desempleo",
+      "urls": [
+        "https://www.opb.org/article/2026/12/11/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/",
+        "https://www.fox5dc.com/news/maryland-declares-state-of-emergency-over-cyberattacks-unemployment-portal",
+        "https://wjla.com/news/local/gov-moore-cyber-incident-affecting-marylands-unemployment-portal"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Texas audita sus centros de datos: dos de cada tres todavía no tienen cliente",
+      "urls": [
+        "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/",
+        "https://www.blackridgeresearch.com/news-releases/ercot-audit-429-texas-data-center-projects-finds-177000-mw-in-requested-capacity"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "HashiCorp confirma clientes afectados por la intrusión en HCP Terraform",
+      "urls": [
+        "https://labs.cloudsecurityalliance.org/research/alt-ciso-briefing-2026-12-12/"
+      ]
+    }
+  ],
+  "glosario": [
+    "HDCP",
+    "Credenciales de contenido (C2PA)",
+    "Contrato marco (IDIQ)",
+    "Tecnología operativa (OT)"
+  ],
+  "claude_tip": {
+    "titulo": "Preguntale a Claude Code qué cambió desde tu última actualización",
+    "urls": [
+      "https://www.havoptic.com/r/claude-code-2.1.345",
+      "https://code.claude.com/docs/en/changelog"
+    ]
+  },
+  "dolar_oficial": {
+    "compra": 1605,
+    "venta": 1655,
+    "fecha": "2026-12-13"
+  },
+  "fuentes_datos": [
+    "SMN vía La Nación y Canal 26 (hoy) y El Cronista (lunes a miércoles); MET Norway y el SMN no respondieron",
+    "cierre del 11/12 según El Litoral, C5N y Contexto Tucumán; DolarApi no respondió"
+  ],
+  "preflight": {
+    "ok": true,
+    "generado": "2026-12-13T09:10:32.212Z"
+  }
+}

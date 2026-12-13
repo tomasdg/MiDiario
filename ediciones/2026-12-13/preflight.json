@@ -1,0 +1,108 @@
+{
+  "generado": "2026-12-13T09:10:32.212Z",
+  "edicion": {
+    "numero": 47,
+    "fecha": "2026-12-13",
+    "cierre": "2026-12-13T05:44:00-03:00",
+    "lugar": "Villa Urquiza, Buenos Aires",
+    "papel": "A4"
+  },
+  "ok": true,
+  "pasos": {
+    "esquema": {
+      "ok": true,
+      "errores": []
+    },
+    "contenido": {
+      "ok": true,
+      "errores": [],
+      "avisos": []
+    },
+    "ajuste": {
+      "cuerpos": [
+        9,
+        8.5,
+        8.5,
+        8.5
+      ],
+      "iteraciones": 4
+    },
+    "geometria": {
+      "paginas": 4,
+      "errores": [],
+      "avisos": []
+    },
+    "densidad": [
+      {
+        "pagina": 1,
+        "ocupacion": 0.843,
+        "mayor_rectangulo_vacio": 0.069,
+        "hueco_mm": {
+          "x": 129,
+          "y": 195,
+          "ancho": 57,
+          "alto": 62
+        },
+        "ok": true
+      },
+      {
+        "pagina": 2,
+        "ocupacion": 0.895,
+        "mayor_rectangulo_vacio": 0.021,
+        "hueco_mm": {
+          "x": 129,
+          "y": 252,
+          "ancho": 57,
+          "alto": 19
+        },
+        "ok": true
+      },
+      {
+        "pagina": 3,
+        "ocupacion": 0.92,
+        "mayor_rectangulo_vacio": 0.015,
+        "hueco_mm": {
+          "x": 24,
+          "y": 5,
+          "ancho": 162,
+          "alto": 5
+        },
+        "ok": true
+      },
+      {
+        "pagina": 4,
+        "ocupacion": 0.896,
+        "mayor_rectangulo_vacio": 0.034,
+        "hueco_mm": {
+          "x": 62,
+          "y": 243,
+          "ancho": 62,
+          "alto": 29
+        },
+        "ok": true
+      }
+    ],
+    "paginas": {
+      "esperadas": 4,
+      "renderizadas": 4,
+      "en_rango": true
+    },
+    "revision_visual": {
+      "estado": "aprobada",
+      "rubrica": "DE_VILLA_URQUIZA_AL_MUNDO.md §6",
+      "hallazgos": [
+        "Primera maqueta: el recuadro Claude Tips de la página 2 quedaba fuera del área útil (cuarta columna).",
+        "Página 4: la nota de la caída de Microsoft 365 desbordaba la segunda columna y se superponía con el dólar y el clima."
+      ],
+      "correcciones": [
+        "Se acortaron notas de IA y la de Hitachi-Sakana pasó a Empresas; el recuadro entra al pie de la tercera columna.",
+        "Se recortaron las notas de HDCP y Maryland y se descartó la de Microsoft 365 (tecnologia_menor)."
+      ],
+      "resultado": "Sin superposiciones, texto cortado ni huecos no intencionales; encabezados, pies y números de página presentes en las cuatro páginas."
+    },
+    "texto_pdf": {
+      "estado": "no_implementado"
+    }
+  },
+  "pdf": "/home/claude/midiario/ediciones/2026-12-13/De-Villa-Urquiza-al-Mundo-N47-2026-12-13.pdf"
+}
