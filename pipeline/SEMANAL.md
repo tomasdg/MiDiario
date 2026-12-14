@@ -54,7 +54,7 @@ Leer `semanal/$FECHA/fuente-notebooklm.md` completo: que no falten las principal
 node pipeline/src/portada-episodio.js $FECHA
 ```
 
-Toma la ilustración base de `pipeline/assets/podcast/` y genera `semanal/$FECHA/portada-ep<N>.png` con el número. Mirarla con Read: que el número se lea bien dentro del círculo. Si el script avisa que falta la ilustración base, no inventar otra carátula: seguir sin imagen y decirlo en el resumen.
+Toma la ilustración sin número (`pipeline/assets/podcast/caratula-base.png`, sacada de la carátula del Ep. 4) y escribe el número en el círculo naranja con la misma tipografía (Montserrat ExtraBold, incluida en esa carpeta). Genera `semanal/$FECHA/portada-ep<N>.png`, de 1024 × 1024 como las anteriores. Mirarla con Read: que el número se lea bien dentro del círculo. Si el script avisa que falta la ilustración base, no inventar otra carátula: seguir sin imagen y decirlo en el resumen.
 
 ## 4. Guardar y publicar
 
