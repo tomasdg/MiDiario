@@ -1,8 +1,11 @@
 # Procedimiento del resumen semanal (NotebookLM y Spotify)
 
-Lo ejecuta la tarea programada "De Villa Urquiza al Mundo · Semanal" los domingos a la mañana, sin nadie mirando. No se piden confirmaciones. Arma el material de la semana, genera el podcast en NotebookLM y lo publica en Spotify como un episodio numerado.
+Lo ejecutan dos tareas programadas los domingos, sin nadie mirando. No se piden confirmaciones.
 
-NotebookLM y Spotify for Creators no tienen conector ni API pública: esos pasos (6 y 7) se hacen con el navegador de la computadora de Tom, con sus sesiones ya iniciadas. Tom pidió el 07/12/2026 no hacerlos más a mano y que se publique sin pedirle confirmación.
+- **"De Villa Urquiza al Mundo · Semanal"** (en la nube, temprano, después de la edición diaria): pasos 1 a 4 y el resumen del paso 6. Arma el material de la semana, la imagen del episodio y la página. No usa navegador.
+- **"De Villa Urquiza al Mundo · Podcast"** (en la computadora de Tom, a las 9, cuando la computadora está prendida y la app de escritorio de Claude abierta): paso 5 y su resumen. Genera el audio en NotebookLM y publica el episodio en Spotify.
+
+NotebookLM y Spotify for Creators no tienen conector ni API pública: el paso 5 se hace con el navegador de la computadora de Tom, con sus sesiones ya iniciadas. Tom pidió el 07/12/2026 no hacerlo más a mano y que se publique sin pedirle confirmación; el 14/12/2026 pidió separarlo en la tarea de las 9 y sumar la imagen del episodio.
 
 ## 1. Preparar
 
@@ -43,6 +46,14 @@ node pipeline/src/semanal.js $FECHA
 
 Leer `semanal/$FECHA/fuente-notebooklm.md` completo: que no falten las principales de cada día, que no haya notas repetidas y que las claves coincidan con lo que dicen las notas.
 
+**Imagen del episodio.** Con `spotify.json` ya escrito:
+
+```
+node pipeline/src/portada-episodio.js $FECHA
+```
+
+Genera `semanal/$FECHA/portada-ep<N>.png` (3000 × 3000, monocromo, tipografías del diario, con el número, el titular y las fechas). Mirarla con Read: que el titular entre completo y sin cortes raros. Si se regenera `spotify.json` con otro titular, volver a correrlo.
+
 ## 4. Guardar y publicar
 
 ```
@@ -51,9 +62,13 @@ git commit -m "Resumen semanal del $FECHA"
 git push origin main
 ```
 
-Publicar `semanal/$FECHA/web/index.html` con la herramienta Artifact usando `url` = `entrega.artifact_semanal_url` de `config/edicion.json`, para reemplazar siempre la misma página. Descripción: "Resumen de la semana del <rango>".
+El commit incluye la imagen del episodio. Publicar `semanal/$FECHA/web/index.html` con la herramienta Artifact usando `url` = `entrega.artifact_semanal_url` de `config/edicion.json`, para reemplazar siempre la misma página. Descripción: "Resumen de la semana del <rango>".
 
 ## 5. Podcast en NotebookLM y episodio en Spotify
+
+Lo hace la tarea de las 9 en la computadora de Tom. La tarea de la nube no lo intenta: termina en el paso 4 y avisa que el audio se publica a las 9.
+
+Antes de empezar: clonar o actualizar el repositorio (paso 1.2). Si a un episodio pendiente le falta `portada-ep<N>.png` (semanas anteriores a este cambio), generarla con `node pipeline/src/portada-episodio.js <fecha>` y subirla con el commit del final.
 
 **Qué episodios hacer.** Todo domingo `semanal/<fecha>/` que tenga `spotify.json` y no tenga `publicado.json` ni `fusionado.json` está pendiente, empezando por el más viejo. El primero es el episodio doble Ep. 4 del 06/12/2026, que junta las semanas del 29/11 y del 06/12 (el 29/11 quedó marcado con `fusionado.json`); del Ep. 3 para atrás los publicó Tom a mano. Si la tarea corre un día que no es domingo y la carpeta del último domingo ya existe, no se regenera nada: se saltean los pasos 1 a 4 y sólo se hacen los pendientes.
 
@@ -68,13 +83,16 @@ Publicar `semanal/$FECHA/web/index.html` con la herramienta Artifact usando `url
 **Spotify for Creators** (https://creators.spotify.com), mismo podcast de siempre:
 1. Nuevo episodio → subir el audio descargado.
 2. Título: `titulo` de `spotify.json` («Ep. N · titular»). Descripción: `descripcion` de `spotify.json`, completa.
-3. Número de episodio N si el formulario lo pide; tipo «completo»; sin contenido explícito.
-4. Publicar ya (no programar), sin pedir confirmación.
-5. Copiar el link del episodio.
+3. Imagen del episodio: subir `semanal/<fecha>/portada-ep<N>.png` en el campo de imagen o portada del episodio. Si el formulario no tiene ese campo, seguir sin imagen y decirlo en el resumen.
+4. Número de episodio N si el formulario lo pide; tipo «completo»; sin contenido explícito.
+5. Publicar ya (no programar), sin pedir confirmación.
+6. Copiar el link del episodio.
 
 **Registro.** Al publicar, escribir `semanal/<fecha>/publicado.json` con `{ "episodio", "titulo", "publicado": "<fecha y hora>", "spotify_url", "notebooklm_url" }`, hacer commit («Episodio N publicado en Spotify») y push. Si algo falla a mitad de camino (por ejemplo, el audio se generó pero no se pudo subir), no escribir `publicado.json`, dejar lo que se haya hecho (cuaderno, borrador) y contarlo en el resumen: la próxima corrida lo retoma.
 
 ## 6. Resumen final (llega por mail y al celular)
+
+Tarea de la nube (pasos 1 a 4): en la línea de Spotify poner «Se publica en Spotify hoy a las 9 (tarea Podcast)». Tarea de las 9 (paso 5): el link del episodio o el motivo por el que no se publicó.
 
 ```
 Episodio <número> listo — semana del <rango>
