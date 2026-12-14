@@ -28,11 +28,13 @@ NotebookLM y Spotify for Creators no tienen conector ni API pública: el paso 5 
 ```
 
 - **claves**: las 5 historias más importantes de la semana, de todas las secciones, con su cifra principal. Sólo datos que estén en las ediciones.
-- **enfoque_notebooklm**: partir del de la semana anterior y ajustarlo a esta. Siempre: español rioplatense, público argentino interesado en tecnología, 10 a 15 minutos, abrir con las claves, profundizar en 2 o 3 historias con lo que le importa a alguien en Argentina, cerrar con los Claude Tips, citar fuentes, aclarar cuando una cifra es de la propia empresa, no inventar.
+- **enfoque_notebooklm**: partir del de la semana anterior y ajustarlo a esta. Siempre: español rioplatense, público argentino interesado en tecnología, 10 a 15 minutos, después de la intro de bienvenida seguir con las claves, profundizar en 2 o 3 historias con lo que le importa a alguien en Argentina, cerrar con los Claude Tips, citar fuentes, aclarar cuando una cifra es de la propia empresa, no inventar.
 - **spotify.titular**: el nombre del episodio, que va después de "Ep. N · ". Una frase corta y atractiva, de 4 a 8 palabras, que cuente la historia más fuerte de la semana o la idea que la une, al estilo de un titular de diario. Ejemplo del lector: "Las urnas le pegaron a la IA". Sin el número, sin "Semana tech", sin signos de exclamación ni mayúsculas sostenidas, y sin prometer más de lo que el episodio cuenta. No repetir el titular de semanas anteriores (`semanal/*/editorial.json`).
 - **spotify.descripcion**: dos oraciones que digan qué semana cubre y para quién es. El script agrega la lista de temas, las fuentes y la aclaración de que se hizo con IA.
 - **excluir** (opcional): lista de `id` de notas a dejar afuera de la fuente: breves de agenda que ya quedaron superados por la nota con el resultado («X presenta hoy») o anticipos de algo que la semana después contó completo.
 - **secciones** (opcional): `{ "id": "seccion" }` para corregir la sección de una nota, sobre todo de las principales, cuya sección se adivina por palabras (p. ej. una falla de seguridad que cae en IA y va en `tecnologia`).
+
+**Intro de bienvenida (pedido de Tom, 14/12/2026).** Todo episodio empieza con un saludo que nombra el podcast («De Villa Urquiza al Mundo») y el número de episodio, y cuenta en una o dos frases qué semana cubre, antes de entrar en las noticias. No se escribe en `enfoque_notebooklm`: `semanal.js` antepone esa instrucción y guarda el texto final en `semanal/$FECHA/enfoque-notebooklm.txt`, y además agrega la «Presentación del episodio» al principio de la fuente. En `enfoque_notebooklm` no pedir que el episodio «arranque» o «abra» con otra cosa: las claves van después de la intro.
 
 **Número de episodio.** No se escribe: lo calcula `semanal.js` a partir de la fecha con `entrega.podcast.referencia` de `config/edicion.json` (Ep. 4 = domingo 06/12/2026, episodio doble; uno más por semana, así que 13/12/2026 = Ep. 5). Así no depende de que las semanas anteriores se hayan guardado. Si se arma a mano otro día, toma el número del domingo anterior.
 
@@ -77,7 +79,7 @@ Antes de empezar: clonar o actualizar el repositorio (paso 1.2). Si a un episodi
 **NotebookLM** (https://notebooklm.google.com, cuenta personal de Tom), por cada episodio pendiente:
 1. Crear un cuaderno nuevo con el título del episodio (`titulo` de `spotify.json`). Si ya existe uno con ese título (corrida anterior cortada), reusarlo.
 2. Agregar fuente → «Texto copiado» → el contenido completo de `semanal/<fecha>/fuente-notebooklm.md`.
-3. Resumen en audio → Personalizar → pegar `enfoque_notebooklm` de `editorial.json`, idioma español. Generar y esperar a que termine (puede tardar 10 minutos o más; revisar cada un par de minutos).
+3. Resumen en audio → Personalizar → pegar el contenido completo de `semanal/<fecha>/enfoque-notebooklm.txt` (empieza con la intro de bienvenida), idioma español. Si un pendiente no tiene ese archivo, correr antes `node pipeline/src/semanal.js <fecha>`. Generar y esperar a que termine (puede tardar 10 minutos o más; revisar cada un par de minutos).
 4. Descargar el audio.
 
 **Spotify for Creators** (https://creators.spotify.com), mismo podcast de siempre:

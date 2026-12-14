@@ -1,5 +1,7 @@
 # De Villa Urquiza al Mundo: resumen de la semana del 7 dic al 13 dic
 
+**Presentación del episodio:** este es el episodio 5 del podcast de De Villa Urquiza al Mundo, con lo más importante de inteligencia artificial, tecnología y empresas de la semana.
+
 Este documento reúne lo más importante de 7 ediciones (Nº 41 a 47) de De Villa Urquiza al Mundo, un diario personal sobre inteligencia artificial, tecnología y empresas de tecnología, armado en Villa Urquiza, Buenos Aires. Cada dato tiene su fuente y su fecha.
 
 **En una frase:** La semana en que todos quisieron ponerle freno a la IA: Microsoft pidió una ley para frenar modelos peligrosos, Anthropic prohibió usar Claude para romper el cifrado y postergó su próximo modelo, mientras Nvidia seguía sin encontrar piso, Wall Street se asustó con la deuda de los centros de datos y los ciberataques pararon fábricas y portales públicos.

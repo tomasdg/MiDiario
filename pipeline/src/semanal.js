@@ -1,6 +1,7 @@
 // Paquete semanal para NotebookLM y Spotify.
 // Junta las ediciones de los últimos 7 días y arma:
 //   semanal/<FECHA>/fuente-notebooklm.md   texto para pegar en NotebookLM como fuente
+//   semanal/<FECHA>/enfoque-notebooklm.txt  instrucciones para «Personalizar» en NotebookLM (intro de bienvenida + enfoque_notebooklm)
 //   semanal/<FECHA>/web/index.html          página para publicar como Artifact (pasos, fuente y datos del episodio de Spotify con botones de copiar)
 // Requiere semanal/<FECHA>/editorial.json, escrito por el modelo (ver pipeline/SEMANAL.md):
 //   { "titulo_semana", "claves": [{ "titulo", "texto" }], "enfoque_notebooklm",
@@ -72,8 +73,20 @@ const rango = `${fechaCorta(fechas[0])} al ${fechaCorta(fechas.at(-1))}`;
 const nEd = ediciones.map(c => c.edicion.numero);
 
 // ---------- Fuente para NotebookLM ----------
+// ---------- Número de episodio e intro ----------
+// El número sale de la fecha (config.entrega.podcast.referencia): no depende de que se hayan guardado las semanas anteriores.
+const pod = config.entrega.podcast;
+const sem = Math.floor((dia(fecha) - dia(pod.referencia.fecha)) / (7 * 86400000));
+const episodio = pod.referencia.numero + sem;
+const doble = dias > 7 ? ' doble' : '';
+// Pedido de Tom (14/12/2026): el audio siempre empieza con una bienvenida que nombra el podcast y el número de episodio.
+const presentacion = `este es el episodio${doble} ${episodio} del podcast de ${config.nombre}, con lo más importante de inteligencia artificial, tecnología y empresas de la semana.`;
+const introNotebooklm = `Empezá SIEMPRE con una intro de bienvenida antes de entrar en las noticias: saludá a quien escucha, decí que esto es el podcast de «${config.nombre}» y que es el episodio${doble} número ${episodio}, contá en una o dos frases qué período cubre y qué se viene en el episodio, y recién después arrancá con el contenido. No empieces de golpe con una noticia.`;
+const enfoqueFinal = `${introNotebooklm}\n\n${editorial.enfoque_notebooklm}`;
+fs.writeFileSync(path.join(dirSem, 'enfoque-notebooklm.txt'), enfoqueFinal, 'utf8');
 const L = [];
 L.push(`# ${config.nombre}: resumen ${dias > 7 ? 'de las semanas' : 'de la semana'} del ${rango}`, '');
+L.push(`**Presentación del episodio:** ${presentacion}`, '');
 L.push(`Este documento reúne lo más importante de ${ediciones.length} ediciones (Nº ${nEd[0]} a ${nEd.at(-1)}) de ${config.nombre}, un diario personal sobre inteligencia artificial, tecnología y empresas de tecnología, armado en Villa Urquiza, Buenos Aires. Cada dato tiene su fuente y su fecha.`, '');
 L.push(`**En una frase:** ${editorial.titulo_semana}`, "");
 L.push(dias > 7 ? '## Las claves de las dos semanas' : '## Las claves de la semana', '');
@@ -118,10 +131,6 @@ fs.mkdirSync(path.join(dirSem, 'web'), { recursive: true });
 fs.writeFileSync(path.join(dirSem, 'fuente-notebooklm.md'), fuente, 'utf8');
 
 // ---------- Episodio de Spotify ----------
-// El número sale de la fecha (config.entrega.podcast.referencia): no depende de que se hayan guardado las semanas anteriores.
-const pod = config.entrega.podcast;
-const sem = Math.floor((dia(fecha) - dia(pod.referencia.fecha)) / (7 * 86400000));
-const episodio = pod.referencia.numero + sem;
 const sp = editorial.spotify;
 const tituloEp = pod.formato_titulo.replace('{numero}', episodio).replace('{titular}', sp.titular);
 const fuentesSp = [...new Map(notas.slice(0, 10).flatMap(n => n.fuentes.slice(0, 1)).map(f => [f.url, f])).values()];
@@ -201,7 +210,7 @@ h2 { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; margin: 0
     <ol class="claves">${editorial.claves.map(k => `<li><b>${esc(k.titulo)}</b>${esc(k.texto)}</li>`).join('')}</ol>
   </section>
   ${bloque('fuente', 'Fuente para NotebookLM', fuente, 'alto')}
-  ${bloque('enfoque', 'Instrucciones para NotebookLM', editorial.enfoque_notebooklm)}
+  ${bloque('enfoque', 'Instrucciones para NotebookLM', enfoqueFinal)}
   ${bloque('sp-titulo', 'Título del episodio en Spotify', tituloEp)}
   ${bloque('sp-desc', 'Descripción del episodio', descripcion, 'alto')}
   <p class="nota">Cada domingo esta página se reemplaza por la semana nueva. El texto también queda guardado en el repositorio del diario, en semanal/${esc(fecha)}.</p>
