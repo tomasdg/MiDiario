@@ -81,7 +81,15 @@ const episodio = pod.referencia.numero + sem;
 const doble = dias > 7 ? ' doble' : '';
 // Pedido de Tom (14/12/2026): el audio siempre empieza con una bienvenida que nombra el podcast y el número de episodio.
 const presentacion = `este es el episodio${doble} ${episodio} del podcast de ${config.nombre}, con lo más importante de inteligencia artificial, tecnología y empresas de la semana.`;
-const introNotebooklm = `Empezá SIEMPRE con una intro de bienvenida antes de entrar en las noticias: saludá a quien escucha, decí que esto es el podcast de «${config.nombre}» y que es el episodio${doble} número ${episodio}, contá en una o dos frases qué período cubre y qué se viene en el episodio, y recién después arrancá con el contenido. No empieces de golpe con una noticia.`;
+// Frase fija pedida por Tom (14/12/2026): el episodio arranca siempre igual; sólo cambia lo que va después de los dos puntos.
+function ordinalFemenino(n) {
+  const u = ['', 'primera', 'segunda', 'tercera', 'cuarta', 'quinta', 'sexta', 'séptima', 'octava', 'novena'];
+  const d = ['', 'décima', 'vigésima', 'trigésima', 'cuadragésima', 'quincuagésima', 'sexagésima', 'septuagésima', 'octogésima', 'nonagésima'];
+  if (n < 1 || n > 99) return `número ${n}`;
+  return [d[Math.floor(n / 10)], u[n % 10]].filter(Boolean).join(' ');
+}
+const introFija = `Bienvenidos a esta ${ordinalFemenino(episodio)} edición de Villa Urquiza al Mundo:`;
+const introNotebooklm = `Empezá SIEMPRE el episodio diciendo textualmente «${introFija}» y completá la frase, después de los dos puntos, con pocas palabras sobre de qué trata la semana (por ejemplo, «una mirada a las noticias de IA de la semana»). Esa presentación va siempre igual y antes que cualquier otra cosa; recién después contá qué período cubre y qué se viene, y arrancá con el contenido. No empieces de golpe con una noticia.`;
 const enfoqueFinal = `${introNotebooklm}\n\n${editorial.enfoque_notebooklm}`;
 fs.writeFileSync(path.join(dirSem, 'enfoque-notebooklm.txt'), enfoqueFinal, 'utf8');
 const L = [];
