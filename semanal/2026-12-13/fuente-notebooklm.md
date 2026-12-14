@@ -1,6 +1,6 @@
 # De Villa Urquiza al Mundo: resumen de la semana del 7 dic al 13 dic
 
-**Presentación del episodio:** este es el episodio 5 del podcast de De Villa Urquiza al Mundo, con lo más importante de inteligencia artificial, tecnología y empresas de la semana.
+**Presentación del episodio:** el episodio 5 abre siempre con la frase «Bienvenidos a esta quinta edición de Villa Urquiza al Mundo:» y una presentación corta de la semana.
 
 Este documento reúne lo más importante de 7 ediciones (Nº 41 a 47) de De Villa Urquiza al Mundo, un diario personal sobre inteligencia artificial, tecnología y empresas de tecnología, armado en Villa Urquiza, Buenos Aires. Cada dato tiene su fuente y su fecha.
 

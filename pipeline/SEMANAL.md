@@ -34,7 +34,7 @@ NotebookLM y Spotify for Creators no tienen conector ni API pública: el paso 5 
 - **excluir** (opcional): lista de `id` de notas a dejar afuera de la fuente: breves de agenda que ya quedaron superados por la nota con el resultado («X presenta hoy») o anticipos de algo que la semana después contó completo.
 - **secciones** (opcional): `{ "id": "seccion" }` para corregir la sección de una nota, sobre todo de las principales, cuya sección se adivina por palabras (p. ej. una falla de seguridad que cae en IA y va en `tecnologia`).
 
-**Intro de bienvenida (pedido de Tom, 14/12/2026).** Todo episodio empieza siempre con la misma frase, «Bienvenidos a esta <número en palabras> edición de Villa Urquiza al Mundo:», completada después de los dos puntos con pocas palabras sobre la semana (p. ej. «una mirada a las noticias de IA»), y recién después cuenta qué semana cubre y entra en las noticias. No se escribe en `enfoque_notebooklm`: `semanal.js` antepone esa instrucción y guarda el texto final en `semanal/$FECHA/enfoque-notebooklm.txt`, y además agrega la «Presentación del episodio» al principio de la fuente. En `enfoque_notebooklm` no pedir que el episodio «arranque» o «abra» con otra cosa: las claves van después de la intro.
+**Intro fija (pedido de Tom, 14/12/2026).** Todo episodio abre con la misma frase, «Bienvenidos a esta <N-ésima> edición de Villa Urquiza al Mundo: …» (por ejemplo, «quinta» para el Ep. 5); sólo cambia lo que va después de los dos puntos, una o dos frases que presentan la semana. Nunca arranca de golpe con una noticia. No se escribe en `enfoque_notebooklm`: `semanal.js` antepone esa instrucción, con el ordinal en palabras, y guarda el texto final en `semanal/$FECHA/enfoque-notebooklm.txt`; también la anota al principio de la fuente. En `enfoque_notebooklm` no pedir que el episodio «arranque» o «abra» con otra cosa: las claves van después de la intro.
 
 **Número de episodio.** No se escribe: lo calcula `semanal.js` a partir de la fecha con `entrega.podcast.referencia` de `config/edicion.json` (Ep. 4 = domingo 06/12/2026, episodio doble; uno más por semana, así que 13/12/2026 = Ep. 5). Así no depende de que las semanas anteriores se hayan guardado. Si se arma a mano otro día, toma el número del domingo anterior.
 
@@ -48,13 +48,13 @@ node pipeline/src/semanal.js $FECHA
 
 Leer `semanal/$FECHA/fuente-notebooklm.md` completo: que no falten las principales de cada día, que no haya notas repetidas y que las claves coincidan con lo que dicen las notas.
 
-**Imagen del episodio.** Con `spotify.json` ya escrito:
+**Carátula del episodio.** Es siempre la ilustración del podcast (la ciudad con el globo, «Panorama de IA») con el número en el círculo naranja «EPISODIO N», igual que en los Ep. 1 a 4. Nunca una carátula de solo texto. Con `spotify.json` ya escrito:
 
 ```
 node pipeline/src/portada-episodio.js $FECHA
 ```
 
-Genera `semanal/$FECHA/portada-ep<N>.png` (3000 × 3000, monocromo, tipografías del diario, con el número, el titular y las fechas). Mirarla con Read: que el titular entre completo y sin cortes raros. Si se regenera `spotify.json` con otro titular, volver a correrlo.
+Toma la ilustración base de `pipeline/assets/podcast/` y genera `semanal/$FECHA/portada-ep<N>.png` con el número. Mirarla con Read: que el número se lea bien dentro del círculo. Si el script avisa que falta la ilustración base, no inventar otra carátula: seguir sin imagen y decirlo en el resumen.
 
 ## 4. Guardar y publicar
 
@@ -70,7 +70,7 @@ El commit incluye la imagen del episodio. Publicar `semanal/$FECHA/web/index.htm
 
 Lo hace la tarea de las 9 en la computadora de Tom. La tarea de la nube no lo intenta: termina en el paso 4 y avisa que el audio se publica a las 9.
 
-Antes de empezar: clonar o actualizar el repositorio (paso 1.2). Si a un episodio pendiente le falta `portada-ep<N>.png` (semanas anteriores a este cambio), generarla con `node pipeline/src/portada-episodio.js <fecha>` y subirla con el commit del final.
+Antes de empezar: clonar o actualizar el repositorio (paso 1.2). Si a un episodio pendiente le falta `portada-ep<N>.png`, generarla con `node pipeline/src/portada-episodio.js <fecha>` y subirla con el commit del final.
 
 **Qué episodios hacer.** Todo domingo `semanal/<fecha>/` que tenga `spotify.json` y no tenga `publicado.json` ni `fusionado.json` está pendiente, empezando por el más viejo. El primero es el episodio doble Ep. 4 del 06/12/2026, que junta las semanas del 29/11 y del 06/12 (el 29/11 quedó marcado con `fusionado.json`); del Ep. 3 para atrás los publicó Tom a mano. Si la tarea corre un día que no es domingo y la carpeta del último domingo ya existe, no se regenera nada: se saltean los pasos 1 a 4 y sólo se hacen los pendientes.
 
@@ -85,7 +85,7 @@ Antes de empezar: clonar o actualizar el repositorio (paso 1.2). Si a un episodi
 **Spotify for Creators** (https://creators.spotify.com), mismo podcast de siempre:
 1. Nuevo episodio → subir el audio descargado.
 2. Título: `titulo` de `spotify.json` («Ep. N · titular»). Descripción: `descripcion` de `spotify.json`, completa.
-3. Imagen del episodio: subir `semanal/<fecha>/portada-ep<N>.png` en el campo de imagen o portada del episodio. Si el formulario no tiene ese campo, seguir sin imagen y decirlo en el resumen.
+3. Imagen del episodio: subir `semanal/<fecha>/portada-ep<N>.png` (la ilustración de siempre con el número) en el campo de imagen o portada del episodio. Si no existe porque falta la ilustración base, o el formulario no tiene ese campo, seguir sin imagen y decirlo en el resumen.
 4. Número de episodio N si el formulario lo pide; tipo «completo»; sin contenido explícito.
 5. Publicar ya (no programar), sin pedir confirmación.
 6. Copiar el link del episodio.

@@ -80,7 +80,7 @@ const sem = Math.floor((dia(fecha) - dia(pod.referencia.fecha)) / (7 * 86400000)
 const episodio = pod.referencia.numero + sem;
 const doble = dias > 7 ? ' doble' : '';
 // Pedido de Tom (14/12/2026): el audio siempre empieza con una bienvenida que nombra el podcast y el número de episodio.
-const presentacion = `este es el episodio${doble} ${episodio} del podcast de ${config.nombre}, con lo más importante de inteligencia artificial, tecnología y empresas de la semana.`;
+const presentacion = `el episodio${doble} ${episodio} abre siempre con la frase «Bienvenidos a esta ${ordinal(episodio)} edición de Villa Urquiza al Mundo:» y una presentación corta de la semana.`;
 // Frase fija pedida por Tom (14/12/2026): el episodio arranca siempre igual; sólo cambia lo que va después de los dos puntos.
 function ordinalFemenino(n) {
   const u = ['', 'primera', 'segunda', 'tercera', 'cuarta', 'quinta', 'sexta', 'séptima', 'octava', 'novena'];
@@ -89,7 +89,17 @@ function ordinalFemenino(n) {
   return [d[Math.floor(n / 10)], u[n % 10]].filter(Boolean).join(' ');
 }
 const introFija = `Bienvenidos a esta ${ordinalFemenino(episodio)} edición de Villa Urquiza al Mundo:`;
-const introNotebooklm = `Empezá SIEMPRE el episodio diciendo textualmente «${introFija}» y completá la frase, después de los dos puntos, con pocas palabras sobre de qué trata la semana (por ejemplo, «una mirada a las noticias de IA de la semana»). Esa presentación va siempre igual y antes que cualquier otra cosa; recién después contá qué período cubre y qué se viene, y arrancá con el contenido. No empieces de golpe con una noticia.`;
+// Ordinal femenino en palabras («edición»): 1 a 99.
+function ordinal(n) {
+  const u = ['', 'primera', 'segunda', 'tercera', 'cuarta', 'quinta', 'sexta', 'séptima', 'octava', 'novena'];
+  const d = ['', 'décima', 'vigésima', 'trigésima', 'cuadragésima', 'quincuagésima', 'sexagésima', 'septuagésima', 'octogésima', 'nonagésima'];
+  if (n < 10) return u[n];
+  if (n === 11) return 'undécima';
+  if (n === 12) return 'duodécima';
+  return (d[Math.floor(n / 10)] + (n % 10 ? ' ' + u[n % 10] : '')).trim();
+}
+const fraseIntro = `Bienvenidos a esta ${ordinal(episodio)} edición de Villa Urquiza al Mundo:`;
+const introNotebooklm = `Empezá SIEMPRE con esta intro fija, dicha tal cual, antes de entrar en cualquier noticia: «${fraseIntro} …». Después de los dos puntos completá con una o dos frases que presenten el episodio${doble} (qué semana cubre y qué se viene). Sólo cambia esa parte; el comienzo «${fraseIntro}» va siempre igual. No empieces de golpe con una noticia.`;
 const enfoqueFinal = `${introNotebooklm}\n\n${editorial.enfoque_notebooklm}`;
 fs.writeFileSync(path.join(dirSem, 'enfoque-notebooklm.txt'), enfoqueFinal, 'utf8');
 const L = [];
