@@ -1,0 +1,34 @@
+{
+  "lugar": "Villa Urquiza",
+  "corte": "2026-12-14T08:30:00Z",
+  "fuente": "SMN vía Perfil, Urgente24 y La Nación; MET Norway y el SMN no respondieron",
+  "dias": [
+    {
+      "fecha": "2026-12-14",
+      "codigo_wmo": 95,
+      "max": 28,
+      "min": 21,
+      "prob_precip": 70,
+      "viento_kmh": 22
+    },
+    {
+      "fecha": "2026-12-15",
+      "codigo_wmo": 2,
+      "max": 28,
+      "min": 18,
+      "prob_precip": 0,
+      "viento_kmh": 31
+    },
+    {
+      "fecha": "2026-12-16",
+      "codigo_wmo": 2,
+      "max": 29,
+      "min": 20,
+      "prob_precip": 0
+    }
+  ],
+  "previos": [],
+  "cambio_brusco": "Tormentas aisladas a la mañana; después, seco. Jueves: 30° (SMN).",
+  "alertas": "Sin alertas para la Ciudad.",
+  "no_disponible": []
+}

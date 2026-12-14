@@ -1,0 +1,106 @@
+{
+  "generado": "2026-12-14T09:16:28.238Z",
+  "edicion": {
+    "numero": 48,
+    "fecha": "2026-12-14",
+    "cierre": "2026-12-14T05:44:00-03:00",
+    "lugar": "Villa Urquiza, Buenos Aires",
+    "papel": "A4"
+  },
+  "ok": true,
+  "pasos": {
+    "esquema": {
+      "ok": true,
+      "errores": []
+    },
+    "contenido": {
+      "ok": true,
+      "errores": [],
+      "avisos": []
+    },
+    "ajuste": {
+      "cuerpos": [
+        8.5,
+        8.75,
+        8.5,
+        8.5
+      ],
+      "iteraciones": 4
+    },
+    "geometria": {
+      "paginas": 4,
+      "errores": [],
+      "avisos": []
+    },
+    "densidad": [
+      {
+        "pagina": 1,
+        "ocupacion": 0.816,
+        "mayor_rectangulo_vacio": 0.064,
+        "hueco_mm": {
+          "x": 129,
+          "y": 200,
+          "ancho": 57,
+          "alto": 57
+        },
+        "ok": true
+      },
+      {
+        "pagina": 2,
+        "ocupacion": 0.902,
+        "mayor_rectangulo_vacio": 0.032,
+        "hueco_mm": {
+          "x": 67,
+          "y": 243,
+          "ancho": 57,
+          "alto": 29
+        },
+        "ok": true
+      },
+      {
+        "pagina": 3,
+        "ocupacion": 0.91,
+        "mayor_rectangulo_vacio": 0.016,
+        "hueco_mm": {
+          "x": 129,
+          "y": 257,
+          "ancho": 57,
+          "alto": 14
+        },
+        "ok": true
+      },
+      {
+        "pagina": 4,
+        "ocupacion": 0.908,
+        "mayor_rectangulo_vacio": 0.011,
+        "hueco_mm": {
+          "x": 62,
+          "y": 262,
+          "ancho": 62,
+          "alto": 10
+        },
+        "ok": true
+      }
+    ],
+    "paginas": {
+      "esperadas": 4,
+      "renderizadas": 4,
+      "en_rango": true
+    },
+    "revision_visual": {
+      "estado": "aprobada",
+      "hallazgos": [
+        "Sin superposiciones ni texto cortado en las cuatro páginas",
+        "Pronóstico de tres días: el SMN no publicó la mínima del jueves"
+      ],
+      "correcciones": [
+        "Recorte de notas de IA y empresas y de la agenda de portada hasta geoOk",
+        "Glosario reducido a tres términos para que entre la columna de cierre"
+      ]
+    },
+    "texto_pdf": {
+      "estado": "no_implementado"
+    }
+  },
+  "pdf": "/home/claude/midiario/ediciones/2026-12-14/De-Villa-Urquiza-al-Mundo-N48-2026-12-14.pdf"
+}

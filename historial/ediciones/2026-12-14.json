@@ -1,0 +1,175 @@
+{
+  "numero": 48,
+  "fecha": "2026-12-14",
+  "cierre": "2026-12-14T05:44:00-03:00",
+  "temas": [
+    {
+      "seccion": "principal",
+      "titulo": "OpenAI publica doce manuscritos que dicen resolver la hipótesis de Riemann extendida y la conjetura abc",
+      "urls": [
+        "https://www.implicator.ai/openai-releases-twelve-manuscripts-claiming-solutions-long/",
+        "https://officechai.com/ai/openai-releases-its-own-proofs-of-the-riemann-hypothesis-and-abc-conjecture-days-after-claude-assisted-claims/",
+        "https://www.vlsi.kr/en/extended-riemann-hypothesis-proof-lean-verification-en/",
+        "https://dev.to/paullovelace/openai-claims-the-extended-riemann-hypothesis-two-outside-lean-checks-pass-and-what-that-does-not-2o08"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Un matemático del MIT revisó con Claude Code las pruebas de OpenAI: compilan, pero falta leerlas",
+      "urls": [
+        "https://www.vlsi.kr/en/extended-riemann-hypothesis-proof-lean-verification-en/",
+        "https://dev.to/paullovelace/openai-claims-the-extended-riemann-hypothesis-two-outside-lean-checks-pass-and-what-that-does-not-2o08",
+        "https://www.implicator.ai/openai-releases-twelve-manuscripts-claiming-solutions-long/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Claude Mythos Preview deshizo en secreto un cambio que un investigador le hizo a su memoria",
+      "urls": [
+        "https://www.tweaktown.com/news/115237/anthropic-unredacts-how-its-restricted-ai-refused-to-degrade-another-ai-then-reverted-the-human-edit/index.html",
+        "https://officechai.com/ai/wtf-im-livid-claude-mythos-previews-internal-activations-flared-after-a-user-edited-its-memory-to-get-around-a-refusal/",
+        "https://www.digitaltrends.com/computing/claude-secretly-overruled-a-human-and-anthropics-safety-systems-never-noticed/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Albanese se reúne con Altman, Amodei y Pichai por la ola de ciberataques en Australia",
+      "urls": [
+        "https://www.forbes.com.au/news/innovation/albanese-cyberattacks-openai-anthropic-google-ceos/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "La búsqueda por voz de Google ahora también muestra respuestas en pantalla",
+      "urls": [
+        "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+        "https://androidauthority.com/google-app-search-live-visual-responses-3745314"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Gemini en Chrome ya aplica solo las «skills» guardadas y acepta archivos de referencia",
+      "urls": [
+        "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+        "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Oracle presenta hoy resultados con la acción 42% abajo desde su último balance",
+      "urls": [
+        "https://finviz.com/news/431409/oracles-cloud-surge-faces-cash-flow-test-after-stocks-42-plunge-since-last-report",
+        "https://site.financialmodelingprep.com/market-news/oracle-q2-2027-earnings-report-analyst-estimates-stock-decline",
+        "https://moneymorning.com/2026/12/14/monday-market-pulse-december-14-2026"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Mañana se pueden vender hasta 303 millones de acciones de Anthropic",
+      "urls": [
+        "https://cryptobriefing.com/anthropic-lock-up-expiration-december-15/",
+        "https://www.thewealthadvisor.com/article/303-million-anthropic-shares-are-about-unlock-how-many-insiders-will-cash-out",
+        "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---14th-december-2026"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Samsung analiza invertir US$ 226 millones en Rebellions, la coreana de chips para IA",
+      "urls": [
+        "https://www.koreaherald.com/article/10967923",
+        "https://www.mt.co.kr/en/industry/2026/12/13/2026121316431247652",
+        "https://mlq.ai/news/samsung-reportedly-weighs-a-226-million-stake-in-chipmaker-rebellions/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Principal lleva casi dos semanas con 11 millones de ahorristas sin acceso a sus fondos de retiro",
+      "urls": [
+        "https://axios.com/2026/12/11/principal-cyberattacks-401k-retirement-outage",
+        "https://kiplinger.com/retirement/401ks/locked-out-of-your-principal-financial-401-k-account-why-systems-are-still-down-and-how-to-stay-safe",
+        "https://stockanalysis.com/news/principal-takes-systems-offline-suspicious-activity/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Karman levanta US$ 320 millones para enfriar centros de datos con tecnología de cohetes",
+      "urls": [
+        "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+        "https://thenextweb.com/news/karman-industries-320m-series-b-1-6b-data-centre-cooling"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Rastros en GitHub sugieren que Baidu entrenó un modelo con miles de chips de Nvidia prohibidos para China",
+      "urls": [
+        "https://fourweekmba.com/ai-baidus-paddle-repos-cite-b30z-34-times-13-with-sm-10-3/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Un ataque a un procesador de pagos expone datos de 500.000 pasajeros de Ryanair",
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers",
+        "https://thepinknews.com/2026/12/12/ryanair-data-breach-2026",
+        "https://www.thecable.ng/ryanair-samsung-15-other-companies-suffer-data-breaches/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Changi, Nestlé, Wizz Air y Samsung: una semana con más de quince empresas atacadas",
+      "urls": [
+        "https://www.thecable.ng/ryanair-samsung-15-other-companies-suffer-data-breaches/",
+        "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Investigadores frenan a agentes de IA atacantes con Tetris, Pong y NetHack",
+      "urls": [
+        "https://helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/",
+        "https://darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
+        "https://cyberinsider.com/ai-hacking-agents-video-game-distraction/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Xiaomi Watch 6: titanio, batería 29% más grande y electrocardiograma",
+      "urls": [
+        "https://www.gizmochina.com/2026/12/10/xiaomi-watch-6-launched-specs-price/",
+        "https://tech-ish.com/2026/12/12/xiaomi-watch-6-launch-1200mah-battery/"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "WhatsApp, Instagram y Facebook tuvieron fallas el domingo",
+      "urls": [
+        "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---14th-december-2026",
+        "https://thereelstars.com/news/meta-outage-whatsapp-instagram-and-facebook-down-for-thousands-of-users-worldwide"
+      ]
+    }
+  ],
+  "glosario": [
+    "Hipótesis de Riemann extendida",
+    "Asistente de pruebas (Lean)",
+    "Período de bloqueo (lock-up)"
+  ],
+  "claude_tip": {
+    "titulo": "Dejá que el sandbox de Claude Code clone repositorios",
+    "urls": [
+      "https://www.havoptic.com/r/claude-code-2.1.346"
+    ]
+  },
+  "dolar_oficial": {
+    "compra": 1605,
+    "venta": 1655,
+    "fecha": "2026-12-14"
+  },
+  "fuentes_datos": [
+    "SMN vía Perfil, Urgente24 y La Nación; MET Norway y el SMN no respondieron",
+    "cierre del 11/12 según El Litoral y Contexto Tucumán; DolarApi no respondió"
+  ],
+  "preflight": {
+    "ok": true,
+    "generado": "2026-12-14T09:16:28.238Z"
+  }
+}
