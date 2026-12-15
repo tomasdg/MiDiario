@@ -1,0 +1,107 @@
+{
+  "generado": "2026-12-15T09:02:50.200Z",
+  "edicion": {
+    "numero": 49,
+    "fecha": "2026-12-15",
+    "cierre": "2026-12-15T05:44:00-03:00",
+    "lugar": "Villa Urquiza, Buenos Aires",
+    "papel": "A4"
+  },
+  "ok": true,
+  "pasos": {
+    "esquema": {
+      "ok": true,
+      "errores": []
+    },
+    "contenido": {
+      "ok": true,
+      "errores": [],
+      "avisos": []
+    },
+    "ajuste": {
+      "cuerpos": [
+        8.75,
+        8.5,
+        8.5,
+        8.5
+      ],
+      "iteraciones": 4
+    },
+    "geometria": {
+      "paginas": 4,
+      "errores": [],
+      "avisos": []
+    },
+    "densidad": [
+      {
+        "pagina": 1,
+        "ocupacion": 0.821,
+        "mayor_rectangulo_vacio": 0.069,
+        "hueco_mm": {
+          "x": 129,
+          "y": 195,
+          "ancho": 57,
+          "alto": 62
+        },
+        "ok": true
+      },
+      {
+        "pagina": 2,
+        "ocupacion": 0.897,
+        "mayor_rectangulo_vacio": 0.021,
+        "hueco_mm": {
+          "x": 129,
+          "y": 252,
+          "ancho": 57,
+          "alto": 19
+        },
+        "ok": true
+      },
+      {
+        "pagina": 3,
+        "ocupacion": 0.91,
+        "mayor_rectangulo_vacio": 0.027,
+        "hueco_mm": {
+          "x": 129,
+          "y": 248,
+          "ancho": 57,
+          "alto": 24
+        },
+        "ok": true
+      },
+      {
+        "pagina": 4,
+        "ocupacion": 0.887,
+        "mayor_rectangulo_vacio": 0.04,
+        "hueco_mm": {
+          "x": 62,
+          "y": 238,
+          "ancho": 62,
+          "alto": 33
+        },
+        "ok": true
+      }
+    ],
+    "paginas": {
+      "esperadas": 4,
+      "renderizadas": 4,
+      "en_rango": true
+    },
+    "revision_visual": {
+      "estado": "aprobada",
+      "revisado": "2026-12-15T07:40:00-03:00",
+      "hallazgos": [
+        "Sin superposiciones, texto cortado ni desbordes en las cuatro páginas.",
+        "Página 3: la línea de fuente de Cloudflare y el final de la nota de Pampa pasan a la columna siguiente; es flujo de columna normal, no un corte.",
+        "Bajada de Amodei decía «el día antes» del vencimiento del bloqueo; la entrevista fue el domingo y el vencimiento es el martes."
+      ],
+      "correcciones": [
+        "Bajada de Amodei corregida a «dos días antes» y edición reconstruida."
+      ]
+    },
+    "texto_pdf": {
+      "estado": "no_implementado"
+    }
+  },
+  "pdf": "/home/claude/midiario/ediciones/2026-12-15/De-Villa-Urquiza-al-Mundo-N49-2026-12-15.pdf"
+}

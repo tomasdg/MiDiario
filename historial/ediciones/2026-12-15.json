@@ -1,0 +1,178 @@
+{
+  "numero": 49,
+  "fecha": "2026-12-15",
+  "cierre": "2026-12-15T05:44:00-03:00",
+  "temas": [
+    {
+      "seccion": "principal",
+      "titulo": "Google regala su agente Gemini: trabaja en segundo plano con el correo, la agenda y los archivos",
+      "urls": [
+        "https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/",
+        "https://letsdatascience.com/news/google-launches-gemini-agent-for-personal-use-in-four-countr-809d1086",
+        "https://dev.to/paullovelace/googles-gemini-agent-is-free-now-4-countries-for-the-agent-tab-70-languages-for-live-4e9p"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "OpenAI lanza Skydive: ChatGPT maneja la Mac por voz y mirando la pantalla en vivo",
+      "urls": [
+        "https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime",
+        "https://macdailynews.com/2026/12/14/openai-launches-skydive-a-new-voice-powered-way-to-control-your-mac-with-chatgpt/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "DeepSeek actualiza su modelo Flash con uso de computadora y casi triplica su puntaje en SWE-sweep",
+      "urls": [
+        "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/",
+        "https://stable-learn.com/en/deepseek-v41-flash-1214-release"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Amodei: «No sabemos cómo funcionan» los modelos, pero ninguno es demasiado peligroso para lanzarlo",
+      "urls": [
+        "https://www.foxnews.com/live-news/ai-news-models-safety-anthropic-12-14-26",
+        "https://www.fool.com/investing/breakfast-news/2026/12/14/breakfast-news/",
+        "https://www.fastcompany.com/91657690/anthropic-lockup-period-timeline-first-expiry-date-ant-stock-impact"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Siri AI suma idiomas y acciones en iOS 27.3, pero ahora tiene un tope diario de uso",
+      "urls": [
+        "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+        "https://mlq.ai/news/apple-ships-ios-273-with-a-bigger-siri-ai-but-delays-siri-recap/",
+        "https://tidbits.com/2026/12/14/%EF%A3%BFos-27-3-expands-siri-ai-redesigns-health-and-adds-safari-vertical-tabs/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Gemini Live pasa al modelo Gemini 4 Live y sigue trabajando después de cortar",
+      "urls": [
+        "https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/",
+        "https://letsdatascience.com/news/google-launches-gemini-agent-for-personal-use-in-four-countr-809d1086",
+        "https://dev.to/paullovelace/googles-gemini-agent-is-free-now-4-countries-for-the-agent-tab-70-languages-for-live-4e9p"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Oracle supera lo esperado con la nube creciendo 80%, pero quema US$ 24.400 millones en el trimestre",
+      "urls": [
+        "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/",
+        "https://www.gurufocus.com/news/9255553/oracle-q2-fy2027-earnings-revenue-of-22089-million-beats-estimates-gaap-eps-of-158-tops-153-forecast"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Cloudflare firma un contrato de US$ 8.600 millones con una empresa de IA que no nombra",
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Nvidia le da a Amazon hasta un año para pagar sus chips y frena envíos a China",
+      "urls": [
+        "https://sg.finance.yahoo.com/news/nvidia-offers-amazon-one-payment-062739572.html",
+        "https://stocktwits.com/news-articles/markets/equity/nvidia-reportedly-extends-ai-chip-payment-terms-for-top-customers-stop-sale-of-approved-chips-to-chinese-customers/cN5UujcRaGF"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Perplexity vale US$ 35.000 millones tras una ronda con Nvidia",
+      "urls": [
+        "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+        "https://www.pymnts.com/news/artificial-intelligence/2026/perplexity-secures-35-billion-dollar-valuation-pivots-enterprise-work-agents/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Argentina y Estados Unidos firman un memorando que abre la puerta a un centro de datos de IA en la Patagonia",
+      "urls": [
+        "https://www.lanacion.com.ar/economia/de-la-inteligencia-artificial-a-la-energia-nuclear-los-alcances-de-un-nuevo-acuerdo-con-estados-nid14122026/",
+        "https://ntcd.mx/noticias-pampa-energia-kaszek-centro-datos-ia-patagonia-10000-millones",
+        "https://dinamicarg.com/pampa-energia-centro-datos-inteligencia-artificial/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Amazon compraría la tecnología y el equipo de la israelí Decart por US$ 7.500 millones",
+      "urls": [
+        "https://radionepalonline.com/en/2026/12/14/439983.html"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "Micron presenta resultados el jueves con márgenes récord en la mira",
+      "urls": [
+        "https://www.fool.com/investing/2026/12/04/micron-reports-dec-17-the-memory-cycle-number-to-watch",
+        "https://stocktwits.com/news-articles/markets/equity/what-to-expect-markets-this-week-dec-13-2026/cN5tjQcR9zw",
+        "https://www.fool.com/investing/breakfast-news/2026/12/14/breakfast-news/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Apple estrena la app Salud rediseñada, pestañas verticales en Safari y un nuevo StandBy",
+      "urls": [
+        "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+        "https://9to5mac.com/2026/12/14/ios-27-3-new-iphone-features",
+        "https://tidbits.com/2026/12/14/%EF%A3%BFos-27-3-expands-siri-ai-redesigns-health-and-adds-safari-vertical-tabs/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Las 27.3 corrigen más de 600 fallas de seguridad: conviene actualizar",
+      "urls": [
+        "https://tidbits.com/2026/12/14/%EF%A3%BFos-27-3-expands-siri-ai-redesigns-health-and-adds-safari-vertical-tabs/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Una falla en el almacenamiento de Azure dejó a IndiGo con más de 250 vuelos cancelados",
+      "urls": [
+        "https://newsable.asianetnews.com/india/indigo-airline-services-impacted-by-global-microsoft-azure-outage-articleshow-tuwl81z",
+        "https://gulfnews.com/business/aviation/indigo-hit-by-microsoft-outage-what-passengers-need-to-know-1.500782491"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "La china Hygon presenta hoy su GPU DCU-4G y promete supernodos a la altura de los mejores",
+      "urls": [
+        "https://www.trendforce.com/news/2026/12/10/news-hygon-reportedly-readies-dcu-4g-gpu-supernodes-for-december-performance-said-to-match-global-flagships/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Claude Code ya no deja borrar la carpeta personal ni el disco entero",
+      "urls": [
+        "https://techbytes.app/posts/claude-code-v21347-adds-eval-builder-and-blocks-destructive-rm/"
+      ]
+    }
+  ],
+  "glosario": [
+    "Uso de computadora (computer use)",
+    "Obligaciones de desempeño remanentes (RPO)",
+    "RIGI"
+  ],
+  "claude_tip": {
+    "titulo": "Destrabá en un paso lo que el modo automático te frenó",
+    "urls": [
+      "https://dev.to/argumentmoney8117/claude-code-21347-lets-you-test-your-review-rules-on-past-prs-and-refuses-to-rm-your-home-folder-1hb0",
+      "https://techbytes.app/posts/claude-code-v21347-adds-eval-builder-and-blocks-destructive-rm/"
+    ]
+  },
+  "dolar_oficial": {
+    "compra": 1605,
+    "venta": 1655,
+    "fecha": "2026-12-15"
+  },
+  "fuentes_datos": [
+    "SMN vía Perfil (15/12 05:30); mínima del jueves según Cadena 3. MET Norway y el SMN no respondieron",
+    "cierre del 14/12 según Ámbito, Diario Neuquino y NewsDigitales; DolarApi no respondió"
+  ],
+  "preflight": {
+    "ok": true,
+    "generado": "2026-12-15T09:02:50.200Z"
+  }
+}

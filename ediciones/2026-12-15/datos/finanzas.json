@@ -1,0 +1,20 @@
+{
+  "corte": "2026-12-14T18:00:00.000Z",
+  "dolar": [
+    {
+      "casa": "Oficial (BNA)",
+      "clave": "oficial",
+      "compra": 1605,
+      "venta": 1655,
+      "actualizado": "2026-12-14T18:00:00.000Z"
+    }
+  ],
+  "anterior": {
+    "compra": 1605,
+    "venta": 1655,
+    "fecha": "2026-12-14"
+  },
+  "comentario": "Cotización de cierre del lunes 14 de diciembre: el mercado de cambios abre a las 10, después del cierre de esta edición.",
+  "fuente": "cierre del 14/12 según Ámbito, Diario Neuquino y NewsDigitales; DolarApi no respondió",
+  "no_disponible": []
+}
