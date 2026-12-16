@@ -1,0 +1,179 @@
+{
+  "numero": 50,
+  "fecha": "2026-12-16",
+  "cierre": "2026-12-16T05:44:00-03:00",
+  "temas": [
+    {
+      "seccion": "principal",
+      "titulo": "Claude ya arma widgets para la pantalla del celular: se le describen y los construye",
+      "urls": [
+        "https://claude.com/blog/make-widgets",
+        "https://digitaltrends.com/cool-tech/claude-now-creates-home-screen-widgets-for-you-i-just-tried-it-and-love-the-convenience",
+        "https://www.testingcatalog.com/claude-builds-custom-home-screen-widgets-on-ios-and-android/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Copilot pasa los 80 millones de usuarios semanales en empresas, más del doble que hace un año",
+      "urls": [
+        "https://finance.yahoo.com/technology/ai/articles/microsoft-copilot-hits-80m-weekly-211322614.html",
+        "https://mlq.ai/news/microsoft-copilot-surpasses-80-million-weekly-commercial-users-bloomberg-reports/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "El regulador británico obliga a Meta a mantener los agentes de IA rivales en WhatsApp",
+      "urls": [
+        "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+        "https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Terence Tao llama «sorprendentemente elemental» el contraejemplo de Claude a un problema clásico",
+      "urls": [
+        "https://thenextweb.com/news/invariant-subspace-problem-anthropic-claude-counterexample",
+        "https://interestingengineering.com/culture/claude-counterexample-hilbert-space-invariant-subspace-problem"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Florida cita a Meta por los datos que maneja su agente Muse",
+      "urls": [
+        "https://thedailyguardian.com/news/science-tech/florida-joins-states-investigating-metas-muse-ai-agent-over-privacy-concerns-783714/",
+        "https://nbcmontana.com/news/local/knudsen-leads-multi-state-probe-into-metas-muse-ai-over-data-privacy-concerns"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "Naver prepara Bird, su agente para comprar y reservar, ante el avance de Muse en Corea",
+      "urls": [
+        "https://www.thestar.com.my/business/business-news/2026/12/14/naver-readies-bird-ai-agent-to-defend-grip-on-seoul-internet-market"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Wall Street empieza a cubrir a Anthropic: casi todos recomiendan comprar, con precios de hasta US$ 175",
+      "urls": [
+        "https://www.fa-mag.com/news/anthropic-scores-wave-of-buy-ratings-as-research-curbs-end-89563.html",
+        "https://www.khaleejtimes.com/business/wall-street-bullish-on-anthropic-as-analysts-initiate-coverage-after-ipo-2",
+        "https://www.thecerbatgem.com/2026/12/14/mizuho-begins-coverage-on-anthropic-pbc-nasdaqant.html"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Fireworks AI negocia una ronda que la valuaría en casi US$ 32.000 millones",
+      "urls": [
+        "https://mlq.ai/news/fireworks-ai-in-talks-for-new-financing-near-32b-valuation-nearly-double-july-series-d/",
+        "https://www.tokenpost.com/news/business/76311"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Irregular, el laboratorio que pone a prueba a los modelos más avanzados, levanta US$ 200 millones",
+      "urls": [
+        "https://www.pymnts.com/news/investment-tracker/2026/irregular-raises-200-million-for-ai-defenses/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Nvidia compra 14% de la empresa de cómputo para IA de Larsen & Toubro en la India",
+      "urls": [
+        "https://inc42.com/buzz/nvidia-to-pick-up-14-stake-in-lts-ai-infra-arm-for-%e2%82%b9219-cr/",
+        "https://cryptobriefing.com/nvidia-takes-stake-ltn-compute/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "TeraWulf sale a buscar US$ 5.250 millones en bonos para el centro de datos que le alquila a Anthropic",
+      "urls": [
+        "https://letsdatascience.com/news/terawulf-reportedly-seeks-5bn-bond-for-anthropic-linked-kent-96b5ccd7",
+        "https://digg.com/world-business/jberifu3"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Freebuff, el asistente de programación gratis que se paga con publicidad, consigue fondos",
+      "urls": [
+        "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+        "https://siliconangle.com/2026/12/15/after-almost-folding-freebuff-gets-a-second-lease-on-life-with-13-3m-in-funding/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "AI Clearing levanta US$ 32 millones para vigilar obras de infraestructura con drones y satélites",
+      "urls": [
+        "https://www.globenewswire.com/news-release/2026/12/15/3421795/0/en/ai-clearing-raises-32-million-series-b-to-scale-its-ai-native-platform-for-the-global-infrastructure-buildout.html"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Allstate admite ante la SEC que su apagón de noviembre fue por ciberataques hechos con IA",
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/0000899051/000089905126000166/all-20261215.htm",
+        "https://pymnts.com/insurance/2026/allstate-ceo-says-weeklong-tech-outage-was-intentional"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Un programa automático rastrea servidores IIS sin parche y se propaga solo",
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+        "https://blog.qualys.com/vulnerabilities-threat-research/2026/12/15/december-2026-patch-tuesday-10-toxic-combinations"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Trend Micro confirma que le robaron contraseñas de su portal de socios por NemesIIS",
+      "urls": [
+        "https://cybersecuritynews.com/trend-micro-data-breach/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Atacan servidores de desarrollo Vite expuestos para robar claves de IA y de la nube",
+      "urls": [
+        "https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Kling 4.5 genera videos de hasta 45 segundos y suma un borrador barato en 480p",
+      "urls": [
+        "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+        "https://macaubusiness.com/kling-ai-launches-kling-4-5-preview-bringing-45-second-video-generation-and-cost-effective-draft-mode-to-creators/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Motorola presentará su plegable tipo libro el 6 de enero en CES",
+      "urls": [
+        "https://engadget.com/2347408/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027"
+      ]
+    }
+  ],
+  "glosario": [
+    "Problema del subespacio invariante",
+    "Período de silencio (quiet period)",
+    "Usuario activo semanal"
+  ],
+  "claude_tip": {
+    "titulo": "Pasá tus reglas firmes de la memoria automática a CLAUDE.md",
+    "urls": [
+      "https://code.claude.com/docs/en/memory"
+    ]
+  },
+  "dolar_oficial": {
+    "compra": 1600,
+    "venta": 1650,
+    "fecha": "2026-12-16"
+  },
+  "fuentes_datos": [
+    "SMN vía Perfil/Examedia (16/12 03:36) y La Nación (16/12 02:29); sábado según Crónica (SMN, 15/12). MET Norway y el SMN no respondieron",
+    "cierre del 15/12 según Ámbito, MDZ y Cholila Online; DolarApi no respondió"
+  ],
+  "preflight": {
+    "ok": true,
+    "generado": "2026-12-16T09:14:19.699Z"
+  }
+}

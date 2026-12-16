@@ -1,0 +1,20 @@
+{
+  "corte": "2026-12-15T18:00:00.000Z",
+  "dolar": [
+    {
+      "casa": "Oficial (BNA)",
+      "clave": "oficial",
+      "compra": 1600,
+      "venta": 1650,
+      "actualizado": "2026-12-15T18:00:00.000Z"
+    }
+  ],
+  "anterior": {
+    "compra": 1605,
+    "venta": 1655,
+    "fecha": "2026-12-15"
+  },
+  "comentario": "Cotización de cierre del martes 15 de diciembre: el mercado de cambios abre a las 10, después del cierre de esta edición.",
+  "fuente": "cierre del 15/12 según Ámbito, MDZ y Cholila Online; DolarApi no respondió",
+  "no_disponible": []
+}

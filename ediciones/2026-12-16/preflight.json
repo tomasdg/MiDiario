@@ -1,0 +1,105 @@
+{
+  "generado": "2026-12-16T09:14:19.699Z",
+  "edicion": {
+    "numero": 50,
+    "fecha": "2026-12-16",
+    "cierre": "2026-12-16T05:44:00-03:00",
+    "lugar": "Villa Urquiza, Buenos Aires",
+    "papel": "A4"
+  },
+  "ok": true,
+  "pasos": {
+    "esquema": {
+      "ok": true,
+      "errores": []
+    },
+    "contenido": {
+      "ok": true,
+      "errores": [],
+      "avisos": []
+    },
+    "ajuste": {
+      "cuerpos": [
+        9,
+        9,
+        8.5,
+        8.5
+      ],
+      "iteraciones": 4
+    },
+    "geometria": {
+      "paginas": 4,
+      "errores": [],
+      "avisos": []
+    },
+    "densidad": [
+      {
+        "pagina": 1,
+        "ocupacion": 0.837,
+        "mayor_rectangulo_vacio": 0.058,
+        "hueco_mm": {
+          "x": 129,
+          "y": 205,
+          "ancho": 57,
+          "alto": 52
+        },
+        "ok": true
+      },
+      {
+        "pagina": 2,
+        "ocupacion": 0.903,
+        "mayor_rectangulo_vacio": 0.027,
+        "hueco_mm": {
+          "x": 129,
+          "y": 248,
+          "ancho": 57,
+          "alto": 24
+        },
+        "ok": true
+      },
+      {
+        "pagina": 3,
+        "ocupacion": 0.873,
+        "mayor_rectangulo_vacio": 0.053,
+        "hueco_mm": {
+          "x": 129,
+          "y": 224,
+          "ancho": 57,
+          "alto": 48
+        },
+        "ok": true
+      },
+      {
+        "pagina": 4,
+        "ocupacion": 0.883,
+        "mayor_rectangulo_vacio": 0.046,
+        "hueco_mm": {
+          "x": 62,
+          "y": 233,
+          "ancho": 62,
+          "alto": 38
+        },
+        "ok": true
+      }
+    ],
+    "paginas": {
+      "esperadas": 4,
+      "renderizadas": 4,
+      "en_rango": true
+    },
+    "revision_visual": {
+      "estado": "aprobada",
+      "fecha": "2026-12-16T06:20:00-03:00",
+      "hallazgos": [
+        "Primera maquetación: la columna de cierre de la página 4 desbordaba 92 px (glosario de cuatro términos y lista de medios larga)."
+      ],
+      "correcciones": [
+        "Se sacó el término «Servidor de desarrollo» y se acortaron dos definiciones; reconstruido. Las cuatro páginas sin superposiciones, texto cortado ni huecos no intencionales; encabezados, pies y números de página presentes; tablas e iconos de clima alineados."
+      ]
+    },
+    "texto_pdf": {
+      "estado": "no_implementado"
+    }
+  },
+  "pdf": "/home/claude/midiario/ediciones/2026-12-16/De-Villa-Urquiza-al-Mundo-N50-2026-12-16.pdf"
+}

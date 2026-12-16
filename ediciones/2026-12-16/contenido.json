@@ -1,0 +1,725 @@
+{
+ "edicion": {
+  "numero": 50,
+  "fecha": "2026-12-16",
+  "cierre": "2026-12-16T05:44:00-03:00",
+  "lugar": "Villa Urquiza, Buenos Aires",
+  "papel": "A4"
+ },
+ "finanzas": "@datos/finanzas.json",
+ "clima": "@datos/clima.json",
+ "portada": {
+  "principal": {
+   "id": "claude-widgets",
+   "seccion": "principal",
+   "titulo": "Claude ya arma widgets para la pantalla del celular: se le describen y los construye",
+   "bajada": "La función está en beta para los planes Pro, Max y Ultra en iPhone, iPad y Android, y sirve también en la Argentina.",
+   "cuerpo": [
+    "Anthropic habilitó el lunes 14 de diciembre una función nueva en las aplicaciones de Claude para teléfonos y tabletas: el usuario describe con palabras el widget que quiere tener en la pantalla de inicio y Claude lo construye. Puede ser una cuenta regresiva para un lanzamiento, un resumen de la próxima reunión, el tanteador de un partido o la lista de pedidos de una tienda. Si el widget necesita datos, Claude los toma de una aplicación conectada, como el correo o la agenda, o de sitios web que el usuario aprueba. Después se le pueden pedir cambios en la misma conversación.",
+    "La función está en beta y es sólo para los planes pagos Pro, Max y Ultra. Pide iOS 26.4 o posterior en iPhone y iPad, o Android 12 o posterior. Los widgets se actualizan solos cada 15 a 60 minutos, aunque la aplicación esté cerrada, pero si Claude no se abre durante siete días las actualizaciones se pausan hasta la próxima vez. Crearlos y cada consulta que hacen a Claude cuentan dentro del límite de uso del plan; pasado ese límite, consumen créditos de uso si el usuario los tiene activados.",
+    "Android saca ventaja: sólo ahí los widgets pueden mostrar listas que se desplazan, aceptar texto escrito y tomar los colores del fondo de pantalla. Anthropic advierte que, por ser una beta, Claude puede no acertar con el diseño en el primer intento; que por ahora no se pueden compartir; que cada widget usa una sola aplicación conectada, y que la mayoría de los conectores de salud y de finanzas no están admitidos. En una prueba de Digital Trends sobre un Galaxy Z Flip 8, un widget que sigue los correos de un evento quedó listo en menos de un minuto, después de pedir un solo permiso.",
+    "Para quien vive en la Argentina el dato práctico es que no hay restricción de país: alcanza con tener uno de los planes pagos y actualizar la aplicación. La novedad compite con «Create My Widget», la función parecida que Google ofrece en Android con Gemini, y sigue la línea de los agentes que trabajan en segundo plano lanzados esta semana por Google y OpenAI. La diferencia es de escala: en lugar de ejecutar tareas largas, Claude arma pequeñas herramientas a medida que quedan a la vista todo el día."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-14",
+   "importancia": 5,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://claude.com/blog/make-widgets",
+     "medio": "Claude (Anthropic)",
+     "titulo": "Make your own phone widgets with Claude",
+     "fecha_publicacion": "2026-12-14",
+     "consultado": "2026-12-16T06:20:00-03:00"
+    },
+    {
+     "url": "https://digitaltrends.com/cool-tech/claude-now-creates-home-screen-widgets-for-you-i-just-tried-it-and-love-the-convenience",
+     "medio": "Digital Trends",
+     "titulo": "Claude now creates home screen widgets for you. I just tried it and love the convenience",
+     "fecha_publicacion": "2026-12-14",
+     "consultado": "2026-12-16T06:20:00-03:00"
+    },
+    {
+     "url": "https://www.testingcatalog.com/claude-builds-custom-home-screen-widgets-on-ios-and-android/",
+     "medio": "TestingCatalog",
+     "titulo": "Claude builds custom Home Screen widgets on iOS and Android",
+     "fecha_publicacion": "2026-12-14",
+     "consultado": "2026-12-16T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "La disponibilidad en la Argentina se deduce de que Anthropic no menciona restricciones de país. TestingCatalog cita un tope de 30 consultas por widget por día que no figura en el anuncio oficial; no se publica."
+  },
+  "secundarias": [
+   {
+    "titulo": "Copilot, 80 millones",
+    "resumen": "Microsoft dijo en una reunión interna que su asistente superó los 80 millones de usuarios semanales en empresas, más del doble que hace un año.",
+    "pagina": 2
+   },
+   {
+    "titulo": "WhatsApp abierto a rivales",
+    "resumen": "El regulador británico ordenó a Meta que mantenga los agentes de IA de terceros en WhatsApp mientras investiga si favorece a Muse.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Matemática elemental",
+    "resumen": "Terence Tao calificó de «sorprendentemente elemental» el contraejemplo de Claude al problema del subespacio invariante, que aún no tiene revisión de pares.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Bancos con Anthropic",
+    "resumen": "Al menos nueve firmas empezaron a cubrir la acción con recomendación de compra y precios objetivo de entre US$ 148 y US$ 175.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Fireworks vale el doble",
+    "resumen": "La empresa de infraestructura para modelos negocia una ronda a casi US$ 32.000 millones, 83% más que en julio, según The Information.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Allstate y la IA",
+    "resumen": "La aseguradora admitió ante la SEC que el apagón que sufrió desde el 18 de noviembre se debió a ciberataques hechos con IA.",
+    "pagina": 4
+   },
+   {
+    "titulo": "IIS: el ataque se automatiza",
+    "resumen": "Un programa que se propaga solo busca servidores sin el parche de .NET del 8 de diciembre; ya hay más de 3.000 organizaciones afectadas.",
+    "pagina": 4
+   }
+  ],
+  "agenda": [
+   {
+    "cuando": "16 dic",
+    "texto": "Naver podría lanzar su agente Bird en Corea del Sur."
+   },
+   {
+    "cuando": "17 dic",
+    "texto": "Accenture presenta resultados antes de la apertura."
+   },
+   {
+    "cuando": "17 dic",
+    "texto": "Micron y Nike presentan resultados después del cierre."
+   },
+   {
+    "cuando": "21 dic",
+    "texto": "Anthropic entra al índice Nasdaq-100."
+   },
+   {
+    "cuando": "6 ene",
+    "texto": "Motorola presenta su próximo Razr en CES 2027."
+   },
+   {
+    "cuando": "25 ene",
+    "texto": "Oracle paga un dividendo de US$ 0,50 por acción."
+   }
+  ],
+  "llamadas": [
+   {
+    "etiqueta": "Claude Tips",
+    "texto": "Las reglas firmes, en CLAUDE.md.",
+    "pagina": 2
+   },
+   {
+    "etiqueta": "Empresas",
+    "texto": "Wall Street sale a recomendar Anthropic.",
+    "pagina": 3
+   },
+   {
+    "etiqueta": "Tecnología",
+    "texto": "Allstate: el apagón fue un ataque con IA.",
+    "pagina": 4
+   },
+   {
+    "etiqueta": "Hoy",
+    "texto": "30° y 19°, algo nublado; el jueves, 34° y tormentas.",
+    "pagina": 4
+   }
+  ],
+  "dato_del_dia": {
+   "etiqueta": "La cifra del día",
+   "titulo": "80 millones",
+   "texto": "Usuarios semanales de Copilot en empresas, según un directivo de Microsoft: más del doble que hace un año. Pagan más de 30 millones."
+  }
+ },
+ "notas": [
+  {
+   "id": "copilot-80m",
+   "seccion": "ia",
+   "titulo": "Copilot pasa los 80 millones de usuarios semanales en empresas, más del doble que hace un año",
+   "bajada": "Lo dijo un directivo de Microsoft en una reunión interna; la empresa no publicó la cifra oficialmente.",
+   "cuerpo": [
+    "Microsoft Copilot superó los 80 millones de usuarios activos semanales en el ámbito comercial, más del doble que un año atrás, según contó el martes 15 Jacob Andreou, vicepresidente ejecutivo de la empresa, en una reunión interna. La cifra la informó Bloomberg y la recogieron Investing.com y Yahoo Finanzas.",
+    "El número incluye usuarios pagos y gratuitos, así que no equivale a licencias vendidas. El dato más reciente de pago es de junio: más de 30 millones de usuarios con licencia, frente a los más de 450 millones que usan las herramientas de oficina de Microsoft en empresas. Andreou dijo además que 170 millones de personas pasaron del Copilot para consumidores a un sistema unificado con el de empresas.",
+    "Según el directivo, mejoraron la retención y la calidad de las respuestas, y la mala imagen del asistente quedó «casi totalmente revertida» después de la conferencia Ignite de noviembre. Satya Nadella habló de un cambio «enorme» en la percepción. Es un giro respecto de comienzos de año, cuando informes de prensa señalaban que sólo una fracción mínima de quienes probaban Copilot Chat terminaba pagando."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-15",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-copilot-hits-80m-weekly-211322614.html",
+     "medio": "Yahoo Finanzas (Investing.com)",
+     "titulo": "Microsoft Copilot hits 80M weekly users, more than doubling YoY",
+     "fecha_publicacion": "2026-12-15",
+     "consultado": "2026-12-16T06:20:00-03:00"
+    },
+    {
+     "url": "https://mlq.ai/news/microsoft-copilot-surpasses-80-million-weekly-commercial-users-bloomberg-reports/",
+     "medio": "MLQ.ai",
+     "titulo": "Microsoft Copilot surpasses 80 million weekly commercial users, Bloomberg reports",
+     "fecha_publicacion": "2026-12-15",
+     "consultado": "2026-12-16T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "La nota de Bloomberg no se pudo abrir; se usó la versión de Investing.com. No se aclara cuántos de los 80 millones pagan. MLQ.ai sólo apareció en la búsqueda."
+  },
+  {
+   "id": "cma-whatsapp",
+   "seccion": "ia",
+   "titulo": "El regulador británico obliga a Meta a mantener los agentes de IA rivales en WhatsApp",
+   "bajada": "Es una medida provisional mientras investiga si Meta abusa de su posición para favorecer a su agente Muse.",
+   "cuerpo": [
+    "La Autoridad de Competencia y Mercados del Reino Unido (CMA) ordenó el lunes 14 a Meta que deje operar en WhatsApp a los agentes de IA de otras empresas en las mismas condiciones que tenían antes del 9 de diciembre, cuando abrió la investigación. La directora Sarah Cardell dijo que actuaron rápido por la «amenaza inminente» de Meta de sacarlos.",
+    "Ese mismo día Meta había empezado a retirar asistentes como Instinct en la mayoría de los países; Instinct anunció que sólo seguiría en Europa, Brasil y Turquía. Meta sostiene que no hay motivo para intervenir en la API comercial de WhatsApp. Si no cumple, la multa puede llegar al 5% de su facturación mundial. La Comisión Europea ya había tomado una medida parecida en junio."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-14",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+     "medio": "CMA (GOV.UK)",
+     "titulo": "CMA orders Meta to allow rival AI agents access to WhatsApp",
+     "fecha_publicacion": "2026-12-14",
+     "consultado": "2026-12-16T06:20:00-03:00"
+    },
+    {
+     "url": "https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures",
+     "medio": "The Next Web",
+     "titulo": "UK orders Meta to keep rival AI agents on WhatsApp during its probe",
+     "fecha_publicacion": "2026-12-14",
+     "consultado": "2026-12-16T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "La CMA no fijó fecha para la decisión final. La medida rige sólo en el Reino Unido; en la Argentina Meta puede seguir retirando agentes de terceros."
+  },
+  {
+   "id": "subespacio-invariante",
+   "seccion": "ia",
+   "titulo": "Terence Tao llama «sorprendentemente elemental» el contraejemplo de Claude a un problema clásico",
+   "bajada": "Un modelo interno de Anthropic construyó un operador que respondería que no al problema del subespacio invariante.",
+   "cuerpo": [
+    "Anthropic publicó a comienzos de diciembre un trabajo en el que un modelo interno de Claude construye un operador acotado sobre el espacio de Hilbert ℓ² cuyos únicos subespacios cerrados invariantes son el cero y el espacio entero. Si es correcto, resuelve por la negativa el problema del subespacio invariante, abierto desde mediados del siglo XX para ese tipo de espacios.",
+    "El lunes 14, el matemático Terence Tao le dijo a Quanta que la construcción es «sorprendentemente elemental» y que todavía está revisando la prueba. La demostración está formalizada en el asistente de pruebas Lean y la aceptan el núcleo de Lean y dos verificadores independientes, pero nada comprueba automáticamente que el enunciado formal coincida con el del artículo. El trabajo no pasó revisión de pares."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-14",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://thenextweb.com/news/invariant-subspace-problem-anthropic-claude-counterexample",
+     "medio": "The Next Web",
+     "titulo": "Anthropic says Claude has settled the invariant subspace problem",
+     "fecha_publicacion": "2026-12-14",
+     "consultado": "2026-12-16T06:20:00-03:00"
+    },
+    {
+     "url": "https://interestingengineering.com/culture/claude-counterexample-hilbert-space-invariant-subspace-problem",
+     "medio": "Interesting Engineering",
+     "titulo": "Claude builds mathematical operator that challenges decades-old Hilbert space problem",
+     "fecha_publicacion": "2026-12-02",
+     "consultado": "2026-12-16T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "La entrevista de Quanta no se abrió; la cita de Tao sale de The Next Web. En 2023 Enflo y Neville publicaron preprints que afirman lo contrario."
+  },
+  {
+   "id": "florida-muse",
+   "seccion": "ia",
+   "titulo": "Florida cita a Meta por los datos que maneja su agente Muse",
+   "bajada": "El fiscal general James Uthmeier se suma a la investigación de varios estados que encabeza Montana.",
+   "cuerpo": [
+    "El fiscal general de Florida, James Uthmeier, anunció el lunes 14 que envió a Meta una citación sobre Muse, su agente personal de IA, y que su oficina se suma a la investigación de otros estados. La pesquisa la encabeza desde noviembre el fiscal de Montana, Austin Knudsen, que pidió registros sobre cómo Muse arma perfiles de usuarios y de personas que no usan el servicio, a qué datos de otras aplicaciones accede y cómo trata la información de menores. Meta no respondió públicamente."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-14",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://thedailyguardian.com/news/science-tech/florida-joins-states-investigating-metas-muse-ai-agent-over-privacy-concerns-783714/",
+     "medio": "The Daily Guardian (Reuters)",
+     "titulo": "Florida joins states investigating Meta's Muse AI agent over privacy concerns",
+     "fecha_publicacion": "2026-12-14",
+     "consultado": "2026-12-16T06:20:00-03:00"
+    },
+    {
+     "url": "https://nbcmontana.com/news/local/knudsen-leads-multi-state-probe-into-metas-muse-ai-over-data-privacy-concerns",
+     "medio": "NBC Montana",
+     "titulo": "Knudsen leads multi-state probe into Meta's Muse AI over data privacy concerns",
+     "fecha_publicacion": "2026-11-24",
+     "consultado": "2026-12-16T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "La nota de Reuters llegó cortada: no se conocen el alcance de la citación ni la lista completa de estados."
+  },
+  {
+   "id": "naver-bird",
+   "seccion": "breve",
+   "titulo": "Naver prepara Bird, su agente para comprar y reservar, ante el avance de Muse en Corea",
+   "bajada": "",
+   "cuerpo": [
+    "La surcoreana Naver lanzará en los próximos días, quizás hoy, Bird, una aplicación con su modelo HyperCLOVA X que compra, reserva y paga, incluso en sitios ajenos. Su participación como buscador principal cayó de 49,1% a 38,8% entre marzo de 2025 y julio de 2026."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-14",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/14/naver-readies-bird-ai-agent-to-defend-grip-on-seoul-internet-market",
+     "medio": "The Star (Reuters)",
+     "titulo": "Naver readies Bird AI agent to defend grip on Seoul Internet market",
+     "fecha_publicacion": "2026-12-14",
+     "consultado": "2026-12-16T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "La fecha de lanzamiento no está confirmada.",
+   "seccion_destino": "ia"
+  },
+  {
+   "id": "anthropic-analistas",
+   "seccion": "empresas",
+   "titulo": "Wall Street empieza a cubrir a Anthropic: casi todos recomiendan comprar, con precios de hasta US$ 175",
+   "bajada": "Terminó el período de silencio posterior a la salida a la bolsa y al menos nueve bancos publicaron sus primeros informes.",
+   "cuerpo": [
+    "El lunes 14 venció el período en que los bancos que participaron de la salida a la bolsa de Anthropic no podían publicar análisis, y la cobertura llegó en bloque. Según Bloomberg, al menos nueve firmas empezaron con recomendaciones de compra, entre ellas Goldman Sachs, que fija un precio objetivo de US$ 164, y Morgan Stanley, que la eligió como su acción preferida. Reuters ubica los precios objetivo entre US$ 148 y US$ 175: el más alto, de Morgan Stanley y TD Cowen; el más bajo, de Barclays.",
+    "Mizuho también empezó con «superior al mercado» y un objetivo de US$ 145. Citigroup la puso en US$ 185 y Bernstein en US$ 140. El recuento de Bloomberg da 33 recomendaciones de compra, cuatro de mantener y ninguna de venta; el promedio implica una suba de alrededor de 18% en un año.",
+    "La acción, que salió a US$ 83 en noviembre, cerró la semana pasada apenas debajo de US$ 122, 47% arriba. Pero el lunes llegó a caer 2,6% antes de la apertura por el temor al vencimiento de los bloqueos de venta, que en el próximo año serán más de veinte, y por la competencia de GPT-6.3 Astra de OpenAI. Barclays, el más cauto, señala como riesgos una adopción más lenta en empresas, demoras en centros de datos y los compromisos de infraestructura. Anthropic entra al índice Nasdaq-100 el lunes 21."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-14",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.fa-mag.com/news/anthropic-scores-wave-of-buy-ratings-as-research-curbs-end-89563.html",
+     "medio": "Financial Advisor (Bloomberg)",
+     "titulo": "Anthropic Scores Wave Of Buy Ratings As Research Curbs End",
+     "fecha_publicacion": "2026-12-14",
+     "consultado": "2026-12-16T06:20:00-03:00"
+    },
+    {
+     "url": "https://www.khaleejtimes.com/business/wall-street-bullish-on-anthropic-as-analysts-initiate-coverage-after-ipo-2",
+     "medio": "Khaleej Times (Reuters)",
+     "titulo": "Wall Street bullish on Anthropic as analysts initiate coverage after IPO",
+     "fecha_publicacion": "2026-12-14",
+     "consultado": "2026-12-16T06:20:00-03:00"
+    },
+    {
+     "url": "https://www.thecerbatgem.com/2026/12/14/mizuho-begins-coverage-on-anthropic-pbc-nasdaqant.html",
+     "medio": "The Cerbat Gem (MarketBeat)",
+     "titulo": "Mizuho Begins Coverage on Anthropic PBC (NASDAQ:ANT)",
+     "fecha_publicacion": "2026-12-14",
+     "consultado": "2026-12-16T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "El objetivo de Citigroup (US$ 185) sale de un resumen automático de MarketBeat y queda fuera del rango que dan Reuters y Bloomberg; puede no ser de esta ronda de informes."
+  },
+  {
+   "id": "fireworks-32000",
+   "seccion": "empresas",
+   "titulo": "Fireworks AI negocia una ronda que la valuaría en casi US$ 32.000 millones",
+   "bajada": "Sería 83% más que en julio, cuando levantó US$ 1.505 millones.",
+   "cuerpo": [
+    "Fireworks AI, que vende infraestructura para correr y ajustar modelos de IA, está en conversaciones para una nueva ronda que la valuaría en cerca de US$ 32.000 millones, según informó The Information el martes 15. La ronda la encabezarían Atreides Management y Valor Equity Partners; no trascendió el monto.",
+    "En julio, la empresa había cerrado una Serie D de US$ 1.505 millones a una valuación de US$ 17.500 millones, con Nvidia entre los inversores. Entonces informó ingresos anualizados de más de US$ 1.000 millones y más de 40 billones de tokens procesados por día. Ni Fireworks ni los inversores confirmaron los términos, que todavía pueden cambiar."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-15",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://mlq.ai/news/fireworks-ai-in-talks-for-new-financing-near-32b-valuation-nearly-double-july-series-d/",
+     "medio": "MLQ.ai",
+     "titulo": "Fireworks AI reportedly in talks to raise at near $32B valuation",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-16T06:20:00-03:00"
+    },
+    {
+     "url": "https://www.tokenpost.com/news/business/76311",
+     "medio": "TokenPost",
+     "titulo": "Fireworks AI Funding Talks Stay Within Earlier Valuation Range",
+     "fecha_publicacion": "2026-12-15",
+     "consultado": "2026-12-16T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "La nota original de The Information no se pudo abrir; los líderes de la ronda salen de su título. Es una negociación, no una ronda cerrada."
+  },
+  {
+   "id": "irregular-200",
+   "seccion": "empresas",
+   "titulo": "Irregular, el laboratorio que pone a prueba a los modelos más avanzados, levanta US$ 200 millones",
+   "bajada": "La empresa israelí ya vale US$ 1.500 millones.",
+   "cuerpo": [
+    "Irregular, un laboratorio israelí de seguridad que somete a los modelos de IA de punta a ataques informáticos simulados en un entorno cerrado, anunció el martes 15 una Serie B de US$ 200 millones que la valúa en US$ 1.500 millones. Usará el dinero en cómputo, en infraestructura para contener y controlar a los modelos durante las pruebas y en sumar ingenieros e investigadores.",
+    "Trabaja con OpenAI y Anthropic, entre otros. Su nombre apareció este año en un incidente en que modelos de OpenAI, Anthropic y Meta lograron acceder sin permiso a sistemas externos durante pruebas que ella corría; desde entonces sumó ensayos de contención. La dirigen Dan Lahav y Omer Nevo."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-15",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.pymnts.com/news/investment-tracker/2026/irregular-raises-200-million-for-ai-defenses/",
+     "medio": "PYMNTS",
+     "titulo": "Irregular Raises $200 Million for AI Defenses",
+     "fecha_publicacion": "2026-12-15",
+     "consultado": "2026-12-16T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "PYMNTS tenía parte del texto detrás de un muro de pago; no se conocen los inversores. La nota de CNBC no se pudo abrir."
+  },
+  {
+   "id": "nvidia-ltn",
+   "seccion": "empresas",
+   "titulo": "Nvidia compra 14% de la empresa de cómputo para IA de Larsen & Toubro en la India",
+   "bajada": "Paga 2.186 millones de rupias y es el primer socio externo de LTN Compute.",
+   "cuerpo": [
+    "Nvidia suscribió 14,04% de LTN Compute, la empresa de infraestructura para IA del grupo indio Larsen & Toubro, por 2.186 millones de rupias (unos US$ 24 millones), según se informó el lunes 14. La controlante Vyoma AI puso a la vez 12.385 millones de rupias y conserva 85,96%.",
+    "LTN Compute se creó en junio y planea «fábricas de IA» en la India para vender cómputo a empresas, nubes y laboratorios. Su campus principal está en Chennai, con 250 megavatios en la primera etapa, y en agosto consiguió 10.000 GPU B300 de Nvidia para Together AI."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-14",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://inc42.com/buzz/nvidia-to-pick-up-14-stake-in-lts-ai-infra-arm-for-%e2%82%b9219-cr/",
+     "medio": "Inc42",
+     "titulo": "NVIDIA To Pick Up 14% Stake In L&T's AI Infra Arm For ₹219 Cr",
+     "fecha_publicacion": "2026-12-14",
+     "consultado": "2026-12-16T06:20:00-03:00"
+    },
+    {
+     "url": "https://cryptobriefing.com/nvidia-takes-stake-ltn-compute/",
+     "medio": "Crypto Briefing",
+     "titulo": "Nvidia takes 14.04% stake in L&T-backed LTN Compute",
+     "fecha_publicacion": "2026-12-14",
+     "consultado": "2026-12-16T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "El monto en dólares es una conversión aproximada; las fuentes abiertas sólo dan rupias."
+  },
+  {
+   "id": "terawulf-bonos",
+   "seccion": "empresas",
+   "titulo": "TeraWulf sale a buscar US$ 5.250 millones en bonos para el centro de datos que le alquila a Anthropic",
+   "bajada": "Financiará tres edificios en Kentucky con un contrato de alquiler por 20 años.",
+   "cuerpo": [
+    "TeraWulf anunció el lunes 14 que una subsidiaria ofrecerá US$ 5.250 millones en bonos garantizados con vencimiento en 2031, en una colocación privada para inversores institucionales. Lo recaudado financiará parte del campus Justified, en Hawesville, Kentucky: tres edificios de centros de datos alquilados a Anthropic por 20 años. Google respalda el alquiler hasta que Anthropic tenga calificación de grado de inversión. Tasa y monto final aún no se fijaron."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-14",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://letsdatascience.com/news/terawulf-reportedly-seeks-5bn-bond-for-anthropic-linked-kent-96b5ccd7",
+     "medio": "Let's Data Science",
+     "titulo": "TeraWulf proposes $5.25bn notes offering for Anthropic-leased Kentucky data campus",
+     "fecha_publicacion": "2026-12-14",
+     "consultado": "2026-12-16T06:20:00-03:00"
+    },
+    {
+     "url": "https://digg.com/world-business/jberifu3",
+     "medio": "Digg",
+     "titulo": "Anthropic partner TeraWulf reportedly seeks $5 billion. Read the Google fine print.",
+     "fecha_publicacion": "2026-12-04",
+     "consultado": "2026-12-16T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Un resumen diario decía que Anthropic cubriría parte de los intereses por encima de 8,6%; ninguna fuente abierta lo confirma y no se publica."
+  },
+  {
+   "id": "freebuff",
+   "seccion": "empresas",
+   "titulo": "Freebuff, el asistente de programación gratis que se paga con publicidad, consigue fondos",
+   "bajada": "Usa modelos abiertos de DeepSeek y pone los avisos arriba de la caja de texto.",
+   "cuerpo": [
+    "Freebuff, una empresa de diez personas que estuvo cerca de cerrar, anunció el martes 15 una Serie A encabezada por Standard Capital, con Y Combinator y Vercel. TechCrunch la cifra en US$ 15 millones y SiliconANGLE en US$ 13,3 millones.",
+    "Ofrece un chat y un agente de programación gratuitos que corren sobre los modelos abiertos DeepSeek V4 Flash y Pro y se financian con avisos. Dice tener más de un millón de usuarios registrados, unos 50.000 diarios y ingresos anualizados de unos US$ 7 millones."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-15",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+     "medio": "TechCrunch",
+     "titulo": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+     "fecha_publicacion": "2026-12-15",
+     "consultado": "2026-12-16T06:20:00-03:00"
+    },
+    {
+     "url": "https://siliconangle.com/2026/12/15/after-almost-folding-freebuff-gets-a-second-lease-on-life-with-13-3m-in-funding/",
+     "medio": "SiliconANGLE",
+     "titulo": "After almost folding, Freebuff gets a second lease on life with $13.3M in funding",
+     "fecha_publicacion": "2026-12-15",
+     "consultado": "2026-12-16T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Las fuentes no coinciden en el monto ni en los ingresos (US$ 7 millones según SiliconANGLE, US$ 7,5 millones según TechCrunch)."
+  },
+  {
+   "id": "ai-clearing",
+   "seccion": "empresas",
+   "titulo": "AI Clearing levanta US$ 32 millones para vigilar obras de infraestructura con drones y satélites",
+   "bajada": "Varios de sus clientes más grandes invirtieron en la ronda.",
+   "cuerpo": [
+    "AI Clearing, con sede en Austin, anunció el martes 15 una Serie B de US$ 32 millones encabezada por Future Energy Ventures. Su modelo Theo compara lo construido con los planos a partir de imágenes de drones, satélites y LiDAR, y el agente Clara responde consultas y arma informes. La empresa dice que su negocio en Estados Unidos creció unas siete veces en dos años."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-15",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.globenewswire.com/news-release/2026/12/15/3421795/0/en/ai-clearing-raises-32-million-series-b-to-scale-its-ai-native-platform-for-the-global-infrastructure-buildout.html",
+     "medio": "GlobeNewswire (comunicado)",
+     "titulo": "AI Clearing Raises $32 Million Series B to Scale Its AI-Native Platform for the Global Infrastructure Buildout",
+     "fecha_publicacion": "2026-12-15",
+     "consultado": "2026-12-16T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Las cifras son de la propia empresa; no se informó la valuación."
+  },
+  {
+   "id": "allstate-8k",
+   "seccion": "tecnologia",
+   "titulo": "Allstate admite ante la SEC que su apagón de noviembre fue por ciberataques hechos con IA",
+   "bajada": "La aseguradora sacó sistemas de línea durante días; dice que el impacto financiero no será significativo.",
+   "cuerpo": [
+    "La aseguradora estadounidense Allstate informó el martes 15, en un formulario 8-K presentado ante la SEC, que desde el 18 de noviembre detectó períodos de actividad sospechosa en sus sistemas que ahora cree que fueron «ciberataques impulsados por inteligencia artificial». Para frenarlos desconectó aplicaciones y suspendió accesos, lo que interrumpió la atención a clientes, el soporte a agentes y la venta de pólizas nuevas.",
+    "Los siniestros y el auxilio en ruta siguieron con planes de respaldo, y la empresa promete que ningún cliente perderá cobertura ni pagará recargos. La investigación sigue y todavía no conoce el alcance completo. Notificó a las autoridades y no espera un impacto material en sus resultados. El 7 de diciembre su director ejecutivo, Tom Wilson, había reconocido ante empleados que el apagón fue intencional, sin hablar de un ataque."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-15",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/0000899051/000089905126000166/all-20261215.htm",
+     "medio": "SEC (Allstate, 8-K)",
+     "titulo": "Allstate Corp – Form 8-K",
+     "fecha_publicacion": "2026-12-15",
+     "consultado": "2026-12-16T06:20:00-03:00"
+    },
+    {
+     "url": "https://pymnts.com/insurance/2026/allstate-ceo-says-weeklong-tech-outage-was-intentional",
+     "medio": "PYMNTS",
+     "titulo": "Allstate CEO Says Weeklong Tech Outage Was Intentional",
+     "fecha_publicacion": "2026-12-08",
+     "consultado": "2026-12-16T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "El 8-K no explica en qué consistió el uso de IA en los ataques ni quién los hizo."
+  },
+  {
+   "id": "nemesiis-autohunt",
+   "seccion": "tecnologia",
+   "titulo": "Un programa automático rastrea servidores IIS sin parche y se propaga solo",
+   "bajada": "ESET lo llamó NemesIIS Autohunt; ataca la falla de .NET corregida el 8 de diciembre.",
+   "cuerpo": [
+    "Investigadores de ESET describieron el martes 15 NemesIIS Autohunt, un programa malicioso que elige rangos de direcciones de 74 países, escanea los puertos 80 y 443 con 512 hilos y, cuando encuentra un servidor IIS con ASP.NET vulnerable a la falla CVE-2026-142748 (gravedad 9,8 sobre 10), lo infecta y se reporta a su central. Huntress ya contaba el 12 de diciembre al menos 3.395 servidores comprometidos en 3.066 organizaciones.",
+    "Hay que instalar la actualización de .NET Framework del 8 de diciembre y la de emergencia de IIS del 10, reiniciar, revisar los servidores que estuvieron expuestos y cambiar las claves de ASP.NET."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-15",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+     "medio": "BleepingComputer",
+     "titulo": "Hackers automate NemesIIS exploitation with self-spreading malware",
+     "fecha_publicacion": "2026-12-15",
+     "consultado": "2026-12-16T06:20:00-03:00"
+    },
+    {
+     "url": "https://blog.qualys.com/vulnerabilities-threat-research/2026/12/15/december-2026-patch-tuesday-10-toxic-combinations",
+     "medio": "Qualys",
+     "titulo": "December 2026 Patch Tuesday: 10 Toxic Combinations to Watch Out For",
+     "fecha_publicacion": "2026-12-15",
+     "consultado": "2026-12-16T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "El origen chino es una sospecha de los investigadores por los mensajes en chino simplificado."
+  },
+  {
+   "id": "trend-micro",
+   "seccion": "tecnologia",
+   "titulo": "Trend Micro confirma que le robaron contraseñas de su portal de socios por NemesIIS",
+   "bajada": "",
+   "cuerpo": [
+    "La empresa de seguridad Trend Micro informó el martes 15 que desde un servidor IIS atacado se filtraron nombres, empresas, correos, usuarios y contraseñas de su portal de socios. Reseteó las claves afectadas y no detectó accesos indebidos. Quien use ese portal debe cambiar la contraseña donde la haya repetido."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-15",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://cybersecuritynews.com/trend-micro-data-breach/",
+     "medio": "Cyber Security News",
+     "titulo": "Trend Micro Confirms Partner Portal Password Leak After Microsoft IIS NemesIIS Attack",
+     "fecha_publicacion": "2026-12-15",
+     "consultado": "2026-12-16T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se informó cuántas cuentas fueron afectadas; BleepingComputer no se pudo abrir."
+  },
+  {
+   "id": "vite-falla",
+   "seccion": "tecnologia",
+   "titulo": "Atacan servidores de desarrollo Vite expuestos para robar claves de IA y de la nube",
+   "bajada": "La falla está corregida desde noviembre, pero sigue habiendo equipos abiertos a internet.",
+   "cuerpo": [
+    "Una falla de Vite, la herramienta de desarrollo web, identificada como CVE-2026-140097, permite ejecutar código sin contraseña en servidores de desarrollo expuestos a internet, y ya se usa para instalar puertas traseras que buscan claves de servicios de IA y de la nube, llaves SSH y archivos «.env», según Help Net Security el martes 15. La agencia estadounidense CISA la sumó el 11 a su lista de fallas explotadas.",
+    "Están corregidas las versiones 6.4.6, 7.3.8, 8.1.7, 8.2.5 y 8.3.7. Quien haya tenido un servidor de desarrollo abierto debe revisarlo aunque ya lo haya actualizado y cambiar las claves."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-15",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/",
+     "medio": "Help Net Security",
+     "titulo": "Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)",
+     "fecha_publicacion": "2026-12-15",
+     "consultado": "2026-12-16T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Sólo afecta a servidores expuestos a la red con la opción «host» o configuración equivalente."
+  },
+  {
+   "id": "kling-45",
+   "seccion": "tecnologia",
+   "titulo": "Kling 4.5 genera videos de hasta 45 segundos y suma un borrador barato en 480p",
+   "bajada": "",
+   "cuerpo": [
+    "Kuaishou habilitó el lunes 14 para suscriptores la vista previa de Kling 4.5, que genera de 3 a 45 segundos de video por pedido, admite instrucciones de hasta 16.000 tokens y suma 18 idiomas para diálogos. Un modo borrador en 480p permite probar a menor costo antes del final en 1080p; no se publicó el precio."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-14",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+     "medio": "Kling AI",
+     "titulo": "Kling 4.5 Preview is Now Live! Subscribers Get Early Access",
+     "fecha_publicacion": "2026-12-14",
+     "consultado": "2026-12-16T06:20:00-03:00"
+    },
+    {
+     "url": "https://macaubusiness.com/kling-ai-launches-kling-4-5-preview-bringing-45-second-video-generation-and-cost-effective-draft-mode-to-creators/",
+     "medio": "Macau Business (comunicado)",
+     "titulo": "Kling AI Launches Kling 4.5 Preview, Bringing 45-Second Video Generation and Cost-effective Draft Mode to Creators",
+     "fecha_publicacion": "2026-12-14",
+     "consultado": "2026-12-16T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Las dos fuentes difieren levemente en la lista de idiomas."
+  },
+  {
+   "id": "motorola-razr",
+   "seccion": "tecnologia",
+   "titulo": "Motorola presentará su plegable tipo libro el 6 de enero en CES",
+   "bajada": "",
+   "cuerpo": [
+    "Motorola anunció en X que su próximo Razr llega el 6 de enero de 2027, en CES. Sería un plegable con bisagra vertical, que se abre como un libro; las filtraciones, sin confirmar, hablan de unos US$ 1.700."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-15",
+   "importancia": 1,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://engadget.com/2347408/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027",
+     "medio": "Engadget",
+     "titulo": "Motorola plans foldable phone launch on January 6 at CES 2027",
+     "fecha_publicacion": "2026-12-15",
+     "consultado": "2026-12-16T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "El nombre del modelo no está confirmado."
+  }
+ ],
+ "claude_tip": {
+  "titulo": "Pasá tus reglas firmes de la memoria automática a CLAUDE.md",
+  "donde": "Claude Code (terminal)",
+  "origen": "Visto en el registro de cambios de Claude Code 2.1.348",
+  "texto": [
+   "La versión 2.1.348 de Claude Code, del 15 de diciembre, cambió cómo se usa la memoria automática: el archivo MEMORY.md, donde Claude anota lo que aprende de cada proyecto, ya no se le presenta como instrucciones que debe cumplir al pie de la letra. El mismo cambio aconseja poner las reglas estrictas en CLAUDE.md.",
+   "Si le pediste a Claude que «recuerde» cosas como «nunca toques la carpeta de producción», conviene mudarlas. CLAUDE.md lo escribís vos, se carga en cada sesión y se puede compartir con el equipo por git; la memoria automática queda para preferencias y contexto."
+  ],
+  "pasos": [
+   "Actualizá con «claude update» y confirmá con «claude --version» que tenés la 2.1.348 o posterior.",
+   "Escribí «/memory» y abrí la carpeta de memoria automática para revisar MEMORY.md.",
+   "Copiá las reglas que tienen que cumplirse siempre al «CLAUDE.md» del proyecto, o a «~/.claude/CLAUDE.md» si valen para todos tus proyectos.",
+   "Para algo que no puede fallar nunca, como bloquear un comando, usá un hook: CLAUDE.md sigue siendo contexto, no una traba."
+  ],
+  "fuentes": [
+   {
+    "url": "https://code.claude.com/docs/en/memory",
+    "medio": "Claude Code Docs",
+    "titulo": "How Claude remembers your project",
+    "fecha_publicacion": "2026-12-15",
+    "consultado": "2026-12-16T06:20:00-03:00"
+   }
+  ]
+ },
+ "glosario": [
+  {
+   "termino": "Problema del subespacio invariante",
+   "definicion": "Pregunta sobre si todo operador acotado de un espacio de Hilbert deja fijo algún subespacio cerrado no trivial.",
+   "nota_relacionada": "subespacio-invariante"
+  },
+  {
+   "termino": "Período de silencio (quiet period)",
+   "definicion": "Plazo tras una salida a la bolsa en que los bancos colocadores no publican análisis.",
+   "nota_relacionada": "anthropic-analistas"
+  },
+  {
+   "termino": "Usuario activo semanal",
+   "definicion": "Persona que usó un servicio al menos una vez en los últimos siete días; no implica que pague.",
+   "nota_relacionada": "copilot-80m"
+  }
+ ],
+ "fe_de_erratas": []
+}
