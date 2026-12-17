@@ -1,0 +1,176 @@
+{
+  "numero": 51,
+  "fecha": "2026-12-17",
+  "cierre": "2026-12-17T05:44:00-03:00",
+  "temas": [
+    {
+      "seccion": "principal",
+      "titulo": "Cuatro estados demandan a los grandes laboratorios de IA y piden frenar los modelos más avanzados",
+      "urls": [
+        "https://www.aol.co.uk/articles/us-states-sue-openai-anthropic-144605000.html",
+        "https://cbs12.com/news/nation-world/four-states-sue-top-ai-firms-calling-advanced-model-development-ultrahazardous-activity",
+        "https://explainx.ai/blog/four-state-attorneys-general-sue-openai-anthropic-google-meta-ultrahazardous-frontier-ai-rhode-island-december-2026"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Google presenta Gemini Titanium, un modelo para ciberseguridad que no va a estar abierto al público",
+      "urls": [
+        "https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Llega «Iniciar sesión con Claude»: la cuenta sirve para entrar a Zapier, Supabase o Wix",
+      "urls": [
+        "https://thenextweb.com/news/anthropic-sign-in-with-claude-beta-plugins-apps",
+        "https://dev.to/paullovelace/sign-in-with-claude-is-live-in-beta-for-22-plugins-oidc-login-no-credits-enterprise-locked-out-e73"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Anthropic, OpenAI y Meta desarman una red rusa que usaba IA para reclutar extranjeros para la guerra",
+      "urls": [
+        "https://letsdatascience.com/news/anthropic-openai-and-meta-disrupt-russian-deceptive-war-recr-3f893e9e",
+        "https://www.turkiyetoday.com/region/anthropic-openai-and-meta-jointly-expose-russian-firm-that-used-ai-to-recruit-troops-3234610"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Lyria 4, el modelo musical de Google, planifica la canción antes de generarla y deja editar por partes",
+      "urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+        "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "Claude Code suma conversaciones por voz en beta",
+      "urls": [
+        "https://cryptobriefing.com/anthropic-claude-code-beta-voice-conversations/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Databricks levanta US$ 4.000 millones y ya vale US$ 236.000 millones",
+      "urls": [
+        "https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/",
+        "https://www.finsmes.com/2026/12/databricks-raises-4-billion-in-funding-at-236-billion-valuation.html"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Ramp casi duplica su valor en seis meses: US$ 78.000 millones tras una ronda de US$ 3.000 millones",
+      "urls": [
+        "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+        "https://qz.com/ramp-raises-3-billion-78-billion-valuation-coatue-121626"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Vanta despide a 16% del personal una semana después de llegar a US$ 400 millones de ingresos",
+      "urls": [
+        "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
+        "https://www.investing.com/news/stock-market-news/vanta-cuts-16-of-staff-after-hitting-400-million-in-annual-recurring-revenue-5090538"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "La justicia europea anula la revisión de la compra de Run:ai por parte de Nvidia",
+      "urls": [
+        "https://agenceurope.eu/en/bulletin/article/14005/40/italian-authority-took-too-long-to-refer-review-of-nvidias-runai-acquisition-to-european-commission-eu-general-court-finds",
+        "https://thenextweb.com/news/eu-court-nvidia-runai-merger-review-annulled"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "El Ejército chino intentó comprar chips de Nvidia en 304 licitaciones desde 2023",
+      "urls": [
+        "https://www.koreajoongangdaily.com/world/chinese-military-sought-nvidia-chips-for-nuclear-and-surveillance-projects-report/13025937",
+        "https://www.mediaite.com/politics/chinas-military-tried-to-get-nvidias-high-powered-chips-more-than-300-times-report/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Francia garantiza la mitad de un préstamo de € 229 millones para el centro de cómputo de Mistral",
+      "urls": [
+        "https://www.aol.com/articles/ai-startup-mistral-receives-france-172202000.html",
+        "https://www.techtimes.com/articles/332656/20261216/mistral-ai-loan-france-backs-half-not-80-maximum-days-after-macron-urges-guaranteed-funding.htm"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "Micron presenta hoy resultados con ventas esperadas de US$ 62.000 millones",
+      "urls": [
+        "https://finviz.com/news/432800/microns-whisper-sits-above-its-own-guidance-as-a-battered-stock-tests-the-memory-boom",
+        "https://fool.com/investing/2026/12/04/micron-reports-dec-17-the-memory-cycle-number-to-watch"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Un agente de IA aprovechó una falla de Citrix NetScaler y estuvo seis horas adentro por su cuenta",
+      "urls": [
+        "https://itnerd.blog/2026/12/15/an-ai-agent-used-a-public-exploit-on-a-new-citrix-netscaler-flaw-then-spent-six-hours-stealing-configs-and-opening-shells-on-its-own/",
+        "https://cryptobriefing.com/ai-agent-exploits-citrix-netscaler-flaw/",
+        "https://securityonline.info/citrix-netscaler-security-update-cve-2026-141122/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Openpilot llega a la versión 1.0: un solo modelo de IA maneja volante, freno y acelerador",
+      "urls": [
+        "https://cybernews.com/tech/comma-ai-releases-openpilot-driving-assistant/",
+        "https://gigazine.net/gsc_news/en/20261216-openpilot-1-0/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Siri con IA: 20 pedidos avanzados gratis por día y más si se paga iCloud+",
+      "urls": [
+        "https://macdailynews.com/2026/12/16/upgraded-siri-ai-hits-strict-20-request-daily-limit-in-ios-27-3-prompting-icloud-upgrade-prompts/",
+        "https://www.imore.com/apple/higher-siri-ai-limits-start-at-usd2-99-a-month-im-still-using-it-for-timers"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Samsung parece frenar su plan pago de Galaxy AI",
+      "urls": [
+        "https://sammobile.com/news/is-samsung-shelving-galaxy-ai-premium-plan",
+        "https://androidauthority.com/samsung-galaxy-ai-premium-plan-on-hold-leak-3746551"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "La India exige cifrado poscuántico para el sistema de identidad Aadhaar",
+      "urls": [
+        "https://idtechwire.com/uidai-sets-january-15-deadline-for-post-quantum-aadhaar-encryption/",
+        "https://gulfnews.com/world/asia/india/aadhaar-security-rules-to-counter-cyber-threats-what-the-january-15-deadline-means-1.500784884"
+      ]
+    }
+  ],
+  "glosario": [
+    "Actividad ultrapeligrosa",
+    "OpenID Connect (OIDC)",
+    "Pista separada (stem)"
+  ],
+  "claude_tip": {
+    "titulo": "Elegí qué modelo hace las búsquedas web de Claude Code",
+    "urls": [
+      "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+      "https://dev.classmethod.jp/articles/20261216-cc-updates-v2-1-351/"
+    ]
+  },
+  "dolar_oficial": {
+    "compra": 1595,
+    "venta": 1645,
+    "fecha": "2026-12-17"
+  },
+  "fuentes_datos": [
+    "SMN vía Perfil (17/12 00:06), Urgente24 y Crónica; MET Norway y el SMN no respondieron",
+    "cierre del 16/12 según Ámbito y Noticias Argentinas; DolarApi no respondió"
+  ],
+  "preflight": {
+    "ok": true,
+    "generado": "2026-12-17T09:02:29.024Z"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "lugar": "Villa Urquiza",
+  "corte": "2026-12-17T06:09:00Z",
+  "fuente": "SMN vía Perfil (17/12 00:06), Urgente24 y Crónica; MET Norway y el SMN no respondieron",
+  "dias": [
+    {
+      "fecha": "2026-12-17",
+      "codigo_wmo": 95,
+      "max": 34,
+      "min": 22,
+      "prob_precip": 70
+    },
+    {
+      "fecha": "2026-12-18",
+      "codigo_wmo": 63,
+      "max": 30,
+      "min": 22,
+      "prob_precip": 40
+    },
+    {
+      "fecha": "2026-12-19",
+      "codigo_wmo": 2,
+      "max": 30,
+      "min": 22,
+      "prob_precip": 10
+    },
+    {
+      "fecha": "2026-12-20",
+      "codigo_wmo": 2,
+      "max": 30,
+      "min": 22,
+      "prob_precip": 10
+    }
+  ],
+  "previos": [],
+  "cambio_brusco": "Hoy 34° y tormentas aisladas a la noche (40 a 70%); mañana baja a 30°.",
+  "alertas": "Sin alertas para la Ciudad; la amarilla por tormentas es para el resto de la provincia.",
+  "no_disponible": []
+}

@@ -1,0 +1,108 @@
+{
+  "generado": "2026-12-17T09:02:29.024Z",
+  "edicion": {
+    "numero": 51,
+    "fecha": "2026-12-17",
+    "cierre": "2026-12-17T05:44:00-03:00",
+    "lugar": "Villa Urquiza, Buenos Aires",
+    "papel": "A4"
+  },
+  "ok": true,
+  "pasos": {
+    "esquema": {
+      "ok": true,
+      "errores": []
+    },
+    "contenido": {
+      "ok": true,
+      "errores": [],
+      "avisos": []
+    },
+    "ajuste": {
+      "cuerpos": [
+        9,
+        8.5,
+        8.5,
+        8.5
+      ],
+      "iteraciones": 4
+    },
+    "geometria": {
+      "paginas": 4,
+      "errores": [],
+      "avisos": []
+    },
+    "densidad": [
+      {
+        "pagina": 1,
+        "ocupacion": 0.847,
+        "mayor_rectangulo_vacio": 0.058,
+        "hueco_mm": {
+          "x": 129,
+          "y": 205,
+          "ancho": 57,
+          "alto": 52
+        },
+        "ok": true
+      },
+      {
+        "pagina": 2,
+        "ocupacion": 0.912,
+        "mayor_rectangulo_vacio": 0.032,
+        "hueco_mm": {
+          "x": 129,
+          "y": 243,
+          "ancho": 57,
+          "alto": 29
+        },
+        "ok": true
+      },
+      {
+        "pagina": 3,
+        "ocupacion": 0.896,
+        "mayor_rectangulo_vacio": 0.027,
+        "hueco_mm": {
+          "x": 67,
+          "y": 248,
+          "ancho": 57,
+          "alto": 24
+        },
+        "ok": true
+      },
+      {
+        "pagina": 4,
+        "ocupacion": 0.869,
+        "mayor_rectangulo_vacio": 0.034,
+        "hueco_mm": {
+          "x": 62,
+          "y": 243,
+          "ancho": 62,
+          "alto": 29
+        },
+        "ok": true
+      }
+    ],
+    "paginas": {
+      "esperadas": 4,
+      "renderizadas": 4,
+      "en_rango": true
+    },
+    "revision_visual": {
+      "estado": "aprobada",
+      "revisado": "2026-12-17T07:40:00-03:00",
+      "hallazgos": [
+        "Página 4: hueco de unos 62 x 67 mm en la segunda columna, debajo de Samsung.",
+        "Página 4: la nota de openpilot empezaba en minúscula («comma.ai») con capitular.",
+        "Páginas 1 a 3: sin superposiciones, texto cortado ni huecos no intencionales; pie y número presentes."
+      ],
+      "correcciones": [
+        "Se agregó el breve ya investigado de Aadhaar en tecnología (ocupación 0,82 → 0,869).",
+        "Primera oración de openpilot reescrita («La empresa comma.ai...»)."
+      ]
+    },
+    "texto_pdf": {
+      "estado": "no_implementado"
+    }
+  },
+  "pdf": "/home/claude/midiario/ediciones/2026-12-17/De-Villa-Urquiza-al-Mundo-N51-2026-12-17.pdf"
+}

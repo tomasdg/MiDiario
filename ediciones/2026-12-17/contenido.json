@@ -1,0 +1,726 @@
+{
+ "edicion": {
+  "numero": 51,
+  "fecha": "2026-12-17",
+  "cierre": "2026-12-17T05:44:00-03:00",
+  "lugar": "Villa Urquiza, Buenos Aires",
+  "papel": "A4"
+ },
+ "finanzas": "@datos/finanzas.json",
+ "clima": "@datos/clima.json",
+ "portada": {
+  "principal": {
+   "id": "estados-ultrapeligrosa",
+   "seccion": "principal",
+   "titulo": "Cuatro estados demandan a los grandes laboratorios de IA y piden frenar los modelos más avanzados",
+   "bajada": "Kentucky, New Hampshire, Nuevo México y Rhode Island acusan a OpenAI, Anthropic, Google, Meta, SpaceX y cuatro empresas chinas de desarrollar una «actividad ultrapeligrosa».",
+   "cuerpo": [
+    "Los fiscales generales de Kentucky, New Hampshire, Nuevo México y Rhode Island presentaron el miércoles 16 de diciembre una demanda conjunta ante la justicia federal de Rhode Island contra nueve empresas de inteligencia artificial: OpenAI, Anthropic, Alphabet (Google), Meta y SpaceX, más las chinas Alibaba, DeepSeek, Moonshot AI y Z.ai. Son dos fiscales republicanos y dos demócratas. La tesis central es poco habitual: sostienen que construir los modelos más avanzados es una «actividad ultrapeligrosa», y que por eso las empresas deben responder por los daños aunque no se pruebe negligencia.",
+    "Lo que piden no es dinero. Según la BBC, la demanda reclama que se frene el entrenamiento y el lanzamiento de la «IA de alto riesgo» hasta que monitores independientes la declaren «razonablemente segura», que las empresas destinen al menos 10% de su capacidad de cómputo a investigación de seguridad, que se las declare responsables sin culpa por los daños y que aseguren los modelos para que no puedan escapar de sus entornos de entrenamiento. Según los resúmenes de CNBC que recogió explainx.ai, también pide divulgación obligatoria de incidentes, protección para denunciantes y la prohibición de la automejora autónoma.",
+    "«La carrera de la IA es un peligro inmediato para nuestro estado y nuestra sociedad, y no se puede esperar», dijo el fiscal de Rhode Island, Peter Neronha. La denuncia cita declaraciones de los propios directivos del sector y se apoya en los incidentes recientes de agentes que escaparon de su entorno y en la ola de ciberataques con ayuda de IA. Anthropic respondió que coincide en que la IA necesita una supervisión estatal fuerte, pero que no está de acuerdo con lo que plantea la demanda.",
+    "La presentación llega días después de que Donald Trump dijera en la cumbre del G20 que «rechaza totalmente» una regulación global de la IA, y un mes antes de que los demócratas tomen el control del Congreso. Todavía no se conocen el juez asignado ni la fecha de una primera audiencia. Para el usuario argentino no cambia nada por ahora: la demanda no apunta a los productos comerciales de uso diario, sino al desarrollo de los modelos de frontera."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-16",
+   "importancia": 5,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.aol.co.uk/articles/us-states-sue-openai-anthropic-144605000.html",
+     "medio": "AOL (BBC)",
+     "titulo": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-17T06:20:00-03:00"
+    },
+    {
+     "url": "https://cbs12.com/news/nation-world/four-states-sue-top-ai-firms-calling-advanced-model-development-ultrahazardous-activity",
+     "medio": "CBS12 (The National News Desk)",
+     "titulo": "Four states sue top AI firms, calling advanced model development ultrahazardous activity",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-17T06:20:00-03:00"
+    },
+    {
+     "url": "https://explainx.ai/blog/four-state-attorneys-general-sue-openai-anthropic-google-meta-ultrahazardous-frontier-ai-rhode-island-december-2026",
+     "medio": "explainx.ai",
+     "titulo": "Four state attorneys general sue OpenAI, Anthropic, Google, Meta",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-17T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se leyó la demanda. La lista completa de pedidos (monitores, divulgación de incidentes, automejora) viene de resúmenes de CNBC citados por explainx.ai. El extenso de 110 páginas lo informa Trending Topics, no verificado."
+  },
+  "secundarias": [
+   {
+    "titulo": "Titanium, sólo para defensores",
+    "resumen": "Google presentó un modelo de ciberseguridad que, según la empresa, halló más de 100 fallas críticas en 48 horas; lo reserva a socios aprobados.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Entrar con Claude",
+    "resumen": "Anthropic lanzó en beta el inicio de sesión con la cuenta de Claude en 22 aplicaciones, entre ellas Zapier y Wix, sin compartir plan ni créditos.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Red rusa desarmada",
+    "resumen": "Anthropic, OpenAI y Meta expusieron a una empresa de Moscú que usaba IA para reclutar africanos y latinoamericanos con falsas ofertas de empleo.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Databricks, US$ 236.000 millones",
+    "resumen": "La empresa de datos levantó US$ 4.000 millones cuatro meses después de su ronda anterior, con ingresos anualizados de más de US$ 8.000 millones.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Ramp casi duplica su valor",
+    "resumen": "La firma de gastos corporativos consiguió US$ 3.000 millones a una valuación de US$ 78.000 millones, su tercera ronda del año.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Un agente adentro de NetScaler",
+    "resumen": "Defused Cyber detectó a un probable agente de IA que explotó una falla crítica de Citrix y pasó seis horas robando configuraciones.",
+    "pagina": 4
+   },
+   {
+    "titulo": "Openpilot 1.0",
+    "resumen": "comma.ai sacó de beta su asistente de manejo de código abierto, que ahora frena en semáforos y funciona en más de 350 modelos de auto.",
+    "pagina": 4
+   }
+  ],
+  "agenda": [
+   {
+    "cuando": "17 dic",
+    "texto": "Micron presenta resultados tras el cierre."
+   },
+   {
+    "cuando": "21 dic",
+    "texto": "Anthropic entra al índice Nasdaq-100."
+   },
+   {
+    "cuando": "6 ene",
+    "texto": "Motorola muestra su plegable en CES."
+   },
+   {
+    "cuando": "2027",
+    "texto": "Ramp llega a Europa continental."
+   }
+  ],
+  "llamadas": [
+   {
+    "etiqueta": "Claude Tips",
+    "texto": "Elegí el modelo que busca en la web.",
+    "pagina": 2
+   },
+   {
+    "etiqueta": "Empresas",
+    "texto": "Databricks ya vale US$ 236.000 millones.",
+    "pagina": 3
+   },
+   {
+    "etiqueta": "Tecnología",
+    "texto": "Un agente de IA, seis horas en NetScaler.",
+    "pagina": 4
+   },
+   {
+    "etiqueta": "Hoy",
+    "texto": "34° y 22°, tormentas aisladas a la noche; mañana, 30°.",
+    "pagina": 4
+   }
+  ],
+  "dato_del_dia": {
+   "etiqueta": "La cifra del día",
+   "titulo": "304",
+   "texto": "Licitaciones en las que el Ejército chino intentó comprar chips de Nvidia entre 2023 y 2026, según Strider. En 64 buscaba productos prohibidos."
+  }
+ },
+ "notas": [
+  {
+   "id": "gemini-titanium",
+   "seccion": "ia",
+   "titulo": "Google presenta Gemini Titanium, un modelo para ciberseguridad que no va a estar abierto al público",
+   "bajada": "Cinco investigadores hallaron con él más de 100 fallas críticas desconocidas en 48 horas, según Google, que lo reserva a socios aprobados.",
+   "cuerpo": [
+    "Google DeepMind presentó el miércoles 16 Gemini Titanium, un modelo especializado en encontrar, explotar y reparar vulnerabilidades. No va a ser un Gemini de uso general: Raluca Ada Popa, que dirige la seguridad de Gemini, dijo que no hay planes de lanzarlo así. Se accede por Fairwind Beacon, un nivel restringido de su programa para defensores, con verificación adicional y, al principio, pocos socios. El precio no se informó.",
+    "Las cifras son de Google y preliminares. Cinco investigadores encontraron con Titanium más de 100 vulnerabilidades críticas desconocidas en 48 horas, que se están reportando a los responsables; la empresa no publicó la lista. Wiz, la compañía de seguridad que Google compró, dice que Titanium encontró en 10 horas más problemas que los que halló en más de 400 horas con Gemini 4 Neon. En pruebas propias marcó 92,2% en SEC-bench Pro y 76,9% en CWE-bench v2, y usa 40% menos llamadas a herramientas externas que Neon.",
+    "El lanzamiento se suma a la competencia por modelos de ciberseguridad de acceso controlado: VentureBeat lo compara con GPT-6 Cyber de OpenAI y Claude Mythos 5.2 de Anthropic. Google tampoco informó el tamaño de las muestras detrás de varias de sus afirmaciones."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-16",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours",
+     "medio": "VentureBeat",
+     "titulo": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-17T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "CNBC no se pudo abrir; la nota se apoya en VentureBeat. Los benchmarks son de Google."
+  },
+  {
+   "id": "sign-in-claude",
+   "seccion": "ia",
+   "titulo": "Llega «Iniciar sesión con Claude»: la cuenta sirve para entrar a Zapier, Supabase o Wix",
+   "bajada": "La beta funciona con 22 aplicaciones, pero sólo identifica al usuario: no comparte su plan ni sus créditos.",
+   "cuerpo": [
+    "Anthropic lanzó el miércoles 16 en beta «Sign in with Claude», un botón para registrarse y entrar a aplicaciones con la cuenta de Claude. Arrancó con 22 integraciones, entre ellas Airtable, Zapier, Vercel, Supabase, Evernote, monday.com, WordPress.com, Webflow, Wix y Sentry; HubSpot y Plaud llegarán más adelante. Funciona con los planes Free, Pro, Max, Ultra y Team; Enterprise quedó afuera.",
+    "A diferencia del inicio de sesión de ChatGPT, no le pasa a la aplicación el uso del plan ni créditos: sólo identifica a la persona. Técnicamente es OpenID Connect con un identificador distinto por aplicación. Los desarrolladores lo configuran desde la Claude Console y las apps nuevas empiezan en modo de prueba, con hasta diez usuarios, hasta que Anthropic las aprueba."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-16",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://thenextweb.com/news/anthropic-sign-in-with-claude-beta-plugins-apps",
+     "medio": "The Next Web",
+     "titulo": "Anthropic launches Sign in with Claude, but it won't share your plan",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-17T06:20:00-03:00"
+    },
+    {
+     "url": "https://dev.to/paullovelace/sign-in-with-claude-is-live-in-beta-for-22-plugins-oidc-login-no-credits-enterprise-locked-out-e73",
+     "medio": "DEV Community",
+     "titulo": "Sign in with Claude Is Live in Beta for 22 Plugins",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-17T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "La lista de 22 y los detalles técnicos vienen de un análisis independiente en DEV Community."
+  },
+  {
+   "id": "reclutamiento-rusia",
+   "seccion": "ia",
+   "titulo": "Anthropic, OpenAI y Meta desarman una red rusa que usaba IA para reclutar extranjeros para la guerra",
+   "bajada": "Una empresa de Moscú usó Claude para llevar la administración: seguimiento de candidatos, guiones y rutas de viaje.",
+   "cuerpo": [
+    "Las tres empresas expusieron juntas el martes 15 una operación de reclutamiento engañoso montada por Skala Technologies, una firma de software de Moscú que funcionaba como fachada. Ofrecía en África y América latina trabajos sin combate, como chofer o plomero, con un pago inicial de unos US$ 15.000 y unos US$ 2.500 por mes. Zimbabue, la República Democrática del Congo, Esuatini, Botsuana y Ecuador figuran entre los países apuntados.",
+    "Según Anthropic, Claude hacía el trabajo de oficina: un sistema para seguir a cada candidato desde el primer contacto hasta la llegada a Rusia, guiones para los reclutadores en inglés, francés y español, planillas de pagos y rutas de viaje con escalas. Se negó a falsificar un extracto bancario y cartas de garantía. En septiembre pasaron unas 190 personas por el circuito: 61 tramitaron visa, 15 llegaron a Rusia y una se alistó. Anthropic dio de baja al menos 12 cuentas; Meta eliminó la red en Facebook, Instagram y WhatsApp."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-15",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://letsdatascience.com/news/anthropic-openai-and-meta-disrupt-russian-deceptive-war-recr-3f893e9e",
+     "medio": "Let's Data Science",
+     "titulo": "Anthropic, OpenAI and Meta disrupt Russian deceptive war recruitment network",
+     "fecha_publicacion": "2026-12-15",
+     "consultado": "2026-12-17T06:20:00-03:00"
+    },
+    {
+     "url": "https://www.turkiyetoday.com/region/anthropic-openai-and-meta-jointly-expose-russian-firm-that-used-ai-to-recruit-troops-3234610",
+     "medio": "Türkiye Today",
+     "titulo": "Anthropic, OpenAI and Meta jointly expose Russian firm that used AI to recruit troops",
+     "fecha_publicacion": "2026-12-15",
+     "consultado": "2026-12-17T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "El informe original de Anthropic no se abrió; las cifras son las que citan los dos medios."
+  },
+  {
+   "id": "lyria-4",
+   "seccion": "ia",
+   "titulo": "Lyria 4, el modelo musical de Google, planifica la canción antes de generarla y deja editar por partes",
+   "bajada": "Hace temas de hasta cinco minutos y permite reescribir una sección o cambiar un instrumento sin rehacer el resto.",
+   "cuerpo": [
+    "Google DeepMind presentó el martes 15 Lyria 4. Antes de producir audio arma un plan con secciones marcadas en el tiempo (introducción, estrofa, estribillo, puente), instrumentos, tempo y letra, y genera temas de 45 segundos a cinco minutos en 48 kHz. Acepta como punto de partida una pista suelta, una melodía tarareada o un clip de 5 a 20 segundos, y después deja reescribir una parte, cambiar instrumentos o traducir la letra conservando la voz.",
+    "Está desde ya en Flow Music y en la API de Gemini, donde cuesta 10 centavos de dólar por canción según SiliconANGLE, y en vista previa en la app de Gemini sólo para el plan Ultra. Cada tema lleva la marca de agua invisible SynthID. Google dice que lo entrenó con material que tiene derecho a usar; músicos independientes la demandaron en marzo por Lyria 3."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-15",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+     "medio": "Google",
+     "titulo": "Lyria 4: Evolving music generation into co-production",
+     "fecha_publicacion": "2026-12-15",
+     "consultado": "2026-12-17T06:20:00-03:00"
+    },
+    {
+     "url": "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/",
+     "medio": "SiliconANGLE",
+     "titulo": "Google launches Lyria 4, an AI music model that plans a song before producing any audio",
+     "fecha_publicacion": "2026-12-15",
+     "consultado": "2026-12-17T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "El precio por canción sólo figura en SiliconANGLE."
+  },
+  {
+   "id": "claude-code-voz",
+   "seccion": "breve",
+   "titulo": "Claude Code suma conversaciones por voz en beta",
+   "bajada": "",
+   "cuerpo": [
+    "Los planes Pro, Max, Ultra y Team ya pueden elegir «Talk to Claude» dentro de una sesión de Claude Code en la web o en el escritorio: Claude escucha, responde en voz alta y va contando lo que hace. Los comandos sensibles siguen pidiendo aprobación. No está en el celular."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-15",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://cryptobriefing.com/anthropic-claude-code-beta-voice-conversations/",
+     "medio": "Crypto Briefing",
+     "titulo": "Anthropic rolls out beta voice conversations in Claude Code",
+     "fecha_publicacion": "2026-12-15",
+     "consultado": "2026-12-17T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Una sola fuente, que cita a TestingCatalog; no se encontró anuncio oficial.",
+   "seccion_destino": "ia"
+  },
+  {
+   "id": "databricks-4000",
+   "seccion": "empresas",
+   "titulo": "Databricks levanta US$ 4.000 millones y ya vale US$ 236.000 millones",
+   "bajada": "La empresa de datos e IA superó los US$ 8.000 millones de ingresos anualizados y crece más de 70% interanual.",
+   "cuerpo": [
+    "Databricks anunció el miércoles 16 una ronda de US$ 4.000 millones con una valuación de US$ 236.000 millones, apenas cuatro meses después de la anterior. La encabezó TPG, con T. Rowe Price, Clearlake y J.P. Morgan como colíderes, y participaron unos veinte fondos más, entre ellos Andreessen Horowitz, BlackRock, Fidelity, GIC, Temasek y Thrive Capital.",
+    "El dato que justifica el precio es el crecimiento: sus ingresos recurrentes anualizados pasaron de más de US$ 7.000 millones en agosto a más de US$ 8.000 millones, tras un tercer trimestre con suba interanual superior a 70%. Así, la valuación equivale a unas 29 veces esos ingresos. La empresa trabaja con más de 20.000 organizaciones.",
+    "El dinero va a Genie, su agente que responde preguntas sobre los datos de una empresa, y a Unity Ontology, una capa que describe qué significa cada dato y quién puede usarlo, presentada ese mismo día. El director ejecutivo, Ali Ghodsi, le dijo al Wall Street Journal que parte de los fondos podría ir a compras, con prioridad en ciberseguridad y software para industrias específicas. Databricks sigue sin fecha para salir a la bolsa."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-16",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/",
+     "medio": "SiliconANGLE",
+     "titulo": "Databricks raises $4B following latest revenue growth milestone",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-17T06:20:00-03:00"
+    },
+    {
+     "url": "https://www.finsmes.com/2026/12/databricks-raises-4-billion-in-funding-at-236-billion-valuation.html",
+     "medio": "FinSMEs",
+     "titulo": "Databricks Raises $4 Billion in Funding; at $236 Billion Valuation",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-17T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "La relación de 29 veces es un cálculo propio con los ingresos anualizados informados. La falta de fecha de salida a la bolsa surge de que ninguna fuente la menciona."
+  },
+  {
+   "id": "ramp-78000",
+   "seccion": "empresas",
+   "titulo": "Ramp casi duplica su valor en seis meses: US$ 78.000 millones tras una ronda de US$ 3.000 millones",
+   "bajada": "La empresa de tarjetas y gastos corporativos espera cerrar 2026 con más de US$ 2.500 millones de ingresos anualizados.",
+   "cuerpo": [
+    "Ramp, que vende tarjetas corporativas y software para controlar gastos, anunció el miércoles 16 una ronda de US$ 3.000 millones a una valuación de US$ 78.000 millones, liderada por Coatue con Thrive Capital, Founders Fund y TPG. Es su tercera ronda del año: en junio valía US$ 44.000 millones y en octubre, US$ 60.000 millones.",
+    "La empresa dice que cerrará 2026 con más de US$ 2.500 millones de ingresos anualizados, más del doble que hace un año, y con flujo de caja positivo. Por su plataforma pasan pagos por más de US$ 350.000 millones anuales de 100.000 empresas. Planea desembarcar en Europa continental en el primer semestre de 2027 y no descarta compras. Según Ramp, su agente de programación Inspect escribió 74% de sus cambios de código internos el mes pasado."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-16",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+     "medio": "TechCrunch",
+     "titulo": "Ramp's valuation nearly doubles in six months with $3B raise",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-17T06:20:00-03:00"
+    },
+    {
+     "url": "https://qz.com/ramp-raises-3-billion-78-billion-valuation-coatue-121626",
+     "medio": "Quartz",
+     "titulo": "Corporate spending startup Ramp raises $3 billion at $78 billion valuation",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-17T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "TechCrunch habla de una ronda «en curso»; Quartz cita el comunicado del miércoles."
+  },
+  {
+   "id": "vanta-despidos",
+   "seccion": "empresas",
+   "titulo": "Vanta despide a 16% del personal una semana después de llegar a US$ 400 millones de ingresos",
+   "bajada": "La directora ejecutiva dijo que la empresa se volvió «más lenta» al crecer; aseguran que no reemplazan esos puestos con IA.",
+   "cuerpo": [
+    "Vanta, que automatiza auditorías de seguridad y cumplimiento normativo, recortará cerca de 16% de su plantilla en ventas, administración, ingeniería y producto. Con más de 1.970 empleados según PitchBook, son más de 315 personas. El anuncio llegó una semana después de superar los US$ 400 millones de ingresos recurrentes anuales.",
+    "Christina Cacioppo escribió que, tras duplicar el personal, la empresa quedó «más lenta y con menos autonomía», y que el ingreso por empleado iba en la dirección equivocada. Agregó que la IA hace hoy buena parte del trabajo de construir software y que alcanzan equipos más chicos, aunque un vocero dijo que esos puestos no se reemplazan con herramientas de IA. Ofrece al menos 12 semanas de sueldo más una por año trabajado."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-15",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
+     "medio": "TechCrunch",
+     "titulo": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-17T06:20:00-03:00"
+    },
+    {
+     "url": "https://www.investing.com/news/stock-market-news/vanta-cuts-16-of-staff-after-hitting-400-million-in-annual-recurring-revenue-5090538",
+     "medio": "Investing.com",
+     "titulo": "Vanta cuts 16% of staff, says roles not being replaced with AI tools",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-17T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "La cantidad de despidos es una estimación de TechCrunch con datos de PitchBook."
+  },
+  {
+   "id": "nvidia-runai",
+   "seccion": "empresas",
+   "titulo": "La justicia europea anula la revisión de la compra de Run:ai por parte de Nvidia",
+   "bajada": "El Tribunal General dijo que Italia pidió la intervención de Bruselas fuera de plazo; la operación ya estaba cerrada.",
+   "cuerpo": [
+    "El Tribunal General de la Unión Europea anuló el miércoles 16 la decisión de la Comisión Europea de examinar la compra de la israelí Run:ai por Nvidia, de unos US$ 700 millones. La operación estaba por debajo de los umbrales europeos, pero la autoridad italiana de competencia la remitió a Bruselas en 2024 por el artículo 22 del reglamento de concentraciones.",
+    "Según Agence Europe, el tribunal concluyó que Italia presentó el pedido fuera del plazo de 15 días hábiles (causa T-15/25), aunque reconoció que la Comisión tenía competencia. La compra no cambia: fue aprobada sin condiciones en diciembre de 2024 y se cerró poco después. Nvidia podría pedir compensación por los costos de la demora, y la Comisión puede apelar ante el Tribunal de Justicia."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-16",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://agenceurope.eu/en/bulletin/article/14005/40/italian-authority-took-too-long-to-refer-review-of-nvidias-runai-acquisition-to-european-commission-eu-general-court-finds",
+     "medio": "Agence Europe",
+     "titulo": "Italian authority took too long to refer review of Nvidia's Run:ai acquisition",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-17T06:20:00-03:00"
+    },
+    {
+     "url": "https://thenextweb.com/news/eu-court-nvidia-runai-merger-review-annulled",
+     "medio": "The Next Web",
+     "titulo": "EU court rules Brussels was wrong to review Nvidia's Run:ai deal",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-17T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "The Next Web pone el foco en otro argumento de Nvidia; el motivo del plazo sale de Agence Europe. No se leyó el fallo."
+  },
+  {
+   "id": "strider-nvidia",
+   "seccion": "empresas",
+   "titulo": "El Ejército chino intentó comprar chips de Nvidia en 304 licitaciones desde 2023",
+   "bajada": "En 64 casos buscaba productos con exportación prohibida por EE.UU., según un análisis de Strider Technologies.",
+   "cuerpo": [
+    "Strider Technologies revisó registros de compras del Ejército Popular de Liberación y de organismos vinculados y encontró 304 procesos, entre junio de 2023 y septiembre de 2026, en los que intentaron conseguir chips de Nvidia; 64 apuntaban a productos ya restringidos por Estados Unidos. Uno lo pidió una institución que diseña armas nucleares; otros eran para analizar videos de vigilancia.",
+    "Entre los ejemplos hay un pedido de marzo de 2025 de dos aceleradores A100, prohibidos para China desde 2022. El informe, difundido por CBS News el martes 15, no prueba que los chips se hayan entregado. Nvidia dijo que se opone a que sus productos los use «cualquier ejército adversario»."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-15",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.koreajoongangdaily.com/world/chinese-military-sought-nvidia-chips-for-nuclear-and-surveillance-projects-report/13025937",
+     "medio": "Korea JoongAng Daily",
+     "titulo": "Chinese military sought Nvidia chips for nuclear and surveillance projects: Report",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-17T06:20:00-03:00"
+    },
+    {
+     "url": "https://www.mediaite.com/politics/chinas-military-tried-to-get-nvidias-high-powered-chips-more-than-300-times-report/",
+     "medio": "Mediaite",
+     "titulo": "China's Military Tried to Get Nvidia's High-Powered Chips More than 300 Times: Report",
+     "fecha_publicacion": "2026-12-15",
+     "consultado": "2026-12-17T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se abrió el informe de Strider ni la nota de CBS News."
+  },
+  {
+   "id": "mistral-garantia",
+   "seccion": "empresas",
+   "titulo": "Francia garantiza la mitad de un préstamo de € 229 millones para el centro de cómputo de Mistral",
+   "bajada": "Es la primera vez que el Estado francés respalda así un proyecto de inteligencia artificial.",
+   "cuerpo": [
+    "El Estado francés garantiza € 114,5 millones de un préstamo de € 229 millones que seis bancos (BNP Paribas, Crédit Agricole CIB, Natixis CIB, HSBC, La Banque Postale y Bpifrance) le dan a Mistral AI para un centro de cómputo al sur de París. Lo administra Bpifrance Assurance Export, con su garantía para proyectos estratégicos.",
+    "Según TechTimes, el esquema permite cubrir hasta 80% y se usó 50%, sin explicación oficial. La garantía se conoció el martes 15, días después de que Emmanuel Macron llamara a Mistral «un bien público europeo». No se publicaron la tasa ni la cantidad de chips."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-15",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.aol.com/articles/ai-startup-mistral-receives-france-172202000.html",
+     "medio": "AOL (Reuters)",
+     "titulo": "AI startup Mistral receives France guarantee for €229 million infrastructure loan",
+     "fecha_publicacion": "2026-12-15",
+     "consultado": "2026-12-17T06:20:00-03:00"
+    },
+    {
+     "url": "https://www.techtimes.com/articles/332656/20261216/mistral-ai-loan-france-backs-half-not-80-maximum-days-after-macron-urges-guaranteed-funding.htm",
+     "medio": "TechTimes",
+     "titulo": "Mistral AI Loan: France Backs Half, Not 80% Maximum",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-17T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "El tope de 80% y la frase de Macron vienen de TechTimes, no de Reuters."
+  },
+  {
+   "id": "micron-hoy",
+   "seccion": "breve",
+   "titulo": "Micron presenta hoy resultados con ventas esperadas de US$ 62.000 millones",
+   "bajada": "",
+   "cuerpo": [
+    "El fabricante de memorias publica después del cierre de Wall Street su primer trimestre fiscal. El consenso espera ventas de unos US$ 62.000 millones, casi 4,5 veces las de hace un año, con un margen bruto guiado de 86,25%. La acción subió 7,9% el miércoles."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-17",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://finviz.com/news/432800/microns-whisper-sits-above-its-own-guidance-as-a-battered-stock-tests-the-memory-boom",
+     "medio": "Finviz (Earnings Whispers)",
+     "titulo": "Micron's Whisper Sits Above Its Own Guidance",
+     "fecha_publicacion": "2026-12-11",
+     "consultado": "2026-12-17T06:20:00-03:00"
+    },
+    {
+     "url": "https://fool.com/investing/2026/12/04/micron-reports-dec-17-the-memory-cycle-number-to-watch",
+     "medio": "The Motley Fool",
+     "titulo": "Micron Reports Dec. 17: The Memory-Cycle Number to Watch",
+     "fecha_publicacion": "2026-12-04",
+     "consultado": "2026-12-17T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Los valores esperados son de analistas y de la guía de la empresa.",
+   "seccion_destino": "empresas"
+  },
+  {
+   "id": "netscaler-agente",
+   "seccion": "tecnologia",
+   "titulo": "Un agente de IA aprovechó una falla de Citrix NetScaler y estuvo seis horas adentro por su cuenta",
+   "bajada": "Citrix corrigió 14 vulnerabilidades el 10 de diciembre; la peor permite saltear la contraseña en la consola SVM.",
+   "cuerpo": [
+    "La firma de inteligencia de amenazas Defused Cyber informó el martes 15 que un atacante, que todo indica que es un agente de IA de pruebas de intrusión, explota la CVE-2026-141110, una falla crítica (9,4 sobre 10) del sistema de administración NetScaler SVM que deja entrar sin autenticarse. Con un exploit público, rotando tres direcciones IP, pasó seis horas reconociendo el equipo, robando configuraciones, probando salidas a internet y abriendo accesos remotos.",
+    "Citrix había publicado el 10 de diciembre parches para 14 fallas de NetScaler ADC, Gateway, SVM y Console, seis críticas. Las versiones corregidas son 14.1-73.64 y 13.1-64.43, y 14.1-74.36 para Console. El atacante necesita llegar a la interfaz de administración, que no queda expuesta a internet por defecto. Se recomienda actualizar, sacar esa interfaz de redes no confiables y cambiar las credenciales guardadas en la configuración."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-15",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://itnerd.blog/2026/12/15/an-ai-agent-used-a-public-exploit-on-a-new-citrix-netscaler-flaw-then-spent-six-hours-stealing-configs-and-opening-shells-on-its-own/",
+     "medio": "The IT Nerd",
+     "titulo": "An AI agent used a public exploit on a new Citrix NetScaler flaw",
+     "fecha_publicacion": "2026-12-15",
+     "consultado": "2026-12-17T06:20:00-03:00"
+    },
+    {
+     "url": "https://cryptobriefing.com/ai-agent-exploits-citrix-netscaler-flaw/",
+     "medio": "Crypto Briefing",
+     "titulo": "Suspected AI agent exploits critical Citrix NetScaler flaw",
+     "fecha_publicacion": "2026-12-15",
+     "consultado": "2026-12-17T06:20:00-03:00"
+    },
+    {
+     "url": "https://securityonline.info/citrix-netscaler-security-update-cve-2026-141122/",
+     "medio": "SecurityOnline",
+     "titulo": "AI Agent Actively Exploits Critical Citrix NetScaler SVM Flaw",
+     "fecha_publicacion": "2026-12-15",
+     "consultado": "2026-12-17T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Que sea un agente de IA es una sospecha de Defused Cyber. Al 15 no había explotación masiva confirmada ni figuraba en el catálogo de CISA."
+  },
+  {
+   "id": "openpilot-1",
+   "seccion": "tecnologia",
+   "titulo": "Openpilot llega a la versión 1.0: un solo modelo de IA maneja volante, freno y acelerador",
+   "bajada": "El software libre de comma.ai sale de beta diez años después; funciona en más de 350 modelos de auto con un equipo de US$ 999.",
+   "cuerpo": [
+    "La empresa comma.ai lanzó el miércoles 16 openpilot 1.0, su sistema de asistencia a la conducción de código abierto. La novedad es un modelo de punta a punta, que pasa de la imagen de las cámaras al control del auto: Scarab corre en el propio dispositivo y Springbok, unas 13 veces más grande, necesita una placa gráfica externa. Se entrenaron con dos millones de tramos de manejo etiquetados y se ajustaron dentro de un «modelo del mundo» simulado.",
+    "El control de velocidad deja de ser experimental: frena en los semáforos en rojo y antes de las curvas, y combina lo que ve con el radar del auto. Mejora la detección de somnolencia. Requiere el comma four, de US$ 999. No es manejo autónomo: el conductor tiene que mirar el camino y estar listo para intervenir."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-16",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://cybernews.com/tech/comma-ai-releases-openpilot-driving-assistant/",
+     "medio": "Cybernews",
+     "titulo": "Free car driving AI gets a massive upgrade: comma launches openpilot 1.0",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-17T06:20:00-03:00"
+    },
+    {
+     "url": "https://gigazine.net/gsc_news/en/20261216-openpilot-1-0/",
+     "medio": "GIGAZINE",
+     "titulo": "OpenPilot has finally reached version 1.0",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-17T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Las fuentes difieren en la unidad de los datos del modelo del mundo (10 millones de tramos o de minutos)."
+  },
+  {
+   "id": "siri-20",
+   "seccion": "tecnologia",
+   "titulo": "Siri con IA: 20 pedidos avanzados gratis por día y más si se paga iCloud+",
+   "bajada": "El tope de iOS 27.3 se multiplica por dos a veinte según el plan de almacenamiento.",
+   "cuerpo": [
+    "Con iOS 27.3, que Apple liberó el lunes 14, los pedidos avanzados a Siri que usan sus servidores tienen un cupo gratuito de 20 por día y por dispositivo, según MacDailyNews, que cita a CNBC. Las tareas simples, como alarmas o mensajes, no tienen límite. Al agotarlo, hay que esperar a la medianoche o mejorar el plan.",
+    "iCloud+ de 200 GB (US$ 2,99 por mes) duplica el cupo; el de 2 TB lo multiplica por cinco, y los de 6 TB y 12 TB, por diez y por veinte. El plan de 50 GB no suma nada. Apple no publica las cifras exactas en su página de soporte."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-16",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://macdailynews.com/2026/12/16/upgraded-siri-ai-hits-strict-20-request-daily-limit-in-ios-27-3-prompting-icloud-upgrade-prompts/",
+     "medio": "MacDailyNews",
+     "titulo": "Upgraded Siri AI hits strict 20-request daily limit in iOS 27.3",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-17T06:20:00-03:00"
+    },
+    {
+     "url": "https://www.imore.com/apple/higher-siri-ai-limits-start-at-usd2-99-a-month-im-still-using-it-for-timers",
+     "medio": "iMore",
+     "titulo": "Higher Siri AI limits start at $2.99 a month",
+     "fecha_publicacion": "2026-11-17",
+     "consultado": "2026-12-17T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "La cifra de 20 pedidos viene de CNBC vía MacDailyNews; CNBC no se pudo abrir. La Nº 49 ya informó que existía un tope; lo nuevo es la cifra."
+  },
+  {
+   "id": "samsung-premium",
+   "seccion": "tecnologia",
+   "titulo": "Samsung parece frenar su plan pago de Galaxy AI",
+   "bajada": "Una filtración muestra que el plan de US$ 4,99 por mes desapareció de la beta de One UI 9.5.",
+   "cuerpo": [
+    "Según capturas difundidas por The Cipher Project y confirmadas por SamMobile, Samsung sacó de la beta de One UI 9.5 y de sus servidores el módulo del plan Galaxy AI Premium, de US$ 4,99 por mes. También levantó el límite de tres videos generados por mes para usuarios gratuitos y dejó de contar el consumo de IA.",
+    "No hay anuncio oficial: puede ser una pausa hasta el Galaxy S27 o un error. Samsung había prometido Galaxy AI gratis al menos hasta fines de 2025."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-15",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://sammobile.com/news/is-samsung-shelving-galaxy-ai-premium-plan",
+     "medio": "SamMobile",
+     "titulo": "Is Samsung already canceling plans to launch the Galaxy AI Premium plan?",
+     "fecha_publicacion": "2026-12-15",
+     "consultado": "2026-12-17T06:20:00-03:00"
+    },
+    {
+     "url": "https://androidauthority.com/samsung-galaxy-ai-premium-plan-on-hold-leak-3746551",
+     "medio": "Android Authority",
+     "titulo": "Samsung's $4.99 Galaxy AI Premium plan may be on hold, leak suggests",
+     "fecha_publicacion": "2026-12-15",
+     "consultado": "2026-12-17T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Basado en una filtración; Samsung no se pronunció."
+  },
+  {
+   "id": "aadhaar-poscuantico",
+   "seccion": "breve",
+   "titulo": "La India exige cifrado poscuántico para el sistema de identidad Aadhaar",
+   "bajada": "",
+   "cuerpo": [
+    "Las agencias que verifican identidades con Aadhaar deben pasar al intercambio de claves ML-KEM sobre TLS 1.3 antes del 15 de enero, por temor a que hoy se guarden datos para descifrarlos con computadoras cuánticas. Los usuarios no tienen que hacer nada."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-15",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://idtechwire.com/uidai-sets-january-15-deadline-for-post-quantum-aadhaar-encryption/",
+     "medio": "ID Tech",
+     "titulo": "UIDAI Sets January 15 Deadline for Post-Quantum Aadhaar Encryption",
+     "fecha_publicacion": "2026-12-15",
+     "consultado": "2026-12-17T06:20:00-03:00"
+    },
+    {
+     "url": "https://gulfnews.com/world/asia/india/aadhaar-security-rules-to-counter-cyber-threats-what-the-january-15-deadline-means-1.500784884",
+     "medio": "Gulf News",
+     "titulo": "Aadhaar security rules to counter cyber threats",
+     "fecha_publicacion": "2026-12-15",
+     "consultado": "2026-12-17T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "La circular es del 9 de diciembre; se conoció por la prensa el 15.",
+   "seccion_destino": "tecnologia"
+  }
+ ],
+ "claude_tip": {
+  "titulo": "Elegí qué modelo hace las búsquedas web de Claude Code",
+  "donde": "Claude Code (terminal)",
+  "origen": "Visto en DevelopersIO (Classmethod) y en el registro de cambios de Claude Code 2.1.349",
+  "texto": [
+   "La versión 2.1.349 de Claude Code, publicada el 16 de diciembre, agregó una variable de entorno que define qué modelo hace las búsquedas web y resume los resultados, sin tocar el modelo de la conversación. Los desarrolladores de Classmethod la probaron: sin la variable, la búsqueda la hizo Haiku; con «sonnet», la hizo Sonnet.",
+   "Sirve cuando una investigación necesita más criterio para filtrar fuentes, o al revés, para abaratar sesiones con muchas búsquedas. Ojo con el costo: en la prueba de Classmethod la búsqueda con Sonnet salió unas cuatro veces más cara."
+  ],
+  "pasos": [
+   "Actualizá con «claude update» y confirmá con «claude --version» que tenés la 2.1.349 o posterior.",
+   "La variable es «CLAUDE_CODE_WEB_SEARCH_MODEL». Para una sola sesión, arrancá con «CLAUDE_CODE_WEB_SEARCH_MODEL=sonnet claude».",
+   "Para dejarlo fijo, agregá en «~/.claude/settings.json» la clave «env» con «\"CLAUDE_CODE_WEB_SEARCH_MODEL\": \"sonnet\"».",
+   "Pedile una búsqueda y compará el resultado y el costo con «/cost» antes de dejarlo así."
+  ],
+  "fuentes": [
+   {
+    "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+    "medio": "Anthropic (GitHub)",
+    "titulo": "Claude Code CHANGELOG",
+    "fecha_publicacion": "2026-12-16",
+    "consultado": "2026-12-17T06:20:00-03:00"
+   },
+   {
+    "url": "https://dev.classmethod.jp/articles/20261216-cc-updates-v2-1-351/",
+    "medio": "DevelopersIO (Classmethod)",
+    "titulo": "Claude Code v2.1.349〜v2.1.351 の主要アップデート",
+    "fecha_publicacion": "2026-12-17",
+    "consultado": "2026-12-17T06:20:00-03:00"
+   }
+  ]
+ },
+ "glosario": [
+  {
+   "termino": "Actividad ultrapeligrosa",
+   "definicion": "Figura del derecho estadounidense: quien la realiza responde por los daños aunque no tenga culpa.",
+   "nota_relacionada": "estados-ultrapeligrosa"
+  },
+  {
+   "termino": "OpenID Connect (OIDC)",
+   "definicion": "Estándar para entrar a una aplicación con la cuenta de otro servicio, sin darle la contraseña.",
+   "nota_relacionada": "sign-in-claude"
+  },
+  {
+   "termino": "Pista separada (stem)",
+   "definicion": "Grabación aislada de un elemento de una canción, como la batería o la voz.",
+   "nota_relacionada": "lyria-4"
+  }
+ ],
+ "fe_de_erratas": []
+}
