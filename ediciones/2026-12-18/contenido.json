@@ -1,0 +1,656 @@
+{
+ "edicion": {
+  "numero": 52,
+  "fecha": "2026-12-18",
+  "cierre": "2026-12-18T05:44:00-03:00",
+  "lugar": "Villa Urquiza, Buenos Aires",
+  "papel": "A4"
+ },
+ "finanzas": "@datos/finanzas.json",
+ "clima": "@datos/clima.json",
+ "portada": {
+  "principal": {
+   "id": "google-ftc-coppa",
+   "seccion": "principal",
+   "titulo": "Google pagará US$ 1.000 millones por abrirles Gemini a chicos sin permiso de los padres",
+   "bajada": "Es la multa más alta de la historia por la ley de privacidad infantil de Estados Unidos, y obliga a Google a dejar que escuelas y padres apaguen la IA del buscador.",
+   "cuerpo": [
+    "La Comisión Federal de Comercio de Estados Unidos (FTC) anunció el miércoles 16 de diciembre un acuerdo por el cual Google pagará US$ 1.000 millones para cerrar la acusación de haber violado la ley de protección de la privacidad infantil en internet (COPPA). Según la denuncia, presentada ese mismo día ante la justicia federal de California, la empresa integró la IA a su buscador y a Gemini de forma «engañosa e injusta» para chicos menores de 13 años, sin pedir el consentimiento de los padres y sin darles una forma de apagarla. Google abrió Gemini a menores de 13 con cuentas de Family Link en mayo de 2025.",
+    "La cifra no tiene antecedentes en este terreno. El récord anterior por una violación de COPPA lo tenía la propia Google, que en 2019 pagó US$ 170 millones por YouTube; en agosto de este año TikTok había pagado US$ 400 millones al Departamento de Justicia. Como en casos anteriores, las familias no deberían esperar un cheque: lo que cobra la FTC suele ir al Tesoro. El acuerdo todavía tiene que ser homologado por un juez y Google no admitió las acusaciones.",
+    "Lo más práctico está en las condiciones. Padres y escuelas podrán pasar a un «modo web» del buscador, sin AI Overviews ni AI Mode, y los padres podrán desactivar Gemini. Hasta ahora Google sostenía que no podía sacar la IA del buscador y que las escuelas que la bloquearan perderían el acceso. En su blog de educación, la empresa dijo que en los próximos meses los administradores de escuelas primarias y secundarias de todo el mundo podrán elegir una versión del buscador sin AI Overviews, AI Mode ni Lens, con las pestañas clásicas de web, imágenes, videos, noticias y libros, y que los padres podrán hacer lo mismo desde Family Link.",
+    "El caso se suma a otros frentes: el 1 de diciembre padres de ocho estados presentaron una demanda colectiva en Texas y el 11 el senador Richard Blumenthal pidió investigar a la empresa. La multa y la ley son estadounidenses, pero la opción sin IA para escuelas se anunció como global, así que también debería llegar a colegios argentinos que usan las herramientas educativas de Google. Ni Google ni la FTC dieron fecha precisa para ese cambio."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-16",
+   "importancia": 5,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/",
+     "medio": "Fortune",
+     "titulo": "Google is paying $1 billion in the largest-ever children's privacy settlement",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-18T06:30:00-03:00"
+    },
+    {
+     "url": "https://abc7news.com/story/google-says-will-let-schools-using-search-tool-opt-ai-following-1b-settlement/20169298/",
+     "medio": "ABC7 (AP)",
+     "titulo": "Google says it will let schools using its search tool opt out of AI following a $1B settlement",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-18T06:30:00-03:00"
+    },
+    {
+     "url": "https://thenextweb.com/news/google-1b-ftc-coppa-settlement-schools-ai-search-gemini",
+     "medio": "The Next Web",
+     "titulo": "Google to pay $1B and let schools turn off AI search in FTC deal",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-18T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se leyó el comunicado de la FTC ni la denuncia. Las fuentes difieren sobre si el centro del caso es Gemini, el buscador o ambos. El alcance mundial de la opción para escuelas sale del blog de Google citado por Fortune y AP."
+  },
+  "secundarias": [
+   {
+    "titulo": "Muse Video 2, primero en Arena",
+    "resumen": "El nuevo modelo de Meta genera clips de hasta 30 segundos con sonido y ya está en Meta AI, la API y pronto en Instagram y WhatsApp.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Una voz que no espera su turno",
+    "resumen": "Google lanzó Gemini Live Duplex 1, que escucha, mira y habla al mismo tiempo, y Live 1, que entiende más de 70 idiomas.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Hydra, investigación en equipo",
+    "resumen": "Perplexity liberó un modelo abierto de 321.000 millones de parámetros cuyos agentes trabajan juntos; dice igualar a Claude Opus 5.5 más barato.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Micron gana, la acción cae",
+    "resumen": "Facturó US$ 63.600 millones con 86,7% de margen y proyecta 68.000, pero los papeles cayeron hasta 8% después del cierre.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Deuda para chips de Nvidia",
+    "resumen": "Anthropic negocia US$ 17.000 millones con Goldman Sachs, Apollo y Blackstone para comprar equipos, según Bloomberg.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Samsung triplica en Texas",
+    "resumen": "Sube a US$ 133.000 millones su inversión en Estados Unidos con tres fábricas nuevas de chips de 2 nanómetros en Taylor.",
+    "pagina": 3
+   },
+   {
+    "titulo": "FortiWeb, bajo ataque",
+    "resumen": "Explotan una falla de gravedad 9,8 para crear administradores falsos y robar claves; actualizar no borra las cuentas plantadas.",
+    "pagina": 4
+   }
+  ],
+  "agenda": [
+   {
+    "cuando": "18 dic",
+    "texto": "Lee Jae Myung se reúne con Trump en Florida, con los aranceles a chips en la mesa."
+   },
+   {
+    "cuando": "21 dic",
+    "texto": "Anthropic entra al índice Nasdaq-100."
+   },
+   {
+    "cuando": "31 dic",
+    "texto": "PHP 8.2 deja de recibir parches de seguridad."
+   },
+   {
+    "cuando": "13 ene",
+    "texto": "Micron paga un dividendo de US$ 0,15 por acción."
+   },
+   {
+    "cuando": "15 ene",
+    "texto": "Vencen los créditos del servicio pago de Cline."
+   },
+   {
+    "cuando": "Enero",
+    "texto": "Illustrator e InDesign suman el interruptor para apagar la IA generativa."
+   }
+  ],
+  "llamadas": [
+   {
+    "etiqueta": "Claude Tips",
+    "texto": "Que /code-review te muestre todo.",
+    "pagina": 2
+   },
+   {
+    "etiqueta": "Empresas",
+    "texto": "Cyera vale US$ 20.000 millones.",
+    "pagina": 3
+   },
+   {
+    "etiqueta": "Tecnología",
+    "texto": "PHP corrige 15 fallas.",
+    "pagina": 4
+   },
+   {
+    "etiqueta": "Hoy",
+    "texto": "30° y 21°, chaparrones a la mañana; el sábado, 28°.",
+    "pagina": 4
+   }
+  ],
+  "dato_del_dia": {
+   "etiqueta": "La cifra del día",
+   "titulo": "86,7%",
+   "texto": "Margen bruto de Micron en el trimestre: de cada dólar que vendió en memorias, le quedaron casi 87 centavos después de pagar la fabricación."
+  }
+ },
+ "notas": [
+  {
+   "id": "muse-video-2",
+   "seccion": "ia",
+   "titulo": "Meta lanza Muse Video 2: clips de hasta 30 segundos con sonido que encabezan los rankings",
+   "bajada": "El nuevo modelo de video y su par de imágenes ya están en Muse, Meta AI y la API, y llegan a Instagram y WhatsApp.",
+   "cuerpo": [
+    "Meta presentó el miércoles 16 Muse Image 2 y Muse Video 2, la segunda generación de sus modelos para crear imágenes y video. El de video genera clips de entre 4 y 30 segundos con audio sincronizado con lo que pasa en pantalla, a partir de un texto o de referencias, y permite seguir la escena desde el último cuadro. Según la documentación para desarrolladores que leyó TestingCatalog, trabaja en 720p, en seis formatos de 21:9 a 9:16, y acepta hasta 20 imágenes, cinco videos y cinco clips de voz o música como referencia.",
+    "Muse Image 2 mejora el realismo, la precisión en infografías y la coherencia de un mismo personaje entre imágenes. Los dos modelos están en la app Muse y en Meta AI, se están habilitando en Instagram, Edits, WhatsApp y Messenger, y los desarrolladores los usan desde la Meta Model API. También los sumaron OpenRouter y Runway; Adobe anunció que los incorporará a Firefly.",
+    "En la tabla de Arena, que vota el público, Muse Video 2 quedó primero en texto a video con 1.595 puntos, 56 más que Gemini Omni 1.2 Flash, y también primero en imagen a video y en edición. Son rankings de terceros, no pruebas de Meta. Las imágenes y videos llevan una marca de agua invisible. Meta no detalló precios ni países en su anuncio."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-16",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+     "medio": "Meta Newsroom",
+     "titulo": "Tell Your Story With New Muse Image and Video Features",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-18T06:30:00-03:00"
+    },
+    {
+     "url": "https://www.testingcatalog.com/meta-releases-muse-image-2-and-muse-video-2-on-muse-and-apis/",
+     "medio": "TestingCatalog",
+     "titulo": "Meta releases Muse Image 2 and Muse Video 2 on Muse and APIs",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-18T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "Resolución, formatos y posiciones en Arena vienen de TestingCatalog, que cita la documentación de Meta y publicaciones de Arena en X."
+  },
+  {
+   "id": "gemini-live-duplex",
+   "seccion": "ia",
+   "titulo": "Google estrena Gemini Live Duplex 1, una voz que escucha, mira y habla al mismo tiempo",
+   "bajada": "El modelo deja de esperar su turno: puede interrumpir, dar señales de que escucha y seguir mirando el video mientras responde.",
+   "cuerpo": [
+    "Google presentó el miércoles 16 dos modelos de voz: Gemini Live 1 y Gemini Live Duplex 1. El segundo es el primero de la empresa en «dúplex completo»: procesa el audio, el video en vivo y su propia voz como un flujo continuo, en lugar de alternar turnos como una llamada de walkie-talkie. Puede interrumpir, decir «ajá» mientras el usuario habla o comentar algo que ve en cámara sin que se lo pidan. Está optimizado sobre todo para inglés.",
+    "Live 1, más convencional, entiende más de 70 idiomas y ofrece más de 2.000 voces; ya está en la API de Gemini y se está habilitando en la app para celulares. Cuesta US$ 0,75 por millón de tokens de texto de entrada, US$ 3 por millón de audio de entrada y US$ 12 por millón de audio de salida, igual que su antecesor. Duplex 1 está en beta en Google AI Studio, con cupos de prueba limitados.",
+    "Según Google, Duplex 1 quedó primero y Live 1 tercero en el índice de voz a voz de Artificial Analysis. La empresa también publicó LiveAV-Bench, una prueba propia en la que Duplex 1 saca 72,8 puntos contra 47,1 de GPT-Realtime-2.1; al ser un banco de pruebas de Google, conviene tomarlo con cautela."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-16",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+     "medio": "Google (blog oficial)",
+     "titulo": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-18T06:30:00-03:00"
+    },
+    {
+     "url": "https://www.unite.ai/google-launches-gemini-live-duplex-1-for-real-time-ai-conversation/",
+     "medio": "Unite.AI",
+     "titulo": "Google Launches Gemini Live Duplex 1 for Real-Time AI Conversation",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-18T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "Los precios vienen de Unite.AI, que cita la documentación de Google. El precio de Duplex 1 no se publicó."
+  },
+  {
+   "id": "hydra-perplexity",
+   "seccion": "ia",
+   "titulo": "Perplexity libera Hydra 1 Flash, un modelo de investigación que trabaja en equipo",
+   "bajada": "Los pesos son abiertos con licencia MIT; la empresa dice que un solo agente iguala a Claude Opus 5.5 por menos de un quinto del costo.",
+   "cuerpo": [
+    "Perplexity publicó el miércoles 16 Hydra 1 Flash, un modelo para investigar en la web con pesos abiertos bajo licencia MIT en Hugging Face. Parte de GLM-5.3-Flash, un modelo de 321.000 millones de parámetros que activa 8 de sus 288 expertos por token, y lo afina con aprendizaje por refuerzo. Varias copias del mismo modelo trabajan en paralelo, cada una con su contexto y un tablero compartido de mensajes.",
+    "Según Perplexity, en su prueba WANDR un agente solo pasó de 29,8% a 63,6% de acierto con el entrenamiento, y un equipo de cuatro llegó a 80,6%. La empresa afirma que eso iguala a Claude Opus 5.5 por menos de un quinto del costo y supera a GPT-6.2 Sol; son comparaciones propias que nadie reprodujo todavía. En pruebas de Vals AI sobre investigación legal, el acierto subió de 47,6% a 55,8%.",
+    "Hay letra chica: la latencia es modelada y no medida, y la propia auditoría de Perplexity encontró que en 72,7% de los intentos de una prueba el modelo buscó la respuesta en la web en lugar de razonarla."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-16",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.unite.ai/perplexity-releases-open-weight-hydra-for-multi-agent-web-research/",
+     "medio": "Unite.AI",
+     "titulo": "Perplexity Releases Open-Weight Hydra for Multi-Agent Web Research",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-18T06:30:00-03:00"
+    },
+    {
+     "url": "https://alphasignal.ai/news/perplexity-s-hydra-1-flash-beats-gpt-6-2-sol-at-a-fifth-of-the-cost",
+     "medio": "AlphaSignal",
+     "titulo": "Perplexity's Hydra 1 Flash Beats GPT-6.2 Sol at a Fifth of the Cost",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-18T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se leyó el informe técnico de Perplexity. Las fuentes difieren sobre la licencia del programa que coordina a los agentes (Apache 2.0 o MIT)."
+  },
+  {
+   "id": "physical-intelligence-pi1",
+   "seccion": "ia",
+   "titulo": "Physical Intelligence muestra π1, un cerebro para robots, y levanta US$ 1.500 millones",
+   "bajada": "El modelo sostiene tareas físicas de casi siete minutos, contra 39 segundos de su versión anterior.",
+   "cuerpo": [
+    "La empresa estadounidense Physical Intelligence presentó el miércoles 16 π1, un modelo de 8.000 millones de parámetros entrenado con texto, imágenes, video y datos de robots reales manejados a distancia. Según la empresa, puede encadenar tareas físicas durante casi siete minutos, frente a 39 segundos de π0.7, lanzado en abril. En las demostraciones pica zapallitos, prepara café, arma cableado eléctrico y dobla ropa. Se ofrece en beta a socios por API.",
+    "El mismo día se conoció que cerró una ronda de US$ 1.500 millones con una valuación de US$ 20.600 millones, liderada por Avenir y Lux Capital, según Forbes. A principios de año valía US$ 11.500 millones. La empresa no fabrica robots: vende el software que los controla."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-16",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://dealroom.co/news/182611-physical-intelligence-raises-1-5b-at-20-6b-to-build-robot-brains/",
+     "medio": "Dealroom",
+     "titulo": "Physical Intelligence raises $1.5B at $20.6B to build robot brains",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-18T06:30:00-03:00"
+    },
+    {
+     "url": "https://cryptobriefing.com/physical-intelligence-unveils-pi1-robot-model/",
+     "medio": "Crypto Briefing",
+     "titulo": "Physical Intelligence unveils π1 as robotics approaches its ChatGPT moment",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-18T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "La duración de las tareas es dato de la empresa; Dealroom habla de tareas de hasta 30 minutos. La ronda la informó Forbes con una fuente anónima."
+  },
+  {
+   "id": "micron-record",
+   "seccion": "empresas",
+   "titulo": "Micron factura US$ 63.600 millones en el trimestre y supera lo esperado, pero la acción cae",
+   "bajada": "El fabricante de memorias promete US$ 68.000 millones para el próximo trimestre y firmó con Apple un acuerdo de US$ 8.500 millones.",
+   "cuerpo": [
+    "Micron presentó el jueves 17, tras el cierre de Wall Street, los resultados del primer trimestre de su año fiscal 2027, terminado el 3 de diciembre. Facturó US$ 63.610 millones, contra US$ 13.640 millones un año antes y unos US$ 62.100 millones que esperaban los analistas. La ganancia ajustada fue de US$ 39,93 por acción, frente a US$ 38,34 estimados, y el margen bruto llegó a 86,7%, una cifra inédita para un fabricante de memorias.",
+    "Para el trimestre que termina en febrero proyecta ventas de US$ 68.000 millones, con un margen de error de US$ 1.500 millones, apenas por encima de lo que esperaba el mercado. Amplió en US$ 36.000 millones el programa de recompra de acciones. La acción había subido 7,2% en la rueda del jueves, hasta US$ 859,81, y después del cierre llegó a caer hasta 8%: con expectativas tan altas, superar por poco no alcanzó.",
+    "El día anterior, Apple anunció compras por unos US$ 8.500 millones de memoria LPDDR5X fabricada en la planta de Micron en Manassas, Virginia, para sus módems 5G propios. Será la primera producción de ese tipo de memoria en Estados Unidos; arranca en 2028 y Micron invertirá más de US$ 1.000 millones para ampliar la planta."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-17",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+     "medio": "Micron (SEC, 8-K)",
+     "titulo": "Micron Technology, Inc. Reports Results for the First Quarter of Fiscal 2027",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-18T06:30:00-03:00"
+    },
+    {
+     "url": "https://www.fool.com/investing/2026/12/17/micron-ceo-sanjay-mehrotra-just-delivered-fantastic-news-to-shareholders-but-the-stock-is-down-anyway/",
+     "medio": "The Motley Fool",
+     "titulo": "Micron CEO Sanjay Mehrotra Just Delivered Fantastic News to Shareholders. But the Stock Is Down Anyway.",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-18T06:30:00-03:00"
+    },
+    {
+     "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+     "medio": "Apple Newsroom",
+     "titulo": "Micron and Apple expand partnership with American-made memory",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-18T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "La caída después del cierre viene de TheStreet y de la cotización que mostraba The Motley Fool; no hay precio de apertura del viernes al cierre de esta edición."
+  },
+  {
+   "id": "anthropic-17000",
+   "seccion": "empresas",
+   "titulo": "Anthropic negocia un préstamo de US$ 17.000 millones para comprar chips de Nvidia",
+   "bajada": "Goldman Sachs, Apollo y Blackstone arman la operación, que sería la primera del plan de financiamiento de US$ 500.000 millones de Nvidia.",
+   "cuerpo": [
+    "Anthropic está en conversaciones con prestamistas para conseguir unos US$ 17.000 millones de deuda con los que comprar chips de Nvidia, según informó Bloomberg el miércoles 16 con fuentes anónimas. Goldman Sachs, Apollo y Blackstone serían los encargados de armarla. Las negociaciones están en una etapa temprana y el monto y las condiciones pueden cambiar; ninguna de las empresas quiso comentar.",
+    "Sería la primera operación del esquema de US$ 500.000 millones que Nvidia anunció en agosto con fondos como Apollo, BlackRock y KKR para financiar compras de sus equipos, y del que todavía no se había usado un dólar. En operaciones anteriores para Anthropic, como los US$ 35.000 millones en chips TPU de Google, una sociedad creada a propósito compraba el hardware y se lo alquilaba. Anthropic declaró en su salida a bolsa compromisos de compra por US$ 895.400 millones, casi todos de capacidad de cómputo."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-16",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone",
+     "medio": "The Next Web",
+     "titulo": "Anthropic in talks to borrow $17B to buy Nvidia chips, Bloomberg says",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-18T06:30:00-03:00"
+    },
+    {
+     "url": "https://stocktwits.com/news-articles/markets/equity/anthropic-reportedly-seeks-first-17-b-slice-of-nvidia-s-500-b-financing-framework/cNdGivfRaTt",
+     "medio": "Stocktwits",
+     "titulo": "Anthropic Reportedly Seeks First $17B Slice Of Nvidia's $500B Financing Framework",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-18T06:30:00-03:00"
+    },
+    {
+     "url": "https://cryptobriefing.com/goldman-apollo-anthropic-17-billion-chip-debt/",
+     "medio": "Crypto Briefing",
+     "titulo": "Goldman Sachs and Apollo reportedly weigh $17 billion chip debt deal for Anthropic",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-18T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "La operación no está confirmada por ninguna de las partes; la fuente original es Bloomberg, que no se pudo abrir."
+  },
+  {
+   "id": "samsung-texas",
+   "seccion": "empresas",
+   "titulo": "Samsung eleva a US$ 133.000 millones su apuesta en Texas y suma tres fábricas de chips",
+   "bajada": "Las nuevas plantas de Taylor harán chips de 2 nanómetros o menos; Tesla es por ahora el único cliente anunciado.",
+   "cuerpo": [
+    "Samsung anunció el miércoles 16 que invertirá hasta US$ 133.000 millones en fabricar chips en Estados Unidos, contra los más de US$ 37.000 millones que tenía comprometidos para sus sitios de Taylor y Austin, en Texas. De la nueva inversión, US$ 75.000 millones van a tres fábricas más en Taylor, que producirán chips lógicos de 2 nanómetros o menos, además de bases para memorias HBM y encapsulado avanzado. No dio fecha de inicio de producción.",
+    "La primera planta de Taylor apunta a producir en serie en 2027 y la segunda está en obra para 2030. Tesla, con un contrato de US$ 16.500 millones, es el único cliente confirmado. El anuncio llega con Washington amenazando con aranceles de hasta 25% a los semiconductores importados y en la víspera de una reunión del presidente surcoreano Lee Jae Myung con Donald Trump en Florida."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-16",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.koreatimes.co.kr/business/companies/20261217/samsung-to-add-3-more-fabs-in-texas-investment-increases-to-133-bil",
+     "medio": "The Korea Times",
+     "titulo": "Samsung to add 3 more fabs in Texas, investment increases to $133 bil.",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-18T06:30:00-03:00"
+    },
+    {
+     "url": "https://thenextweb.com/news/samsung-133b-us-chipmaking-taylor-texas-three-fabs",
+     "medio": "The Next Web",
+     "titulo": "Samsung will spend up to $133B on US chipmaking, adding three Texas fabs",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-18T06:30:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "replit-cline",
+   "seccion": "empresas",
+   "titulo": "Replit compra Cline, el agente de programación abierto, en su mayor adquisición",
+   "bajada": "La operación, en acciones, rondaría los US$ 110 millones: unos US$ 6,5 millones por cada uno de los 17 empleados.",
+   "cuerpo": [
+    "Replit anunció el miércoles 16 la compra de Cline, el agente de programación de código abierto con más de 15 millones de descargas y 100.000 usuarios diarios. Es la cuarta y mayor adquisición de la empresa. Según The Information, se pagó en acciones un valor cercano a la última valuación de Cline, de US$ 110 millones; Replit no publicó los términos.",
+    "El equipo de 17 personas pasa a Replit, que suma así la posibilidad de correr agentes dentro de la infraestructura del cliente. El proyecto abierto sigue con licencia Apache 2.0, pero el servicio pago de Cline cierra: no acepta altas nuevas y los créditos vencen el 15 de enero."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-16",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://techstartups.com/2026/12/16/replit-acquires-ai-coding-rival-cline-for-around-110-million-paying-6-5-million-per-employee",
+     "medio": "Tech Startups",
+     "titulo": "Replit acquires AI coding rival Cline for around $110 million",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-18T06:30:00-03:00"
+    },
+    {
+     "url": "https://www.securities.io/replit-buys-coding-agent-maker-cline-in-its-largest-acquisition/",
+     "medio": "Securities.io",
+     "titulo": "Replit Buys Coding-Agent Maker Cline in Its Largest Acquisition",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-18T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "El precio sale de The Information, citado por Tech Startups; Securities.io dice que no se divulgaron los términos."
+  },
+  {
+   "id": "cyera-20000",
+   "seccion": "empresas",
+   "titulo": "Cyera, la israelí que vigila a los agentes de IA, levanta US$ 1.000 millones",
+   "bajada": "La ronda la valúa en US$ 20.000 millones; en junio valía 12.000.",
+   "cuerpo": [
+    "La empresa de seguridad de datos Cyera, fundada en 2021 por israelíes, anunció el miércoles 16 una ronda de US$ 1.000 millones liderada por Cyberstarts, con Accel, Blackstone, Coatue, Goldman Sachs, Sequoia y Temasek, entre otros. La valuación ronda los US$ 20.000 millones. Entre US$ 100 y 150 millones se usarán para comprar acciones a empleados y accionistas actuales.",
+    "Cyera vende herramientas para saber qué datos sensibles tiene una empresa y quién, persona o agente de IA, accede a ellos. En 2026 ya levantó US$ 2.400 millones. No informó ingresos."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-16",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion",
+     "medio": "SecurityWeek",
+     "titulo": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-18T06:30:00-03:00"
+    },
+    {
+     "url": "https://cryptobriefing.com/cyera-raises-1-billion-ai-agent-security/",
+     "medio": "Crypto Briefing",
+     "titulo": "Cyera raises $1 billion to keep AI agents in line",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-18T06:30:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "characterai-venta",
+   "seccion": "empresas",
+   "titulo": "Un juez aprueba la venta de la app de Character.AI por US$ 24,7 millones",
+   "bajada": "Quedó afuera una oferta de US$ 40 millones respaldada por Justin Sun por el riesgo de pasar datos de estadounidenses a China.",
+   "cuerpo": [
+    "El juez de quiebras Brendan Shannon, de Delaware, aprobó el miércoles 16 la venta de la aplicación de chatbots de Character.AI a Smirks and Pangs, una sociedad respaldada por el fondo neoyorquino Octave, por US$ 24,7 millones en efectivo. Descartó la oferta de US$ 40 millones de Blackrand, ligada a Justin Sun, por los riesgos legales de una ley que prohíbe vender datos personales de estadounidenses a empresas chinas.",
+    "Los estados objetan que entre los activos están los chats de los usuarios, y el defensor de la privacidad designado por el tribunal pidió dejar afuera las cuentas y conversaciones de menores. El juez dijo que se puede resolver antes del cierre. Character.AI entró en quiebra en octubre perdiendo más de US$ 8 millones por mes."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-16",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.devdiscourse.com/article/international/4022451-characterai-gets-court-approval-to-sell-its-business-for-25-million",
+     "medio": "Devdiscourse (Reuters)",
+     "titulo": "Character.AI gets court approval to sell its business for $25 million",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-18T06:30:00-03:00"
+    },
+    {
+     "url": "https://news.bgov.com/us-law-week/character-ai-auction-winner-boosts-cash-bid-to-24-7-million",
+     "medio": "Bloomberg Law",
+     "titulo": "Character.ai Auction Winner Boosts Cash Bid to $24.7 Million",
+     "fecha_publicacion": "2026-12-02",
+     "consultado": "2026-12-18T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "La fecha de la aprobación se deduce de la nota de Reuters («el miércoles»). Bloomberg Law cuenta además US$ 7,3 millones en pagos no monetarios."
+  },
+  {
+   "id": "fortiweb-ataque",
+   "seccion": "tecnologia",
+   "titulo": "Atacan una falla crítica de FortiWeb: crean administradores falsos y se llevan claves",
+   "bajada": "El parche salió el 9 de diciembre; un señuelo de Lava Security recibió el primer ataque a las dos horas de conectarse.",
+   "cuerpo": [
+    "Los firewalls de aplicaciones web FortiWeb de Fortinet están siendo atacados por la falla CVE-2026-142383, de gravedad 9,8 sobre 10, que permite a un atacante sin credenciales hacerse pasar por administrador. Afecta a las versiones 8.0.2 a 8.0.5, 7.6.5 a 7.6.9, 7.4.10 a 7.4.13 y 7.2.12; está corregida en 8.0.6, 7.6.10, 7.4.14 y 7.2.13. Fortinet la publicó el 9 de diciembre; la encontró un investigador de la propia empresa con Claude Mythos, y es una forma de esquivar el arreglo de otra falla explotada en 2025.",
+    "Lava Security puso un equipo señuelo el 15 y recibió el primer intento a las dos horas, desde siete u ocho orígenes distintos. El 16, un atacante entró con una cuenta de administrador plantada, descargó la configuración con contraseñas y claves privadas, y abrió aplicaciones internas. Uno de los actores tecleaba comandos cada 1,5 segundos, «posiblemente con IA». Actualizar no borra las cuentas falsas: hay que revisarlas y cambiar las credenciales."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-16",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383",
+     "medio": "Help Net Security",
+     "titulo": "Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383)",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-18T06:30:00-03:00"
+    },
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+     "medio": "BleepingComputer",
+     "titulo": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-18T06:30:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "doj-nemesiis",
+   "seccion": "tecnologia",
+   "titulo": "La ola de ataques a servidores IIS habría alcanzado el sistema de alertas del Departamento de Justicia",
+   "bajada": "Según Forbes, los atacantes accedieron a bases con teléfonos y mensajes de empleados federales; el organismo no confirmó robo de datos.",
+   "cuerpo": [
+    "El sistema de alertas de emergencia que el Departamento de Justicia de Estados Unidos usa para avisar a sus empleados fue desconectado tras ser comprometido por la campaña que aprovecha NemesIIS (CVE-2026-142748), una falla de Microsoft IIS parcheada el 8 de diciembre, según informó Forbes el miércoles 16. La empresa israelí Gambit Security encontró los registros de los propios atacantes, que muestran acceso a bases con números de teléfono y mensajes de empleados públicos; una fuente dijo que podrían incluir datos de agentes federales.",
+    "El Departamento dijo que «sigue evaluando el impacto» y que toma medidas para corregir la falla, sin confirmar el robo. SOCRadar, en cambio, asegura no haber visto ningún acceso exitoso a sus sistemas. La misma campaña dejó, según SOCRadar, 532 servidores comprometidos en 56 países; los atacantes usaron Artex, un programa gratuito que coordina agentes de IA, para el reconocimiento."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-16",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
+     "medio": "Decrypt",
+     "titulo": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-18T06:30:00-03:00"
+    },
+    {
+     "url": "https://letsdatascience.com/news/hackers-reportedly-hit-doj-emergency-alert-system-in-ai-driv-f3a8fabc",
+     "medio": "Let's Data Science",
+     "titulo": "Hackers Reportedly Hit DOJ Emergency Alert System in AI-Driven IIS Attacks",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-18T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "La intrusión no está confirmada por el Departamento de Justicia; la fuente original es Forbes, que no se leyó. SOCRadar la pone en duda."
+  },
+  {
+   "id": "php-15-fallas",
+   "seccion": "tecnologia",
+   "titulo": "PHP corrige 15 fallas en todas sus versiones y 8.2 se queda sin parches en dos semanas",
+   "bajada": "Las versiones nuevas son 8.2.37, 8.3.38, 8.4.29, 8.5.14 y 8.6.1.",
+   "cuerpo": [
+    "Los responsables de PHP, el lenguaje que hace andar buena parte de los sitios web, publicaron el jueves 17 actualizaciones de seguridad para todas las ramas con soporte: 8.2.37, 8.3.38, 8.4.29, 8.5.14 y 8.6.1. Corrigen 15 fallas, entre ellas una inyección de SQL en el conector de MySQL con la codificación gb18030, una forma de saltear el escapado de comandos del sistema y problemas de memoria en el módulo de Apache y en el compilador JIT.",
+    "No se informaron ataques en curso. Conviene actualizar, y más si se usa PHP 8.2: su soporte de seguridad termina el 31 de diciembre. Las versiones 8.1 y anteriores ya no reciben arreglos."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-17",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://smartscope.blog/en/blog/php-8-2-37-8-3-38-8-2026/",
+     "medio": "SmartScope",
+     "titulo": "PHP: 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 Security Releases Fix 15 CVEs",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-18T06:30:00-03:00"
+    },
+    {
+     "url": "https://securityonline.info/php-critical-security-update-december-2026/",
+     "medio": "SecurityOnline",
+     "titulo": "PHP Critical Vulnerabilities Fixed in Dec 17, 2026 Update",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-18T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se leyó php.net directamente. SecurityOnline da cinco fallas críticas con puntaje 9,2 a 9,3; SmartScope dice que php.net no indica cuál es crítica."
+  },
+  {
+   "id": "gcpu-agentes",
+   "seccion": "tecnologia",
+   "titulo": "GCPU: un sistema operativo abierto que corre agentes de IA enteros dentro de la placa de video",
+   "bajada": "Promete arrancar entornos aislados 130 veces más rápido que en el procesador, aunque en tareas comunes la ventaja baja a 3,5 veces.",
+   "cuerpo": [
+    "Generated Computers, un laboratorio de investigación, publicó con licencia Apache 2.0 GCPU, un sistema operativo para agentes de IA que corre por completo dentro de una GPU de Nvidia: el planificador, la memoria del agente, los archivos, la terminal, Git y Python viven en la memoria de video y el procesador queda dormido después del arranque. Lo probaron en una Nvidia A100.",
+    "La cifra llamativa, 130 veces más rápido, mide sobre todo cuánto cuesta abrir un entorno aislado en el procesador; con 100 tareas cortas de Python el tiempo bajó de 6,11 a 1,73 segundos. Tom's Hardware advierte que en la A100 no hay aislamiento por hardware entre agentes y que una falla de la placa los frena a todos."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-16",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu",
+     "medio": "Tom's Hardware",
+     "titulo": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-18T06:30:00-03:00"
+    },
+    {
+     "url": "https://zeli.app/story/50854905",
+     "medio": "Zeli (Hacker News)",
+     "titulo": "GCPU runs a whole agent OS inside one CUDA graph, with the CPU asleep",
+     "fecha_publicacion": "2026-12-11",
+     "consultado": "2026-12-18T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "Parte de los datos de Tom's Hardware se leyeron de un resumen porque la página se cortó. El proyecto apareció en Hacker News el 11."
+  }
+ ],
+ "claude_tip": {
+  "titulo": "Pedile a /code-review también los detalles menores y los errores viejos",
+  "donde": "Claude Code (terminal)",
+  "origen": "Visto en el registro de cambios de Claude Code 2.1.348 y en la documentación oficial",
+  "texto": [
+   "La versión 2.1.348, del 15 de diciembre, explicitó que /code-review oculta por defecto los «nits» (detalles menores, como romper una regla de CLAUDE.md) y los errores que ya estaban antes del cambio, y que dos opciones los vuelven a mostrar. La documentación oficial lo confirma: con los modelos Fable y Opus 5.5 o posteriores, por debajo del esfuerzo máximo, la revisión muestra sólo lo importante.",
+   "Sirve cuando querés una limpieza a fondo antes de entregar, o cuando heredás código y te interesa saber qué estaba roto de antes. Esperá una lista más larga."
+  ],
+  "pasos": [
+   "Actualizá con «claude update»: hace falta la versión 2.1.339 o posterior.",
+   "En la rama con tus cambios, escribí «/code-review --include-nits» para ver también los detalles menores.",
+   "Para sumar los errores que ya existían, usá «/code-review --include-nits --include-pre-existing».",
+   "Si querés que Claude aplique lo que encuentre, agregá «--fix»; revisá el diff antes de confirmar."
+  ],
+  "fuentes": [
+   {
+    "url": "https://code.claude.com/docs/en/code-review-local.md",
+    "medio": "Anthropic (documentación de Claude Code)",
+    "titulo": "Review locally with /code-review",
+    "fecha_publicacion": "2026-12-15",
+    "consultado": "2026-12-18T06:30:00-03:00"
+   }
+  ]
+ },
+ "glosario": [
+  {
+   "termino": "COPPA",
+   "definicion": "Ley de EE.UU. que exige permiso de los padres para tomar datos de menores de 13 años.",
+   "nota_relacionada": "google-ftc-coppa"
+  },
+  {
+   "termino": "Dúplex completo (full-duplex)",
+   "definicion": "Las dos partes hablan y escuchan a la vez, como en un llamado y no como con un walkie-talkie.",
+   "nota_relacionada": "gemini-live-duplex"
+  },
+  {
+   "termino": "Recorrido de directorios (path traversal)",
+   "definicion": "Falla que deja pedir rutas que el programa no debería exponer, por ejemplo con «../».",
+   "nota_relacionada": "fortiweb-ataque"
+  },
+  {
+   "termino": "LPDDR5X",
+   "definicion": "Memoria RAM de bajo consumo para celulares, notebooks y módems.",
+   "nota_relacionada": "micron-record"
+  }
+ ],
+ "fe_de_erratas": []
+}

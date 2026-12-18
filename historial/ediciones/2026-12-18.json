@@ -1,0 +1,155 @@
+{
+  "numero": 52,
+  "fecha": "2026-12-18",
+  "cierre": "2026-12-18T05:44:00-03:00",
+  "temas": [
+    {
+      "seccion": "principal",
+      "titulo": "Google pagará US$ 1.000 millones por abrirles Gemini a chicos sin permiso de los padres",
+      "urls": [
+        "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/",
+        "https://abc7news.com/story/google-says-will-let-schools-using-search-tool-opt-ai-following-1b-settlement/20169298/",
+        "https://thenextweb.com/news/google-1b-ftc-coppa-settlement-schools-ai-search-gemini"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Meta lanza Muse Video 2: clips de hasta 30 segundos con sonido que encabezan los rankings",
+      "urls": [
+        "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+        "https://www.testingcatalog.com/meta-releases-muse-image-2-and-muse-video-2-on-muse-and-apis/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Google estrena Gemini Live Duplex 1, una voz que escucha, mira y habla al mismo tiempo",
+      "urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+        "https://www.unite.ai/google-launches-gemini-live-duplex-1-for-real-time-ai-conversation/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Perplexity libera Hydra 1 Flash, un modelo de investigación que trabaja en equipo",
+      "urls": [
+        "https://www.unite.ai/perplexity-releases-open-weight-hydra-for-multi-agent-web-research/",
+        "https://alphasignal.ai/news/perplexity-s-hydra-1-flash-beats-gpt-6-2-sol-at-a-fifth-of-the-cost"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Physical Intelligence muestra π1, un cerebro para robots, y levanta US$ 1.500 millones",
+      "urls": [
+        "https://dealroom.co/news/182611-physical-intelligence-raises-1-5b-at-20-6b-to-build-robot-brains/",
+        "https://cryptobriefing.com/physical-intelligence-unveils-pi1-robot-model/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Micron factura US$ 63.600 millones en el trimestre y supera lo esperado, pero la acción cae",
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+        "https://www.fool.com/investing/2026/12/17/micron-ceo-sanjay-mehrotra-just-delivered-fantastic-news-to-shareholders-but-the-stock-is-down-anyway/",
+        "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Anthropic negocia un préstamo de US$ 17.000 millones para comprar chips de Nvidia",
+      "urls": [
+        "https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone",
+        "https://stocktwits.com/news-articles/markets/equity/anthropic-reportedly-seeks-first-17-b-slice-of-nvidia-s-500-b-financing-framework/cNdGivfRaTt",
+        "https://cryptobriefing.com/goldman-apollo-anthropic-17-billion-chip-debt/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Samsung eleva a US$ 133.000 millones su apuesta en Texas y suma tres fábricas de chips",
+      "urls": [
+        "https://www.koreatimes.co.kr/business/companies/20261217/samsung-to-add-3-more-fabs-in-texas-investment-increases-to-133-bil",
+        "https://thenextweb.com/news/samsung-133b-us-chipmaking-taylor-texas-three-fabs"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Replit compra Cline, el agente de programación abierto, en su mayor adquisición",
+      "urls": [
+        "https://techstartups.com/2026/12/16/replit-acquires-ai-coding-rival-cline-for-around-110-million-paying-6-5-million-per-employee",
+        "https://www.securities.io/replit-buys-coding-agent-maker-cline-in-its-largest-acquisition/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Cyera, la israelí que vigila a los agentes de IA, levanta US$ 1.000 millones",
+      "urls": [
+        "https://securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion",
+        "https://cryptobriefing.com/cyera-raises-1-billion-ai-agent-security/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Un juez aprueba la venta de la app de Character.AI por US$ 24,7 millones",
+      "urls": [
+        "https://www.devdiscourse.com/article/international/4022451-characterai-gets-court-approval-to-sell-its-business-for-25-million",
+        "https://news.bgov.com/us-law-week/character-ai-auction-winner-boosts-cash-bid-to-24-7-million"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Atacan una falla crítica de FortiWeb: crean administradores falsos y se llevan claves",
+      "urls": [
+        "https://helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383",
+        "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "La ola de ataques a servidores IIS habría alcanzado el sistema de alertas del Departamento de Justicia",
+      "urls": [
+        "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
+        "https://letsdatascience.com/news/hackers-reportedly-hit-doj-emergency-alert-system-in-ai-driv-f3a8fabc"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "PHP corrige 15 fallas en todas sus versiones y 8.2 se queda sin parches en dos semanas",
+      "urls": [
+        "https://smartscope.blog/en/blog/php-8-2-37-8-3-38-8-2026/",
+        "https://securityonline.info/php-critical-security-update-december-2026/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "GCPU: un sistema operativo abierto que corre agentes de IA enteros dentro de la placa de video",
+      "urls": [
+        "https://tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu",
+        "https://zeli.app/story/50854905"
+      ]
+    }
+  ],
+  "glosario": [
+    "COPPA",
+    "Dúplex completo (full-duplex)",
+    "Recorrido de directorios (path traversal)",
+    "LPDDR5X"
+  ],
+  "claude_tip": {
+    "titulo": "Pedile a /code-review también los detalles menores y los errores viejos",
+    "urls": [
+      "https://code.claude.com/docs/en/code-review-local.md"
+    ]
+  },
+  "dolar_oficial": {
+    "compra": 1595,
+    "venta": 1645,
+    "fecha": "2026-12-18"
+  },
+  "fuentes_datos": [
+    "SMN vía Perfil (18/12 00:41) y Ámbito (17/12 23:16); MET Norway y el SMN no respondieron",
+    "El Litoral y El Cronista (cierre del 17/12); DolarApi no respondió"
+  ],
+  "preflight": {
+    "ok": true,
+    "generado": "2026-12-18T09:07:39.202Z"
+  }
+}

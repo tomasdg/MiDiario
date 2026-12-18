@@ -1,0 +1,32 @@
+{
+  "lugar": "Villa Urquiza",
+  "corte": "2026-12-18T03:41:00Z",
+  "fuente": "SMN vía Perfil (18/12 00:41) y Ámbito (17/12 23:16); MET Norway y el SMN no respondieron",
+  "dias": [
+    {
+      "fecha": "2026-12-18",
+      "codigo_wmo": 63,
+      "max": 30,
+      "min": 21,
+      "prob_precip": 70
+    },
+    {
+      "fecha": "2026-12-19",
+      "codigo_wmo": 3,
+      "max": 28,
+      "min": 22,
+      "prob_precip": 0
+    },
+    {
+      "fecha": "2026-12-20",
+      "codigo_wmo": 2,
+      "max": 31,
+      "min": 22,
+      "prob_precip": 10
+    }
+  ],
+  "previos": [],
+  "cambio_brusco": "Chaparrones hasta el mediodía (40 a 70%); a la tarde mejora.",
+  "alertas": "Sin alertas para la Ciudad (La Nación, Perfil).",
+  "no_disponible": []
+}

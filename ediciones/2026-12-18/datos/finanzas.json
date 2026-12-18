@@ -1,0 +1,20 @@
+{
+  "corte": "2026-12-17T18:00:00.000Z",
+  "dolar": [
+    {
+      "casa": "Oficial (BNA)",
+      "clave": "oficial",
+      "compra": 1595,
+      "venta": 1645,
+      "actualizado": "2026-12-17T18:00:00.000Z"
+    }
+  ],
+  "anterior": {
+    "compra": 1595,
+    "venta": 1645,
+    "fecha": "2026-12-17"
+  },
+  "comentario": "Cotización de cierre del jueves 17 de diciembre: el mercado de cambios abre a las 10, después del cierre de esta edición.",
+  "fuente": "El Litoral y El Cronista (cierre del 17/12); DolarApi no respondió",
+  "no_disponible": []
+}
