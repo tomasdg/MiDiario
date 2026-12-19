@@ -1,0 +1,715 @@
+{
+ "edicion": {
+  "numero": 53,
+  "fecha": "2026-12-19",
+  "cierre": "2026-12-19T05:44:00-03:00",
+  "lugar": "Villa Urquiza, Buenos Aires",
+  "papel": "A4"
+ },
+ "finanzas": "@datos/finanzas.json",
+ "clima": "@datos/clima.json",
+ "portada": {
+  "principal": {
+   "id": "claude-conjectures",
+   "seccion": "principal",
+   "titulo": "Anthropic publica cientos de ideas de biología encontradas por Claude y ofrece US$ 100 millones para probarlas en laboratorio",
+   "bajada": "El catálogo Claude Conjectures reúne candidatos a descubrimientos que ningún científico revisó todavía, y cada laboratorio que acepte uno recibe US$ 120.000 y créditos para usar Claude.",
+   "cuerpo": [
+    "Anthropic presentó el jueves 17 de diciembre Claude Conjectures, un catálogo abierto de posibles descubrimientos en biología molecular generados por Claude. Según la empresa, equipos de miles de agentes trabajaron durante dos meses sobre bases de datos públicas, encontraron decenas de miles de candidatos y, tras un filtrado, publicaron una lista curada de varios cientos en conjectures.claude.com. SiliconANGLE y Glitchwire contaron 270 en el lanzamiento. Ninguno pasó por revisión de pares y la propia Anthropic admite que algunos van a resultar falsos o ya conocidos.",
+    "La empresa eligió la palabra «conjetura» a propósito: no las presenta como hipótesis comprobadas sino como pistas que vale la pena testear. Su propio laboratorio de biología, abierto en septiembre, dice tener evidencia preliminar a favor de cuatro, que describe en un trabajo previo a la publicación. Entre los ejemplos difundidos figura la posibilidad de que los colibríes no tengan un tipo de linfocito T.",
+    "El dinero es la otra mitad del anuncio. Anthropic abrió un programa de hasta US$ 100 millones: cada proyecto aceptado recibe US$ 120.000 en efectivo, de los que hasta 20.000 pueden ir a costos indirectos, y US$ 100.000 en créditos de Claude. Hay un subsidio por conjetura, sólo para instituciones académicas o sin fines de lucro con acceso a los planes Team o Enterprise. Los laboratorios se quedan con sus resultados, pero deben publicarlos en seis meses, incluidos los negativos. Las solicitudes no tienen fecha límite y la evaluación empieza la primera semana de enero.",
+    "Hubo entusiasmo y reparos. Michael Fischbach, de Stanford, habló de un socio «capaz de generar ideas que vale la pena trabajar»; Stephen Fried, de Johns Hopkins, ya persigue tres. Seth Shipman, de los Institutos Gladstone, advirtió en cambio que probar estas ideas también alimenta el relato de la empresa sobre la IA como motor de descubrimientos. Las bases del programa no excluyen a instituciones argentinas, aunque el requisito de un plan pago de Claude limita a quiénes puede llegar."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-17",
+   "importancia": 5,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://anthropic.com/conjectures",
+     "medio": "Anthropic",
+     "titulo": "Introducing Claude Conjectures",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    },
+    {
+     "url": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/",
+     "medio": "SiliconANGLE",
+     "titulo": "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    },
+    {
+     "url": "https://glitchwire.com/news/anthropic-publishes-270-ai-generated-biology-leads-and-backs/",
+     "medio": "Glitchwire",
+     "titulo": "Anthropic Publishes 270 AI-Generated Biology Leads and Backs Them With $100 Million in Lab Grants",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "Anthropic habla de «varios cientos» de conjeturas; la cifra de 270 sale de SiliconANGLE y Glitchwire. Las citas de Fried y Shipman llegan vía Glitchwire, que las toma de Fortune. Que las bases no excluyan a la Argentina es una lectura de los requisitos publicados, no una aclaración de la empresa."
+  },
+  "secundarias": [
+   {
+    "titulo": "Dictar en cualquier app",
+    "resumen": "Quick Write, en beta en la app de escritorio de Claude, escribe donde está el cursor mientras se mantiene un atajo; también para el plan gratuito.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Gemini Helium, al precio de antes",
+    "resumen": "Google reemplaza a Hydrogen con un modelo más rápido que, según Artificial Analysis, iguala a Claude Opus 5.5 por un tercio del costo por tarea.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Mistral 5 con pesos abiertos",
+    "resumen": "La francesa y Nvidia muestran Flash y Nano; el más chico entra en una sola placa H100 y apunta a competir con los modelos chinos.",
+    "pagina": 2
+   },
+   {
+    "titulo": "TikTok, «como una tragamonedas»",
+    "resumen": "Bruselas le aplica una multa récord de € 1.910 millones por diseño adictivo y le ordena apagar el scroll infinito y frenar el uso nocturno de menores.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Lutnick, contra las cuerdas",
+    "resumen": "Tres horas de preguntas en el Senado por los chips de Nvidia que llegaron a China vía Megaspeed; anunció una regla para desactivarlos a distancia.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Node.js 26, a actualizar ya",
+    "resumen": "Una falla crítica en JSON.parse permite ejecutar código en ciertos casos; la versión 26.15.1 la corrige y no hay alternativa provisoria.",
+    "pagina": 4
+   },
+   {
+    "titulo": "Redis cambia su clave de firma",
+    "resumen": "Un atacante usó tokens robados de GitHub y llegó a copias de 26 bases de clientes; quien instala desde packages.redis.io debe cargar la clave nueva.",
+    "pagina": 4
+   }
+  ],
+  "agenda": [
+   {
+    "cuando": "21 dic",
+    "texto": "Anthropic entra al índice Nasdaq-100."
+   },
+   {
+    "cuando": "Enero",
+    "texto": "Anthropic empieza a evaluar los pedidos de subsidios de Claude Conjectures."
+   },
+   {
+    "cuando": "29 ene",
+    "texto": "Plazo del Senado para que declaren directivos de Nvidia."
+   },
+   {
+    "cuando": "Mar–abr",
+    "texto": "Lo más temprano que saldría el parlante de OpenAI."
+   }
+  ],
+  "llamadas": [
+   {
+    "etiqueta": "Claude Tips",
+    "texto": "Permisos por parámetro en MCP.",
+    "pagina": 2
+   },
+   {
+    "etiqueta": "Empresas",
+    "texto": "Block paga US$ 964 millones.",
+    "pagina": 3
+   },
+   {
+    "etiqueta": "Tecnología",
+    "texto": "Alemania avisa en las tablets infectadas.",
+    "pagina": 4
+   },
+   {
+    "etiqueta": "Hoy",
+    "texto": "30° y 22°, sin lluvias; el domingo, 31°.",
+    "pagina": 4
+   }
+  ],
+  "dato_del_dia": {
+   "etiqueta": "La cifra del día",
+   "titulo": "200.000",
+   "texto": "Descargas en 48 horas de paquetes de prueba que Bloom Security registró con nombres abandonados citados por habilidades de agentes de IA."
+  }
+ },
+ "notas": [
+  {
+   "id": "claude-quick-write",
+   "seccion": "ia",
+   "titulo": "Claude ya dicta en casi cualquier programa de la computadora y habla 50 idiomas",
+   "bajada": "Quick Write llega en beta a la app de escritorio, incluido el plan gratuito, y el modo de voz pasa de 15 a 50 idiomas.",
+   "cuerpo": [
+    "Anthropic lanzó el jueves 17 Quick Write, una función beta de la app de escritorio de Claude para Mac, Windows y Linux. Mientras se mantiene apretado un atajo, Claude escucha, transcribe y escribe el texto donde está el cursor, en casi cualquier programa; también puede ordenar lo dictado o redactar a partir de una indicación. En Mac, según 9to5Mac, se activa en Configuración, sección app de escritorio, con la opción «Dictar en cualquier lado»; se dicta con la tecla Comando derecha y se pide un borrador sumando Opción derecha. Hace falta macOS 14 o posterior.",
+    "Está disponible en los planes Free, Pro, Max y Ultra, todavía no en Team ni Enterprise, y no funciona en terminales ni en campos de contraseña. Anthropic dice que sólo escucha mientras se aprieta el atajo, que no saca capturas de pantalla y que no guarda el audio.",
+    "El dictado pasa de 23 a 60 idiomas en todos los planes y el modo de voz, de 15 a 50; fuera del inglés, siguen en beta. También llega la traducción en vivo en el celular, para Pro, Max y Ultra."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-17",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://claude.com/blog/talk-instead-of-type",
+     "medio": "Anthropic",
+     "titulo": "Talk instead of type with Claude in more apps and languages",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    },
+    {
+     "url": "https://9to5mac.com/2026/12/17/claude-dictation-mac-live-translation-iphone/",
+     "medio": "9to5Mac",
+     "titulo": "Claude can now clean up your dictation in almost any Mac app",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    },
+    {
+     "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+     "medio": "TechCrunch",
+     "titulo": "Claude will now let you trigger tasks and write emails by voice",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "Los atajos de teclado salen de 9to5Mac; en Windows y Linux no se confirmaron."
+  },
+  {
+   "id": "gemini-helium",
+   "seccion": "ia",
+   "titulo": "Google lanza Gemini Helium: más rápido y barato por tarea, al mismo precio que Hydrogen",
+   "bajada": "Según Artificial Analysis iguala el puntaje de Claude Opus 5.5 con un tercio del costo por tarea, aunque inventa respuestas con más frecuencia que su antecesor.",
+   "cuerpo": [
+    "Google presentó el viernes 18 Gemini Helium, que reemplaza a Gemini Hydrogen como modelo rápido de la familia. Mantiene el precio, US$ 1,50 por millón de tokens de entrada y US$ 7,50 por millón de salida, y la ventana de contexto de un millón de tokens. Pasa a ser el modelo por defecto del nuevo agente de Gemini y se habilita desde ayer en la API, AI Studio, Antigravity y Gemini para empresas; la app de Gemini llega a todos los usuarios y el Modo IA del buscador, a los suscriptores de AI Pro y Ultra.",
+    "En el índice de inteligencia de Artificial Analysis, Helium obtuvo 55 puntos en su nivel de razonamiento más alto, lo mismo que Claude Opus 5.5 al máximo, con un costo por tarea de US$ 3,80 contra 11,99. Google afirma que en sus pruebas de programación los costos bajan entre 20 y 30%.",
+    "No todo mejora: en la prueba de alucinaciones AA-Omniscience, Helium inventa en 18% de los casos, contra 8% de Hydrogen, según The Decoder; Opus 5.5 marca 50%."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-18",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+     "medio": "The Decoder",
+     "titulo": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+     "fecha_publicacion": "2026-12-18",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    },
+    {
+     "url": "https://www.androidauthority.com/google-introduces-gemini-helium-3748410/",
+     "medio": "Android Authority",
+     "titulo": "Google introduces Gemini Helium, the faster and more efficient model replacing Hydrogen",
+     "fecha_publicacion": "2026-12-18",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se pudo abrir el anuncio de Google ni la nota de CNBC. Las mejoras de costo y de tokens son cifras de Google. The Decoder da dos números distintos para Terminal-Bench 4.1 y no se publicaron."
+  },
+  {
+   "id": "mistral-5",
+   "seccion": "ia",
+   "titulo": "Mistral muestra Mistral 5, dos modelos con pesos abiertos hechos con Nvidia",
+   "bajada": "Flash y Nano son versiones preliminares que apuntan a disputarles a los laboratorios chinos el terreno de los modelos abiertos.",
+   "cuerpo": [
+    "La francesa Mistral publicó el jueves 17 las versiones preliminares de Mistral 5 Flash y Mistral 5 Nano, entrenados desde cero junto con Nvidia. Los dos usan mezcla de expertos, aceptan texto e imágenes y leen hasta un millón de tokens. Nano tiene 95.000 millones de parámetros, de los que unos 7.000 millones trabajan en cada paso, y corre en una sola placa H100; Flash suma 422.000 millones, con 24.000 millones activos, y necesita ocho H100 o dos B200.",
+    "En el índice de Artificial Analysis, Flash obtuvo 40,4 puntos, casi lo mismo que el último Flash de DeepSeek (40,6), y Nano, 35,7. Nano destaca en la prueba de alucinaciones, donde OfficeChai lo ubica como el mejor modelo abierto de la comparación. Los pesos están en Hugging Face con una licencia MIT modificada: las empresas que facturan más de US$ 1.000 millones por año necesitan un acuerdo aparte. En la API, Flash cuesta US$ 0,21 por millón de tokens de entrada y US$ 0,60 de salida, y Nano la mitad."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-17",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+     "medio": "TechCrunch",
+     "titulo": "Mistral takes aim at China's open AI dominance with two new models",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    },
+    {
+     "url": "https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia",
+     "medio": "The Next Web",
+     "titulo": "Mistral previews Mistral 5, two open-weight models built with Nvidia",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    },
+    {
+     "url": "https://officechai.com/ai/mistral-5-nano-benchmarks-95b-open-model-scores-35-7-on-artificial-analysis-intelligence-index-beats-much-larger-rivals-on-hallucinations/",
+     "medio": "OfficeChai",
+     "titulo": "Mistral 5 Nano Benchmarks: 95B Open Model Scores 35.7 On Artificial Analysis Intelligence Index",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "Los precios salen sólo de The Next Web. OfficeChai da 6.700 millones de parámetros activos para Nano."
+  },
+  {
+   "id": "inkling-interaction",
+   "seccion": "ia",
+   "titulo": "Thinking Machines abre Inkling Interaction, una voz que mira la pantalla y conversa sin turnos",
+   "bajada": "El modelo de Mira Murati se puede probar gratis en Estados Unidos, con sesiones de seis minutos.",
+   "cuerpo": [
+    "Thinking Machines Lab presentó el jueves 17 Inkling Interaction, un modelo de dúplex completo para conversar en tiempo real con voz, video y pantalla compartida, que puede derivar tareas largas a otro modelo en segundo plano. Tiene unos 410.000 millones de parámetros, 11.600 millones activos. En el índice de voz a voz de Artificial Analysis marca 86,9 puntos solo y 87,4 con apoyo, apenas encima de Gemini 4 Live (86,6), aunque responde más lento. La prueba gratuita es sólo para mayores de 18 en Estados Unidos: hasta 15 sesiones diarias de seis minutos. La API, por ahora, es para socios."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-17",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+     "medio": "Thinking Machines Lab",
+     "titulo": "Introducing Inkling Interaction",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    },
+    {
+     "url": "https://testingcatalog.com/thinking-machines-opens-inkling-interaction-playground",
+     "medio": "TestingCatalog",
+     "titulo": "Thinking Machines opens Inkling Interaction playground",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "Parte de las cifras de la tabla son mediciones del propio laboratorio."
+  },
+  {
+   "id": "pacto-ia-microsoft-amazon",
+   "seccion": "breve",
+   "seccion_destino": "ia",
+   "titulo": "Microsoft y Amazon se suman al acuerdo voluntario de seguridad de IA de la Casa Blanca",
+   "cuerpo": [
+    "Trump anunció el miércoles 16 que Amazon y Microsoft firman el acuerdo que en septiembre suscribieron Anthropic, Google, Meta, Nvidia, OpenAI y la unidad de IA de SpaceX. No es obligatorio; no se aclaró si los nuevos deben cumplir los plazos del 31 de diciembre y el 31 de enero."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-16",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://americanbazaaronline.com/2026/12/17/amazon-microsoft-back-trumps-voluntary-ai-safety-pact-494801/",
+     "medio": "The American Bazaar",
+     "titulo": "Amazon, Microsoft join Trump's push to regulate AI safety through voluntary pact",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    },
+    {
+     "url": "https://journalarta.com/en/2026/12/17/trump-microsoft-amazon-join-white-house-ai-pact/",
+     "medio": "JournalArta",
+     "titulo": "Microsoft and Amazon to Join Voluntary White House AI Safety Pact",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": ""
+  },
+  {
+   "id": "tiktok-multa-dsa",
+   "seccion": "empresas",
+   "titulo": "La Unión Europea multa a TikTok con € 1.910 millones por diseño adictivo",
+   "bajada": "Es la sanción más alta de la Ley de Servicios Digitales: la app deberá apagar funciones como el scroll infinito y alejar a los menores de noche.",
+   "cuerpo": [
+    "La Comisión Europea anunció el jueves 17 una multa de € 1.910 millones, unos US$ 2.000 millones, contra TikTok por incumplir la Ley de Servicios Digitales (DSA). Es la más alta aplicada con esa norma; la anterior marca era de € 550 millones a AliExpress. La decisión confirma las conclusiones preliminares de febrero y cierra una parte de la investigación abierta en febrero de 2024.",
+    "Según EUobserver, Bruselas concluyó que TikTok no evaluó bien los riesgos de funciones como la reproducción automática y el scroll infinito, ni de las notificaciones excesivas, y que sus herramientas de control de tiempo y para padres no alcanzaban. La vicepresidenta Henna Virkkunen dijo que la app «funciona como una tragamonedas». Al Jazeera citó datos de la Comisión: 29% de los chicos de 13 a 17 años pasa en TikTok mucho más tiempo del que quería.",
+    "La empresa tiene tres meses para pagar y hasta fines de mayo de 2027 para presentar un plan que desactive las funciones adictivas, sume pausas obligatorias, deje la reproducción automática apagada por defecto y mantenga a los menores fuera de la app de noche. Si se demora, puede recibir multas diarias de hasta 5% de su facturación diaria mundial. TikTok, que tiene 189 millones de usuarios en la Unión Europea, dijo que la decisión responde a «razones políticas» y que apelará ante la justicia europea."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-17",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://thenextweb.com/news/eu-tiktok-dsa-fine-addictive-design",
+     "medio": "The Next Web",
+     "titulo": "EU fines TikTok €1.91B for addictive design and orders app changes",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    },
+    {
+     "url": "https://www.aljazeera.com/amp/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design",
+     "medio": "Al Jazeera",
+     "titulo": "EU announces record $2bn fine against TikTok for 'addictive design'",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    },
+    {
+     "url": "https://euobserver.com/260345/tiktok-to-pay-e1-9bn-for-addictive-design-in-largest-ever-digital-services-act-fine/",
+     "medio": "EUobserver",
+     "titulo": "TikTok to pay €1.9bn for addictive design in EU's largest-ever DSA fine",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se leyó el comunicado de la Comisión."
+  },
+  {
+   "id": "lutnick-senado-nvidia",
+   "seccion": "empresas",
+   "titulo": "Lutnick enfrenta tres horas de preguntas en el Senado por los chips de Nvidia que llegaron a China",
+   "bajada": "El secretario de Comercio defendió su gestión, anunció una regla para desactivar a distancia chips desviados y espera acusaciones «muy pronto».",
+   "cuerpo": [
+    "El secretario de Comercio de Estados Unidos, Howard Lutnick, declaró el jueves 17 durante más de tres horas ante la Comisión de Banca del Senado por el contrabando de chips de Nvidia a China a través de Megaspeed, una empresa de centros de datos de Singapur. Según NPR, republicada por OPB, los senadores le preguntaron por qué Megaspeed entró en la lista negra de exportaciones recién el mes pasado, 18 meses después de que Nvidia la pusiera en su propia lista de clientes vedados. Lutnick dijo que «algún porcentaje» de lo que compró Megaspeed terminó en China y que espera que dos personas sean acusadas «muy pronto», pero no el director de Nvidia, Jensen Huang.",
+    "Anunció además una regla que obligará a los fabricantes a incluir un programa capaz de desactivar los chips que se lleven a China, y otra de verificación de ubicación; las fuentes difieren entre «las próximas semanas» y «el próximo mes». El senador Andy Kim pidió su renuncia; la Casa Blanca respondió que Trump le tiene «plena confianza». La comisión pidió que declaren, antes del 29 de enero, miembros del directorio de Nvidia y su jefe de asuntos legales. Megaspeed niega haber hecho algo indebido."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-17",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.opb.org/article/2026/12/17/5-takeaways-from-commerce-secretary-lutnicks-senate-testimony/",
+     "medio": "OPB (NPR)",
+     "titulo": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    },
+    {
+     "url": "https://rollcall.com/2026/12/17/senators-drill-in-on-lutnick-over-nvidia-chip-smuggling",
+     "medio": "Roll Call",
+     "titulo": "Senators drill in on Lutnick over Nvidia chip smuggling",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    },
+    {
+     "url": "https://kutv.com/news/nation-world/commerce-secretary-howard-lutnick-faces-bipartisan-senate-grilling-over-nvidia-artificial-intelligence-chips-allegedly-reaching-china-ceo-jensen-huang-affairs-megaspeed",
+     "medio": "KUTV (The National Desk)",
+     "titulo": "Lutnick faces bipartisan Senate grilling over Nvidia chips allegedly reaching China",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "El plazo de la nueva regla difiere entre Roll Call y NPR."
+  },
+  {
+   "id": "block-cash-app",
+   "seccion": "empresas",
+   "titulo": "Block pagará US$ 964 millones y admite fallas contra el lavado de dinero en Cash App",
+   "bajada": "La empresa de Jack Dorsey firmó un acuerdo de enjuiciamiento diferido por tres años con la fiscalía de Manhattan.",
+   "cuerpo": [
+    "El Departamento de Justicia de Estados Unidos informó el jueves 17 que Block, dueña de Cash App y Square, admitió haber violado la Ley de Secreto Bancario y aceptó pagar US$ 964,4 millones: un decomiso de US$ 764,4 millones y una multa penal de US$ 200 millones, que se da por cubierta con lo que la empresa pagó en 2025 a otros reguladores. Si cumple durante tres años, la fiscalía pedirá archivar la causa.",
+    "Según los hechos reconocidos, entre noviembre de 2019 y marzo de 2023 Cash App dejó abrir cuentas sin límite y tuvo controles de identidad y de transacciones insuficientes. SecNews cita un ejemplo del expediente: en diciembre de 2020 se abrieron 269.431 cuentas con apenas 2.305 números de seguridad social. Block dice que esos problemas ya están resueltos."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-17",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.newsquawk.com/headlines/us-doj-says-block-xyz-agrees-to-a-usd-9644mln-penalty-over-anti-money-laundering-compliance-failures-that-led-to-widespread-illicit-activity-on-cash-app",
+     "medio": "Newsquawk",
+     "titulo": "US DoJ says Block (XYZ) agrees to a USD 964.4mln penalty over anti-money laundering compliance failures",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    },
+    {
+     "url": "https://www.secnews.gr/en/760455/block-plironei-964-ekat-apati-stin-cash-app/",
+     "medio": "SecNews",
+     "titulo": "Block to pay $964 million after Cash App fraud allegations",
+     "fecha_publicacion": "2026-12-18",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    },
+    {
+     "url": "https://primexbt.com/news/block-agrees-to-pay-964-4-million-and-admits-cash-app-anti-money-laundering-fail/",
+     "medio": "PrimeXBT (contenido de un bróker)",
+     "titulo": "Block agrees to pay $964.4 million and admits Cash App anti-money laundering failures",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se leyó el comunicado del Departamento de Justicia. Crypto Briefing había informado el 3 de noviembre un acuerdo diferido sin monto."
+  },
+  {
+   "id": "qualcomm-despidos",
+   "seccion": "empresas",
+   "titulo": "Qualcomm confirma despidos en todo el mundo, incluso en Alphawave",
+   "bajada": "La empresa había dicho que no recortaría en la firma que compró; ahora prevé dejar afuera a cerca de 5% de esos empleados.",
+   "cuerpo": [
+    "Qualcomm confirmó el viernes 18, en un documento presentado ante la Bolsa de Londres por la compra de Alphawave, que está en un proceso de reducción de personal en toda la compañía. Prevé despedir a cerca de 5% de los empleados que llegaron con Alphawave, una adquisición de unos US$ 2.400 millones tras la cual había asegurado que no habría recortes importantes allí. No dijo cuántos puestos se pierden en total. Reuters había adelantado en octubre un memo del director ejecutivo, Cristiano Amon, sobre una reducción «enfocada en el desempeño». En noviembre, las ventas de chips para teléfonos cayeron 26% interanual, a US$ 5.140 millones, por debajo de lo esperado."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-18",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.timeslive.co.za/news/sci-tech/2026-12-18-qualcomm-confirms-job-cuts-amid-smartphone-chip-slump/",
+     "medio": "TimesLIVE (Reuters)",
+     "titulo": "Qualcomm confirms job cuts amid smartphone chip slump",
+     "fecha_publicacion": "2026-12-18",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    },
+    {
+     "url": "https://www.fastcompany.com/91660570/qualcomm-layoffs-chip-giant-plans-to-slash-alphawave-jobs-after-saying-it-wouldnt-reduce-headcount-there",
+     "medio": "Fast Company",
+     "titulo": "Qualcomm layoffs: Chip giant plans to slash Alphawave jobs after saying it wouldn't reduce headcount there",
+     "fecha_publicacion": "2026-12-18",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "Fast Company habla de 5% de la plantilla de Alphawave; Reuters, de 5% de los empleados de Alphawave que hoy están en Qualcomm."
+  },
+  {
+   "id": "lionsbot-ronda",
+   "seccion": "empresas",
+   "titulo": "LionsBot, la fabricante de robots de limpieza de Singapur, levanta US$ 84,4 millones",
+   "bajada": "La ronda la puso el grupo alemán Freudenberg y supera holgadamente lo que la empresa buscaba.",
+   "cuerpo": [
+    "LionsBot anunció el jueves 17 una ronda de US$ 84,4 millones aportada por el grupo industrial alemán Freudenberg, por encima de los US$ 50 millones que su director ejecutivo, Dylan Ng, se había fijado como meta. Fundada en 2018, dice haber vendido más de 8.000 robots en más de 40 países, con clientes como los aeropuertos de Changi y Fráncfort, Ikea y Carrefour. Usará el dinero para nuevos modelos de limpieza y para desarrollar robots humanoides y brazos robóticos. Piensa salir a la bolsa en Estados Unidos hacia fines de 2027."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-17",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://dealroom.co/news/182795-singapore-s-lionsbot-raises-84-4m-series-b-led-by-freudenberg/",
+     "medio": "Dealroom",
+     "titulo": "Singapore's LionsBot raises $84.4M Series B led by Freudenberg",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    },
+    {
+     "url": "https://www.startupresearcher.com/news/lionsbot-raises-us-84-4-million-in-series-b2-funding",
+     "medio": "Startup Researcher",
+     "titulo": "LionsBot Raises US$84.4 Million in Series B2 Funding",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se informó la valuación."
+  },
+  {
+   "id": "openai-parlante",
+   "seccion": "empresas",
+   "titulo": "El parlante de OpenAI se demora otra vez: no saldría antes de marzo",
+   "bajada": "Según The Information, Greg Brockman quiere que el aparato tenga al menos un uso pensado para empresas.",
+   "cuerpo": [
+    "El primer dispositivo de OpenAI, un parlante con cámara y batería diseñado por el equipo de Jony Ive, no llegaría antes de marzo o abril de 2027, según informó el jueves 17 The Information; el objetivo anterior era febrero. Además de complicaciones de abastecimiento, el presidente de la empresa, Greg Brockman, pidió sumarle al menos una aplicación para empresas. Bloomberg había anticipado un precio de más de US$ 300. OpenAI no confirmó diseño, precio ni fecha."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-17",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://tomsguide.com/ai/openais-secret-ai-device-just-hit-another-delay-but-new-details-sound-promising",
+     "medio": "Tom's Guide",
+     "titulo": "OpenAI's secret AI device just hit another delay — but new details sound promising",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    },
+    {
+     "url": "https://www.ithinkdiff.com/openai-first-device-delayed-march-april-2027/",
+     "medio": "iThinkDifferent",
+     "titulo": "OpenAI's First Device Won't Launch Before March, Report Says",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "Todo sale de un informe de The Information que no se pudo leer."
+  },
+  {
+   "id": "nodejs-json-parse",
+   "seccion": "tecnologia",
+   "titulo": "Node.js 26 corrige una falla crítica en JSON.parse que puede permitir ejecutar código",
+   "bajada": "Afecta a todas las versiones 26 hasta la 26.15.0; la única solución es actualizar a la 26.15.1 y reiniciar los procesos.",
+   "cuerpo": [
+    "El proyecto Node.js publicó el jueves 17 la versión 26.15.1 para corregir la falla CVE-2026-143945, de gravedad 9,8 sobre 10 según el registro de la OpenJS Foundation. El problema está en JSON.parse(): ante ciertos textos JSON mal formados y muy anidados, el motor V8 14.6 deja la memoria corrupta aunque el programa capture el error. Lo mínimo que provoca es la caída del proceso.",
+    "El equipo de seguridad de Node.js logró ejecutar código a distancia contra un binario oficial 26.15.0 en condiciones puntuales: un servicio que devuelve el JSON recibido y sin un proxy como nginx delante. Advirtió que podría haber otros caminos. No hay ataques conocidos y en GitHub circula un exploit falso. La falla la encontró Tyler Nighswander trabajando con Claude y el equipo de investigación de Anthropic.",
+    "Node.js 22 y 24 no están afectados, como tampoco Bun. Hay que revisar con «node --version», actualizar cualquier 26 anterior a la 26.15.1 y reiniciar todos los procesos, incluidos los contenedores armados con imágenes viejas."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-17",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+     "medio": "Node.js",
+     "titulo": "Node.js 26.15.1 fixes a critical vulnerability in JSON.parse",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+     "medio": "The Hacker News",
+     "titulo": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    },
+    {
+     "url": "https://www.precursorsecurity.com/blog/nodejs-jsonparse-critical-rce-vulnerability",
+     "medio": "Precursor Security",
+     "titulo": "Node.js JSON.parse: Critical V8 Memory Corruption (CVSS 9.8)",
+     "fecha_publicacion": "2026-12-18",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "El aviso de Node.js no da puntaje; el 9,8 sale de The Hacker News y Precursor. Lo de Bun sale de Precursor."
+  },
+  {
+   "id": "redis-incidente",
+   "seccion": "tecnologia",
+   "titulo": "Redis sufre un ataque a sus sistemas de desarrollo y cambia la clave con la que firma sus paquetes",
+   "bajada": "El atacante llegó a copias de 26 bases de clientes; la empresa dice que su software no fue modificado.",
+   "cuerpo": [
+    "Redis informó que el 13 de diciembre un atacante entró a un servicio interno de resultados de pruebas, leyó credenciales guardadas y el 14 usó tokens de GitHub comprometidos para correr flujos de trabajo maliciosos. Llegó a 8,4 MB de copias de respaldo de 26 bases de datos de nivel inicial contratadas por terceros, cuyos dueños ya fueron avisados. La empresa desactivó GitHub Actions en 208 repositorios y cambió tres claves de aplicaciones.",
+    "Redis asegura que no se alteró ninguno de sus productos ni bases en producción, pero reemplazó por precaución las claves que firman sus paquetes APT y RPM. Quien instala desde packages.redis.io debe borrar la clave vieja y cargar la nueva antes de la próxima actualización. Mientras rearma sus sistemas, frenó los lanzamientos nuevos."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-17",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+     "medio": "Redis",
+     "titulo": "Security Incident: Update on Redis development systems and software releases",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    },
+    {
+     "url": "https://bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups",
+     "medio": "BleepingComputer",
+     "titulo": "Redis suffers security breach exposing customer database backups",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html?m=0",
+     "medio": "The Hacker News",
+     "titulo": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+     "fecha_publicacion": "2026-12-16",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "BleepingComputer habla de una clave «robada»; Redis no dice que se haya copiado. StepSecurity, citada por The Hacker News, cree que los flujos públicos sí llegaron a correr; Redis lo niega."
+  },
+  {
+   "id": "rotsquatting-agentes",
+   "seccion": "tecnologia",
+   "titulo": "Agentes de IA de grandes empresas bajaron 200.000 veces paquetes que unos investigadores registraron con nombres abandonados",
+   "bajada": "Bloom Security llama «rotsquatting» al riesgo de que las habilidades de los agentes citen paquetes que nadie controla.",
+   "cuerpo": [
+    "La firma Bloom Security publicó el jueves 17 un experimento: registró con contenido inofensivo nombres de paquetes que aparecían en instrucciones de habilidades para agentes de IA pero que no pertenecían a nadie. En las primeras 48 horas, esos paquetes se descargaron más de 200.000 veces, incluso desde agentes de empresas de la lista Fortune 500. Cualquier atacante que se quedara con esos nombres podría hacer correr su código.",
+    "Según The Hacker News, en cinco tiendas públicas de habilidades hay 3.749 referencias colgadas y 2.692 nombres libres para registrar. Bloom recomienda fijar versiones exactas, indicar el registro y probar cada comando en una máquina limpia antes de publicar."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-17",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+     "medio": "The Hacker News",
+     "titulo": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    },
+    {
+     "url": "https://letsdatascience.com/news/bloom-security-details-rotsquatting-risk-in-ai-agent-tooling-d79b4e14",
+     "medio": "Let's Data Science",
+     "titulo": "Bloom Security Details Rotsquatting Risk in AI Agent Tooling",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "Los conteos de referencias difieren entre fuentes porque miden universos distintos. No se informaron ataques reales."
+  },
+  {
+   "id": "bsi-keenadu",
+   "seccion": "tecnologia",
+   "titulo": "Alemania usa un virus de tablets baratas para avisarles a sus dueños que están infectados",
+   "bajada": "La agencia de ciberseguridad alemana muestra un cartel rojo en los equipos con Keenadu, un programa malicioso que viene de fábrica.",
+   "cuerpo": [
+    "La Oficina Federal de Seguridad de la Información de Alemania (BSI) empezó el miércoles 16 a mostrar un aviso en las tablets Android infectadas con Keenadu, cuyo tráfico desvía hacia sus propios servidores desde mayo. Es la primera vez que avisa directamente en los equipos de las víctimas: un cartel rojo que no se puede cerrar durante 15 segundos y que no abre enlaces ni recoge datos. Según BleepingComputer, ya apareció en unos 4.000 aparatos.",
+    "Keenadu viene preinstalado en el sistema de tablets económicas de marcas poco conocidas y permite fraude publicitario, robo de datos y acceso a cámara y micrófono. No se puede limpiar con antivirus: la BSI recomienda dejar de usar el equipo y cambiar las contraseñas desde otro dispositivo."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-16",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+     "medio": "BleepingComputer",
+     "titulo": "Germany sends Android device alerts to Keenadu malware victims",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    },
+    {
+     "url": "https://therecord.media/germany-android-malware-infection",
+     "medio": "The Record",
+     "titulo": "Germany commandeers Android malware to alert victims to device infections",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-19T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "The Record dice que la BSI no informó a cuántos equipos llegó el aviso."
+  }
+ ],
+ "claude_tip": {
+  "titulo": "Poné reglas de permiso sobre un solo parámetro de una herramienta MCP",
+  "donde": "Claude Code (terminal)",
+  "origen": "Visto en DEV Community y en las notas de la versión 2.1.352",
+  "texto": [
+   "La versión 2.1.352, del 17 de diciembre, permite que las reglas «deny» y «ask» de settings.json apunten a un parámetro puntual de una herramienta MCP: por ejemplo, que la de crear pull requests de GitHub sólo pida permiso cuando el repositorio empieza con «acme». El asterisco funciona como comodín y cada regla mira un solo parámetro.",
+   "Antes había que bloquear la herramienta entera o pasar la regla por la línea de comandos. Sirve para que Claude pida confirmación, o se frene, al tocar los repositorios de la empresa. La página de permisos de la documentación todavía no refleja el cambio, y si la llamada omite el parámetro, la regla no se aplica."
+  ],
+  "pasos": [
+   "Actualizá con «claude update» a la 2.1.352 o posterior.",
+   "En .claude/settings.json, dentro de «permissions», agregá a «ask» o a «deny» una regla como «mcp__github__create_pull_request(repo:acme*)».",
+   "Corré «claude doctor»: si no marca la regla como inválida, quedó cargada.",
+   "No la uses como única barrera: combinala con un token de GitHub de alcance limitado."
+  ],
+  "fuentes": [
+   {
+    "url": "https://dev.to/madebybrain/claude-code-21352-mcp-parameter-rules-and-a-proxy-path-change-21h0",
+    "medio": "DEV Community",
+    "titulo": "Claude Code 2.1.352: MCP parameter rules and a proxy path change",
+    "fecha_publicacion": "2026-12-18",
+    "consultado": "2026-12-19T06:40:00-03:00"
+   },
+   {
+    "url": "https://aiagentnews.io/stories/claude-code-v2-1-352-adds-code-review-stack-mcp-parameter-rules-and-fast-mode-on",
+    "medio": "AI Agent News",
+    "titulo": "Claude Code v2.1.352 adds /code-review --stack, MCP parameter rules and fast mode on Google Cloud",
+    "fecha_publicacion": "2026-12-17",
+    "consultado": "2026-12-19T06:40:00-03:00"
+   }
+  ]
+ },
+ "glosario": [
+  {
+   "termino": "Mezcla de expertos (MoE)",
+   "definicion": "Diseño de modelo que en cada paso usa sólo una parte de sus parámetros.",
+   "nota_relacionada": "mistral-5"
+  },
+  {
+   "termino": "Uso después de liberar (use-after-free)",
+   "definicion": "Error en que un programa sigue usando memoria que ya liberó; puede permitir ejecutar código ajeno.",
+   "nota_relacionada": "nodejs-json-parse"
+  },
+  {
+   "termino": "Sumidero (sinkhole)",
+   "definicion": "Desvío del tráfico de un programa malicioso hacia servidores de las autoridades.",
+   "nota_relacionada": "bsi-keenadu"
+  }
+ ],
+ "fe_de_erratas": []
+}

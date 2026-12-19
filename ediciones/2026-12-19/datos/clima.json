@@ -1,0 +1,38 @@
+{
+  "lugar": "Villa Urquiza",
+  "corte": "2026-12-19T08:30:00Z",
+  "fuente": "SMN vía Perfil (19/12 05:30), La Nación y La Derecha Diario; MET Norway y el SMN no respondieron",
+  "dias": [
+    {
+      "fecha": "2026-12-19",
+      "codigo_wmo": 2,
+      "max": 30,
+      "min": 22,
+      "prob_precip": 0
+    },
+    {
+      "fecha": "2026-12-20",
+      "codigo_wmo": 2,
+      "max": 31,
+      "min": 22,
+      "prob_precip": 10
+    },
+    {
+      "fecha": "2026-12-21",
+      "codigo_wmo": 63,
+      "max": 29,
+      "min": 23,
+      "prob_precip": 80
+    },
+    {
+      "fecha": "2026-12-22",
+      "codigo_wmo": 2,
+      "max": 28,
+      "min": 21
+    }
+  ],
+  "previos": [],
+  "cambio_brusco": "Domingo con posibles chaparrones a la mañana; el lunes vuelve la inestabilidad.",
+  "alertas": "Sin alertas para la Ciudad; la amarilla por tormentas es para la provincia de Buenos Aires (La Nación, Perfil).",
+  "no_disponible": []
+}
