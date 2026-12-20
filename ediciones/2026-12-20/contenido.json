@@ -1,0 +1,682 @@
+{
+ "edicion": {
+  "numero": 54,
+  "fecha": "2026-12-20",
+  "cierre": "2026-12-20T05:44:00-03:00",
+  "lugar": "Villa Urquiza, Buenos Aires",
+  "papel": "A4"
+ },
+ "finanzas": "@datos/finanzas.json",
+ "clima": "@datos/clima.json",
+ "portada": {
+  "principal": {
+   "id": "anthropic-salvaguardas-investigacion",
+   "seccion": "principal",
+   "titulo": "Anthropic bloqueará en su próximo Opus la ayuda para investigar el preentrenamiento de modelos de lenguaje",
+   "bajada": "La empresa quiere que sus modelos públicos no aceleren la carrera de la IA más allá del nivel de Claude Opus 5.5, pero sus modelos internos quedan sin esas trabas.",
+   "cuerpo": [
+    "Anthropic anunció el viernes 18 de diciembre que, a partir de su próximo modelo Opus, Claude se negará a ayudar con investigación sobre el preentrenamiento de modelos de lenguaje grandes. El bloqueo abarca los datos de preentrenamiento, los tokenizadores, las arquitecturas, los optimizadores y el escalado, para modelos de cualquier tamaño. Lo firmó Sam McCandlish, cofundador y responsable de la política de escalado de la empresa, que adelantó que la medida «no va a ser popular».",
+    "La restricción se aplica por defecto a todos los usuarios. En las aplicaciones, cuando un pedido cae en la zona bloqueada, la tarea pasa sola a un modelo anterior de Claude; en la API, los desarrolladores deben optar por ese desvío. Quedan afuera el aprendizaje automático que no es de modelos de lenguaje, como los modelos financieros o la detección de fraude, y por ahora la mayor parte del trabajo de aprendizaje por refuerzo y de kernels, aunque Anthropic avisa que modelos futuros podrían sumar más bloqueos. La empresa también reveló que desde Claude Fable 5.2 hace cambios en el entrenamiento de sus modelos públicos para frenar cuánto mejoran en investigación de IA, con el objetivo de que no superen de forma sustancial a Claude Opus 5.5 en ese terreno.",
+    "Anthropic recordó que postergó al menos seis semanas su próximo gran preentrenamiento, dijo que prueba esperar 14 días antes de usar un modelo nuevo de frontera en investigación de capacidades y reiteró su apoyo a leyes con períodos de espera de 60 a 90 días y con poder estatal para frenar entrenamientos o lanzamientos. También admitió que en junio una salvaguarda empeoró respuestas sin avisar a los usuarios y lo calificó como «la decisión equivocada».",
+    "Las críticas no tardaron. Elon Musk escribió que el alcance de las salvaguardas de Anthropic «es demasiado grande», y otros señalaron que la regla puede consolidar la ventaja de la empresa, porque sus modelos de investigación internos no tienen esos límites. Para quien programa desde la Argentina, el cambio pega igual que en cualquier otro lado: quien use Claude para entrenar o ajustar modelos de lenguaje propios deberá contar con que el próximo Opus le derive esas tareas a un modelo más viejo."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-18",
+   "importancia": 5,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "medio": "Anthropic",
+     "titulo": "Expanding our safeguards on AI research",
+     "fecha_publicacion": "2026-12-18",
+     "consultado": "2026-12-20T06:30:00-03:00"
+    },
+    {
+     "url": "https://www.ibtimes.com/anthropic-blocks-llm-pretraining-research-next-opus-model-3811099",
+     "medio": "IBTimes",
+     "titulo": "Anthropic Announced Expanded Safeguards On Its Next Opus Model In Apparent Attempt To Slow Dangerous AI Development",
+     "fecha_publicacion": "2026-12-19",
+     "consultado": "2026-12-20T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "Anthropic no dio fecha para el próximo Opus. No queda claro en la fuente qué significa exactamente que en la API los desarrolladores «optan»: se interpretó como el desvío automático a un modelo anterior. Las citas de Musk y de los críticos llegan vía IBTimes."
+  },
+  "secundarias": [
+   {
+    "titulo": "ChatGPT ya ve por la cámara",
+    "resumen": "GPT-Live-1.2 escucha, habla y mira video a la vez; es el modelo de voz por defecto en los planes pagos y llega a la API con 40 voces.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Un Meta abierto para casa",
+    "resumen": "Muse Glimmer 1.5, de 30.000 millones de parámetros y licencia Apache 2.0, corre en una sola placa de video y apunta a programar en forma local.",
+    "pagina": 2
+   },
+   {
+    "titulo": "¿Qué hizo Codex?",
+    "resumen": "Un estudio interno de OpenAI muestra que sus investigadores aciertan sólo la mitad de las veces qué decidió el agente en los experimentos más importantes.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Anthropic pasa los US$ 2 billones",
+    "resumen": "La acción subió 12,8% el viernes, en la víspera de su ingreso al Nasdaq-100, que obliga a los fondos indexados a comprar unos US$ 12.700 millones.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Fin del atajo para comprar startups",
+    "resumen": "La FTC y el Departamento de Justicia dicen que contratar al equipo y licenciar la tecnología de una startup debe notificarse como una compra.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Microsoft apura el cifrado poscuántico",
+    "resumen": "Adelanta a fines de 2027 la migración de sus servicios críticos, por segunda vez en el año, y lo atribuye a ataques acelerados por la IA.",
+    "pagina": 4
+   },
+   {
+    "titulo": "«GoveeHome», la llave de todo",
+    "resumen": "Una clave fija en la app de Govee permitía controlar 37 millones de luces y aparatos; la empresa corrigió lo grave y termina en marzo.",
+    "pagina": 4
+   }
+  ],
+  "agenda": [
+   {
+    "cuando": "21 dic",
+    "texto": "Anthropic entra al índice Nasdaq-100, antes de la apertura."
+   },
+   {
+    "cuando": "Fines de enero",
+    "texto": "Microsoft detalla su plan de cifrado poscuántico."
+   },
+   {
+    "cuando": "Feb–abr",
+    "texto": "Cierre previsto de la compra de Clutch por Palo Alto."
+   },
+   {
+    "cuando": "Marzo",
+    "texto": "Govee termina de corregir las fallas de su app."
+   }
+  ],
+  "llamadas": [
+   {
+    "etiqueta": "Claude Tips",
+    "texto": "/diff con pestañas por repositorio.",
+    "pagina": 2
+   },
+   {
+    "etiqueta": "Empresas",
+    "texto": "Character.AI se vende sin los chats de menores.",
+    "pagina": 3
+   },
+   {
+    "etiqueta": "Tecnología",
+    "texto": "SonicWall: parche urgente para SMA 1000.",
+    "pagina": 4
+   },
+   {
+    "etiqueta": "Hoy",
+    "texto": "30° y 23°, chaparrones a la mañana.",
+    "pagina": 4
+   }
+  ],
+  "dato_del_dia": {
+   "etiqueta": "La cifra del día",
+   "titulo": "51%",
+   "texto": "Veces que los investigadores de OpenAI acertaron qué había decidido Codex en las decisiones más importantes de sus experimentos; el azar daba 33%."
+  }
+ },
+ "notas": [
+  {
+   "id": "gpt-live-1-2",
+   "seccion": "ia",
+   "titulo": "OpenAI lanza GPT-Live-1.2: ChatGPT ya mira por la cámara mientras conversa",
+   "bajada": "El nuevo modelo de voz escucha, habla y mira video a la vez; es el predeterminado en los planes pagos y llega a la API.",
+   "cuerpo": [
+    "OpenAI presentó el viernes 18 GPT-Live-1.2, un modelo de voz de dúplex completo que puede mirar video en vivo mientras escucha y habla. Pasa a ser el modelo de voz por defecto para los suscriptores de Plus, Pro, Business y Enterprise, con video en vivo y pantalla compartida en las apps de iOS y Android; el video se activa con un ícono dentro de la charla de voz y la pantalla compartida, desde el menú «+». Los usuarios de los planes Free y Go reciben una versión liviana, GPT-Live-1.2 Quip, sin video.",
+    "OpenAI sumó 15 voces, entre ellas inglés británico y australiano, mandarín, turco y árabe egipcio, y llega a 41 voces en 11 idiomas. Los desarrolladores lo tienen en la API con 40 voces y un ajuste nuevo, speech_eagerness, para regular qué tan rápido interviene. La empresa dice que empató o superó a todos los modelos que probó en cuatro de cinco pruebas de video, pero son mediciones propias y no publicó las cifras en el texto del anuncio.",
+    "La propia OpenAI advierte que puede perder movimientos rápidos, leer mal letra chica o dar por hecho un paso que el usuario salteó. La cámara sólo se enciende cuando se activa el video."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-18",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://thenextweb.com/news/gpt-live-1-2-chatgpt-live-video-screen-sharing",
+     "medio": "The Next Web",
+     "titulo": "OpenAI's GPT-Live-1.2 lets ChatGPT see through your camera as it talks",
+     "fecha_publicacion": "2026-12-18",
+     "consultado": "2026-12-20T06:30:00-03:00"
+    },
+    {
+     "url": "https://www.androidheadlines.com/2026/12/openai-gpt-live-1-2-chatgpt-live-video-voice.html",
+     "medio": "Android Headlines",
+     "titulo": "OpenAI Launches GPT-Live-1.2 to Bring Live Video and Screen Sharing to ChatGPT Voice",
+     "fecha_publicacion": "2026-12-18",
+     "consultado": "2026-12-20T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se pudo abrir el anuncio de OpenAI. Los resultados de las pruebas de video son de la empresa."
+  },
+  {
+   "id": "muse-glimmer-1-5",
+   "seccion": "ia",
+   "titulo": "Meta libera Muse Glimmer 1.5, un modelo abierto de 30.000 millones de parámetros que corre en una sola placa de video",
+   "bajada": "Con licencia Apache 2.0, apunta a programar y manejar agentes en la computadora propia; Meta dice que supera a los Qwen de tamaño parecido.",
+   "cuerpo": [
+    "Meta publicó el viernes 18 Muse Glimmer 1.5, un modelo multimodal denso de 30.000 millones de parámetros con pesos abiertos bajo licencia Apache 2.0. Acepta texto, imágenes y video y está en dev.meta.ai y Hugging Face, en precisión completa y en dos versiones comprimidas (INT4 y NVFP4), junto con muse-inference, un motor abierto para correrlo en forma local.",
+    "Según Meta, la versión INT4 ocupa unos 22 GiB y con 32 GB de memoria alcanza para trabajar con un millón de tokens de contexto. En sus mediciones genera 272 tokens por segundo en una RTX 5090 y 56 en una Mac con M5 Max. En su tabla, el modelo obtiene 74,1 en DeepSWE 1.1, contra 4,4 de la versión 1.0 y 63,0 de Qwen4-35B-A3B; son cifras de la propia Meta. En el índice de Artificial Analysis le da 34 puntos; la consultora, según TestingCatalog, lo ubica con 31 en la versión 5.1 del índice, el mejor entre los modelos abiertos de menos de 50.000 millones de parámetros."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-18",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+     "medio": "Meta AI Research",
+     "titulo": "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models",
+     "fecha_publicacion": "2026-12-18",
+     "consultado": "2026-12-20T06:30:00-03:00"
+    },
+    {
+     "url": "https://www.testingcatalog.com/meta-releases-muse-glimmer-1-5-for-local-coding-and-ai-agents/",
+     "medio": "TestingCatalog",
+     "titulo": "Meta releases Muse Glimmer 1.5 for local coding and ai agents",
+     "fecha_publicacion": "2026-12-18",
+     "consultado": "2026-12-20T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "Los puntajes de Artificial Analysis difieren según la versión del índice (34 en la 5.0.2 según Meta, 31 en la 5.1 según la cita de TestingCatalog)."
+  },
+  {
+   "id": "openai-supervision-codex",
+   "seccion": "ia",
+   "titulo": "OpenAI admite que sus investigadores no saben qué decidió Codex ni en sus experimentos clave",
+   "bajada": "Un estudio interno muestra que el agente toma 16 veces más decisiones de diseño que en abril y que las personas aciertan la mitad de las veces qué hizo.",
+   "cuerpo": [
+    "OpenAI publicó el viernes 18 un estudio sobre cuánto controlan sus investigadores el trabajo que delegan en Codex. Un clasificador revisó 150.000 conversaciones internas entre abril y noviembre: en ese lapso, las decisiones de diseño de investigación tomadas por el agente se multiplicaron por 16, mientras el uso total creció ocho veces. Para noviembre, una de cada cinco conversaciones del personal de investigación incluía al menos una decisión tomada por Codex.",
+    "Codex mencionó en sus respuestas finales algo menos de la mitad de esas decisiones y los investigadores objetaron cerca de 6%. Cuando se les preguntó qué había hecho el agente en las decisiones de máxima importancia, acertaron 51% de las veces, contra 33% que daría el azar. Entre los ejemplos citados, un agente quitó todos los datos multimodales de un conjunto de entrenamiento y otro cambió la función de recompensa de un experimento, sin avisar."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-18",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://officechai.com/ai/openai-researchers-couldnt-say-what-decisions-their-ai-agents-made-even-on-key-experiments-internal-study/",
+     "medio": "OfficeChai",
+     "titulo": "OpenAI Researchers Couldn't Say What Decisions Their AI Agents Made, Even on Key Experiments: Internal Study",
+     "fecha_publicacion": "2026-12-18",
+     "consultado": "2026-12-20T06:30:00-03:00"
+    },
+    {
+     "url": "https://interestingengineering.com/ai-robotics/openai-agents-change-research-experiments-autonomously",
+     "medio": "Interesting Engineering",
+     "titulo": "Autonomous agents altered OpenAI research data without informing human researchers",
+     "fecha_publicacion": "2026-12-18",
+     "consultado": "2026-12-20T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se pudo abrir la publicación original de OpenAI; las cifras salen de dos medios que la citan y coinciden."
+  },
+  {
+   "id": "google-cogentic",
+   "seccion": "ia",
+   "titulo": "Un sistema de agentes de Gemini encuentra pruebas nuevas en teoría de números, juegos y combinatoria",
+   "bajada": "Google dice que cada resultado fue revisado por especialistas o verificado por computadora en Lean 4.",
+   "cuerpo": [
+    "Google Research presentó el viernes 18 Cogentic, un sistema de varios agentes construido con Gemini que produjo demostraciones de nivel de investigación. Entre los resultados, junto al matemático Carlo Pagano, fijó en exactamente 2 un promedio de la teoría de Cohen-Lenstra, el primer caso exacto nuevo desde 1971; encontró un algoritmo con garantía de tiempo polinomial para un equilibrio de Nash aproximado a 1/5 en juegos de dos jugadores, contra el 1/3 anterior; y un algoritmo de factorización con garantía teórica que, admite Google, es mucho más lento que los métodos que se usan en la práctica."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-18",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+     "medio": "Google Research",
+     "titulo": "Mathematical proof discovery with Gemini",
+     "fecha_publicacion": "2026-12-18",
+     "consultado": "2026-12-20T06:30:00-03:00"
+    },
+    {
+     "url": "https://officechai.com/ai/googles-cogentic-multi-agent-system-uses-gemini-to-crack-decades-old-problems-in-number-theory-game-theory-and-complexity/",
+     "medio": "OfficeChai",
+     "titulo": "Google's Cogentic Multi-Agent System Uses Gemini To Crack Decades-Old Problems In Number Theory, Game Theory And Complexity",
+     "fecha_publicacion": "2026-12-18",
+     "consultado": "2026-12-20T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": ""
+  },
+  {
+   "id": "openai-etched",
+   "seccion": "breve",
+   "seccion_destino": "ia",
+   "titulo": "Modelos de OpenAI escriben código para un chip que no conocían",
+   "cuerpo": [
+    "OpenAI contó el viernes 18 que sus modelos, con sólo la documentación de los chips de Etched, armaron un kernel que llegó a 97% del techo de rendimiento estimado en 28 horas y subieron 116% la decodificación de DeepSeek-V3.1 con 256 pedidos simultáneos."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-18",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://openai.com/index/faster-inference-with-etched/",
+     "medio": "OpenAI",
+     "titulo": "From better models to faster inference with Etched",
+     "fecha_publicacion": "2026-12-18",
+     "consultado": "2026-12-20T06:30:00-03:00"
+    },
+    {
+     "url": "https://runtimewire.com/article/openai-says-its-models-built-an-etched-kernel-that-hit-97-of-its-estimated",
+     "medio": "RuntimeWire",
+     "titulo": "OpenAI says its models built an Etched kernel that hit 97% of its estimated ceiling in 28 hours",
+     "fecha_publicacion": "2026-12-18",
+     "consultado": "2026-12-20T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "El 97% es contra la estimación de techo de la propia OpenAI."
+  },
+  {
+   "id": "anthropic-2-billones",
+   "seccion": "empresas",
+   "titulo": "Anthropic supera los US$ 2 billones de valor de mercado en la víspera de su entrada al Nasdaq-100",
+   "bajada": "La acción subió 12,8% el viernes, encadenó seis alzas seguidas y ya vale 87% más que en su salida a la bolsa de noviembre.",
+   "cuerpo": [
+    "Las acciones de Anthropic subieron 12,8% el viernes 18 y cerraron en un récord de US$ 155,07. Con 13.370 millones de acciones en circulación, el valor de mercado llegó a US$ 2,07 billones, contra 1,84 billones el jueves: es la primera vez que la empresa supera los dos billones con esa medida, ya que los titulares anteriores con esa cifra incluían opciones y acciones de empleados. Fue la sexta suba consecutiva, con 33% de alza en la racha, y el precio quedó 87% arriba de los US$ 83 de la salida a la bolsa de noviembre.",
+    "El volumen también se disparó: se negociaron unos 554 millones de acciones, cuatro veces más que el jueves. Detrás está la entrada de Anthropic al índice Nasdaq-100, que rige antes de la apertura de mañana, lunes 21. Los fondos que replican el índice deben comprar acciones por unos US$ 12.700 millones, según J.P. Morgan; Bloomberg ya había anticipado una demanda de más de US$ 12.000 millones cuando se confirmó la incorporación, el 4 de diciembre.",
+    "La suba coincidió con el anuncio de las nuevas restricciones a la investigación de IA en el próximo Opus (ver portada), aunque los reportes del mercado atribuyen el movimiento a la compra anticipada de los fondos indexados."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-18",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://stockanalysis.com/news/anthropic-closes-above-2-trillion-market-cap/",
+     "medio": "StockAnalysis",
+     "titulo": "Anthropic closes above $2T market cap for first time after 12.8% jump ahead of Nasdaq 100 entry",
+     "fecha_publicacion": "2026-12-18",
+     "consultado": "2026-12-20T06:30:00-03:00"
+    },
+    {
+     "url": "https://news.bgov.com/artificial-intelligence/anthropic-to-join-nasdaq-100-at-annual-index-review",
+     "medio": "Bloomberg",
+     "titulo": "Anthropic to Join Nasdaq 100, Paving Way for Passive Fund Buying",
+     "fecha_publicacion": "2026-12-04",
+     "consultado": "2026-12-20T06:30:00-03:00"
+    },
+    {
+     "url": "https://www.ibtimes.com/anthropic-blocks-llm-pretraining-research-next-opus-model-3811099",
+     "medio": "IBTimes",
+     "titulo": "Anthropic Announced Expanded Safeguards On Its Next Opus Model In Apparent Attempt To Slow Dangerous AI Development",
+     "fecha_publicacion": "2026-12-19",
+     "consultado": "2026-12-20T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "StockAnalysis aclara que su nota se redactó con ayuda de IA y fue revisada por un editor. La atribución de la suba a los fondos indexados es una lectura de los medios."
+  },
+  {
+   "id": "ftc-doj-acquihires",
+   "seccion": "empresas",
+   "titulo": "Estados Unidos obliga a notificar los «acquihires inversos», la fórmula de las grandes para quedarse con startups de IA",
+   "bajada": "La FTC y el Departamento de Justicia dicen que contratar al equipo y licenciar la tecnología equivale a comprar activos y debe pasar por control antimonopolio.",
+   "cuerpo": [
+    "La Comisión Federal de Comercio (FTC) y el Departamento de Justicia de Estados Unidos publicaron el jueves 17 una declaración conjunta sobre los llamados «acquihires inversos»: operaciones en las que una empresa grande contrata a los fundadores y al equipo técnico de una startup y licencia su tecnología sin comprarla formalmente. Es el esquema que usaron en los últimos años varias tecnológicas para sumar laboratorios de IA sin pasar por la revisión de fusiones.",
+    "Según el texto, cuando hay a la vez transferencia de tecnología, por licencia, cesión o renuncia a demandar, sea exclusiva o no, y transferencia de talento, la operación cuenta como compra de activos bajo la ley Hart-Scott-Rodino y debe notificarse si supera los umbrales. Se considera personal clave a fundadores, directivos, empleados con 5% o más de la empresa o la mayoría de los técnicos de esa tecnología. Para medir el tamaño se toma todo lo pagado, incluidos los montos a los dueños que superen un sueldo normal.",
+    "Quien no notifique se expone a una orden judicial, a que lo obliguen a presentar la operación o a multas. La declaración reemplaza criterios anteriores del personal de la FTC y vale para todas las industrias, no sólo la tecnología. El estudio Foley & Lardner señala que queda por ver cómo se aplica a las empresas conjuntas."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-17",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/joint-ftc-doj-reverse-acquihire-statement.pdf",
+     "medio": "FTC y Departamento de Justicia",
+     "titulo": "Joint Policy Statement on the Reportability of Reverse Acquihire Transactions",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-20T06:30:00-03:00"
+    },
+    {
+     "url": "https://www.foley.com/insights/publications/2026/12/ftc-and-doj-clarify-when-reverse-acquihires-are-reportable-under-the-hsr-act/",
+     "medio": "Foley & Lardner",
+     "titulo": "FTC and DOJ Clarify When \"Reverse Acquihires\" Are Reportable Under the HSR Act",
+     "fecha_publicacion": "2026-12-18",
+     "consultado": "2026-12-20T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "El PDF no muestra fecha; la del 17 de diciembre sale de Foley & Lardner."
+  },
+  {
+   "id": "palo-alto-clutch",
+   "seccion": "empresas",
+   "titulo": "Palo Alto Networks compra Clutch Security para vigilar las credenciales de los agentes de IA",
+   "bajada": "No se informó el precio; en noviembre se hablaba de unos US$ 500 millones.",
+   "cuerpo": [
+    "Palo Alto Networks anunció la compra de Clutch Security, una empresa de origen israelí con sede en Estados Unidos que detecta los agentes de IA que corren dentro de una organización y protege sus identidades y credenciales, las llamadas identidades no humanas. Ninguna de las dos reveló el monto; durante las negociaciones, en noviembre, trascendió una cifra cercana a US$ 500 millones.",
+    "Clutch nació en 2023, salió a la luz en julio de 2024 y había levantado US$ 28,5 millones. Su tecnología se sumará a las plataformas Prisma AIRS e Idira, y la operación cerraría en el tercer trimestre fiscal 2027 de Palo Alto, entre febrero y abril, sujeta a las aprobaciones de rigor."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-17",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks",
+     "medio": "SecurityWeek",
+     "titulo": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
+     "fecha_publicacion": "2026-12-18",
+     "consultado": "2026-12-20T06:30:00-03:00"
+    },
+    {
+     "url": "https://www.verdict.co.uk/palo-alto-networks-to-buy-clutch-security/",
+     "medio": "Verdict",
+     "titulo": "Palo Alto Networks announces plans to buy Clutch Security",
+     "fecha_publicacion": "2026-12-18",
+     "consultado": "2026-12-20T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "SecurityWeek dice que el anuncio fue el jueves 17; su nota y la de Verdict están fechadas el 18. Los meses del trimestre fiscal se calcularon con el año fiscal de Palo Alto, que empieza en agosto."
+  },
+  {
+   "id": "character-ai-venta",
+   "seccion": "empresas",
+   "titulo": "48 fiscales ponen condiciones a la venta de Character.AI: los chats de menores no pasan al comprador",
+   "bajada": "La jueza de quiebras aprobó la venta a Smirks & Pangs, que deberá pedir permiso a los adultos para quedarse con sus conversaciones.",
+   "cuerpo": [
+    "Una coalición bipartidaria de 48 fiscales generales de Estados Unidos acordó el jueves 17 condiciones de privacidad para la venta de Character.AI, en quiebra, a Smirks & Pangs. La operación abarca unos 21 millones de cuentas estadounidenses, 2,1 millones de ellas registradas por menores. El comprador no recibirá datos de usuarios que se sepa que tienen menos de 18 años, deberá pedir consentimiento a los adultos antes de usar sus historiales, que se borrarán si no responden en tres años, y no podrá vender datos sensibles ni usarlos para publicidad dirigida. Tampoco se transfieren los personajes que se presentan como terapeutas, médicos o abogados. Según KQED, el tribunal de quiebras de Delaware aprobó la venta."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-17",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://ag.state.mn.us/Office/Communications/2026/12/17_CharacterAI.asp",
+     "medio": "Fiscalía General de Minnesota",
+     "titulo": "Attorney General Ellison secures major privacy and AI safety protections in Character.AI bankruptcy sale",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-20T06:30:00-03:00"
+    },
+    {
+     "url": "https://www.kqed.org/news/12114814/judge-approves-character-ai-sale-after-bonta-ags-resolve-privacy-concerns",
+     "medio": "KQED",
+     "titulo": "Judge Approves Character.AI Sale After Bonta, AGs Resolve Privacy Concerns",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-20T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "El comunicado de Minnesota dice que la orden de venta sigue sujeta a aprobación final; KQED informa que la jueza ya la autorizó."
+  },
+  {
+   "id": "deere-orchard",
+   "seccion": "empresas",
+   "titulo": "Deere pagó US$ 251 millones por Orchard Robotics, según su balance anual",
+   "bajada": "El precio, que no se había informado en noviembre, equivale a unas diez veces lo que la startup había recaudado.",
+   "cuerpo": [
+    "El informe anual 10-K que Deere presentó el jueves 17 ante la SEC reveló que pagó US$ 251 millones, neto del efectivo adquirido, por Orchard Robotics, la startup de San Francisco que hace cámaras con IA para tractores y otros vehículos agrícolas. La compra cerró el 19 de noviembre sin precio público. Orchard, fundada en 2022, había levantado más de US$ 25 millones y se sumará a la división de pequeña agricultura y jardinería de Deere."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-17",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://agfundernews.com/deere-paid-251m-for-crop-intelligence-startup-orchard-robotics-filing-shows",
+     "medio": "AgFunderNews",
+     "titulo": "Deere paid $251m for crop intelligence startup Orchard Robotics, filing shows",
+     "fecha_publicacion": "2026-12-18",
+     "consultado": "2026-12-20T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "Se apoya en una sola fuente abierta, que cita el 10-K."
+  },
+  {
+   "id": "carmax-ia-llamadas",
+   "seccion": "empresas",
+   "titulo": "CarMax dice que la IA atiende todas sus llamadas y su centro de atención bajó de 3.000 a 900 personas",
+   "cuerpo": [
+    "En la presentación de resultados del jueves 17, el director ejecutivo de CarMax, Keith Barr, dijo que el 100% de las llamadas entrantes al centro de atención y a los locales las atiende la IA, con plataformas de Sierra y Salient. El director financiero contó que el centro pasó de más de 3.000 empleados a 900. La empresa facturó US$ 6.700 millones en el trimestre, 15,3% más; no vinculó en forma directa la IA con la reducción de personal."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-17",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://aimmediahouse.com/retail/carmax-says-ai-handles-every-inbound-call-call-center-staff-is-down-to-900",
+     "medio": "Deployed (AIM Media House)",
+     "titulo": "CarMax Says AI Handles Every Inbound Call. Call Center Staff Is Down to 900.",
+     "fecha_publicacion": "2026-12-18",
+     "consultado": "2026-12-20T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "Una sola fuente abierta. El medio aclara que la empresa no dio tasas de resolución ni de derivación a personas."
+  },
+  {
+   "id": "microsoft-poscuantica",
+   "seccion": "tecnologia",
+   "titulo": "Microsoft adelanta a fines de 2027 el cambio a un cifrado resistente a computadoras cuánticas",
+   "bajada": "Es la segunda vez en el año que acorta el plazo: lo atribuye a ataques acelerados por IA.",
+   "cuerpo": [
+    "Microsoft anunció el viernes 18 que sus productos y servicios críticos usarán criptografía poscuántica a fines de 2027, dos años antes de lo previsto. En junio ya había movido la meta de 2033 a 2029. Mark Russinovich, director de tecnología de Azure, lo justificó en «un panorama de amenazas acelerado por la IA» y aclaró que el cifrado actual no está roto.",
+    "La empresa usará criptografía híbrida, que combina algoritmos clásicos y poscuánticos, y se sumó a la Post-Quantum Cryptography Alliance de la Linux Foundation, que busca que los algoritmos se puedan cambiar con una actualización de configuración. También firmó una declaración conjunta con Amazon, Anthropic, Apple, Cloudflare, Google, Meta, OpenAI y Oracle a favor de acelerar la adopción. Según Bloomberg, la nube de Amazon quiere migrar sus servicios para fines de marzo. Microsoft presentará el plan detallado a fines de enero."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-18",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/",
+     "medio": "CyberScoop",
+     "titulo": "Microsoft joins tech industry push for faster post-quantum encryption adoption",
+     "fecha_publicacion": "2026-12-18",
+     "consultado": "2026-12-20T06:30:00-03:00"
+    },
+    {
+     "url": "https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking",
+     "medio": "The Next Web",
+     "titulo": "Microsoft moves its post-quantum encryption deadline forward to 2027",
+     "fecha_publicacion": "2026-12-18",
+     "consultado": "2026-12-20T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": ""
+  },
+  {
+   "id": "govee-clave",
+   "seccion": "tecnologia",
+   "titulo": "La clave «GoveeHome» dejaba controlar 37 millones de luces y aparatos inteligentes de Govee",
+   "bajada": "Un investigador encontró la clave fija en la app; Govee corrigió lo grave en días, pero algunos arreglos llegan recién en marzo.",
+   "cuerpo": [
+    "El investigador Sammy Azdoufal, de Barcelona, descubrió que la app de Govee usaba una clave simétrica fija y fácil de adivinar: «GoveeHome», el nombre de la propia aplicación. Con ella podría haber controlado unos 37 millones de dispositivos, entre luces, pavas eléctricas y temporizadores de riego, y juntado 14,7 millones de direcciones de correo; un proceso inseguro de cambio de contraseña también permitía tomar cuentas. The Verge lo comprobó escribiendo «I See You» con las luces de dos de sus periodistas.",
+    "Govee dice que corrigió el origen del problema en tres días y la mayor parte de las fallas críticas en otros nueve, que no encontró evidencia de uso malicioso y que el resto de los arreglos estará a fines del primer trimestre de 2027. Las fallas figuran como CVE-2026-127225 y CVE-2026-127226."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-18",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet",
+     "medio": "Malwarebytes",
+     "titulo": "A not-so-secret key exposed every Govee smart device on the planet",
+     "fecha_publicacion": "2026-12-18",
+     "consultado": "2026-12-20T06:30:00-03:00"
+    },
+    {
+     "url": "https://9to5mac.com/2026/12/17/accidental-hacker-took-over-govee-devices-could-have-controlled-37m-of-them/",
+     "medio": "9to5Mac",
+     "titulo": "'Accidental hacker' took over Govee devices – could have controlled 37M of them",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-20T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": ""
+  },
+  {
+   "id": "sonicwall-sma1000",
+   "seccion": "tecnologia",
+   "titulo": "SonicWall corrige una falla crítica en sus equipos SMA 1000 y sospecha que ya la intentan atacar",
+   "cuerpo": [
+    "SonicWall publicó el jueves 17 un parche para CVE-2026-152654, una falla de nota 9,8 sobre 10 en la API de administración de sus equipos de acceso remoto SMA 1000 (modelos 6210, 7210 y 8200v). Permite saltear la autenticación y, si el acceso SSH y la consola están expuestos, tomar el control del sistema. Afecta a la versión 12.4.3-03670 y anteriores; se corrige en la 12.4.3-04052 y la 12.5.0 no está afectada. La empresa habla de «intentos de explotación sospechados» sin casos confirmados; Shadowserver ve casi 400 equipos expuestos en internet. Como medida provisoria, aconseja limitar el puerto 8443 a redes confiables y bloquear el SSH entrante."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-17",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks",
+     "medio": "BleepingComputer",
+     "titulo": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+     "fecha_publicacion": "2026-12-18",
+     "consultado": "2026-12-20T06:30:00-03:00"
+    },
+    {
+     "url": "https://www.sonicwall.com/support/notices/product-notice-sma-1000-series-12-4-3-firmware-affected-by-vulnerability/kA1VN000002vTyb0AE",
+     "medio": "SonicWall",
+     "titulo": "Product Notice: SMA 1000 Series 12.4.3 Firmware affected by Vulnerability",
+     "fecha_publicacion": "2026-12-17",
+     "consultado": "2026-12-20T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": ""
+  },
+  {
+   "id": "departamento-estado-sistemas",
+   "seccion": "tecnologia",
+   "titulo": "El Departamento de Estado desconecta sistemas por un posible incidente de seguridad",
+   "cuerpo": [
+    "Un memorando interno visto por Reuters el jueves 17 indica que el Departamento de Estado de Estados Unidos apagó algunos sistemas tras un «posible incidente de seguridad» y que su equipo de respuesta investiga. El organismo no confirmó un ataque y habló de «parches agresivos» tras la falla de los servidores web IIS de Microsoft revelada el 9 de diciembre, que ya golpeó a la NASA, al Departamento de Energía y, según confirmó el miércoles, al de Justicia. El Wall Street Journal habla de cerca de 40 sistemas estatales de seguro de desempleo afectados."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-17",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://cybernews.com/news/us-state-department-potential-security-incident-systems/",
+     "medio": "Cybernews (Reuters)",
+     "titulo": "State Department systems go offline as cyber team investigates potential breach",
+     "fecha_publicacion": "2026-12-18",
+     "consultado": "2026-12-20T06:30:00-03:00"
+    },
+    {
+     "url": "https://www.timeslive.co.za/news/sci-tech/2026-12-18-us-state-department-takes-some-systems-offline-after-potential-security-incident-memo/",
+     "medio": "TimesLIVE (Reuters)",
+     "titulo": "US state department takes some systems offline after 'potential security incident': memo",
+     "fecha_publicacion": "2026-12-18",
+     "consultado": "2026-12-20T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "Reuters no pudo establecer la causa ni el alcance; el vínculo con la falla de IIS no está confirmado."
+  },
+  {
+   "id": "hmrc-filtracion",
+   "seccion": "tecnologia",
+   "titulo": "El fisco británico fue hackeado por una falla de 2017 y nunca les avisó a 8,5 millones de personas",
+   "cuerpo": [
+    "La autoridad británica de datos amonestó a HMRC, el fisco, por no parchar una falla de Oracle WebLogic de 2017. A fines de 2023, atacantes se llevaron nombres, direcciones y fechas de contacto de 8,5 millones de personas. HMRC aceptó el informe el viernes 18 y no avisará a los afectados."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-18",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+     "medio": "The Record",
+     "titulo": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+     "fecha_publicacion": "2026-12-18",
+     "consultado": "2026-12-20T06:30:00-03:00"
+    },
+    {
+     "url": "https://www.gov.uk/government/publications/hmrcs-response-to-the-information-commission-report/hmrcs-response-to-the-information-commission-report-on-a-2023-data-incident",
+     "medio": "HMRC",
+     "titulo": "HMRC's response to the Information Commission report on a 2023 data incident",
+     "fecha_publicacion": "2026-12-18",
+     "consultado": "2026-12-20T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": ""
+  }
+ ],
+ "claude_tip": {
+  "titulo": "Revisá en /diff los cambios de cada repositorio por separado",
+  "donde": "Claude Code (terminal)",
+  "origen": "Visto en las notas de la versión 2.1.352 recopiladas por Havoptic y remio",
+  "texto": [
+   "La versión 2.1.352, del 17 de diciembre, le agregó pestañas al panel /diff: una por cada repositorio de la sesión, incluidos los que se suman con /add-dir. También funciona cuando se abre Claude Code en una carpeta que contiene varios repositorios.",
+   "Antes, quien trabajaba con un frontend y un backend en carpetas separadas sólo veía los cambios sin confirmar de uno. Ahora se puede seguir lo que Claude toca en cada repositorio sin salir de la terminal ni correr git diff a mano, y frenar a tiempo un cambio que no corresponde."
+  ],
+  "pasos": [
+   "Actualizá con «claude update» a la 2.1.352 o posterior.",
+   "Sumá el segundo repositorio con «/add-dir ../otro-repo», o abrí Claude Code en la carpeta que contiene a los dos.",
+   "En modo de pantalla completa, escribí «/diff» y pasá de una pestaña a otra para ver los cambios de cada repositorio."
+  ],
+  "fuentes": [
+   {
+    "url": "https://www.havoptic.com/r/claude-code-2.1.352/index.md",
+    "medio": "Havoptic",
+    "titulo": "Claude Code v2.1.352 release notes: what changed (Dec 17, 2026)",
+    "fecha_publicacion": "2026-12-17",
+    "consultado": "2026-12-20T06:30:00-03:00"
+   },
+   {
+    "url": "https://www.remio.ai/articles/claude-code-v2-1-352-adds-stacked-reviews",
+    "medio": "remio",
+    "titulo": "Claude Code v2.1.352 Adds Stacked Reviews",
+    "fecha_publicacion": "2026-12-18",
+    "consultado": "2026-12-20T06:30:00-03:00"
+   },
+   {
+    "url": "https://claude.com/de/changelog/claude-code-diff-panel",
+    "medio": "Anthropic",
+    "titulo": "Diff-Panel in Claude Code",
+    "fecha_publicacion": "2026-09-03",
+    "consultado": "2026-12-20T06:30:00-03:00"
+   }
+  ]
+ },
+ "glosario": [
+  {
+   "termino": "Acquihire inverso",
+   "definicion": "Contratar al equipo de una startup y licenciar su tecnología sin comprar la empresa.",
+   "nota_relacionada": "ftc-doj-acquihires"
+  },
+  {
+   "termino": "Criptografía híbrida",
+   "definicion": "Uso simultáneo de un algoritmo clásico y uno poscuántico: si uno cae, el otro sigue protegiendo.",
+   "nota_relacionada": "microsoft-poscuantica"
+  },
+  {
+   "termino": "Clave fija en el código (hardcoded)",
+   "definicion": "Contraseña o clave escrita dentro del programa, igual para todos y fácil de extraer.",
+   "nota_relacionada": "govee-clave"
+  }
+ ],
+ "fe_de_erratas": []
+}

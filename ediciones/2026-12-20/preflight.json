@@ -1,0 +1,106 @@
+{
+  "generado": "2026-12-20T09:02:20.694Z",
+  "edicion": {
+    "numero": 54,
+    "fecha": "2026-12-20",
+    "cierre": "2026-12-20T05:44:00-03:00",
+    "lugar": "Villa Urquiza, Buenos Aires",
+    "papel": "A4"
+  },
+  "ok": true,
+  "pasos": {
+    "esquema": {
+      "ok": true,
+      "errores": []
+    },
+    "contenido": {
+      "ok": true,
+      "errores": [],
+      "avisos": []
+    },
+    "ajuste": {
+      "cuerpos": [
+        8.5,
+        9,
+        8.75,
+        8.5
+      ],
+      "iteraciones": 4
+    },
+    "geometria": {
+      "paginas": 4,
+      "errores": [],
+      "avisos": []
+    },
+    "densidad": [
+      {
+        "pagina": 1,
+        "ocupacion": 0.839,
+        "mayor_rectangulo_vacio": 0.042,
+        "hueco_mm": {
+          "x": 129,
+          "y": 219,
+          "ancho": 57,
+          "alto": 38
+        },
+        "ok": true
+      },
+      {
+        "pagina": 2,
+        "ocupacion": 0.934,
+        "mayor_rectangulo_vacio": 0.015,
+        "hueco_mm": {
+          "x": 24,
+          "y": 19,
+          "ancho": 162,
+          "alto": 5
+        },
+        "ok": true
+      },
+      {
+        "pagina": 3,
+        "ocupacion": 0.913,
+        "mayor_rectangulo_vacio": 0.032,
+        "hueco_mm": {
+          "x": 129,
+          "y": 243,
+          "ancho": 57,
+          "alto": 29
+        },
+        "ok": true
+      },
+      {
+        "pagina": 4,
+        "ocupacion": 0.881,
+        "mayor_rectangulo_vacio": 0.052,
+        "hueco_mm": {
+          "x": 62,
+          "y": 229,
+          "ancho": 62,
+          "alto": 43
+        },
+        "ok": true
+      }
+    ],
+    "paginas": {
+      "esperadas": 4,
+      "renderizadas": 4,
+      "en_rango": true
+    },
+    "revision_visual": {
+      "estado": "aprobada",
+      "hallazgos": [
+        "Primera pasada (HTML): la portada desbordaba la principal y la agenda pisaba las llamadas; en la página 4 la última nota desbordaba la columna y la columna de datos se pasaba 31 px."
+      ],
+      "correcciones": [
+        "Principal acortada a 364 palabras y agenda de 6 a 4 fechas.",
+        "Página 4: salió la nota de Perplexity for Engineering, se acortó la de HMRC, se resumieron los textos de clima y el glosario quedó en tres términos.",
+        "Revisión de los cuatro PNG finales: sin superposiciones, sin texto cortado, títulos pegados a su texto, tablas alineadas, iconos visibles, pie y número de página presentes."
+      ]
+    },
+    "texto_pdf": {
+      "estado": "no_implementado"
+    }
+  },
+  "pdf": "/home/claude/midiario/ediciones/2026-12-20/De-Villa-Urquiza-al-Mundo-N54-2026-12-20.pdf"
+}

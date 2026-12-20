@@ -1,0 +1,168 @@
+{
+  "numero": 54,
+  "fecha": "2026-12-20",
+  "cierre": "2026-12-20T05:44:00-03:00",
+  "temas": [
+    {
+      "seccion": "principal",
+      "titulo": "Anthropic bloqueará en su próximo Opus la ayuda para investigar el preentrenamiento de modelos de lenguaje",
+      "urls": [
+        "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "https://www.ibtimes.com/anthropic-blocks-llm-pretraining-research-next-opus-model-3811099"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "OpenAI lanza GPT-Live-1.2: ChatGPT ya mira por la cámara mientras conversa",
+      "urls": [
+        "https://thenextweb.com/news/gpt-live-1-2-chatgpt-live-video-screen-sharing",
+        "https://www.androidheadlines.com/2026/12/openai-gpt-live-1-2-chatgpt-live-video-voice.html"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Meta libera Muse Glimmer 1.5, un modelo abierto de 30.000 millones de parámetros que corre en una sola placa de video",
+      "urls": [
+        "https://research.meta.ai/blog/muse-glimmer-1-5",
+        "https://www.testingcatalog.com/meta-releases-muse-glimmer-1-5-for-local-coding-and-ai-agents/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "OpenAI admite que sus investigadores no saben qué decidió Codex ni en sus experimentos clave",
+      "urls": [
+        "https://officechai.com/ai/openai-researchers-couldnt-say-what-decisions-their-ai-agents-made-even-on-key-experiments-internal-study/",
+        "https://interestingengineering.com/ai-robotics/openai-agents-change-research-experiments-autonomously"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Un sistema de agentes de Gemini encuentra pruebas nuevas en teoría de números, juegos y combinatoria",
+      "urls": [
+        "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+        "https://officechai.com/ai/googles-cogentic-multi-agent-system-uses-gemini-to-crack-decades-old-problems-in-number-theory-game-theory-and-complexity/"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "Modelos de OpenAI escriben código para un chip que no conocían",
+      "urls": [
+        "https://openai.com/index/faster-inference-with-etched/",
+        "https://runtimewire.com/article/openai-says-its-models-built-an-etched-kernel-that-hit-97-of-its-estimated"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Anthropic supera los US$ 2 billones de valor de mercado en la víspera de su entrada al Nasdaq-100",
+      "urls": [
+        "https://stockanalysis.com/news/anthropic-closes-above-2-trillion-market-cap/",
+        "https://news.bgov.com/artificial-intelligence/anthropic-to-join-nasdaq-100-at-annual-index-review",
+        "https://www.ibtimes.com/anthropic-blocks-llm-pretraining-research-next-opus-model-3811099"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Estados Unidos obliga a notificar los «acquihires inversos», la fórmula de las grandes para quedarse con startups de IA",
+      "urls": [
+        "https://www.ftc.gov/system/files/ftc_gov/pdf/joint-ftc-doj-reverse-acquihire-statement.pdf",
+        "https://www.foley.com/insights/publications/2026/12/ftc-and-doj-clarify-when-reverse-acquihires-are-reportable-under-the-hsr-act/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Palo Alto Networks compra Clutch Security para vigilar las credenciales de los agentes de IA",
+      "urls": [
+        "https://securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks",
+        "https://www.verdict.co.uk/palo-alto-networks-to-buy-clutch-security/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "48 fiscales ponen condiciones a la venta de Character.AI: los chats de menores no pasan al comprador",
+      "urls": [
+        "https://ag.state.mn.us/Office/Communications/2026/12/17_CharacterAI.asp",
+        "https://www.kqed.org/news/12114814/judge-approves-character-ai-sale-after-bonta-ags-resolve-privacy-concerns"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Deere pagó US$ 251 millones por Orchard Robotics, según su balance anual",
+      "urls": [
+        "https://agfundernews.com/deere-paid-251m-for-crop-intelligence-startup-orchard-robotics-filing-shows"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "CarMax dice que la IA atiende todas sus llamadas y su centro de atención bajó de 3.000 a 900 personas",
+      "urls": [
+        "https://aimmediahouse.com/retail/carmax-says-ai-handles-every-inbound-call-call-center-staff-is-down-to-900"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Microsoft adelanta a fines de 2027 el cambio a un cifrado resistente a computadoras cuánticas",
+      "urls": [
+        "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/",
+        "https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "La clave «GoveeHome» dejaba controlar 37 millones de luces y aparatos inteligentes de Govee",
+      "urls": [
+        "https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet",
+        "https://9to5mac.com/2026/12/17/accidental-hacker-took-over-govee-devices-could-have-controlled-37m-of-them/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "SonicWall corrige una falla crítica en sus equipos SMA 1000 y sospecha que ya la intentan atacar",
+      "urls": [
+        "https://bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks",
+        "https://www.sonicwall.com/support/notices/product-notice-sma-1000-series-12-4-3-firmware-affected-by-vulnerability/kA1VN000002vTyb0AE"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "El Departamento de Estado desconecta sistemas por un posible incidente de seguridad",
+      "urls": [
+        "https://cybernews.com/news/us-state-department-potential-security-incident-systems/",
+        "https://www.timeslive.co.za/news/sci-tech/2026-12-18-us-state-department-takes-some-systems-offline-after-potential-security-incident-memo/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "El fisco británico fue hackeado por una falla de 2017 y nunca les avisó a 8,5 millones de personas",
+      "urls": [
+        "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+        "https://www.gov.uk/government/publications/hmrcs-response-to-the-information-commission-report/hmrcs-response-to-the-information-commission-report-on-a-2023-data-incident"
+      ]
+    }
+  ],
+  "glosario": [
+    "Acquihire inverso",
+    "Criptografía híbrida",
+    "Clave fija en el código (hardcoded)"
+  ],
+  "claude_tip": {
+    "titulo": "Revisá en /diff los cambios de cada repositorio por separado",
+    "urls": [
+      "https://www.havoptic.com/r/claude-code-2.1.352/index.md",
+      "https://www.remio.ai/articles/claude-code-v2-1-352-adds-stacked-reviews",
+      "https://claude.com/de/changelog/claude-code-diff-panel"
+    ]
+  },
+  "dolar_oficial": {
+    "compra": 1600,
+    "venta": 1650,
+    "fecha": "2026-12-20"
+  },
+  "fuentes_datos": [
+    "SMN vía La Nación (20/12 00:00), El Cronista y La Derecha Diario; MET Norway y el SMN no respondieron",
+    "Ámbito, Noticias Argentinas y El Litoral (cierre del 18/12); DolarApi no respondió"
+  ],
+  "preflight": {
+    "ok": true,
+    "generado": "2026-12-20T09:02:20.694Z"
+  }
+}

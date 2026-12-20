@@ -1,0 +1,20 @@
+{
+  "corte": "2026-12-18T18:00:00.000Z",
+  "dolar": [
+    {
+      "casa": "Oficial (BNA)",
+      "clave": "oficial",
+      "compra": 1600,
+      "venta": 1650,
+      "actualizado": "2026-12-18T18:00:00.000Z"
+    }
+  ],
+  "anterior": {
+    "compra": 1600,
+    "venta": 1650,
+    "fecha": "2026-12-19"
+  },
+  "comentario": "Cotización de cierre del viernes 18 de diciembre: el mercado de cambios abre el lunes 21 a las 10, después del cierre de esta edición.",
+  "fuente": "Ámbito, Noticias Argentinas y El Litoral (cierre del 18/12); DolarApi no respondió",
+  "no_disponible": []
+}
