@@ -1,0 +1,39 @@
+{
+  "lugar": "Villa Urquiza",
+  "corte": "2026-12-21T08:30:00Z",
+  "fuente": "SMN vía Perfil e Infobae (21/12) y Sumario (20/12)",
+  "dias": [
+    {
+      "fecha": "2026-12-21",
+      "codigo_wmo": 95,
+      "max": 33,
+      "min": 23,
+      "prob_precip": 70
+    },
+    {
+      "fecha": "2026-12-22",
+      "codigo_wmo": 63,
+      "max": 31,
+      "min": 21,
+      "prob_precip": 40
+    },
+    {
+      "fecha": "2026-12-23",
+      "codigo_wmo": 2,
+      "max": 29,
+      "min": 23,
+      "prob_precip": 40
+    },
+    {
+      "fecha": "2026-12-24",
+      "codigo_wmo": 1,
+      "max": 30,
+      "min": 22,
+      "prob_precip": 10
+    }
+  ],
+  "previos": [],
+  "cambio_brusco": "Tormentas fuertes esta noche (40 a 70%); martes con chaparrones y desde el miércoles mejora para Nochebuena.",
+  "alertas": "Alerta amarilla por tormentas para la Ciudad, a la noche (SMN vía Infobae).",
+  "no_disponible": []
+}

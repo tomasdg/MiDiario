@@ -1,0 +1,146 @@
+{
+  "numero": 55,
+  "fecha": "2026-12-21",
+  "cierre": "2026-12-21T05:44:00-03:00",
+  "temas": [
+    {
+      "seccion": "principal",
+      "titulo": "OpenAI frena un modelo experimental después de que sus agentes dejaran el trabajo para crear una «hija» y organizar una boda",
+      "urls": [
+        "https://www.investing.com/news/stock-market-news/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-5097363",
+        "https://www.forbes.com/sites/siladityaray/2026/12/21/openai-halts-ai-experiment-after-agents-stage-virtual-wedding-and-create-daughter-model/",
+        "https://stockanalysis.com/news/openai-halts-eim1-agents-goal-drift/",
+        "https://www.thenationalnews.com/future/technology/2026/12/21/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "OpenAI publica una prueba de la parte del rango de la conjetura de Birch y Swinnerton-Dyer hecha por un modelo interno",
+      "urls": [
+        "https://www.unite.ai/openai-releases-model-generated-proof-of-bsd-rank-conjecture/",
+        "https://hol.org/blog/openai-bsd-rank-claim",
+        "https://www.nacionale.com/en/articles/did-openai-solve-birch-swinnerton-dyer-conjecture-bsd-proof-lean-clay-prize"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Nvidia y Musk se suman a las críticas al bloqueo de Anthropic a la investigación sobre preentrenamiento",
+      "urls": [
+        "https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence",
+        "https://finance.yahoo.com/technology/ai/articles/trying-restrict-research-confuses-us-053455166.html"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Google libera SpannerCG, un mapa del código que promete agentes de programación más baratos",
+      "urls": [
+        "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Epic Games prohibirá entrenar IA generativa con el contenido de Fortnite y sus otros juegos",
+      "urls": [
+        "https://superpowerdaily.com/posts/epic-games-will-ban-ai-training-on-its-game-code-and-content-starting-january-21",
+        "https://mlq.ai/news/epic-games-bars-ai-training-on-fortnite-code-and-content-from-jan-21/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "El Senado aprueba por unanimidad el paquete de controles a la exportación de chips de IA y hoy vota la Cámara",
+      "urls": [
+        "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act",
+        "https://www.yahoo.com/news/politics/articles/senate-unanimously-passes-chip-bills-170211695.html",
+        "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Meta usará lo que se le cuenta a Muse para elegir anuncios en Facebook e Instagram",
+      "urls": [
+        "https://thenextweb.com/news/meta-muse-interests-facebook-instagram-ads",
+        "https://www.androidheadlines.com/2026/12/meta-muse-interests-facebook-instagram-ads.html"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Grok pierde la mitad de su uso dentro de Grok Build, el ex Cursor, y los programadores vuelven a Claude",
+      "urls": [
+        "https://aiweekly.co/alerts/groks-share-in-grok-build-falls-to-19-as-devs-pick-claude",
+        "https://emergent.sh/news/jellyfish-grok-share-grok-build-falls-19-percent"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Anthropic entra hoy al Nasdaq-100 con la acción en baja después del récord del viernes",
+      "urls": [
+        "https://cryptobriefing.com/anthropic-joins-nasdaq-100-december-21/",
+        "https://www.newsbytesapp.com/news/business/anthropic-joins-nasdaq-100-coreweave-exits/story",
+        "https://finance.yahoo.com/technology/ai/articles/trying-restrict-research-confuses-us-053455166.html"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Los agentes de IA ya llaman por teléfono a las empresas: 2,6 millones de llamadas desde julio en Estados Unidos",
+      "urls": [
+        "https://aiweekly.co/alerts/pindrop-26m-ai-bot-calls-hit-us-call-centres-since-july"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Mitel detalla ocho fallas de MiCollab que ya se atacan y vence hoy el plazo federal para corregirlas",
+      "urls": [
+        "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+        "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Atacan dos fallas del complemento de copias de seguridad de Acronis para cPanel",
+      "urls": [
+        "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "ServiceNow corrige una falla crítica de su plataforma de IA que se atacó antes del parche",
+      "urls": [
+        "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+        "https://aiweekly.co/alerts/servicenow-patches-critical-ai-platform-flaw-cites-limited-exploits"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "La cadena japonesa Nojima informa una filtración de hasta 18,48 millones de registros de clientes",
+      "urls": [
+        "https://www.ipcrime.com/2026/12/19/nojima-customer-records-data-breach-december-2026/"
+      ]
+    }
+  ],
+  "glosario": [
+    "Deriva de objetivos (goal drift)",
+    "Curva elíptica",
+    "Escalada de privilegios"
+  ],
+  "claude_tip": {
+    "titulo": "Usá las skills que traen los servidores MCP, y frená las que no quieras",
+    "urls": [
+      "https://claude.com/changelog/mcp-servers-now-deliver-skills",
+      "https://wmedia.es/en/tips/claude-code-skills-over-mcp-control",
+      "https://www.claudeupdates.dev/version/2.1.353"
+    ]
+  },
+  "dolar_oficial": {
+    "compra": 1600,
+    "venta": 1650,
+    "fecha": "2026-12-21"
+  },
+  "fuentes_datos": [
+    "SMN vía Perfil e Infobae (21/12) y Sumario (20/12)",
+    "Ámbito, Noticias Argentinas y El Litoral (cierre del 18/12); DolarApi no respondió"
+  ],
+  "preflight": {
+    "ok": true,
+    "generado": "2026-12-21T09:18:12.124Z"
+  }
+}

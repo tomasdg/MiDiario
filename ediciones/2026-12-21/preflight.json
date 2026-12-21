@@ -1,0 +1,110 @@
+{
+  "generado": "2026-12-21T09:18:12.124Z",
+  "edicion": {
+    "numero": 55,
+    "fecha": "2026-12-21",
+    "cierre": "2026-12-21T05:44:00-03:00",
+    "lugar": "Villa Urquiza, Buenos Aires",
+    "papel": "A4"
+  },
+  "ok": true,
+  "pasos": {
+    "esquema": {
+      "ok": true,
+      "errores": []
+    },
+    "contenido": {
+      "ok": true,
+      "errores": [],
+      "avisos": []
+    },
+    "ajuste": {
+      "cuerpos": [
+        8.5,
+        8.75,
+        8.5,
+        8.5
+      ],
+      "iteraciones": 4
+    },
+    "geometria": {
+      "paginas": 4,
+      "errores": [],
+      "avisos": []
+    },
+    "densidad": [
+      {
+        "pagina": 1,
+        "ocupacion": 0.854,
+        "mayor_rectangulo_vacio": 0.032,
+        "hueco_mm": {
+          "x": 129,
+          "y": 229,
+          "ancho": 57,
+          "alto": 29
+        },
+        "ok": true
+      },
+      {
+        "pagina": 2,
+        "ocupacion": 0.924,
+        "mayor_rectangulo_vacio": 0.016,
+        "hueco_mm": {
+          "x": 67,
+          "y": 257,
+          "ancho": 57,
+          "alto": 14
+        },
+        "ok": true
+      },
+      {
+        "pagina": 3,
+        "ocupacion": 0.909,
+        "mayor_rectangulo_vacio": 0.042,
+        "hueco_mm": {
+          "x": 129,
+          "y": 233,
+          "ancho": 57,
+          "alto": 38
+        },
+        "ok": true
+      },
+      {
+        "pagina": 4,
+        "ocupacion": 0.897,
+        "mayor_rectangulo_vacio": 0.023,
+        "hueco_mm": {
+          "x": 62,
+          "y": 252,
+          "ancho": 62,
+          "alto": 19
+        },
+        "ok": true
+      }
+    ],
+    "paginas": {
+      "esperadas": 4,
+      "renderizadas": 4,
+      "en_rango": true
+    },
+    "revision_visual": {
+      "estado": "aprobada",
+      "rubrica": "DE_VILLA_URQUIZA_AL_MUNDO.md §6",
+      "hallazgos": [
+        "Página 2: el recuadro Claude Tips quedaba fuera del área útil (cuarta columna) y luego el pie de fuente de SpannerCG quedaba suelto al tope de la tercera columna.",
+        "Página 1: la principal y la agenda se superponían con las llamadas.",
+        "Página 4: desborde de columna en la nota de Nojima y en la columna de datos."
+      ],
+      "correcciones": [
+        "Se acortaron el Claude Tip y la nota de SpannerCG.",
+        "Se acortaron la principal y la agenda (de 6 a 5 fechas).",
+        "Se quitó la nota de Esso/Mobil, se acortaron Nojima, Acronis y Mitel, el glosario quedó en 3 términos y se abrevió la fuente del clima."
+      ],
+      "resultado": "Sin superposiciones ni texto cortado; títulos pegados a su texto; tablas e iconos visibles; encabezado, pie y número en las cuatro páginas."
+    },
+    "texto_pdf": {
+      "estado": "no_implementado"
+    }
+  },
+  "pdf": "/home/claude/midiario/ediciones/2026-12-21/De-Villa-Urquiza-al-Mundo-N55-2026-12-21.pdf"
+}
