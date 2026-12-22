@@ -1,0 +1,178 @@
+{
+  "numero": 56,
+  "fecha": "2026-12-22",
+  "cierre": "2026-12-22T05:44:00-03:00",
+  "temas": [
+    {
+      "seccion": "principal",
+      "titulo": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6, al mismo precio y con frenos para la investigación de preentrenamiento",
+      "urls": [
+        "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/",
+        "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+        "https://finance.yahoo.com/technology/article/anthropic-launches-claude-opus-56-and-sonnet-56-on-the-same-day-openai-debuts-new-model-214847850.html",
+        "https://dev.classmethod.jp/en/articles/20261222-cc-updates-v2-1-354/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "OpenAI presenta GPT-Ada, un modelo que sólo podrán usar socios elegidos para diseñar chips y hacer videojuegos",
+      "urls": [
+        "https://openai.com/index/next-generation-game-development/",
+        "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model",
+        "https://www.digitaltrends.com/computing/gpt-ada-can-build-chips-robots-and-games-openai-just-wont-let-you-near-it/",
+        "https://openai.com/index/gpt-ada-physics/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "GPT-Ada aporta una prueba en un problema de física de partículas abierto hace décadas",
+      "urls": [
+        "https://openai.com/index/gpt-ada-physics/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Claude Code cambia solo a los modelos 5.6 y arranca con esfuerzo medio",
+      "urls": [
+        "https://dev.classmethod.jp/en/articles/20261222-cc-updates-v2-1-354/",
+        "https://releases.fru.dev/releases/claude-code-2026-12-21-claude-code-2-1-354"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Desert Ant Labs junta 21 millones de euros para modelos chicos que corren en el teléfono",
+      "urls": [
+        "https://www.ai-news-brief.info/desert-ant-labs-secures-e21m-seed-backing-for-local-ai-push/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "La Cámara aprueba 331 a 0 los controles a la exportación de chips y Europa protesta",
+      "urls": [
+        "https://finance.yahoo.com/technology/articles/congress-unanimously-passes-sweeping-china-020742365.html",
+        "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Capital One compra Cars.com por US$ 993 millones en efectivo",
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/0000927628/000119312526504393/d193636dex991.htm",
+        "https://vistapglobal.com/wall-street-opens-christmas-week-higher-as-tech-rebound-extends-and-the-10-year-yield-holds-above-5-ant-apo-asts-eprx-googl-hack-modd-nvda-ser-spcx/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Anthropic cae más de 4% en su primer día dentro del Nasdaq-100",
+      "urls": [
+        "https://vistapglobal.com/wall-street-opens-christmas-week-higher-as-tech-rebound-extends-and-the-10-year-yield-holds-above-5-ant-apo-asts-eprx-googl-hack-modd-nvda-ser-spcx/",
+        "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-google-parent-alphabet-rises-on-praise-for-gemini-helium-ai-model/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Alphabet sube 2,7% por los elogios a Gemini Helium",
+      "urls": [
+        "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-google-parent-alphabet-rises-on-praise-for-gemini-helium-ai-model/",
+        "https://vistapglobal.com/wall-street-opens-christmas-week-higher-as-tech-rebound-extends-and-the-10-year-yield-holds-above-5-ant-apo-asts-eprx-googl-hack-modd-nvda-ser-spcx/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Los prestamistas le piden a OpenAI créditos más cortos para sus chips",
+      "urls": [
+        "https://cryptobriefing.com/lenders-push-openai-three-year-loans/",
+        "https://letsdatascience.com/news/lenders-reportedly-demand-shorter-chip-backed-loan-terms-fro-4c37e6b6"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "AST SpaceMobile salta hasta 20% por el acuerdo con las tres grandes operadoras de Estados Unidos",
+      "urls": [
+        "https://vistapglobal.com/wall-street-opens-christmas-week-higher-as-tech-rebound-extends-and-the-10-year-yield-holds-above-5-ant-apo-asts-eprx-googl-hack-modd-nvda-ser-spcx/"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "Partex.AI compra Altibbi",
+      "urls": [
+        "https://www.ai-news-brief.info/partex-ai-acquires-altibbi-to-add-ai-support-to-arabic-healthcare/"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "Robots de limpieza en 1.300 Tesco",
+      "urls": [
+        "https://www.ai-news-brief.info/tescos-uk-convenience-estate-is-getting-1300-gausium-mira-robots/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Apple corrige una falla de iOS que ya se usó en ataques dirigidos",
+      "urls": [
+        "https://securityonline.info/apple-ios-zero-day-cve-2026-145459-exploited/",
+        "https://www.kucoin.com/news/flash/apple-releases-16-security-updates-to-fix-zero-day-vulnerability-exploited-in-targeted-attacks"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "SpaceX atrapa con la torre el primer propulsor Super Heavy de tercera generación",
+      "urls": [
+        "https://finance.yahoo.com/markets/stocks/article/spacex-catches-super-heavy-booster-for-first-time-in-latest-starship-launch-220345941.html",
+        "https://www.teslarati.com/spacex-starship-flight-16-launch-retry/",
+        "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Una PC con un solo chip de AMD corre un modelo de 763.000 millones de parámetros",
+      "urls": [
+        "https://www.amd.com/en/blogs/2026/run-deepseek-v4-1-flash-ryzen-ai-max-pro-400-agentic-pcs.html",
+        "https://hwbusters.com/news/deepseek-v4-1-flash-runs-on-one-192gb-ryzen-chip-at-32-tokens-per-second-with-nearly-half-of-it-on-an-ssd/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "La agencia de ciberseguridad de Estados Unidos sumó 37 fallas explotadas en una semana",
+      "urls": [
+        "https://www.squaredtech.co/exploited-vulnerabilities-this-week-37-new-cisa-kev-entries-dec-1420",
+        "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "Firefox 162.0.2",
+      "urls": [
+        "https://piunikaweb.com/2026/12/22/firefox-162-0-2-update/"
+      ]
+    }
+  ],
+  "glosario": [
+    "Clasificador de seguridad",
+    "Oferta pública de adquisición (OPA)",
+    "Fondo pasivo",
+    "Día cero (zero-day)"
+  ],
+  "claude_tip": {
+    "titulo": "Cambiá el esfuerzo de Claude Code sin cortar lo que estás escribiendo",
+    "urls": [
+      "https://code.claude.com/docs/en/interactive-mode",
+      "https://dev.classmethod.jp/en/articles/20261222-cc-updates-v2-1-354/",
+      "https://www.claude.com/blog/claude-model-and-effort-level-in-claude-code"
+    ]
+  },
+  "dolar_oficial": {
+    "compra": 1605,
+    "venta": 1655,
+    "fecha": "2026-12-22"
+  },
+  "fuentes_datos": [
+    "SMN vía Perfil y La Nación",
+    "Ámbito, El Destape y El Litoral (cierre del 21/12)"
+  ],
+  "preflight": {
+    "ok": true,
+    "generado": "2026-12-22T09:11:21.000Z"
+  }
+}

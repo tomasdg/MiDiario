@@ -1,0 +1,38 @@
+{
+  "lugar": "Villa Urquiza",
+  "corte": "2026-12-22T08:30:00Z",
+  "fuente": "SMN vía Perfil y La Nación",
+  "dias": [
+    {
+      "fecha": "2026-12-22",
+      "codigo_wmo": 95,
+      "max": 31,
+      "min": 23,
+      "prob_precip": 40
+    },
+    {
+      "fecha": "2026-12-23",
+      "codigo_wmo": 3,
+      "max": 30,
+      "min": 23,
+      "prob_precip": 10
+    },
+    {
+      "fecha": "2026-12-24",
+      "codigo_wmo": 2,
+      "max": 30,
+      "min": 23,
+      "prob_precip": 10
+    },
+    {
+      "fecha": "2026-12-25",
+      "codigo_wmo": 3,
+      "max": 29,
+      "min": 23
+    }
+  ],
+  "previos": [],
+  "cambio_brusco": "Tormentas aisladas hoy; desde el miércoles se estabiliza y Nochebuena viene nublada y seca.",
+  "alertas": "Alerta amarilla por tormentas para la provincia, AMBA incluido (SMN): hasta 20 mm y ráfagas de 70 km/h.",
+  "no_disponible": []
+}

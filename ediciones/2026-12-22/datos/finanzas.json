@@ -1,0 +1,20 @@
+{
+  "corte": "2026-12-21T18:00:00.000Z",
+  "dolar": [
+    {
+      "casa": "Oficial (BNA)",
+      "clave": "oficial",
+      "compra": 1605,
+      "venta": 1655,
+      "actualizado": "2026-12-21T18:00:00.000Z"
+    }
+  ],
+  "anterior": {
+    "compra": 1600,
+    "venta": 1650,
+    "fecha": "2026-12-21"
+  },
+  "comentario": "Cotización de cierre del lunes 21 de diciembre: el mercado de cambios abre a las 10, después del cierre de esta edición.",
+  "fuente": "Ámbito, El Destape y El Litoral (cierre del 21/12)",
+  "no_disponible": []
+}

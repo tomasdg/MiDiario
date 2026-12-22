@@ -1,0 +1,107 @@
+{
+  "generado": "2026-12-22T09:11:21.000Z",
+  "edicion": {
+    "numero": 56,
+    "fecha": "2026-12-22",
+    "cierre": "2026-12-22T05:44:00-03:00",
+    "lugar": "Villa Urquiza, Buenos Aires",
+    "papel": "A4"
+  },
+  "ok": true,
+  "pasos": {
+    "esquema": {
+      "ok": true,
+      "errores": []
+    },
+    "contenido": {
+      "ok": true,
+      "errores": [],
+      "avisos": []
+    },
+    "ajuste": {
+      "cuerpos": [
+        8.5,
+        9,
+        9,
+        8.5
+      ],
+      "iteraciones": 4
+    },
+    "geometria": {
+      "paginas": 4,
+      "errores": [],
+      "avisos": []
+    },
+    "densidad": [
+      {
+        "pagina": 1,
+        "ocupacion": 0.815,
+        "mayor_rectangulo_vacio": 0.064,
+        "hueco_mm": {
+          "x": 129,
+          "y": 200,
+          "ancho": 57,
+          "alto": 57
+        },
+        "ok": true
+      },
+      {
+        "pagina": 2,
+        "ocupacion": 0.82,
+        "mayor_rectangulo_vacio": 0.111,
+        "hueco_mm": {
+          "x": 129,
+          "y": 171,
+          "ancho": 57,
+          "alto": 100
+        },
+        "ok": true
+      },
+      {
+        "pagina": 3,
+        "ocupacion": 0.883,
+        "mayor_rectangulo_vacio": 0.037,
+        "hueco_mm": {
+          "x": 129,
+          "y": 238,
+          "ancho": 57,
+          "alto": 33
+        },
+        "ok": true
+      },
+      {
+        "pagina": 4,
+        "ocupacion": 0.87,
+        "mayor_rectangulo_vacio": 0.044,
+        "hueco_mm": {
+          "x": 5,
+          "y": 229,
+          "ancho": 52,
+          "alto": 43
+        },
+        "ok": true
+      }
+    ],
+    "paginas": {
+      "esperadas": 4,
+      "renderizadas": 4,
+      "en_rango": true
+    },
+    "revision_visual": {
+      "estado": "aprobada",
+      "rubrica": "DE_VILLA_URQUIZA_AL_MUNDO.md §6",
+      "hallazgos": [
+        "Portada: la etiqueta de agenda «1er trim.» se mostraba con doble punto.",
+        "Página 2: hueco blanco bajo el recuadro de Claude Tips (11% del área útil, dentro del límite)."
+      ],
+      "correcciones": [
+        "Etiqueta cambiada a «Ene-mar» y edición reconstruida."
+      ],
+      "revisado": "2026-12-22T06:35:00-03:00"
+    },
+    "texto_pdf": {
+      "estado": "no_implementado"
+    }
+  },
+  "pdf": "/home/claude/midiario/ediciones/2026-12-22/De-Villa-Urquiza-al-Mundo-N56-2026-12-22.pdf"
+}

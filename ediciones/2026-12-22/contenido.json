@@ -1,0 +1,734 @@
+{
+ "edicion": {
+  "numero": 56,
+  "fecha": "2026-12-22",
+  "cierre": "2026-12-22T05:44:00-03:00",
+  "lugar": "Villa Urquiza, Buenos Aires",
+  "papel": "A4"
+ },
+ "finanzas": "@datos/finanzas.json",
+ "clima": "@datos/clima.json",
+ "portada": {
+  "principal": {
+   "id": "anthropic-opus-5-6",
+   "seccion": "principal",
+   "titulo": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6, al mismo precio y con frenos para la investigación de preentrenamiento",
+   "bajada": "Los dos modelos encabezan las pruebas de programación que publicó la empresa; Opus 5.6 llega con clasificadores que derivan ciertos pedidos a modelos anteriores.",
+   "cuerpo": [
+    "Anthropic presentó el lunes 21 Claude Opus 5.6 y Claude Sonnet 5.6, sus nuevos modelos para programación, análisis y diseño, horas después de que OpenAI mostrara GPT-Ada. Cuestan lo mismo que la generación anterior: US$ 4 por millón de tokens de entrada y US$ 20 de salida para Opus, y US$ 2 y US$ 10 para Sonnet. Están en todos los planes pagos de las apps de Claude, en la plataforma para desarrolladores y en AWS, Google Cloud y Microsoft Foundry; Sonnet 5.6 pasa a ser el modelo por defecto del plan gratuito. Se pueden usar desde la Argentina, como el resto de las apps de Claude.",
+    "En la tabla que publicó la empresa, con sus propias mediciones, Opus 5.6 saca 57,6% en FrontierCode 2.0, contra 44,1% de GPT-6.3 Astra y 46,2% de Gemini 4 Neon, y 73% en Terminal-Bench 4.1, contra 67,3% del modelo de OpenAI. En el índice de Artificial Analysis llega a 65 puntos, tres más que Fable 5.2 según la tabla de The Decoder. No gana en todo: en AutomationBench 1.5 queda detrás de Gemini 4 Neon (63% contra 71%).",
+    "La novedad más discutida está en las salvaguardas. Además de los clasificadores de biología, ciberseguridad y criptografía, Opus 5.6 trae uno para «una porción acotada» de la investigación en IA: los pedidos sobre preentrenamiento de modelos de lenguaje se derivan a Opus 5.5. Anthropic calcula que afecta a menos del 0,1% de las sesiones y admite que los filtros son conservadores. El bloqueo, anunciado el viernes, ya había sido criticado por Nvidia y por Elon Musk; el lunes Clément Delangue, de Hugging Face, lo llamó «una muy mala decisión». Según SiliconANGLE, la empresa también demorará al menos seis semanas su propio próximo preentrenamiento grande.",
+    "Para los usuarios hay dos cambios prácticos. Hasta el 3 de enero, los planes pagos tienen hasta el doble de uso. Y en Claude Code, la versión 2.1.354 pasa automáticamente a los modelos 5.6 a quien tenía elegidos los 5.5, con ventana de contexto de un millón de tokens y esfuerzo «medio» de arranque; quien prefiera seguir con el modelo anterior puede volver con «/model claude-opus-5-5». En Enterprise quedan apagados hasta que un administrador los habilite."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-21",
+   "importancia": 5,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+     "medio": "Anthropic",
+     "titulo": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+     "fecha_publicacion": "2026-12-21",
+     "consultado": "2026-12-22T06:20:00-03:00"
+    },
+    {
+     "url": "https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/",
+     "medio": "SiliconANGLE",
+     "titulo": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 amid backlash over its pretraining block",
+     "fecha_publicacion": "2026-12-21",
+     "consultado": "2026-12-22T06:20:00-03:00"
+    },
+    {
+     "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+     "medio": "The Decoder",
+     "titulo": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+     "fecha_publicacion": "2026-12-21",
+     "consultado": "2026-12-22T06:20:00-03:00"
+    },
+    {
+     "url": "https://finance.yahoo.com/technology/article/anthropic-launches-claude-opus-56-and-sonnet-56-on-the-same-day-openai-debuts-new-model-214847850.html",
+     "medio": "Yahoo Finance",
+     "titulo": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model",
+     "fecha_publicacion": "2026-12-21",
+     "consultado": "2026-12-22T06:20:00-03:00"
+    },
+    {
+     "url": "https://dev.classmethod.jp/en/articles/20261222-cc-updates-v2-1-354/",
+     "medio": "Classmethod",
+     "titulo": "Key Updates in Claude Code v2.1.354",
+     "fecha_publicacion": "2026-12-22",
+     "consultado": "2026-12-22T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Precios y disponibilidad salen del resumen de la página de Anthropic que no se leyó completa; coinciden con SiliconANGLE y The Decoder. Los puntajes son mediciones de la propia empresa. El dato de la ventana de un millón de tokens sale de Classmethod."
+  },
+  "secundarias": [
+   {
+    "titulo": "GPT-Ada, sólo para invitados",
+    "resumen": "OpenAI dice que su nuevo modelo diseñó un núcleo RISC-V y dos videojuegos; lo usan AMD, Epic, Shopify y Diode, sin precio público.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Claude Code cambia de modelo solo",
+    "resumen": "La versión 2.1.354 migra a los 5.6, arranca en esfuerzo medio y trae 19 cambios incompatibles; se puede volver con «/model».",
+    "pagina": 2
+   },
+   {
+    "titulo": "Chips: 331 a 0 en la Cámara",
+    "resumen": "Los controles a la exportación pasan a Trump; Von der Leyen y el gobierno neerlandés rechazan la parte que presiona a los aliados.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Capital One se queda con Cars.com",
+    "resumen": "Pagará US$ 993 millones en efectivo, US$ 17 por acción, con cierre previsto para el primer trimestre de 2027.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Créditos más cortos para OpenAI",
+    "resumen": "Los prestamistas piden plazos de tres años para los préstamos respaldados por chips, según el Financial Times.",
+    "pagina": 3
+   },
+   {
+    "titulo": "iPhone: actualizar ya",
+    "resumen": "iOS 27.3.1 corrige una falla de las copias de seguridad que pudo usarse en ataques dirigidos, hallada con Citizen Lab.",
+    "pagina": 4
+   },
+   {
+    "titulo": "Starship atrapa su propulsor",
+    "resumen": "La torre recuperó el primer Super Heavy de tercera generación; la nave vuelve hoy para intentar la doble captura.",
+    "pagina": 4
+   }
+  ],
+  "agenda": [
+   {
+    "cuando": "Hoy",
+    "texto": "Vuelve la nave de Starship."
+   },
+   {
+    "cuando": "1 ene",
+    "texto": "Vence el último plazo de la CISA."
+   },
+   {
+    "cuando": "3 ene",
+    "texto": "Termina el doble de uso de Claude."
+   },
+   {
+    "cuando": "Ene-mar",
+    "texto": "Cierra la compra de Cars.com."
+   },
+   {
+    "cuando": "Pendiente",
+    "texto": "Trump firma o veta la ley de chips."
+   }
+  ],
+  "llamadas": [
+   {
+    "etiqueta": "Claude Tips",
+    "texto": "Cambiá el esfuerzo con Shift y las flechas.",
+    "pagina": 2
+   },
+   {
+    "etiqueta": "Empresas",
+    "texto": "Anthropic cae 4% en su debut en el Nasdaq-100.",
+    "pagina": 3
+   },
+   {
+    "etiqueta": "Tecnología",
+    "texto": "Un modelo de 763.000 millones en una PC.",
+    "pagina": 4
+   },
+   {
+    "etiqueta": "Hoy",
+    "texto": "31° y 23°, tormentas aisladas.",
+    "pagina": 4
+   }
+  ],
+  "dato_del_dia": {
+   "etiqueta": "La cifra del día",
+   "titulo": "331 a 0",
+   "texto": "Votación con la que la Cámara de Estados Unidos aprobó los controles a la exportación de chips; el Senado ya lo había hecho por unanimidad."
+  }
+ },
+ "notas": [
+  {
+   "id": "openai-gpt-ada-voyager",
+   "seccion": "ia",
+   "titulo": "OpenAI presenta GPT-Ada, un modelo que sólo podrán usar socios elegidos para diseñar chips y hacer videojuegos",
+   "bajada": "El programa Voyager arranca con AMD, Epic Games, Shopify y Diode Computers; OpenAI no tiene planes de abrirlo al público por ahora.",
+   "cuerpo": [
+    "OpenAI anunció el lunes 21 GPT-Ada, bautizado en honor a Ada Lovelace, y Voyager, un programa para dar a empresas e institutos de investigación acceso anticipado a sus capacidades más avanzadas. Los primeros socios son AMD, Epic Games, Shopify y Diode Computers, que lo usan desde Codex, la API o sus propias plataformas. No hay precio público: según Greg Brockman a Bloomberg, los socios pueden pagar con participación en ingresos o por hitos.",
+    "La empresa dice que GPT-Ada diseñó un núcleo RISC-V de 64 bits a partir de una especificación escrita, que arrancó Linux en simulación, y que con cifras validadas por SemiAnalysis una factura de hardware de US$ 100 millones podría bajar a US$ 28 millones. También armó dos videojuegos en dos semanas: Critterz, que ya se puede descargar para Windows y Mac como versión de prueba, y Bite Size Town, hecho en Unreal Engine 5.9. Epic dijo que generó «decenas de miles» de objetos listos para producción.",
+    "Según Digital Trends, la propia empresa le asigna riesgo «crítico» en ciberseguridad; por eso, dijo a Reuters, empieza «con pocos socios y aplicaciones específicas». Todas las cifras de rendimiento son de OpenAI."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-21",
+   "importancia": 5,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://openai.com/index/next-generation-game-development/",
+     "medio": "OpenAI",
+     "titulo": "The next generation of game development",
+     "fecha_publicacion": "2026-12-21",
+     "consultado": "2026-12-22T06:20:00-03:00"
+    },
+    {
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model",
+     "medio": "Tom's Hardware",
+     "titulo": "OpenAI Voyager debuts for AI-assisted chip design and the next generation of game development",
+     "fecha_publicacion": "2026-12-21",
+     "consultado": "2026-12-22T06:20:00-03:00"
+    },
+    {
+     "url": "https://www.digitaltrends.com/computing/gpt-ada-can-build-chips-robots-and-games-openai-just-wont-let-you-near-it/",
+     "medio": "Digital Trends",
+     "titulo": "GPT-Ada can build chips, robots and games. OpenAI just won't let you near it.",
+     "fecha_publicacion": "2026-12-21",
+     "consultado": "2026-12-22T06:20:00-03:00"
+    },
+    {
+     "url": "https://openai.com/index/gpt-ada-physics/",
+     "medio": "OpenAI",
+     "titulo": "GPT-Ada helps physicists make progress on decades-old problems",
+     "fecha_publicacion": "2026-12-21",
+     "consultado": "2026-12-22T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Los datos del núcleo RISC-V y del ahorro en hardware salen del resumen de Tom's Hardware y de Yahoo Finance; la calificación de riesgo, sólo de Digital Trends."
+  },
+  {
+   "id": "gpt-ada-fisica",
+   "seccion": "ia",
+   "titulo": "GPT-Ada aporta una prueba en un problema de física de partículas abierto hace décadas",
+   "bajada": "OpenAI publicó dos preprints en los que su nuevo modelo trabajó con investigadores externos.",
+   "cuerpo": [
+    "Junto con el anuncio de Voyager, OpenAI difundió el lunes 21 dos trabajos de física teórica en los que participó GPT-Ada. En uno, Nathaniel Craig presenta una formulación hamiltoniana, con tiempo continuo, de las teorías de gauge quirales en redes, un paso hacia simular en tiempo real el Modelo Estándar completo: el modelo produjo la prueba de que el enfoque funciona en principio a bajas energías y Craig lo llevó a la práctica con otros modelos de OpenAI.",
+    "El otro, de G. Bruno De Luca, Eva Silverstein y Gonzalo Torroba, propone un modelo más simple de un universo en expansión acelerada dentro de la teoría M. Son preprints: todavía no pasaron por revisión de pares."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-21",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://openai.com/index/gpt-ada-physics/",
+     "medio": "OpenAI",
+     "titulo": "GPT-Ada helps physicists make progress on decades-old problems",
+     "fecha_publicacion": "2026-12-21",
+     "consultado": "2026-12-22T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "La descripción de los aportes es de OpenAI; no se abrieron los preprints."
+  },
+  {
+   "id": "claude-code-2-1-354",
+   "seccion": "ia",
+   "titulo": "Claude Code cambia solo a los modelos 5.6 y arranca con esfuerzo medio",
+   "bajada": "La versión 2.1.354 trae 160 cambios, 19 de ellos incompatibles con configuraciones anteriores; conviene revisarla antes de seguir trabajando.",
+   "cuerpo": [
+    "La actualización 2.1.354 de Claude Code, publicada junto con los nuevos modelos, migra a Opus 5.6 y Sonnet 5.6 a quien tenía guardados los 5.5. Según el repaso de Classmethod, el esfuerzo de los 5.6 empieza en «medio» y no se conservan los ajustes de esfuerzo ni de compactación automática que había para los 5.5. En Bedrock y en Google Cloud los nuevos modelos pasan a ser los predeterminados en muchas regiones: sin cuota asignada, los pedidos fallan o se cuelgan.",
+    "Para volver atrás alcanza con «/model claude-opus-5-5» o con la variable ANTHROPIC_DEFAULT_OPUS_MODEL. La versión agrega atajos para cambiar el esfuerzo, transferencia de archivos en los conectores y amplía «/goal» a 8.000 caracteres. El martes salió la 2.1.355, con correcciones."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-21",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://dev.classmethod.jp/en/articles/20261222-cc-updates-v2-1-354/",
+     "medio": "Classmethod",
+     "titulo": "Key Updates in Claude Code v2.1.354",
+     "fecha_publicacion": "2026-12-22",
+     "consultado": "2026-12-22T06:20:00-03:00"
+    },
+    {
+     "url": "https://releases.fru.dev/releases/claude-code-2026-12-21-claude-code-2-1-354",
+     "medio": "fru.dev",
+     "titulo": "Anthropic: Claude Code 2.1.354",
+     "fecha_publicacion": "2026-12-21",
+     "consultado": "2026-12-22T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Classmethod fecha la versión el 22 y fru.dev el 21. El detalle de los cambios sale sólo de Classmethod."
+  },
+  {
+   "id": "desert-ant-labs-semilla",
+   "seccion": "ia",
+   "titulo": "Desert Ant Labs junta 21 millones de euros para modelos chicos que corren en el teléfono",
+   "bajada": "La ronda semilla, con más demanda que oferta, financiará investigación y la adaptación de su motor a más chips.",
+   "cuerpo": [
+    "Desert Ant Labs anunció el lunes 21 una ronda semilla de 21 millones de euros para su negocio de modelos pequeños y específicos que funcionan en teléfonos, computadoras portátiles y otro hardware local, sin pagar por cada uso. Usará el dinero para ampliar el equipo, investigar nuevos modelos y optimizar su motor para más procesadores. No se informaron los inversores."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-21",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.ai-news-brief.info/desert-ant-labs-secures-e21m-seed-backing-for-local-ai-push/",
+     "medio": "AI News Brief (vía Unite.AI)",
+     "titulo": "Desert Ant Labs secures €21M seed backing for local AI push",
+     "fecha_publicacion": "2026-12-21",
+     "consultado": "2026-12-22T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Una sola fuente, recortada a la entradilla."
+  },
+  {
+   "id": "camara-chips-exportacion",
+   "seccion": "empresas",
+   "titulo": "La Cámara aprueba 331 a 0 los controles a la exportación de chips y Europa protesta",
+   "bajada": "El paquete ya votado por el Senado pasa a Trump; Bruselas y La Haya rechazan que Estados Unidos fije reglas sobre las ventas de equipos de sus empresas.",
+   "cuerpo": [
+    "La Cámara de Representantes de Estados Unidos aprobó el lunes 21, por 331 votos a 0, el paquete de controles a la exportación de chips que el Senado había votado por unanimidad el fin de semana. Ahora va al escritorio del presidente Donald Trump; la Casa Blanca no dijo si lo firmará. El texto reúne tres proyectos: el AI Overwatch Act, que da al Congreso más control sobre la venta de los chips de IA más potentes; el Chip Security Act, que obliga a rastrear los envíos de semiconductores, y el MATCH Act, que presiona a los aliados para que restrinjan la venta de equipos de fabricación de chips a China.",
+    "Esa última parte generó la reacción europea. La presidenta de la Comisión Europea, Ursula von der Leyen, publicó el mismo lunes que lamenta la aprobación del MATCH Act porque introduce «medidas de control de exportaciones extraterritoriales» y pidió cooperación antes de que entre en vigor. El gobierno de los Países Bajos, sede de ASML, la llamó «innecesaria y desacertada». ASML aparece como una de las empresas más expuestas por sus máquinas de litografía de ultravioleta profundo.",
+    "La votación llega después de las audiencias por el contrabando de chips de Nvidia hacia China, que en noviembre derivaron en la salida temporaria de Jensen Huang. El senador republicano Tom Cotton celebró la aprobación y la demócrata Elissa Slotkin también la apoyó. La acción de Nvidia cerró con una suba de 0,16%, a US$ 141,44."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-21",
+   "importancia": 5,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://finance.yahoo.com/technology/articles/congress-unanimously-passes-sweeping-china-020742365.html",
+     "medio": "Benzinga (vía Yahoo Finance)",
+     "titulo": "Congress Unanimously Passes Sweeping China Chip Crackdown, Drawing Europe's Ire",
+     "fecha_publicacion": "2026-12-21",
+     "consultado": "2026-12-22T06:20:00-03:00"
+    },
+    {
+     "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+     "medio": "ABC News",
+     "titulo": "House unanimously passes chip export control package after Nvidia chip-smuggling hearings",
+     "fecha_publicacion": "2026-12-21",
+     "consultado": "2026-12-22T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Sólo se pudo abrir la nota de Benzinga; The Hill y US News bloquearon la lectura. ABC News figura por el título del resultado de búsqueda, que coincide en la unanimidad."
+  },
+  {
+   "id": "capital-one-cars-com",
+   "seccion": "empresas",
+   "titulo": "Capital One compra Cars.com por US$ 993 millones en efectivo",
+   "bajada": "Paga US$ 17 por acción mediante una oferta pública; la acción del sitio de autos subió alrededor de 33%.",
+   "cuerpo": [
+    "Capital One anunció el lunes 21 que comprará Cars.com, el portal de compraventa de autos, por US$ 17 por acción en efectivo, lo que da un valor de unos US$ 993 millones. Una subsidiaria lanzará una oferta pública de adquisición y después absorberá las acciones que no se vendan. El directorio de Cars.com la aprobó por unanimidad.",
+    "El cierre se espera para el primer trimestre de 2027 y depende de la autorización antimonopolio en Estados Unidos y en Canadá y de que acepte la mayoría de los accionistas. Tobi Hartmann seguirá al frente de Cars.com. Según VistaP Global, la acción saltó cerca de 33% en el día."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-21",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/0000927628/000119312526504393/d193636dex991.htm",
+     "medio": "Capital One (SEC, 8-K)",
+     "titulo": "Capital One to acquire Cars.com",
+     "fecha_publicacion": "2026-12-21",
+     "consultado": "2026-12-22T06:20:00-03:00"
+    },
+    {
+     "url": "https://vistapglobal.com/wall-street-opens-christmas-week-higher-as-tech-rebound-extends-and-the-10-year-yield-holds-above-5-ant-apo-asts-eprx-googl-hack-modd-nvda-ser-spcx/",
+     "medio": "VistaP Global",
+     "titulo": "Wall Street opens Christmas week higher as tech rebound extends",
+     "fecha_publicacion": "2026-12-21",
+     "consultado": "2026-12-22T06:20:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "anthropic-nasdaq-baja",
+   "seccion": "empresas",
+   "titulo": "Anthropic cae más de 4% en su primer día dentro del Nasdaq-100",
+   "bajada": "La baja borró parte del salto de casi 13% del viernes, pese a las compras de los fondos que siguen el índice.",
+   "cuerpo": [
+    "La acción de Anthropic cerró el lunes 21 en US$ 148,50, con una baja de 4,24%, el mismo día en que entró al Nasdaq-100 y lanzó Opus 5.6. JPMorgan había estimado unos US$ 12.800 millones de compras de fondos pasivos por la inclusión. El viernes había subido casi 13%. El Nasdaq Compuesto subió 0,52%."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-21",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://vistapglobal.com/wall-street-opens-christmas-week-higher-as-tech-rebound-extends-and-the-10-year-yield-holds-above-5-ant-apo-asts-eprx-googl-hack-modd-nvda-ser-spcx/",
+     "medio": "VistaP Global",
+     "titulo": "Wall Street opens Christmas week higher as tech rebound extends",
+     "fecha_publicacion": "2026-12-21",
+     "consultado": "2026-12-22T06:20:00-03:00"
+    },
+    {
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-google-parent-alphabet-rises-on-praise-for-gemini-helium-ai-model/",
+     "medio": "The Motley Fool",
+     "titulo": "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model",
+     "fecha_publicacion": "2026-12-21",
+     "consultado": "2026-12-22T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Un resumen diario que cita a CNBC habla de una capitalización superior a US$ 2 billones el viernes; VistaP Global da US$ 1,7 billones. No se publica la cifra."
+  },
+  {
+   "id": "alphabet-gemini-helium",
+   "seccion": "empresas",
+   "titulo": "Alphabet sube 2,7% por los elogios a Gemini Helium",
+   "bajada": "Las primeras evaluaciones del modelo, lanzado el viernes 18, lo comparan con Claude Opus 5.5 a un tercio del costo por tarea.",
+   "cuerpo": [
+    "Alphabet cerró el lunes 21 en US$ 290,16, con una suba de 2,7%, impulsada por las críticas favorables a Gemini Helium, el modelo que Google lanzó el jueves 18. Según The Motley Fool, las primeras reseñas lo ubican a la altura de Claude Opus 5.5 con un tercio del costo por tarea. Meta subió 1,41% y Microsoft, 1,46%. La empresa vale unos US$ 3,45 billones."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-21",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-google-parent-alphabet-rises-on-praise-for-gemini-helium-ai-model/",
+     "medio": "The Motley Fool",
+     "titulo": "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model",
+     "fecha_publicacion": "2026-12-21",
+     "consultado": "2026-12-22T06:20:00-03:00"
+    },
+    {
+     "url": "https://vistapglobal.com/wall-street-opens-christmas-week-higher-as-tech-rebound-extends-and-the-10-year-yield-holds-above-5-ant-apo-asts-eprx-googl-hack-modd-nvda-ser-spcx/",
+     "medio": "VistaP Global",
+     "titulo": "Wall Street opens Christmas week higher as tech rebound extends",
+     "fecha_publicacion": "2026-12-21",
+     "consultado": "2026-12-22T06:20:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "openai-prestamos-tres-anios",
+   "seccion": "empresas",
+   "titulo": "Los prestamistas le piden a OpenAI créditos más cortos para sus chips",
+   "bajada": "Según el Financial Times, quieren plazos de tres años en lugar de cinco y cobrar todo antes de que venzan los arrendamientos de equipos.",
+   "cuerpo": [
+    "Algunos prestamistas de OpenAI buscan acortar los créditos respaldados por chips de cinco a tres años y exigir que la deuda se cancele antes de que terminen los contratos de arrendamiento de los equipos, informó el domingo 20 el Financial Times. OpenAI no hizo comentarios y los informes no nombran a los bancos ni el monto.",
+    "El contexto: la empresa proyecta perder unos US$ 45.000 millones en 2026 y planea gastar cerca de US$ 600.000 millones en infraestructura hasta 2030. Tenía unos US$ 130.000 millones en caja a fines de septiembre. Sin una calificación crediticia importante, hoy no puede emitir bonos, según The Decoder. Un inversor anónimo dijo que «la situación actual no puede seguir»."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-20",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://cryptobriefing.com/lenders-push-openai-three-year-loans/",
+     "medio": "Crypto Briefing",
+     "titulo": "Lenders reportedly push OpenAI toward shorter three-year loans",
+     "fecha_publicacion": "2026-12-20",
+     "consultado": "2026-12-22T06:20:00-03:00"
+    },
+    {
+     "url": "https://letsdatascience.com/news/lenders-reportedly-demand-shorter-chip-backed-loan-terms-fro-4c37e6b6",
+     "medio": "Let's Data Science",
+     "titulo": "Lenders Reportedly Demand Shorter Chip-Backed Loan Terms From OpenAI, FT Says",
+     "fecha_publicacion": "2026-12-20",
+     "consultado": "2026-12-22T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se pudo abrir el Financial Times; las dos fuentes lo citan. El dato de los bonos sale del resumen de The Decoder."
+  },
+  {
+   "id": "ast-spacemobile-operadoras",
+   "seccion": "empresas",
+   "titulo": "AST SpaceMobile salta hasta 20% por el acuerdo con las tres grandes operadoras de Estados Unidos",
+   "bajada": "La empresa conjunta de AT&T, Verizon y T-Mobile la eligió para dar conexión satelital directa al celular en zonas rurales.",
+   "cuerpo": [
+    "La acción de AST SpaceMobile llegó a subir 20% el lunes 21 después de que la empresa conjunta creada en octubre por AT&T, Verizon y T-Mobile la eligiera como primer socio para conectar teléfonos comunes directamente con satélites en zonas sin cobertura. No se informaron montos ni fechas de servicio."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-21",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://vistapglobal.com/wall-street-opens-christmas-week-higher-as-tech-rebound-extends-and-the-10-year-yield-holds-above-5-ant-apo-asts-eprx-googl-hack-modd-nvda-ser-spcx/",
+     "medio": "VistaP Global",
+     "titulo": "Wall Street opens Christmas week higher as tech rebound extends",
+     "fecha_publicacion": "2026-12-21",
+     "consultado": "2026-12-22T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Una sola fuente abierta; el comunicado de StockTitan no se pudo leer (permiso no concedido)."
+  },
+  {
+   "id": "breve-partex-altibbi",
+   "seccion": "breve",
+   "titulo": "Partex.AI compra Altibbi",
+   "bajada": "",
+   "cuerpo": [
+    "La alemana Partex.AI compró Altibbi, servicio de salud digital en árabe, para sumar consultas y segundas opiniones asistidas por IA; los médicos seguirán tomando las decisiones clínicas. No se informó el precio."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-21",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.ai-news-brief.info/partex-ai-acquires-altibbi-to-add-ai-support-to-arabic-healthcare/",
+     "medio": "AI News Brief (vía Unite.AI)",
+     "titulo": "Partex.AI acquires Altibbi to add AI support to Arabic healthcare",
+     "fecha_publicacion": "2026-12-21",
+     "consultado": "2026-12-22T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Una sola fuente, recortada.",
+   "seccion_destino": "empresas"
+  },
+  {
+   "id": "breve-gausium-tesco",
+   "seccion": "breve",
+   "titulo": "Robots de limpieza en 1.300 Tesco",
+   "bajada": "",
+   "cuerpo": [
+    "Gausium instalará sus robots autónomos de limpieza Mira en 1.300 locales Tesco Express del Reino Unido, con ICE como proveedor exclusivo. No se informaron costos ni plazos."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-21",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.ai-news-brief.info/tescos-uk-convenience-estate-is-getting-1300-gausium-mira-robots/",
+     "medio": "AI News Brief (vía Unite.AI)",
+     "titulo": "Tesco's UK convenience estate is getting 1,300 Gausium Mira robots",
+     "fecha_publicacion": "2026-12-21",
+     "consultado": "2026-12-22T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Una sola fuente, recortada.",
+   "seccion_destino": "empresas"
+  },
+  {
+   "id": "apple-ios-27-3-1-dia-cero",
+   "seccion": "tecnologia",
+   "titulo": "Apple corrige una falla de iOS que ya se usó en ataques dirigidos",
+   "bajada": "iOS y iPadOS 27.3.1 cierran un error en las copias de seguridad que permitía ejecutar código con una base de datos manipulada.",
+   "cuerpo": [
+    "Apple publicó el lunes 21 iOS y iPadOS 27.3.1 (compilación 24C101) para corregir CVE-2026-145459, una falla en MobileBackup, el componente de copias de seguridad, que según la empresa pudo haber sido explotada. Una base de datos SQLite preparada a propósito permitía ejecutar código arbitrario. La descubrieron Maddie Stone, de OpenAI, y Bill Marczak, de Citizen Lab, el laboratorio que suele rastrear software espía.",
+    "La actualización corrige además un error de validación de certificados en BoringSSL (CVE-2026-114015, gravedad 8,1) y otro de WebKit que podía exponer la dirección IP de quien usa Retransmisión Privada de iCloud. Hay parches para versiones anteriores, como iOS 17.7.12 y 26.7.5. Una semana antes, iOS 27.3 había cerrado 137 fallas. Conviene actualizar desde Configuración, General, Actualización de software."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-21",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://securityonline.info/apple-ios-zero-day-cve-2026-145459-exploited/",
+     "medio": "SecurityOnline",
+     "titulo": "Apple iOS Zero-Day CVE-2026-145459 Exploited in the Wild",
+     "fecha_publicacion": "2026-12-21",
+     "consultado": "2026-12-22T06:20:00-03:00"
+    },
+    {
+     "url": "https://www.kucoin.com/news/flash/apple-releases-16-security-updates-to-fix-zero-day-vulnerability-exploited-in-targeted-attacks",
+     "medio": "KuCoin News",
+     "titulo": "Apple Releases 16 Security Updates to Fix Zero-Day Vulnerability Exploited in Targeted Attacks",
+     "fecha_publicacion": "2026-12-22",
+     "consultado": "2026-12-22T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se abrió el aviso de Apple. KuCoin habla de 16 actualizaciones; SecurityOnline, de tres fallas."
+  },
+  {
+   "id": "starship-vuelo-16",
+   "seccion": "tecnologia",
+   "titulo": "SpaceX atrapa con la torre el primer propulsor Super Heavy de tercera generación",
+   "bajada": "El vuelo 16 de Starship despegó un día después de una cancelación por una fuga; la nave debe volver hoy para intentar la primera doble recuperación.",
+   "cuerpo": [
+    "El vuelo 16 de Starship despegó el lunes 21 a las 18:01 hora argentina desde Starbase, Texas, un día después de que una fuga en el sistema de carga de combustible de tierra frenara el intento del domingo. Unos seis minutos después, los brazos de la torre atraparon el propulsor Super Heavy 23, el primero de la tercera generación en ser recuperado así.",
+    "La nave 43 lleva unos 24 satélites Starlink de tercera versión y debe regresar a Starbase unas 22 horas y media después del despegue, hoy alrededor de las 16:30, para intentar ser atrapada también. Si lo logra, sería la primera vez que se recuperan las dos etapas en un mismo vuelo. En el vuelo 15, en noviembre, se atrapó la nave pero se perdió el propulsor."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-21",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/article/spacex-catches-super-heavy-booster-for-first-time-in-latest-starship-launch-220345941.html",
+     "medio": "Yahoo Finance",
+     "titulo": "SpaceX catches Super Heavy booster for first time in latest Starship launch",
+     "fecha_publicacion": "2026-12-21",
+     "consultado": "2026-12-22T06:20:00-03:00"
+    },
+    {
+     "url": "https://www.teslarati.com/spacex-starship-flight-16-launch-retry/",
+     "medio": "Teslarati",
+     "titulo": "Starship Flight 16 aims to catch both booster and ship for the first time in history",
+     "fecha_publicacion": "2026-12-21",
+     "consultado": "2026-12-22T06:20:00-03:00"
+    },
+    {
+     "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+     "medio": "Spaceflight Now",
+     "titulo": "Live coverage: SpaceX aims to launch Starship Flight 16",
+     "fecha_publicacion": "2026-12-20",
+     "consultado": "2026-12-22T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "La hora de despegue es la prevista por Teslarati (21:01 UTC), coherente con Yahoo («poco después de las 16 ET»). La cantidad de satélites es la planificada. Que sea el primer propulsor de tercera generación atrapado sale de Spaceflight Now."
+  },
+  {
+   "id": "amd-deepseek-local",
+   "seccion": "tecnologia",
+   "titulo": "Una PC con un solo chip de AMD corre un modelo de 763.000 millones de parámetros",
+   "bajada": "DeepSeek V4.1 Flash funciona en un Ryzen AI Max+ PRO 495 con 192 GB, con casi la mitad del modelo en el disco SSD.",
+   "cuerpo": [
+    "AMD mostró que DeepSeek V4.1 Flash, un modelo abierto de 763.000 millones de parámetros con licencia MIT, funciona en una sola computadora con procesador Ryzen AI Max+ PRO 495 y 192 GB de memoria unificada, a hasta 32 tokens por segundo en Linux. El truco es dejar en un disco NVMe una tabla de consulta de 135 GB y comprimir el resto; aun así necesita más de 170 GB de memoria disponible para la gráfica. Las cifras son preliminares y de AMD, con un contexto de 256.000 tokens.",
+    "No es barato: según Hardware Busters, un equipo con esa configuración y 2 TB de disco cuesta US$ 7.299,99 en Estados Unidos. Se puede probar con LM Studio, Unsloth Desktop o Lemonade."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-20",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.amd.com/en/blogs/2026/run-deepseek-v4-1-flash-ryzen-ai-max-pro-400-agentic-pcs.html",
+     "medio": "AMD",
+     "titulo": "Run DeepSeek V4.1 Flash on AMD Ryzen AI Max PRO 400 Series Agentic PCs",
+     "fecha_publicacion": "2026-12-18",
+     "consultado": "2026-12-22T06:20:00-03:00"
+    },
+    {
+     "url": "https://hwbusters.com/news/deepseek-v4-1-flash-runs-on-one-192gb-ryzen-chip-at-32-tokens-per-second-with-nearly-half-of-it-on-an-ssd/",
+     "medio": "Hardware Busters",
+     "titulo": "DeepSeek V4.1 Flash runs on one 192GB Ryzen chip at 32 tokens per second",
+     "fecha_publicacion": "2026-12-20",
+     "consultado": "2026-12-22T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "El blog de AMD está fechado el 18 y actualizado el 21; la cobertura es del 20."
+  },
+  {
+   "id": "cisa-37-fallas-semana",
+   "seccion": "tecnologia",
+   "titulo": "La agencia de ciberseguridad de Estados Unidos sumó 37 fallas explotadas en una semana",
+   "bajada": "Entre el 14 y el 20 de diciembre entraron al catálogo de vulnerabilidades atacadas productos de VMware, Cisco, Barracuda y Mitel.",
+   "cuerpo": [
+    "La CISA, la agencia de ciberseguridad de Estados Unidos, agregó 37 vulnerabilidades a su catálogo de fallas explotadas entre el 14 y el 20 de diciembre, la semana más cargada del año según SquaredTech. Entre ellas están vCenter de VMware (CVE-2026-123903), los cortafuegos Secure Firewall ASA y FTD de Cisco (CVE-2026-131524, gravedad 10), la puerta de enlace de correo de Barracuda (CVE-2026-151754), una falla de Drupal y varias de Mitel MiCollab.",
+    "Los organismos federales tienen plazos que van hasta el 1 de enero; para el resto, la lista funciona como fecha límite para parchear."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-20",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.squaredtech.co/exploited-vulnerabilities-this-week-37-new-cisa-kev-entries-dec-1420",
+     "medio": "SquaredTech",
+     "titulo": "Exploited Vulnerabilities This Week: 37 New CISA KEV Entries (Dec 14–20, 2026)",
+     "fecha_publicacion": "2026-12-21",
+     "consultado": "2026-12-22T06:20:00-03:00"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+     "medio": "The Hacker News",
+     "titulo": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+     "fecha_publicacion": "2026-12-18",
+     "consultado": "2026-12-22T06:20:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "breve-firefox-162-0-2",
+   "seccion": "breve",
+   "titulo": "Firefox 162.0.2",
+   "bajada": "",
+   "cuerpo": [
+    "Mozilla distribuye desde el lunes 21 una versión que corrige el texto hebreo y árabe invertido en X y YouTube, llamadas WebRTC que no conectaban y varios cierres inesperados."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-21",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://piunikaweb.com/2026/12/22/firefox-162-0-2-update/",
+     "medio": "PiunikaWeb",
+     "titulo": "Firefox 162.0.2 fixes reversed Hebrew and Arabic text, crashes and blank pages",
+     "fecha_publicacion": "2026-12-22",
+     "consultado": "2026-12-22T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Una sola fuente; no se abrieron las notas de versión de Mozilla.",
+   "seccion_destino": "tecnologia"
+  }
+ ],
+ "claude_tip": {
+  "titulo": "Cambiá el esfuerzo de Claude Code sin cortar lo que estás escribiendo",
+  "donde": "Claude Code",
+  "origen": "Visto en Classmethod y en la documentación oficial",
+  "texto": [
+   "La versión 2.1.354, del lunes 21, sumó un atajo para subir o bajar el nivel de esfuerzo en medio de una sesión, según el repaso de Classmethod; la página oficial de modo interactivo ya lo documenta. Llega justo cuando los modelos 5.6 arrancan en esfuerzo «medio».",
+   "Sirve para gastar menos en lo rutinario y apretar sólo cuando hace falta. El blog de Claude Code recomienda una pregunta: ¿le faltó información o no se esforzó? Si salteó un archivo o no corrió las pruebas, subí el esfuerzo; si el problema es difícil de verdad, cambiá de modelo."
+  ],
+  "pasos": [
+   "Actualizá con «claude update» a la 2.1.354 o posterior.",
+   "En la sesión, apretá Shift+Flecha arriba o Shift+Flecha abajo (o Ctrl+X y después = o -) para pasar al nivel siguiente.",
+   "Para fijarlo con un comando, escribí «/effort»: el próximo mensaje ya usa el nivel nuevo."
+  ],
+  "fuentes": [
+   {
+    "url": "https://code.claude.com/docs/en/interactive-mode",
+    "medio": "Anthropic (documentación)",
+    "titulo": "Interactive mode",
+    "fecha_publicacion": "2026-12-22",
+    "consultado": "2026-12-22T06:20:00-03:00"
+   },
+   {
+    "url": "https://dev.classmethod.jp/en/articles/20261222-cc-updates-v2-1-354/",
+    "medio": "Classmethod",
+    "titulo": "Key Updates in Claude Code v2.1.354",
+    "fecha_publicacion": "2026-12-22",
+    "consultado": "2026-12-22T06:20:00-03:00"
+   },
+   {
+    "url": "https://www.claude.com/blog/claude-model-and-effort-level-in-claude-code",
+    "medio": "Claude (blog)",
+    "titulo": "Choosing a Claude model and effort level in Claude Code",
+    "fecha_publicacion": "2026-07-07",
+    "consultado": "2026-12-22T06:20:00-03:00"
+   }
+  ]
+ },
+ "glosario": [
+  {
+   "termino": "Clasificador de seguridad",
+   "definicion": "Modelo auxiliar que revisa cada pedido y, si detecta un tema restringido, lo bloquea o lo deriva a otro modelo.",
+   "nota_relacionada": "anthropic-opus-5-6"
+  },
+  {
+   "termino": "Oferta pública de adquisición (OPA)",
+   "definicion": "Propuesta abierta a todos los accionistas de una empresa cotizante para comprarles sus acciones a un precio fijo.",
+   "nota_relacionada": "capital-one-cars-com"
+  },
+  {
+   "termino": "Fondo pasivo",
+   "definicion": "Fondo que replica un índice bursátil y compra automáticamente las acciones que entran en él.",
+   "nota_relacionada": "anthropic-nasdaq-baja"
+  },
+  {
+   "termino": "Día cero (zero-day)",
+   "definicion": "Falla que los atacantes explotan antes de que el fabricante publique un parche.",
+   "nota_relacionada": "apple-ios-27-3-1-dia-cero"
+  }
+ ],
+ "fe_de_erratas": []
+}
