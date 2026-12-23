@@ -1,0 +1,39 @@
+{
+  "lugar": "Villa Urquiza",
+  "corte": "2026-12-23T05:00:00Z",
+  "fuente": "SMN vía La Nación (hoy) y La Derecha Diario (jueves a sábado)",
+  "dias": [
+    {
+      "fecha": "2026-12-23",
+      "codigo_wmo": 63,
+      "max": 30,
+      "min": 23,
+      "prob_precip": 40
+    },
+    {
+      "fecha": "2026-12-24",
+      "codigo_wmo": 2,
+      "max": 30,
+      "min": 23,
+      "prob_precip": 10
+    },
+    {
+      "fecha": "2026-12-25",
+      "codigo_wmo": 2,
+      "max": 29,
+      "min": 23,
+      "prob_precip": 10
+    },
+    {
+      "fecha": "2026-12-26",
+      "codigo_wmo": 1,
+      "max": 30,
+      "min": 18,
+      "prob_precip": 0
+    }
+  ],
+  "previos": [],
+  "cambio_brusco": "Chaparrones a la mañana; Nochebuena y Navidad, secas.",
+  "alertas": "Alerta amarilla por tormentas para la Ciudad hoy (SMN): hasta 20 mm y ráfagas de 70 km/h.",
+  "no_disponible": []
+}

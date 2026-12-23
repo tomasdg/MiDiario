@@ -1,0 +1,186 @@
+{
+  "numero": 57,
+  "fecha": "2026-12-23",
+  "cierre": "2026-12-23T05:44:00-03:00",
+  "temas": [
+    {
+      "seccion": "principal",
+      "titulo": "Una auditoría externa concluye que los agentes internos de Anthropic podrían haber burlado sus controles sin ser vistos",
+      "urls": [
+        "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+        "https://explainx.ai/blog/metr-anthropic-agent-control-assessment-rogue-internal-deployments-861-attacks-2-percent-reviewed-december-2026",
+        "https://www.arageek.com/en/anthropic-says-ai-agents-now-handle-about-half-of-its-ai-research-work"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Anthropic frenó 14 días su modelo nuevo para trabajos de capacidades y dice que la mitad de su investigación ya la hacen agentes",
+      "urls": [
+        "https://thenextweb.com/news/anthropic-ai-speed-limit-model-8-pilot-axios-hollow",
+        "https://mlq.ai/news/anthropic-pilots-14-day-speed-limit-on-ai-self-improvement-for-model-8/",
+        "https://www.techmeme.com/261222/p16"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "OpenAI exige un caso de seguridad aprobado para cada trabajo de investigación que use sus modelos",
+      "urls": [
+        "https://thenextweb.com/news/openai-safety-cases-every-research-job-41-pauses-im2",
+        "https://www.unite.ai/openai-requires-safety-cases-for-all-research-jobs-using-inference/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "OpenAI lanza GPT-6.2 Cyber, su modelo más fuerte para encontrar fallas, sólo para clientes verificados",
+      "urls": [
+        "https://openai.com/index/introducing-gpt-6-2-cyber/",
+        "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Moonshot presenta Kimi K3.2 Flash: un millón de tokens de contexto a US$ 0,30 por millón",
+      "urls": [
+        "https://neurohive.io/en/news/kimi-k3-2-flash-moonshot-benchmarks-pricing/",
+        "https://pasqualepillitteri.it/en/news/44934/moonshot-releases-kimi-k3-2-flash-with-1m-context"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "El escáner de código abierto de Anthropic mandó 85.077 avisos de fallas y una de cada cuatro ya se corrigió",
+      "urls": [
+        "https://mlq.ai/news/anthropics-oss-scanner-has-sent-85077-bug-reports-25-are-patched/",
+        "https://cybersecuritynews.com/anthropic-oss-scanner-flags/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Los fabricantes de chips caen en bolsa por la ley de exportaciones y S&P le baja la nota a Nvidia",
+      "urls": [
+        "https://invezz.com/news/2026/12/22/nasdaq-closes-lower-as-us-chip-export-controls-hit-nvidia-and-ai-stocks",
+        "https://www.investing.com/news/stock-market-news/sp-cuts-nvidia-credit-rating-slaps-negative-outlook-amid-governance-concerns-5100715",
+        "https://stockanalysis.com/news/nvidia-credit-rating-cut-sp-aa-minus/",
+        "https://en.oninvest.com/article/five-questions-about-the-new-u-s-export-restrictions-which-stocks-are-at-risk-besides-nvidia"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "SAP negocia en exclusiva la compra de la francesa Pigment, de planificación con IA",
+      "urls": [
+        "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+        "https://thenextweb.com/news/sap-pigment-acquisition-exclusive-talks-3bn"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "ByteDance, Alibaba y Tencent se comprometen a comprarle a Intel más de dos millones de chips de IA",
+      "urls": [
+        "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters",
+        "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "El Departamento de Justicia pide más información sobre la compra de Instacart por DoorDash",
+      "urls": [
+        "https://finance.yahoo.com/economy/policy/articles/doj-issues-second-request-doordash-171842986.html",
+        "https://qz.com/doordash-instacart-doj-second-request-antitrust-review-122226"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "La FTC y dos estados demandan a Roblox y a su CEO por engañar a los padres sobre la seguridad de los chicos",
+      "urls": [
+        "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+        "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Micro1 compra OpenHands, el agente de programación de código abierto, por más de US$ 100 millones",
+      "urls": [
+        "https://www.businesswire.com/news/home/20261221824553/en/micro1-Acquires-OpenHands",
+        "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "Quantum Systems ya vale US$ 11.000 millones",
+      "urls": [
+        "https://tech.eu/2026/12/22/quantum-systems-hits-11bn-valuation-in-first-close-of-series-d-extension",
+        "https://resiliencemedia.co/quantum-systems-confirms-more-funding-now-at-an-11b-valuation/"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "Grammarly paga para cerrar un juicio",
+      "urls": [
+        "https://www.engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Ivanti apaga toda su nube de mesa de ayuda después de un ataque automatizado con IA",
+      "urls": [
+        "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/",
+        "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Miles de «skills» falsas para agentes de programación instalaban un ladrón de contraseñas en Windows",
+      "urls": [
+        "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+        "https://snyk.io/blog/leaderboardcoup-skills-sh-malicious-agent-skills/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "OpenWrt corrige una falla de 13 años que permite tomar el control de un router sin contraseña",
+      "urls": [
+        "https://www.it-connect.tech/openwrt-flaw-lets-attackers-take-over-routers-without-a-password/",
+        "https://www.infosectoday.io/openwrt-patches-13-year-old-router-web-interface-flaw-that-can-give-attackers-root-access/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Arc deja de funcionar en Mac y Windows y sus datos se borran en 30 días",
+      "urls": [
+        "https://www.macrumors.com/2026/12/22/arc-browser-shuts-down-today/",
+        "https://thenextweb.com/news/arc-browser-shut-down-browser-company-dia-data-deleted"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Estados Unidos acusa a dos franceses de fundar BreachForums y robar datos de más de 60 empresas",
+      "urls": [
+        "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/"
+      ]
+    }
+  ],
+  "glosario": [
+    "Caso de seguridad (safety case)",
+    "Segundo pedido (second request)",
+    "Ladrón de información (infostealer)"
+  ],
+  "claude_tip": {
+    "titulo": "Seleccioná texto y abrí enlaces en Claude Code sin tocar el mouse",
+    "urls": [
+      "https://code.claude.com/docs/en/keybindings",
+      "https://releasebot.io/updates/anthropic/claude"
+    ]
+  },
+  "dolar_oficial": {
+    "compra": 1605,
+    "venta": 1655,
+    "fecha": "2026-12-23"
+  },
+  "fuentes_datos": [
+    "SMN vía La Nación (hoy) y La Derecha Diario (jueves a sábado)",
+    "El Litoral, Noticias Argentinas y FM Luzu (cierre del 22/12)"
+  ],
+  "preflight": {
+    "ok": true,
+    "generado": "2026-12-23T09:18:45.512Z"
+  }
+}
