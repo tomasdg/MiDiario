@@ -1,0 +1,717 @@
+{
+ "edicion": {
+  "numero": 58,
+  "fecha": "2026-12-24",
+  "cierre": "2026-12-24T05:44:00-03:00",
+  "lugar": "Villa Urquiza, Buenos Aires",
+  "papel": "A4"
+ },
+ "finanzas": "@datos/finanzas.json",
+ "clima": "@datos/clima.json",
+ "portada": {
+  "principal": {
+   "id": "sec-anthropic-superinteligencia",
+   "seccion": "principal",
+   "titulo": "La SEC le pidió a Anthropic que hablara de «superinteligencia» en su prospecto, como manda una orden de Trump",
+   "bajada": "Una carta del 6 de noviembre, publicada ahora, dice que no usar el término «puede generar confusión»; la empresa corrigió el documento cuatro días después.",
+   "cuerpo": [
+    "La Comisión de Valores de Estados Unidos (SEC) hizo pública en su sistema EDGAR la carta de comentarios que su personal le mandó el 6 de noviembre a Dario Amodei, CEO de Anthropic, sobre la primera enmienda del formulario S-1 con el que la empresa preparaba su salida a la bolsa. Entre 15 observaciones técnicas hay una que llamó la atención: la oficina de tecnología de la SEC señaló que Anthropic usaba «AI» para inteligencia artificial y «SI» para integrador de sistemas, pero nunca «super intelligence», el término que define la Orden Ejecutiva 14434.",
+    "Según la carta, esa omisión «puede generar confusión», dada la relación de la empresa con organismos del gobierno, y por eso sugirió usar e incorporar el término a lo largo del prospecto. La orden, firmada por Donald Trump, les pide a las agencias federales reemplazar «inteligencia artificial» por «superinteligencia» en sus comunicaciones oficiales. El mismo texto pidió destacar en el resumen que los sistemas avanzados de «superinteligencia (SI)» podrían plantear riesgos catastróficos o existenciales para la humanidad, y que un subtítulo de riesgos dijera que los modelos de la empresa se comportaron de maneras no buscadas o desalineadas.",
+    "Anthropic respondió el 10 de noviembre con una segunda enmienda que, según MLQ.ai y Chip Dispatch, revisó la redacción en todo el documento: sumó decenas de menciones a «super intelligence» y una cláusula que aclara que usa ese término e «IA» como equivalentes. El intercambio lo dio a conocer The Washington Post el miércoles 23; ese artículo no se pudo abrir, así que los detalles de la respuesta salen de medios que lo citan.",
+    "La profesora de derecho Ann Lipton, de la Universidad de Colorado en Boulder, dijo al Post, según el resumen de AI Weekly, que la explicación de la confusión de los inversores no le parecía verosímil. La carta muestra hasta dónde llega el nuevo vocabulario de la Casa Blanca: ya no se queda en los organismos públicos, sino que aparece en la revisión del documento que leen los inversores de una empresa que hoy cotiza en el Nasdaq-100."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-23",
+   "importancia": 5,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2130357/000000000026010877/filename1.pdf",
+     "medio": "SEC (Division of Corporation Finance)",
+     "titulo": "Anthropic, PBC S-1 Letter",
+     "fecha_publicacion": "2026-11-06",
+     "consultado": "2026-12-24T06:30:00-03:00"
+    },
+    {
+     "url": "https://mlq.ai/news/sec-pressed-anthropic-to-adopt-super-intelligence-term-in-ipo-filing-letter-shows/",
+     "medio": "MLQ.ai",
+     "titulo": "SEC pressed Anthropic to adopt 'super intelligence' term in IPO filing, letter shows",
+     "fecha_publicacion": "2026-12-24",
+     "consultado": "2026-12-24T06:30:00-03:00"
+    },
+    {
+     "url": "https://chipdispatch.com/articles/sec-letter-pressed-anthropic-on-super-intelligence",
+     "medio": "Chip Dispatch",
+     "titulo": "SEC Letter Pressed Anthropic on 'Super Intelligence' Ahead of IPO",
+     "fecha_publicacion": "2026-12-24",
+     "consultado": "2026-12-24T06:30:00-03:00"
+    },
+    {
+     "url": "https://aiweekly.co/alerts/anthropic-added-super-intelligence-to-ipo-after-sec-push",
+     "medio": "AI Weekly",
+     "titulo": "Anthropic added 'super intelligence' to IPO after SEC push",
+     "fecha_publicacion": "2026-12-24",
+     "consultado": "2026-12-24T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "La carta de la SEC se leyó en el original. El artículo de The Washington Post no se pudo abrir: la respuesta de Anthropic (decenas de menciones, cláusula de equivalencia) y la cita de Ann Lipton salen de AI Weekly, MLQ.ai y Chip Dispatch."
+  },
+  "secundarias": [
+   {
+    "titulo": "Astra, contra Claude en finanzas",
+    "resumen": "OpenAI dice que su modelo nuevo supera a Claude Fable 5.2 en 56 tareas de banca de inversión, con un costo por tarea cerca de 70% menor.",
+    "pagina": 2
+   },
+   {
+    "titulo": "«Ya tenemos las leyes»",
+    "resumen": "Un memorando de 19 páginas de la Casa Blanca enumera las herramientas legales vigentes contra los daños de la IA y no descarta pedir más.",
+    "pagina": 2
+   },
+   {
+    "titulo": "La Olimpíada por un dólar",
+    "resumen": "Mistral lanzó un equipo de investigación científica y dice que Mistral 5 Flash sacó 42 sobre 42 en la IMO con menos de un dólar de cómputo.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Israel alquila chips a Nebius",
+    "resumen": "Seis años de cómputo con placas de Nvidia por US$ 778 millones, desde noviembre de 2027 y desde un país que no se reveló.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Un Cybercab con dueño",
+    "resumen": "Tesla entregó el primero a un particular de Austin: US$ 29.990 más US$ 299 por mes, y sólo anda en zonas habilitadas para robotaxis.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Roblox paga en Texas",
+    "resumen": "Serán US$ 75 millones en cinco años, verificación de edad y límites al contacto entre adultos y chicos, con una cláusula de paridad.",
+    "pagina": 3
+   },
+   {
+    "titulo": "PyMilvus, envenenado",
+    "resumen": "Una versión con un ladrón de credenciales llegó a PyPI por el propio flujo de publicación del proyecto; quien la instaló debe cambiar sus claves.",
+    "pagina": 4
+   }
+  ],
+  "agenda": [
+   {
+    "cuando": "25 dic",
+    "texto": "Navidad: sin bancos ni bolsa."
+   },
+   {
+    "cuando": "26 dic",
+    "texto": "Vence el plazo de CISA para Movable Type y CatDV."
+   },
+   {
+    "cuando": "3 ene",
+    "texto": "Termina el doble de uso de Claude."
+   },
+   {
+    "cuando": "12 ene",
+    "texto": "Meta responde en el juicio de los libros."
+   },
+   {
+    "cuando": "Enero",
+    "texto": "Harvey suma los datos de S&P Global."
+   },
+   {
+    "cuando": "3 feb",
+    "texto": "Roblox paga la primera cuota a Texas."
+   }
+  ],
+  "llamadas": [
+   {
+    "etiqueta": "Claude Tips",
+    "texto": "Proyectos que se mandan mensajes.",
+    "pagina": 2
+   },
+   {
+    "etiqueta": "Empresas",
+    "texto": "SK Hynix pone US$ 10.000 millones en un fondo.",
+    "pagina": 3
+   },
+   {
+    "etiqueta": "Tecnología",
+    "texto": "Un intruso pasó 32 horas dentro del W3C.",
+    "pagina": 4
+   },
+   {
+    "etiqueta": "Hoy",
+    "texto": "30° y 24°, chaparrones a la mañana.",
+    "pagina": 4
+   }
+  ],
+  "dato_del_dia": {
+   "etiqueta": "La cifra del día",
+   "titulo": "32 horas",
+   "texto": "El tiempo que un atacante se movió por los sistemas internos del W3C después de entrar por una falla de su validador de HTML."
+  }
+ },
+ "notas": [
+  {
+   "id": "openai-astra-finanzas",
+   "seccion": "ia",
+   "titulo": "OpenAI pone GPT-6.3 Astra en ChatGPT para finanzas y dice que supera a Claude en tareas de banca de inversión",
+   "bajada": "En una prueba propia de 56 tareas promedió 50,9% contra 46,8% de Claude Fable 5.2, con un costo por tarea cerca de 70% menor.",
+   "cuerpo": [
+    "OpenAI anunció el martes 22 una actualización de ChatGPT para servicios financieros, la versión para bancos, administradoras de fondos y firmas de inversión que lanzó en septiembre. El cambio principal es GPT-6.3 Astra, el modelo que presentó el 11 de diciembre, ahora como motor del producto. En una evaluación interna de 56 tareas de banca de inversión, Astra promedió 50,9%; Claude Fable 5.2 sacó 46,8%, Gemini 4 Neon 46,1% y Claude Opus 5.5 44,1%, según las cifras que publicó The Next Web. OpenAI dice que lo logra con un costo por tarea alrededor de 70% más bajo. Son resultados de la propia empresa, sin verificación independiente.",
+    "Llegan además un buscador de empresas, un índice de búsqueda financiera rehecho, seguimiento de presentaciones de resultados en vivo, comparación de hojas de términos por correo y complementos para Excel, Word y PowerPoint que comparten historial. Suma las estimaciones de consenso I/B/E/S de LSEG y datos de empresas privadas de Grata. Está disponible desde ya para instituciones financieras; los clientes Enterprise lo piden a su ejecutivo de cuenta."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-22",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+     "medio": "OpenAI",
+     "titulo": "ChatGPT for Financial Services updates",
+     "fecha_publicacion": "2026-12-22",
+     "consultado": "2026-12-24T06:30:00-03:00"
+    },
+    {
+     "url": "https://thenextweb.com/news/openai-chatgpt-financial-services-gpt-6-3-astra-search-update",
+     "medio": "The Next Web",
+     "titulo": "OpenAI adds GPT-6.3 Astra and new search to ChatGPT for finance",
+     "fecha_publicacion": "2026-12-22",
+     "consultado": "2026-12-24T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "Los puntajes de Gemini 4 Neon y Claude Opus 5.5 salen de The Next Web; el blog de OpenAI da sólo la comparación con Claude Fable 5.2."
+  },
+  {
+   "id": "casa-blanca-memo-ia",
+   "seccion": "ia",
+   "titulo": "La Casa Blanca dice que las leyes vigentes alcanzan para frenar los daños de la IA",
+   "bajada": "Un memorando de 19 páginas del grupo de trabajo de Trump enumera 12 herramientas penales del Departamento de Justicia y no descarta pedir más.",
+   "cuerpo": [
+    "El grupo de trabajo de la Casa Blanca sobre IA, que el gobierno llama «Super Intelligence Force», difundió el lunes 21 un memorando legal de 19 páginas escrito por Andrew Ferguson, presidente de la Comisión Federal de Comercio (FTC) y vicepresidente del grupo, según la agencia AP. Ordena los riesgos en cuatro áreas: daños a chicos y familias; fraude y delitos financieros; ciberataques contra infraestructura crítica, y seguridad nacional y liderazgo de Estados Unidos.",
+    "Para cada una cita poderes que ya existen: 12 medidas penales del Departamento de Justicia, la coordinación del Tesoro con 4.600 instituciones financieras y la facultad de la FTC de actuar contra afirmaciones falsas sobre sistemas de IA. El texto no descarta pedir facultades nuevas en un «tiempo de transición». Llega con el gobierno presionado para dar respuestas sobre los riesgos de la tecnología."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-22",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://ktar.com/national-news/under-pressure-on-ai-trump-task-force-says-in-new-memo-it-already-has-tools-to-protect-americans",
+     "medio": "KTAR (AP)",
+     "titulo": "Under pressure on AI, Trump task force says in new memo it already has tools to protect Americans",
+     "fecha_publicacion": "2026-12-22",
+     "consultado": "2026-12-24T06:30:00-03:00"
+    },
+    {
+     "url": "https://broadbandbreakfast.com/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans/",
+     "medio": "Broadband Breakfast (AP)",
+     "titulo": "Facing AI Fears, Trump Task Force Says in New Memo It Will Enforce Laws to Protect Americans",
+     "fecha_publicacion": "2026-12-22",
+     "consultado": "2026-12-24T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "Las dos fuentes reproducen el mismo despacho de AP; no se abrió el memorando original. AP lo fechó el 22 a la mañana; se toma como difundido la noche anterior."
+  },
+  {
+   "id": "mistral-discovery",
+   "seccion": "ia",
+   "titulo": "Mistral arma un equipo de científicos y dice que su modelo abierto resolvió la Olimpíada de Matemática por menos de un dólar",
+   "bajada": "Mistral 5 Flash sacó 42 sobre 42 en la IMO 2026, lo mismo que Claude Fable 5, que según la empresa costó US$ 51.",
+   "cuerpo": [
+    "La francesa Mistral presentó el martes 22 Mistral Discovery, un equipo de una docena de científicos dedicado a investigar con IA «en el espíritu de los Bell Labs», con socios como el CNRS, el INRIA, el CERN, ASML y Samsung. Para mostrar qué pueden hacer sus modelos de pesos abiertos publicó resultados propios: Mistral 5 Flash, de 422.000 millones de parámetros, obtuvo 42 de 42 puntos en la Olimpíada Internacional de Matemática 2026 con menos de un dólar de cómputo; Claude Fable 5 logró lo mismo por US$ 51.",
+    "Mistral 5 Nano superó el umbral de la medalla de oro (29 puntos) por unos dos dólares y, siempre según la empresa, produjo cuatro soluciones de problemas de Erdős en una notebook de estudiante por menos de tres. El CERN firmó una declaración de intención para entrenar un modelo de física con simulaciones del LHC; es un acuerdo inicial."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-22",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://mistral.ai/news/mistral-discovery",
+     "medio": "Mistral AI",
+     "titulo": "Mistral Discovery",
+     "fecha_publicacion": "2026-12-22",
+     "consultado": "2026-12-24T06:30:00-03:00"
+    },
+    {
+     "url": "https://alphasignal.ai/news/mistral-s-mistral-5-flash-beats-claude-on-math-olympiad-for-under-1",
+     "medio": "AlphaSignal",
+     "titulo": "Mistral's Mistral 5 Flash Beats Claude on Math Olympiad for Under $1",
+     "fecha_publicacion": "2026-12-22",
+     "consultado": "2026-12-24T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "Costos y puntajes son de Mistral. Las fuentes nombran al modelo de Anthropic como Claude Fable 5 y, en otros gráficos, Fable 5.1."
+  },
+  {
+   "id": "anthropic-filtro-datos",
+   "seccion": "ia",
+   "titulo": "Anthropic sacó del entrenamiento de sus modelos 5.6 el contenido que «podría poner a Claude en contra de Anthropic»",
+   "bajada": "La categoría figura en la ficha técnica de Opus 5.6 y Sonnet 5.6; la empresa admite que el filtro fue impreciso y se llevó críticas legítimas.",
+   "cuerpo": [
+    "La ficha técnica (system card) de Claude Opus 5.6 y Sonnet 5.6 lista cinco categorías de datos filtrados antes del preentrenamiento, y una se llama «contenido que podría poner a Claude en contra de Anthropic». Según OfficeChai y Crypto Briefing, el filtro también quitó algunas críticas a las posturas de la empresa sobre el bienestar de los modelos y partes del paper «Alignment Faking», de la propia Anthropic. El investigador Samuel Marks dijo que la intención es apuntar a textos generados por IA para manipular a otros modelos, no a la crítica humana; la empresa reconoció que los clasificadores fueron imperfectos y ya se revisaron, sin decir cuánto material se perdió. En un trabajo del 9 de diciembre, un filtro parecido que quitaba cerca de 3% de los datos bajó las respuestas desalineadas de 1-2% a 0,3-0,9% en modelos chicos."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-22",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://officechai.com/ai/anthropic-says-it-filtered-content-that-could-turn-claude-against-anthropic-out-of-opus-5-6s-training-data/",
+     "medio": "OfficeChai",
+     "titulo": "Anthropic Says It Filtered Content That Could “Turn Claude Against Anthropic” Out Of Opus 5.6’s Training Data",
+     "fecha_publicacion": "2026-12-22",
+     "consultado": "2026-12-24T06:30:00-03:00"
+    },
+    {
+     "url": "https://cryptobriefing.com/anthropic-filters-claude-training-data/",
+     "medio": "Crypto Briefing",
+     "titulo": "Anthropic says it filters training data that could turn Claude against the company",
+     "fecha_publicacion": "2026-12-22",
+     "consultado": "2026-12-24T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se abrió la ficha técnica. Crypto Briefing ubica la categoría en la ficha de Opus 5.5; OfficeChai, en la de los modelos 5.6."
+  },
+  {
+   "id": "breve-figure-loop",
+   "seccion": "breve",
+   "titulo": "400 robots que aprenden juntos",
+   "bajada": "Figure abrió The Loop, una instalación con 400 humanoides.",
+   "cuerpo": [
+    "Figure abrió «The Loop», una instalación con 400 humanoides Figure 03 que practican lavar platos y cargar lavavajillas. Cada intento se sube a un sistema central y la política actualizada vuelve a todos los robots en ciclos de cinco minutos. No publicó cifras de resultados."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-22",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.unite.ai/figure-opens-400-robot-lab-for-real-world-reinforcement-learning/",
+     "medio": "Unite.AI",
+     "titulo": "Figure opens 400-robot lab for real-world reinforcement learning",
+     "fecha_publicacion": "2026-12-22",
+     "consultado": "2026-12-24T06:30:00-03:00"
+    }
+   ],
+   "seccion_destino": "ia",
+   "incertidumbres": "Una sola fuente abierta."
+  },
+  {
+   "id": "nebius-israel",
+   "seccion": "empresas",
+   "titulo": "Israel le compra a Nebius seis años de cómputo con chips de Nvidia por US$ 778 millones",
+   "bajada": "El contrato, de 2.590 millones de séqueles, da acceso a placas de Nvidia desde noviembre de 2027 a universidades, organismos públicos y empresas.",
+   "cuerpo": [
+    "La Dirección Nacional de IA, que depende de la oficina del primer ministro, y el Ministerio de Finanzas de Israel firmaron el martes 22 un acuerdo por unos 2.590 millones de séqueles (US$ 778 millones) con Nebius, la proveedora de nube para IA con sede en los Países Bajos. Durante seis años la empresa comprará placas de Nvidia, las instalará en sus centros de datos y alquilará la capacidad al sector académico, al público y a la industria a partir de noviembre de 2027.",
+    "Calcalist informó que el cómputo se prestará desde infraestructura en el exterior, en un país que no se reveló, con un sitio provisorio en Israel si el principal no está listo. Tampoco se informaron la cantidad de chips, los modelos ni los precios para los usuarios. El plan nacional de IA aprobado en mayo apunta a una capacidad equivalente a 100.000 aceleradores avanzados en cinco años. Nebius ya había ganado la licitación de la supercomputadora nacional, de 500 millones de séqueles, que funciona desde enero con unos 1.000 aceleradores. Erez Askal, jefe de la dirección de IA, lo presentó como un paso para la soberanía tecnológica del país."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-22",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.timesofisrael.com/israel-inks-nis-2-6-billion-deal-with-nebius-for-nvidia-ai-computing-power/",
+     "medio": "The Times of Israel",
+     "titulo": "Israel inks NIS 2.6 billion deal with Nebius for Nvidia AI computing power",
+     "fecha_publicacion": "2026-12-22",
+     "consultado": "2026-12-24T06:30:00-03:00"
+    },
+    {
+     "url": "https://www.calcalistech.com/ctechnews/article/h60nlehil",
+     "medio": "CTech (Calcalist)",
+     "titulo": "Israel signs NIS 2.6 billion deal with Nebius",
+     "fecha_publicacion": "2026-12-22",
+     "consultado": "2026-12-24T06:30:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "sk-hynix-fondo",
+   "seccion": "empresas",
+   "titulo": "SK Hynix pondrá hasta US$ 10.000 millones en un fondo externo de IA y semiconductores",
+   "bajada": "El directorio aprobó 13,4 billones de wones que se pagarán en cuotas durante 2027; todavía no se sabe dónde invertirá el fondo.",
+   "cuerpo": [
+    "El fabricante surcoreano de memorias informó el jueves 24 a la bolsa que su directorio aprobó el miércoles comprometer hasta 13,4 billones de wones (unos US$ 10.000 millones) en un fondo administrado por terceros que invertirá en IA y semiconductores. El dinero se pagará en efectivo entre enero y diciembre de 2027, en cuotas trimestrales una vez creado el fondo. Según DigitalToday, ni la región de inversión ni el domicilio del fondo están definidos, y el contrato con el administrador todavía no se firmó. Con otro compromiso similar de enero con HYAICO, la ex Solidigm, el tope combinado llega a US$ 20.000 millones. La empresa tenía 98,7 billones de wones de caja neta al cierre del tercer trimestre."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-23",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.digitaltoday.co.kr/en/view/143636/sk-hynix-to-commit-100-billion-dollars-to-ai-semiconductor-fund-investment-region-undecided",
+     "medio": "DigitalToday",
+     "titulo": "SK Hynix to commit up to $10 billion to AI, semiconductor fund; investment region undecided",
+     "fecha_publicacion": "2026-12-24",
+     "consultado": "2026-12-24T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "Una sola fuente abierta; Reuters y CNBC publicaron el mismo hecho, pero no se pudieron abrir."
+  },
+  {
+   "id": "tesla-cybercab-particular",
+   "seccion": "empresas",
+   "titulo": "Tesla entrega el primer Cybercab a un particular mientras el regulador revisa su certificación",
+   "bajada": "El auto sin volante ni pedales cuesta US$ 29.990 más US$ 299 por mes y sólo puede circular en las zonas habilitadas para robotaxis.",
+   "cuerpo": [
+    "Elon Musk anunció el miércoles 23 la primera entrega de un Cybercab a un cliente externo: Matt Holm, agente inmobiliario y fundador del club de dueños de Tesla de Austin, según Yahoo Finance. El biplaza, que no tiene volante ni pedales, funciona como robotaxi en Austin desde septiembre. Los particulares pagan US$ 29.990 y una suscripción de US$ 299 por mes para la conducción autónoma, y sólo pueden usarlo en las áreas aprobadas para el servicio: Austin, Dallas, Fort Worth, Houston, San Antonio, Miami, Orlando y Tampa. La agencia de seguridad vial de Estados Unidos (NHTSA) abrió en septiembre una revisión sobre unos 1.000 vehículos por la forma en que Tesla certificó el modelo. La acción cerró el miércoles a US$ 394,02."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-23",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.investing.com/news/stock-market-news/tesla-delivers-first-cybercab-to-private-buyer-5102820",
+     "medio": "Investing.com",
+     "titulo": "Tesla delivers first Cybercab to private buyer",
+     "fecha_publicacion": "2026-12-23",
+     "consultado": "2026-12-24T06:30:00-03:00"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/article/tesla-delivers-first-cybercab-to-private-individual-180521479.html",
+     "medio": "Yahoo Finance",
+     "titulo": "Tesla delivers first Cybercab to private individual",
+     "fecha_publicacion": "2026-12-23",
+     "consultado": "2026-12-24T06:30:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "roblox-texas-75m",
+   "seccion": "empresas",
+   "titulo": "Roblox le pagará US$ 75 millones a Texas para cerrar el juicio por la seguridad de los chicos",
+   "bajada": "El acuerdo obliga a verificar edades y limitar el contacto de adultos con menores; si otro estado consigue más, Texas cobra la diferencia.",
+   "cuerpo": [
+    "El fiscal general de Texas, Ken Paxton, anunció el miércoles 23 un acuerdo con Roblox que cierra la demanda que presentó en noviembre de 2025. La empresa pagará US$ 75 millones en cinco cuotas anuales de US$ 15 millones, la primera antes del 3 de febrero de 2027; deberá verificar la edad de los usuarios, limitar cómo los adultos se comunican con chicos y darles a los padres herramientas nuevas, incluidos límites de tiempo de pantalla para menores de 13. PPC Land, que leyó la sentencia acordada, señala que esos límites los activan los padres y no son automáticos, y que una cláusula de paridad obliga a Roblox a compensar a Texas si otro estado grande obtiene más por chico antes de fines de 2028. Roblox niega las acusaciones. El acuerdo llega días después de que la FTC y dos estados la demandaran."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-23",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.kristv.com/news/local-news/texas-reaches-75-million-settlement-with-roblox-requiring-sweeping-child-safety-changes",
+     "medio": "KRIS 6",
+     "titulo": "Texas reaches $75 million settlement with Roblox requiring sweeping child safety changes",
+     "fecha_publicacion": "2026-12-23",
+     "consultado": "2026-12-24T06:30:00-03:00"
+    },
+    {
+     "url": "https://ppc.land/roblox-to-pay-texas-75m-and-more-if-another-state-bargains-better/",
+     "medio": "PPC Land",
+     "titulo": "Roblox to pay Texas $75m, and more if another state bargains better",
+     "fecha_publicacion": "2026-12-23",
+     "consultado": "2026-12-24T06:30:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "meta-libros-torrent",
+   "seccion": "empresas",
+   "titulo": "Autores acusan a Meta de haber compartido 82 terabytes de libros piratas desde servidores de Amazon",
+   "bajada": "En el juicio por el entrenamiento de Llama dicen que bajó 333 TiB por BitTorrent en 21 meses usando más de 2.000 servidores.",
+   "cuerpo": [
+    "Los autores y editoriales que demandan a Meta en el tribunal federal del norte de California presentaron pedidos de sentencia anticipada con detalles nuevos sobre cómo la empresa juntó libros para entrenar sus modelos Llama. Según TorrentFreak y Crypto Briefing, afirman que entre octubre de 2022 y junio de 2024 Meta descargó unos 333 TiB de bibliotecas como Anna's Archive y LibGen y que, al mismo tiempo, sembró unos 82 TiB para otros usuarios, con más de 2.000 servidores de AWS en su momento de mayor uso. Cuentan 782 copias de 49 libros de los demandantes. Son acusaciones: Meta sostiene que subir datos es parte inevitable del protocolo y de descargas que el juez Vince Chhabria ya consideró uso legítimo. Debe responder antes del 12 de enero; la audiencia es el 25 de febrero."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-22",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://torrentfreak.com/meta-answered-annas-archives-call-for-seeders-rightsholders-say/",
+     "medio": "TorrentFreak",
+     "titulo": "Meta Answered Anna's Archive's Call for Seeders, Rightsholders Say",
+     "fecha_publicacion": "2026-12-22",
+     "consultado": "2026-12-24T06:30:00-03:00"
+    },
+    {
+     "url": "https://cryptobriefing.com/meta-accused-distributing-pirated-books-amazon-servers/",
+     "medio": "Crypto Briefing",
+     "titulo": "Meta accused of seeding 82 terabytes of pirated books using Amazon servers",
+     "fecha_publicacion": "2026-12-22",
+     "consultado": "2026-12-24T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "Los escritos son del 16 y 17 de diciembre; se conocieron el 22."
+  },
+  {
+   "id": "harvey-sp-global",
+   "seccion": "empresas",
+   "titulo": "Harvey suma los datos financieros de S&P Global a su IA para abogados",
+   "bajada": "Desde enero, los estudios con licencia podrán consultar Capital IQ sin pagar extra a Harvey.",
+   "cuerpo": [
+    "Desde enero de 2027, los estudios que tengan licencia del AI Data Portal de S&P Global podrán consultar desde Harvey los balances de Capital IQ, datos de fusiones y adquisiciones, accionistas, estimaciones de consenso y transcripciones de presentaciones de resultados. La conexión usa MCP y cada usuario entra con su propia cuenta; Harvey no cobra extra. La empresa vale US$ 15.500 millones desde su ronda de septiembre y dice tener más de 3.000 clientes."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-22",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.harvey.ai/blog/harvey-integrates-sandp-global-to-bring-trusted-data-into-harvey",
+     "medio": "Harvey",
+     "titulo": "Harvey integrates S&P Global to bring trusted data into Harvey",
+     "fecha_publicacion": "2026-12-22",
+     "consultado": "2026-12-24T06:30:00-03:00"
+    },
+    {
+     "url": "https://thenextweb.com/news/harvey-sp-global-capital-iq-data-legal-ai-deal-teams",
+     "medio": "The Next Web",
+     "titulo": "Harvey will bring S&P Global’s financial data into its legal AI",
+     "fecha_publicacion": "2026-12-22",
+     "consultado": "2026-12-24T06:30:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "breve-mujin",
+   "seccion": "breve",
+   "titulo": "Mujin suma US$ 168 millones",
+   "bajada": "La japonesa de software para robots extendió su serie D.",
+   "cuerpo": [
+    "La japonesa Mujin, que hace el software que coordina robots en fábricas y depósitos, extendió su serie D con US$ 70 millones en acciones y US$ 98 millones en deuda de bancos japoneses. Entre los nuevos inversores están Denso, Mizuho Capital y TGC Square (SK Square). Acumula unos US$ 579 millones."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-22",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://thenextweb.com/news/mujin-168m-series-d-extension-mujinos-physical-ai",
+     "medio": "The Next Web",
+     "titulo": "Mujin raises $168M to expand the software that runs factory robots",
+     "fecha_publicacion": "2026-12-22",
+     "consultado": "2026-12-24T06:30:00-03:00"
+    },
+    {
+     "url": "https://ventureburn.com/mujin-secures-168m-series-d-physical-ai/",
+     "medio": "Ventureburn",
+     "titulo": "Mujin Secures $168M to Expand Physical AI and Industrial Automation",
+     "fecha_publicacion": "2026-12-22",
+     "consultado": "2026-12-24T06:30:00-03:00"
+    }
+   ],
+   "seccion_destino": "empresas"
+  },
+  {
+   "id": "pymilvus-robo-credenciales",
+   "seccion": "tecnologia",
+   "titulo": "Un ladrón de credenciales llegó a PyPI dentro de PyMilvus 3.0.6 a través del propio flujo de publicación del proyecto",
+   "bajada": "Los atacantes usaron la cuenta robot del repositorio; la versión estuvo disponible algo más de media hora.",
+   "cuerpo": [
+    "El martes 22 a las 07:06 hora UTC, la cuenta automatizada sre-ci-robot del proyecto Milvus, ya en manos de atacantes, subió un cambio de 163 líneas al archivo pymilvus/__init__.py con el mensaje «fix: module initialization update». A las 07:24 el flujo de publicación del repositorio, con Trusted Publishing, puso la versión 3.0.6 en PyPI; fue retirada entre las 07:50 y las 07:59. PyMilvus, el cliente de Python de la base de datos vectorial Milvus, tiene unos 3,3 millones de descargas por mes.",
+    "Según Snyk y Socket, el código buscaba credenciales de nubes y de herramientas de IA para desarrolladores y las enviaba a un servidor en 131.162.125.176. Un error lo hacía fallar antes de mandar nada y no hay robos confirmados, pero quien la haya instalado debería volver a la 3.0.5 y cambiar sus claves."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-22",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://snyk.io/blog/pymilvus-pypi-compromise-credential-stealer/",
+     "medio": "Snyk",
+     "titulo": "PyMilvus PyPI compromise: credential stealer",
+     "fecha_publicacion": "2026-12-22",
+     "consultado": "2026-12-24T06:30:00-03:00"
+    },
+    {
+     "url": "https://socket.dev/blog/pymilvus-compromise",
+     "medio": "Socket",
+     "titulo": "PyMilvus Supply Chain Attack Targets Cloud and AI Developer Credentials",
+     "fecha_publicacion": "2026-12-22",
+     "consultado": "2026-12-24T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "Resúmenes diarios mencionan que apuntaba a los tokens de Claude Code y Gemini CLI; no se confirmó en las fuentes abiertas."
+  },
+  {
+   "id": "w3c-validador-ataque",
+   "seccion": "tecnologia",
+   "titulo": "Un atacante entró al W3C por una falla crítica del validador de HTML y se quedó 32 horas",
+   "bajada": "Copió hashes de contraseñas; el organismo reseteó todas las cuentas y publicó la versión corregida 26.12.22 del Nu HTML Checker.",
+   "cuerpo": [
+    "El World Wide Web Consortium (W3C), que define los estándares de la web, informó que entre el 19 y el 20 de diciembre un atacante aprovechó una falla del Nu HTML Checker (vnu), el validador con el que muchos desarrolladores revisan sus páginas, y se movió 32 horas por sistemas internos. Se llevó hashes de contraseñas, por lo que el W3C reseteó las de todas las cuentas; el validador y otros cinco verificadores siguen fuera de línea.",
+    "La falla, GHSA-h42g-x9f9-rgvr, tiene 9,8 sobre 10 y todavía no tiene CVE: permite ejecutar comandos en vnu.jar, vnu.war, el paquete de npm y la imagen Docker por una versión vieja de Saxon que traen incluida. La corrección es la 26.12.22, publicada el martes 22 en npm, Maven Central y GitHub."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-22",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+     "medio": "The Hacker News",
+     "titulo": "Hacker breaches W3C via critical HTML checker flaw",
+     "fecha_publicacion": "2026-12-22",
+     "consultado": "2026-12-24T06:30:00-03:00"
+    },
+    {
+     "url": "https://corgea.com/research/nu-html-checker-vnu-schematron-rce-w3c-breach-december-2026",
+     "medio": "Corgea",
+     "titulo": "Nu HTML Checker (vnu) Schematron RCE and the W3C breach",
+     "fecha_publicacion": "2026-12-22",
+     "consultado": "2026-12-24T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se abrió el aviso del W3C; los datos salen de The Hacker News y Corgea."
+  },
+  {
+   "id": "usps-ciberataque",
+   "seccion": "tecnologia",
+   "titulo": "El correo de Estados Unidos confirma un ataque después de que un grupo extorsivo publicara datos",
+   "bajada": "The Cabal dice tener registros de clientes y 5.700 contraseñas; el USPS asegura que el incidente está contenido.",
+   "cuerpo": [
+    "El Servicio Postal de Estados Unidos (USPS) dijo el martes 22 que investigó, contuvo y remedió actividad sospechosa en sus sistemas, después de que el grupo The Cabal lo publicara el 19 de diciembre en su sitio de extorsión. El grupo dice tener registros de clientes, direcciones, directorios de empleados y unas 5.700 credenciales con contraseñas en texto plano, y pide dinero por una muestra de 7,7 MB. Ni BleepingComputer ni The Record pudieron verificar los datos; el correo no confirmó el robo ni dijo cuándo empezó el incidente."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-22",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+     "medio": "BleepingComputer",
+     "titulo": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+     "fecha_publicacion": "2026-12-22",
+     "consultado": "2026-12-24T06:30:00-03:00"
+    },
+    {
+     "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+     "medio": "The Record",
+     "titulo": "USPS contained cyberattack after suspicious activity",
+     "fecha_publicacion": "2026-12-22",
+     "consultado": "2026-12-24T06:30:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "redhat-openshift-ai",
+   "seccion": "tecnologia",
+   "titulo": "Red Hat corrige fallas que dejaban a un usuario común tomar el control de OpenShift AI",
+   "bajada": "Dos de las cinco vulnerabilidades tienen 9,9 sobre 10; las versiones corregidas son la 2.25.15 y la 3.5.7.",
+   "cuerpo": [
+    "Red Hat publicó el martes 22 correcciones para cinco vulnerabilidades de OpenShift AI, su plataforma para entrenar y servir modelos sobre Kubernetes. Las dos más graves, CVE-2026-11599 en odh-model-controller y CVE-2026-134857 en trustyai-service-operator, permiten que un usuario con permiso de edición en un espacio de nombres escale a administrador del clúster. En la primera, el controlador manda su token de servicio a una dirección que el atacante escribe en una anotación del servicio de inferencia. Las versiones corregidas son RHOAI 2.25.15 y 3.5.7; las ramas 3.3, 3.4 y 3.6 no tenían parche cuando se publicó el aviso."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-22",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://access.redhat.com/security/cve/CVE-2026-11599",
+     "medio": "Red Hat",
+     "titulo": "CVE-2026-11599",
+     "fecha_publicacion": "2026-12-22",
+     "consultado": "2026-12-24T06:30:00-03:00"
+    },
+    {
+     "url": "https://www.rescana.com/post/red-hat-openshift-ai-cve-2026-11599-cve-2026-134857-cluster-admin-escalation-upgrade-now",
+     "medio": "Rescana",
+     "titulo": "Red Hat OpenShift AI CVE-2026-11599 and CVE-2026-134857",
+     "fecha_publicacion": "2026-12-22",
+     "consultado": "2026-12-24T06:30:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "breve-movable-type-catdv",
+   "seccion": "breve",
+   "titulo": "Movable Type y CatDV, bajo ataque",
+   "bajada": "CISA sumó cuatro fallas a su catálogo.",
+   "cuerpo": [
+    "CISA sumó el miércoles 23 a su catálogo de fallas explotadas dos de Quantum CatDV Server (una, de 9,1, deja crear administradores sin clave; se corrige en la 10.8.1) y dos del gestor Movable Type (corregidas en la 9.3.3 y la 9.0.13). El plazo federal vence el sábado 26."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-23",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://tldrdailynews.com/news/cybersecurity/cybersecurity/cisa-adds-four-exploited-vulnerabilities-to-kev-catalog-including-quantum-catdv-and-movable-type-flaws-kbjlxnz0ql",
+     "medio": "TLDR Daily News (The Hacker News)",
+     "titulo": "CISA Adds Four Exploited Vulnerabilities to KEV Catalog, Including Quantum CatDV and Movable Type Flaws",
+     "fecha_publicacion": "2026-12-24",
+     "consultado": "2026-12-24T06:30:00-03:00"
+    },
+    {
+     "url": "https://www.oflight.co.jp/en/columns/vulnerability-digest-2026-12-22",
+     "medio": "Oflight",
+     "titulo": "Vulnerability digest 2026-12-22",
+     "fecha_publicacion": "2026-12-22",
+     "consultado": "2026-12-24T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se abrió el aviso de CISA. Las fuentes no coinciden en el número de CVE de la falla de 9,3 del asistente de Movable Type (CVE-2026-125615 según TLDR, CVE-2026-139968 según Oflight).",
+   "seccion_destino": "tecnologia"
+  }
+ ],
+ "claude_tip": {
+  "titulo": "Hacé que un proyecto de Claude le pregunte algo a otro",
+  "donde": "claude.ai y apps de Claude",
+  "origen": "Visto en el registro de cambios de Claude y en The Next Web",
+  "texto": [
+   "Desde el martes 22, en beta para los planes Pro, Max y Ultra, un proyecto de Claude puede mandarle mensajes a otro proyecto. Lo anunció Anthropic en su registro de cambios y lo contó The Next Web; en Team y Enterprise todavía no está.",
+   "Sirve si tenés el trabajo repartido: un proyecto con los papeles de la casa y otro con el presupuesto, por ejemplo, y querés cruzar datos sin copiar y pegar entre conversaciones. Ojo: cada hilo de un proyecto cuenta como una sesión completa y gasta el límite del plan más rápido."
+  ],
+  "pasos": [
+   "Abrí el proyecto desde el que querés consultar.",
+   "Pedile algo como «Preguntale al proyecto Presupuesto cuánto gastamos en luz este año».",
+   "La primera vez, Claude pide permiso: elegí «Allow once» para esa vez o «Always allow» para ese proyecto.",
+   "Si no lo querés, desactivá los mensajes en la configuración del proyecto."
+  ],
+  "fuentes": [
+   {
+    "url": "https://claude.com/changelog/projects-can-message-each-other",
+    "medio": "Anthropic (registro de cambios)",
+    "titulo": "Projects can message each other",
+    "fecha_publicacion": "2026-12-22",
+    "consultado": "2026-12-24T06:30:00-03:00"
+   },
+   {
+    "url": "https://thenextweb.com/news/anthropic-claude-projects-message-each-other-beta",
+    "medio": "The Next Web",
+    "titulo": "Claude projects can now message each other in a new beta",
+    "fecha_publicacion": "2026-12-22",
+    "consultado": "2026-12-24T06:30:00-03:00"
+   }
+  ]
+ },
+ "glosario": [
+  {
+   "termino": "Carta de comentarios (comment letter)",
+   "definicion": "Observaciones que el personal de la SEC le manda a una empresa sobre un documento presentado, como el prospecto de una salida a la bolsa.",
+   "nota_relacionada": "sec-anthropic-superinteligencia"
+  },
+  {
+   "termino": "Sembrar (seeding)",
+   "definicion": "En BitTorrent, compartir con otros usuarios las partes de un archivo que uno ya descargó.",
+   "nota_relacionada": "meta-libros-torrent"
+  },
+  {
+   "termino": "Publicación de confianza (Trusted Publishing)",
+   "definicion": "Sistema de PyPI que permite publicar paquetes desde un flujo automático autorizado, sin contraseñas ni claves guardadas.",
+   "nota_relacionada": "pymilvus-robo-credenciales"
+  }
+ ],
+ "fe_de_erratas": []
+}

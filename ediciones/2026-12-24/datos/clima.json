@@ -1,0 +1,42 @@
+{
+  "lugar": "Villa Urquiza",
+  "corte": "2026-12-24T03:01:00Z",
+  "fuente": "SMN vía Perfil, Infobae y Bloomberg Línea (24/12)",
+  "dias": [
+    {
+      "fecha": "2026-12-24",
+      "codigo_wmo": 2,
+      "max": 30,
+      "min": 24,
+      "prob_precip": 70,
+      "viento_kmh": 22
+    },
+    {
+      "fecha": "2026-12-25",
+      "codigo_wmo": 3,
+      "max": 28,
+      "min": 23,
+      "prob_precip": 40,
+      "viento_kmh": 22
+    },
+    {
+      "fecha": "2026-12-26",
+      "codigo_wmo": 3,
+      "max": 30,
+      "min": 18,
+      "prob_precip": 0,
+      "viento_kmh": 22
+    },
+    {
+      "fecha": "2026-12-27",
+      "codigo_wmo": 2,
+      "max": 29,
+      "min": 20,
+      "prob_precip": 0
+    }
+  ],
+  "previos": [],
+  "cambio_brusco": "Chaparrones hoy a la mañana; tormentas aisladas el viernes a la tarde.",
+  "alertas": "Sin alertas para la Ciudad (SMN vía Perfil).",
+  "no_disponible": []
+}

@@ -1,0 +1,176 @@
+{
+  "numero": 58,
+  "fecha": "2026-12-24",
+  "cierre": "2026-12-24T05:44:00-03:00",
+  "temas": [
+    {
+      "seccion": "principal",
+      "titulo": "La SEC le pidió a Anthropic que hablara de «superinteligencia» en su prospecto, como manda una orden de Trump",
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/2130357/000000000026010877/filename1.pdf",
+        "https://mlq.ai/news/sec-pressed-anthropic-to-adopt-super-intelligence-term-in-ipo-filing-letter-shows/",
+        "https://chipdispatch.com/articles/sec-letter-pressed-anthropic-on-super-intelligence",
+        "https://aiweekly.co/alerts/anthropic-added-super-intelligence-to-ipo-after-sec-push"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "OpenAI pone GPT-6.3 Astra en ChatGPT para finanzas y dice que supera a Claude en tareas de banca de inversión",
+      "urls": [
+        "https://openai.com/index/chatgpt-financial-services-updates/",
+        "https://thenextweb.com/news/openai-chatgpt-financial-services-gpt-6-3-astra-search-update"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "La Casa Blanca dice que las leyes vigentes alcanzan para frenar los daños de la IA",
+      "urls": [
+        "https://ktar.com/national-news/under-pressure-on-ai-trump-task-force-says-in-new-memo-it-already-has-tools-to-protect-americans",
+        "https://broadbandbreakfast.com/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Mistral arma un equipo de científicos y dice que su modelo abierto resolvió la Olimpíada de Matemática por menos de un dólar",
+      "urls": [
+        "https://mistral.ai/news/mistral-discovery",
+        "https://alphasignal.ai/news/mistral-s-mistral-5-flash-beats-claude-on-math-olympiad-for-under-1"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Anthropic sacó del entrenamiento de sus modelos 5.6 el contenido que «podría poner a Claude en contra de Anthropic»",
+      "urls": [
+        "https://officechai.com/ai/anthropic-says-it-filtered-content-that-could-turn-claude-against-anthropic-out-of-opus-5-6s-training-data/",
+        "https://cryptobriefing.com/anthropic-filters-claude-training-data/"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "400 robots que aprenden juntos",
+      "urls": [
+        "https://www.unite.ai/figure-opens-400-robot-lab-for-real-world-reinforcement-learning/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Israel le compra a Nebius seis años de cómputo con chips de Nvidia por US$ 778 millones",
+      "urls": [
+        "https://www.timesofisrael.com/israel-inks-nis-2-6-billion-deal-with-nebius-for-nvidia-ai-computing-power/",
+        "https://www.calcalistech.com/ctechnews/article/h60nlehil"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "SK Hynix pondrá hasta US$ 10.000 millones en un fondo externo de IA y semiconductores",
+      "urls": [
+        "https://www.digitaltoday.co.kr/en/view/143636/sk-hynix-to-commit-100-billion-dollars-to-ai-semiconductor-fund-investment-region-undecided"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Tesla entrega el primer Cybercab a un particular mientras el regulador revisa su certificación",
+      "urls": [
+        "https://www.investing.com/news/stock-market-news/tesla-delivers-first-cybercab-to-private-buyer-5102820",
+        "https://finance.yahoo.com/markets/article/tesla-delivers-first-cybercab-to-private-individual-180521479.html"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Roblox le pagará US$ 75 millones a Texas para cerrar el juicio por la seguridad de los chicos",
+      "urls": [
+        "https://www.kristv.com/news/local-news/texas-reaches-75-million-settlement-with-roblox-requiring-sweeping-child-safety-changes",
+        "https://ppc.land/roblox-to-pay-texas-75m-and-more-if-another-state-bargains-better/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Autores acusan a Meta de haber compartido 82 terabytes de libros piratas desde servidores de Amazon",
+      "urls": [
+        "https://torrentfreak.com/meta-answered-annas-archives-call-for-seeders-rightsholders-say/",
+        "https://cryptobriefing.com/meta-accused-distributing-pirated-books-amazon-servers/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Harvey suma los datos financieros de S&P Global a su IA para abogados",
+      "urls": [
+        "https://www.harvey.ai/blog/harvey-integrates-sandp-global-to-bring-trusted-data-into-harvey",
+        "https://thenextweb.com/news/harvey-sp-global-capital-iq-data-legal-ai-deal-teams"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "Mujin suma US$ 168 millones",
+      "urls": [
+        "https://thenextweb.com/news/mujin-168m-series-d-extension-mujinos-physical-ai",
+        "https://ventureburn.com/mujin-secures-168m-series-d-physical-ai/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Un ladrón de credenciales llegó a PyPI dentro de PyMilvus 3.0.6 a través del propio flujo de publicación del proyecto",
+      "urls": [
+        "https://snyk.io/blog/pymilvus-pypi-compromise-credential-stealer/",
+        "https://socket.dev/blog/pymilvus-compromise"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Un atacante entró al W3C por una falla crítica del validador de HTML y se quedó 32 horas",
+      "urls": [
+        "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+        "https://corgea.com/research/nu-html-checker-vnu-schematron-rce-w3c-breach-december-2026"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "El correo de Estados Unidos confirma un ataque después de que un grupo extorsivo publicara datos",
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+        "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Red Hat corrige fallas que dejaban a un usuario común tomar el control de OpenShift AI",
+      "urls": [
+        "https://access.redhat.com/security/cve/CVE-2026-11599",
+        "https://www.rescana.com/post/red-hat-openshift-ai-cve-2026-11599-cve-2026-134857-cluster-admin-escalation-upgrade-now"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "Movable Type y CatDV, bajo ataque",
+      "urls": [
+        "https://tldrdailynews.com/news/cybersecurity/cybersecurity/cisa-adds-four-exploited-vulnerabilities-to-kev-catalog-including-quantum-catdv-and-movable-type-flaws-kbjlxnz0ql",
+        "https://www.oflight.co.jp/en/columns/vulnerability-digest-2026-12-22"
+      ]
+    }
+  ],
+  "glosario": [
+    "Carta de comentarios (comment letter)",
+    "Sembrar (seeding)",
+    "Publicación de confianza (Trusted Publishing)"
+  ],
+  "claude_tip": {
+    "titulo": "Hacé que un proyecto de Claude le pregunte algo a otro",
+    "urls": [
+      "https://claude.com/changelog/projects-can-message-each-other",
+      "https://thenextweb.com/news/anthropic-claude-projects-message-each-other-beta"
+    ]
+  },
+  "dolar_oficial": {
+    "compra": 1605,
+    "venta": 1655,
+    "fecha": "2026-12-24"
+  },
+  "fuentes_datos": [
+    "SMN vía Perfil, Infobae y Bloomberg Línea (24/12)",
+    "El Litoral, Opinando San Nicolás y MinutoYA (cierre del 23/12)"
+  ],
+  "preflight": {
+    "ok": true,
+    "generado": "2026-12-24T09:10:54.672Z"
+  }
+}
