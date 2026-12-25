@@ -1,0 +1,37 @@
+{
+  "lugar": "Villa Urquiza",
+  "corte": "2026-12-25T08:00:00Z",
+  "fuente": "SMN vía Perfil y La Nación (25/12); sábado a lunes, Perfil (Meteored)",
+  "dias": [
+    {
+      "fecha": "2026-12-25",
+      "codigo_wmo": 95,
+      "max": 28,
+      "min": 22,
+      "prob_precip": 40,
+      "viento_kmh": 22
+    },
+    {
+      "fecha": "2026-12-26",
+      "codigo_wmo": 1,
+      "max": 29,
+      "min": 19
+    },
+    {
+      "fecha": "2026-12-27",
+      "codigo_wmo": 1,
+      "max": 27,
+      "min": 17
+    },
+    {
+      "fecha": "2026-12-28",
+      "codigo_wmo": 1,
+      "max": 28,
+      "min": 18
+    }
+  ],
+  "previos": [],
+  "cambio_brusco": "Tormentas aisladas desde la tarde, con ráfagas de hasta 50 km/h.",
+  "alertas": "Sin alertas para la Ciudad (SMN vía Perfil).",
+  "no_disponible": []
+}

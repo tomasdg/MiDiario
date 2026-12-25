@@ -1,0 +1,20 @@
+{
+  "corte": "2026-12-24T18:00:00.000Z",
+  "dolar": [
+    {
+      "casa": "Oficial (BNA)",
+      "clave": "oficial",
+      "compra": 1605,
+      "venta": 1655,
+      "actualizado": "2026-12-24T18:00:00.000Z"
+    }
+  ],
+  "anterior": {
+    "compra": 1605,
+    "venta": 1655,
+    "fecha": "2026-12-24"
+  },
+  "comentario": "Cotización de cierre del jueves 24 de diciembre: el mercado de cambios vuelve a abrir el lunes 28 a las 10, después de Navidad.",
+  "fuente": "La Noticia 1 e Informate Salta (24/12)",
+  "no_disponible": []
+}

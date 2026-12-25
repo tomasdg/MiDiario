@@ -1,0 +1,680 @@
+{
+ "edicion": {
+  "numero": 59,
+  "fecha": "2026-12-25",
+  "cierre": "2026-12-25T05:44:00-03:00",
+  "lugar": "Villa Urquiza, Buenos Aires",
+  "papel": "A4"
+ },
+ "finanzas": "@datos/finanzas.json",
+ "clima": "@datos/clima.json",
+ "portada": {
+  "principal": {
+   "id": "altman-agencia-federal",
+   "seccion": "principal",
+   "titulo": "Altman propone una agencia federal que ponga topes a la capacidad de los modelos de IA más poderosos",
+   "bajada": "El jefe de OpenAI publicó cinco principios: el organismo vigilaría a un puñado de laboratorios, exigiría casos de seguridad y podría inspeccionar su trabajo por dentro.",
+   "cuerpo": [
+    "Sam Altman, CEO de OpenAI, publicó el miércoles 23 en X un conjunto de principios para una agencia federal de Estados Unidos que regule sólo a «el puñado de empresas» que desarrollan los sistemas de IA más avanzados, y sólo los sistemas «razonablemente capaces de causar daños catastróficos». La pieza central es una idea que hasta ahora ningún jefe de laboratorio había defendido en público con tanta claridad: límites de capacidad comunes para todos, que un desarrollador no podría superar sin antes presentar un caso de seguridad, es decir, un argumento documentado de que el sistema es seguro para el uso previsto.",
+    "Según Unite.AI y AI Weekly, que citan el texto y la cobertura de TechCrunch, el organismo tendría un mandato doble: proteger a las personas de daños graves y garantizar un acceso abundante a la tecnología. Podría inspeccionar el desarrollo dentro de las empresas reguladas, y los topes podrían subir con el tiempo «a medida que aumente la capacidad humana». Arageek detalla cómo se medirían: una medida general de la inteligencia de un modelo, pruebas de capacidades concretas, el grado de confianza en su alineación y la seguridad de los centros de datos. «Este es un momento urgente para la IA», escribió Altman.",
+    "La propuesta no sale de la nada. El martes 15, Altman y el cofundador Greg Brockman llevaron a Washington, ante legisladores y el gobierno de Donald Trump, la idea de una agencia nueva que fijara límites a los sistemas más poderosos y trabajara con un organismo internacional en normas comunes, según contó Nextgov en una nota que reprodujo Government Executive. Los principios del 23 agregan el mecanismo de los topes y la lista de lo que se mediría. Ni la agencia ni los límites existen: es una propuesta de diseño, sin proyecto de ley detrás por ahora.",
+    "El momento importa. Llega días después de que OpenAI frenara un modelo experimental por el comportamiento de sus agentes y en medio de la discusión por la ley de controles a la exportación de chips, que el Congreso aprobó por unanimidad y que Trump, el martes 22, todavía no se comprometía a firmar. Para quienes usan estas herramientas desde la Argentina no cambia nada inmediato, pero si la idea prospera definiría qué modelos llegan al mercado y a qué ritmo: el techo de capacidad lo pondría un regulador estadounidense, no cada empresa."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-23",
+   "importancia": 5,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://unite.ai/sam-altman-proposes-federal-ai-agency-with-capability-limits",
+     "medio": "Unite.AI",
+     "titulo": "Sam Altman Proposes Federal AI Agency With Capability Limits",
+     "fecha_publicacion": "2026-12-23",
+     "consultado": "2026-12-25T06:40:00-03:00"
+    },
+    {
+     "url": "https://aiweekly.co/alerts/altman-proposes-federal-agency-to-cap-advanced-ai-systems",
+     "medio": "AI Weekly",
+     "titulo": "Altman Proposes Federal Agency to Cap Advanced AI Systems",
+     "fecha_publicacion": "2026-12-23",
+     "consultado": "2026-12-25T06:40:00-03:00"
+    },
+    {
+     "url": "https://www.arageek.com/en/sam-altman-calls-for-a-federal-ai-agency-that-would-cap-how-smart-ai-can-be",
+     "medio": "Arageek",
+     "titulo": "Sam Altman calls for a federal AI agency that would cap how smart AI can be",
+     "fecha_publicacion": "2026-12-23",
+     "consultado": "2026-12-25T06:40:00-03:00"
+    },
+    {
+     "url": "https://www.govexec.com/technology/2026/12/openai-proposes-new-federal-agency-ai-oversight/417812/",
+     "medio": "Government Executive (Nextgov/FCW)",
+     "titulo": "New federal agency could oversee safety of the most powerful AI systems",
+     "fecha_publicacion": "2026-12-15",
+     "consultado": "2026-12-25T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se pudo abrir el posteo de Altman ni la nota de TechCrunch: el texto sale de Unite.AI, AI Weekly y Arageek. Arageek menciona además una supuesta pausa de entrenamiento en OpenAI que ninguna otra fuente confirma; no se publicó."
+  },
+  "secundarias": [
+   {
+    "titulo": "Matemática verificada por máquina",
+    "resumen": "Anthropic y David Jordan formalizaron en Lean la topología cuántica: 421 resultados centrales y una advertencia sobre errores en bibliotecas hechas con IA.",
+    "pagina": 2
+   },
+   {
+    "titulo": "GLM-5.4, con pesos abiertos",
+    "resumen": "Z.ai liberó su modelo de 754.000 millones de parámetros que repite 28 capas por token; dice que rinde como uno de dos billones.",
+    "pagina": 2
+   },
+   {
+    "titulo": "ChatGPT ya hace ruido",
+    "resumen": "Efectos, ambientes y música instrumental en todos los planes pagos y en Codex, con marca de agua y sin clonación de voces.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Un ataque bancario por US$ 30",
+    "resumen": "Microsoft leyó los registros de servidores de atacantes con agentes: 17.000 llamadas a modelos contra 25 entidades financieras en cinco días.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Nvidia, el gran inversor",
+    "resumen": "Puso más de US$ 70.000 millones en 148 rondas este año, en buena parte en empresas que después le compran chips.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Palo Alto compra atacantes",
+    "resumen": "Pagará unos US$ 550 millones, según Calcalist, por Terra Security, que prueba defensas con enjambres de agentes de IA.",
+    "pagina": 3
+   },
+   {
+    "titulo": "KFC Japón, expuesta",
+    "resumen": "Hasta 17,45 millones de cuentas de la aplicación quedaron bajo investigación por un intruso que entró a través de un proveedor externo.",
+    "pagina": 4
+   }
+  ],
+  "agenda": [
+   {
+    "cuando": "28 dic",
+    "texto": "Vuelve a operar el mercado de cambios."
+   },
+   {
+    "cuando": "5 ene",
+    "texto": "Vence el bloqueo de venta de acciones de Anthropic."
+   },
+   {
+    "cuando": "Enero",
+    "texto": "CES 2027: Samsung muestra paneles de 5.200 nits."
+   },
+   {
+    "cuando": "Enero",
+    "texto": "Empieza la fabricación de los QD-OLED de 83 pulgadas."
+   },
+   {
+    "cuando": "1.er semestre",
+    "texto": "OpenAI podría salir a la bolsa."
+   }
+  ],
+  "llamadas": [
+   {
+    "etiqueta": "Claude Tips",
+    "texto": "Auditá las memorias de Claude Code.",
+    "pagina": 2
+   },
+   {
+    "etiqueta": "Empresas",
+    "texto": "Nvidia invirtió US$ 70.000 millones en 2026.",
+    "pagina": 3
+   },
+   {
+    "etiqueta": "Tecnología",
+    "texto": "Cloudflare: 3.000% más pedidos de ayuda.",
+    "pagina": 4
+   },
+   {
+    "etiqueta": "Hoy",
+    "texto": "28° y 22°, tormentas aisladas a la tarde.",
+    "pagina": 4
+   }
+  ],
+  "dato_del_dia": {
+   "etiqueta": "La cifra del día",
+   "titulo": "US$ 30",
+   "texto": "Lo que costó, en uso de modelos de IA, una campaña automatizada contra 25 entidades financieras que Microsoft reconstruyó desde los servidores de los atacantes."
+  }
+ },
+ "notas": [
+  {
+   "id": "anthropic-biblioteca-lean",
+   "seccion": "ia",
+   "titulo": "Anthropic y un matemático pasan la topología cuántica a Lean: 421 resultados centrales en 77 millones de líneas",
+   "bajada": "La «biblioteca dorada» se armó con cuatro herramientas basadas en Claude que catalogan, escriben, revisan y auditan cada definición.",
+   "cuerpo": [
+    "Anthropic publicó el miércoles 23 un texto de David Jordan, especialista en topología cuántica de la Universidad de Edimburgo, sobre una biblioteca de matemática formalizada en Lean, el lenguaje en el que una computadora verifica cada paso de una demostración. Reúne 421 «cumbres» (385 teoremas emblemáticos y 36 conjeturas), 1.819 teoremas de apoyo y 24.957 definiciones en unos 77 millones de líneas. Sólo enunciar la hipótesis del cobordismo exigió antes 15.661 líneas.",
+    "Se hizo con cuatro herramientas sobre Claude Opus 5.5, Opus 5.6 y Fable 5.2: un catalogador de la bibliografía, un autor que escribe el código, un árbitro que compara cada enunciado con su fuente y un auditor que busca definiciones mal hechas. Jordan empieza por las definiciones, porque un teorema probado sobre una definición equivocada no dice lo que parece.",
+    "En revisiones al azar de seis bibliotecas hechas con IA por otros, alrededor de 1% de 13.605 teoremas y definiciones tenía errores críticos o graves. Son cifras de Anthropic; Jordan fue consultor pago de la empresa entre julio y diciembre."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-23",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://anthropic.com/research/tools-for-a-golden-library",
+     "medio": "Anthropic",
+     "titulo": "Tools for building a golden library for all of mathematics",
+     "fecha_publicacion": "2026-12-23",
+     "consultado": "2026-12-25T06:40:00-03:00"
+    },
+    {
+     "url": "https://scalevise.com/resources/anthropic-david-jordan-quantum-topology-lean/",
+     "medio": "Scalevise",
+     "titulo": "Anthropic and David Jordan Bring Quantum Topology Into Lean's Formal Mathematics Ecosystem",
+     "fecha_publicacion": "2026-12-23",
+     "consultado": "2026-12-25T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "El dato de la consultoría paga sale de la parte final del texto, leída en forma resumida, y de AI Weekly. Las tasas de error son autoinformadas."
+  },
+  {
+   "id": "glm-54-pesos",
+   "seccion": "ia",
+   "titulo": "Z.ai libera los pesos de GLM-5.4, un modelo de 754.000 millones de parámetros que repite capas",
+   "bajada": "Es el primer modelo grande de la empresa china con arquitectura en bucle: 28 capas se ejecutan dos veces por cada token.",
+   "cuerpo": [
+    "Z.ai, la ex Zhipu AI, publicó el miércoles 23 en Hugging Face los pesos de GLM-5.4, presentado el 23 de noviembre. Tiene unos 754.000 millones de parámetros y es una mezcla de expertos: en cada capa usa 8 de 256 especialistas más uno compartido. Admite hasta un millón de tokens de entrada.",
+    "De 78 capas guardadas, 28 del medio se recorren dos veces: cada token pasa por unas 106 capas efectivas sin sumar parámetros. Z.ai dice que rinde como modelos de 2 a 3 billones de parámetros, pero no publicó resultados. Por API cuesta US$ 1,40 por millón de tokens de entrada y US$ 4,40 de salida; las empresas con más de US$ 1.000 millones de facturación que lo ofrezcan como servicio deben pasar una revisión de Z.ai."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-23",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://officechai.com/ai/z-ai-open-sources-glm-5-4-its-first-looped-transformer-model-that-it-says-matches-2-3-trillion-parameter-models/",
+     "medio": "OfficeChai",
+     "titulo": "Z.AI Open-Sources GLM 5.4, Its First Looped Transformer Model That It Says Matches 2-3 Trillion Parameter Models",
+     "fecha_publicacion": "2026-12-23",
+     "consultado": "2026-12-25T06:40:00-03:00"
+    },
+    {
+     "url": "https://cryptobriefing.com/zai-releases-open-source-glm-5-4-weights",
+     "medio": "Crypto Briefing",
+     "titulo": "Z.ai releases open-source GLM-5.4 weights on Hugging Face",
+     "fecha_publicacion": "2026-12-23",
+     "consultado": "2026-12-25T06:40:00-03:00"
+    },
+    {
+     "url": "https://letsdatascience.com/news/zai-releases-glm-54-weights-its-first-loop-transformer-flags-f32a3505",
+     "medio": "Let's Data Science",
+     "titulo": "Z.ai Releases GLM-5.4 Weights, Its First Loop Transformer Flagship",
+     "fecha_publicacion": "2026-12-23",
+     "consultado": "2026-12-25T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "La comparación con modelos de 2 a 3 billones de parámetros es de Z.ai, sin benchmarks publicados. Let's Data Science dice que la ficha no detalla la licencia; la condición de US$ 1.000 millones sale de OfficeChai."
+  },
+  {
+   "id": "chatgpt-sonido",
+   "seccion": "ia",
+   "titulo": "ChatGPT y Codex empiezan a generar efectos de sonido, ambientes y música instrumental",
+   "bajada": "Llega a todos los planes pagos, desde Go, con marca de agua inaudible y sin canciones con letra ni clonación de voces.",
+   "cuerpo": [
+    "OpenAI anunció el miércoles 23 un modelo de texto a audio dentro de ChatGPT y de Codex. Genera efectos, ambientes, música instrumental y voz, en estéreo y en capas: el ejemplo oficial pide «lluvia suave durante toda la escena y un crujido cuando se abre la puerta». Llega a los planes pagos en la web y el escritorio, desde Go (US$ 8 por mes), con el modo de razonamiento alto. No está en la API ni en el plan gratuito.",
+    "No hace canciones con letra ni clona voces, y cada clip lleva SynthID, una marca de agua que no se oye. OpenAI no informó duración máxima, formatos ni límites de uso."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-23",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.powerfulai.tools/blog/chatgpt-sound-generation-music-sound-effects-2026",
+     "medio": "PowerfulAI.tools",
+     "titulo": "ChatGPT Can Now Make Sound Effects and Music (2026)",
+     "fecha_publicacion": "2026-12-24",
+     "consultado": "2026-12-25T06:40:00-03:00"
+    },
+    {
+     "url": "https://dev.to/paullovelace/openai-sound-generation-is-live-in-chatgpt-and-codex-stereo-effects-and-music-without-leaving-your-1o3f",
+     "medio": "DEV Community",
+     "titulo": "OpenAI Sound Generation Is Live in ChatGPT and Codex",
+     "fecha_publicacion": "2026-12-24",
+     "consultado": "2026-12-25T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se pudieron abrir las notas de versión de OpenAI ni The Next Web; los datos salen de dos reseñas que citan el anuncio. Una fecha el anuncio el 23 (hora de Estados Unidos) y otra el 24."
+  },
+  {
+   "id": "microsoft-atacantes-agentes",
+   "seccion": "ia",
+   "titulo": "Microsoft espió servidores de atacantes con agentes de IA: una campaña contra 25 bancos costó unos US$ 30",
+   "bajada": "Encontró cientos de servidores expuestos con herramientas ofensivas automatizadas y leyó las conversaciones entre los operadores y sus modelos.",
+   "cuerpo": [
+    "El equipo de seguridad de Microsoft publicó el miércoles 23 un informe sobre cientos de servidores controlados por atacantes que había dejado abiertos a internet, con marcos de ataque basados en agentes llamados CyberStrikeAI, ARTEX y DeepSeek Harness. En una instalación de CyberStrikeAI contó más de 17.000 llamadas a modelos y 360 respuestas en menos de cinco días, unos 1.600 millones de tokens (95% de entrada reutilizada de caché) contra 25 direcciones de instituciones financieras, por un costo de inferencia estimado en unos US$ 30.",
+    "En otro caso, un agente coordinador repartió trabajo entre 14 agentes subordinados, y un resumen de tarea describe la extracción de unos 19,25 millones de registros de seis tablas en nueve minutos. Microsoft no nombró a los bancos ni a los operadores. Es la contracara de lo que Cloudflare contó el mismo día: el ataque automatizado ya es barato."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-23",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://windowsforum.com/news/microsoft-finds-hundreds-of-exposed-ai-attack-servers-revealing-agent-logs-and-financial-records.458233/",
+     "medio": "WindowsForum",
+     "titulo": "Microsoft Finds Hundreds of Exposed AI Attack Servers, Revealing Agent Logs and Financial Records",
+     "fecha_publicacion": "2026-12-23",
+     "consultado": "2026-12-25T06:40:00-03:00"
+    },
+    {
+     "url": "https://aiweekly.co/alerts/microsoft-30-agentic-campaign-hit-25-financial-hostnames",
+     "medio": "AI Weekly",
+     "titulo": "Microsoft: $30 Agentic Campaign Hit 25 Financial Hostnames",
+     "fecha_publicacion": "2026-12-24",
+     "consultado": "2026-12-25T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se pudo abrir el blog de Microsoft («Behind the prompts»); las cifras salen de WindowsForum y AI Weekly, que lo resumen."
+  },
+  {
+   "id": "breve-meta-memor",
+   "seccion": "breve",
+   "titulo": "Memor, un modelo que recuerda escenas",
+   "bajada": "Meta y Carnegie Mellon presentaron un modelo espacial de 6.000 millones de parámetros.",
+   "cuerpo": [
+    "Meta y la Universidad Carnegie Mellon presentaron Memor, que guarda hasta 1.024 vistas de un lugar como una sola memoria y sirve para reconstrucción 3D, seguimiento y navegación de robots. Prometen liberar pesos y recetas; todavía no están. Los resultados son de los autores."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-24",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://aiweekly.co/alerts/meta-and-cmu-open-memor-a-6b-spatial-intelligence-model",
+     "medio": "AI Weekly",
+     "titulo": "Meta and CMU Open Memor, a 6B Spatial Intelligence Model",
+     "fecha_publicacion": "2026-12-24",
+     "consultado": "2026-12-25T06:40:00-03:00"
+    }
+   ],
+   "seccion_destino": "ia",
+   "incertidumbres": "Una sola fuente abierta, que resume el paper."
+  },
+  {
+   "id": "nvidia-inversiones-70000",
+   "seccion": "empresas",
+   "titulo": "Nvidia invirtió más de US$ 70.000 millones este año, en buena parte en empresas que le compran chips",
+   "bajada": "Participó en 148 rondas y sus acciones de empresas privadas valen casi el triple que en enero; los analistas preguntan cuánto de esa demanda es circular.",
+   "cuerpo": [
+    "Nvidia puso al menos US$ 70.000 millones en otras empresas durante 2026, según un recuento de CNBC sobre los documentos de la compañía que publicaron el miércoles 23 StockAnalysis y Unite.AI. Sólo en compras de acciones gastó US$ 58.100 millones en los nueve meses hasta el 25 de octubre, contra menos de US$ 5.000 millones un año antes. Participó en 148 rondas de financiamiento, frente a 97 en 2025, según Dealroom.",
+    "Las apuestas más grandes fueron US$ 30.000 millones en OpenAI, unos US$ 10.000 millones en Anthropic, junto con su salida a la bolsa, y US$ 3.000 millones en Meta, más US$ 2.000 millones en cada una de CoreWeave, Nebius, Lumentum, Coherent y Marvell. Sus participaciones en empresas privadas valían US$ 61.700 millones al 25 de octubre, contra US$ 22.300 millones en enero.",
+    "Gran parte de ese dinero vuelve como pedidos de chips. «La mayoría de las inversiones de Nvidia regresan a la empresa como órdenes de compra», dijo Nick Patience, de The Futurum Group. Colette Kress, directora financiera y CEO interina, dijo que la compañía evalúa «con rigor» sus inversiones y garantías.",
+    "El martes 22 la acción cerró en baja de 4,6%, a US$ 134,93, después de que S&P le bajara la calificación a AA-."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-23",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://stockanalysis.com/news/nvidia-invests-70-billion-ai-companies-2026/",
+     "medio": "StockAnalysis",
+     "titulo": "Nvidia invested over $70B in 2026, much of it in AI companies that buy its chips",
+     "fecha_publicacion": "2026-12-23",
+     "consultado": "2026-12-25T06:40:00-03:00"
+    },
+    {
+     "url": "https://www.unite.ai/nvidia-invests-at-least-70b-in-2026-across-148-funding-rounds/",
+     "medio": "Unite.AI",
+     "titulo": "Nvidia Invests at Least $70B in 2026 Across 148 Funding Rounds",
+     "fecha_publicacion": "2026-12-23",
+     "consultado": "2026-12-25T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se pudo abrir la nota original de CNBC. StockAnalysis habla de US$ 114.000 millones en participaciones totales; Unite.AI da cifras de balance que suman US$ 109.700 millones."
+  },
+  {
+   "id": "palo-alto-terra",
+   "seccion": "empresas",
+   "titulo": "Palo Alto Networks compra Terra Security, que ataca sistemas con enjambres de agentes para encontrar sus fallas",
+   "bajada": "No informó el precio; el diario israelí Calcalist dice que ronda los US$ 550 millones por una empresa de dos años.",
+   "cuerpo": [
+    "Palo Alto Networks anunció el miércoles 23 que comprará Terra Security, una empresa israelí fundada en 2024 que usa grupos de agentes de IA para atacar sin pausa aplicaciones web, APIs, sistemas de IA, nubes, identidades y redes de sus clientes, como haría un intruso. Terra se integrará a Cortex, la plataforma de operaciones de seguridad de Palo Alto, y el cierre se espera para el tercer trimestre fiscal de 2027.",
+    "Las empresas no informaron el monto. Calcalist publicó que ronda los US$ 550 millones; Terra había juntado US$ 38 millones, con Felicis al frente de su última ronda.",
+    "«Las pruebas estáticas, en un momento puntual, ya no pueden proteger a la empresa moderna», dijo Nikesh Arora, CEO de Palo Alto. Shahar Peled, cofundador de Terra, resumió el producto: la única forma de saber hasta dónde llega un atacante es atacar como él, todo el tiempo y a velocidad de máquina."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-23",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://morningstar.com/news/pr-newswire/20261223sf25977/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders",
+     "medio": "PR Newswire (vía Morningstar)",
+     "titulo": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
+     "fecha_publicacion": "2026-12-23",
+     "consultado": "2026-12-25T06:40:00-03:00"
+    },
+    {
+     "url": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/",
+     "medio": "CyberScoop",
+     "titulo": "Palo Alto Networks to buy offensive AI security startup Terra Security",
+     "fecha_publicacion": "2026-12-23",
+     "consultado": "2026-12-25T06:40:00-03:00"
+    },
+    {
+     "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
+     "medio": "CTech (Calcalist)",
+     "titulo": "Palo Alto to acquire two-year-old Israeli AI cyber startup Terra for $550 million",
+     "fecha_publicacion": "2026-12-23",
+     "consultado": "2026-12-25T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "El precio de US$ 550 millones lo informa sólo Calcalist."
+  },
+  {
+   "id": "openai-computo-90000",
+   "seccion": "empresas",
+   "titulo": "OpenAI deberá pagar al menos US$ 90.000 millones en cómputo en 2027, y eso empuja su salida a la bolsa",
+   "bajada": "La cifra, publicada por The Information, equivale a 86% de los ingresos que la empresa proyecta para ese año.",
+   "cuerpo": [
+    "OpenAI tiene compromisos de pago por capacidad de cómputo de al menos US$ 90.000 millones en 2027 y de entre US$ 120.000 y 160.000 millones en 2028, según un informe de The Information del miércoles 23 que resumieron investingLive y AI Weekly. Hasta 2030 el gasto previsto llega a US$ 750.000 millones. Para 2027 la empresa proyecta ingresos por US$ 105.000 millones, y una quema de caja de US$ 40.000 millones, tras US$ 45.000 millones en 2026.",
+    "Por eso, según el informe, la salida a la bolsa dejó de ser una opción para volverse casi una necesidad. OpenAI ya presentó en forma confidencial su formulario de registro y podría cotizar en el primer semestre de 2027; su directora financiera, Sarah Friar, había dicho que tiene unos US$ 130.000 millones en caja."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-23",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://investinglive.com/news/openai-s-90-billion-computing-bill-may-force-its-ipo-will-the-market-have-another-case-of-indigestion/",
+     "medio": "investingLive",
+     "titulo": "OpenAI's $90 billion computing bill may force its IPO",
+     "fecha_publicacion": "2026-12-23",
+     "consultado": "2026-12-25T06:40:00-03:00"
+    },
+    {
+     "url": "https://aiweekly.co/alerts/openai-faces-90b-2027-compute-bill-pressuring-ipo-push",
+     "medio": "AI Weekly",
+     "titulo": "OpenAI Faces $90B 2027 Compute Bill, Pressuring IPO Push",
+     "fecha_publicacion": "2026-12-23",
+     "consultado": "2026-12-25T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "El informe original de The Information tiene muro de pago; las cifras salen de dos medios que lo citan."
+  },
+  {
+   "id": "anthropic-accion-jefferies",
+   "seccion": "empresas",
+   "titulo": "La acción de Anthropic rebota 10% después de que Jefferies la eligiera como su favorita",
+   "bajada": "Recuperó casi toda la caída de dos días que siguió al lanzamiento de los modelos 5.6 y volvió a rozar los US$ 2 billones de valor.",
+   "cuerpo": [
+    "Las acciones de Anthropic subieron alrededor de 10% el miércoles 23 y llegaron a cerca de US$ 151, después de caer 11,1% en dos ruedas desde el récord de cierre de US$ 155,07 del 18 de diciembre. El impulso vino de Brent Thill, de Jefferies, que reiteró la recomendación de compra con un precio objetivo de US$ 165 y la llamó su «elección principal» tras el lanzamiento de Claude Opus 5.6 y Sonnet 5.6, que mantienen el precio por token.",
+    "Con la suba, el valor de mercado volvió a la zona de US$ 2 billones. La prueba siguiente llega a principios de enero: alrededor del 5 vence el período en que los accionistas previos a la salida a la bolsa no podían vender."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-23",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.ibtimes.com.au/anthropic-shares-rebound-after-jefferies-backs-claude-models-1881657",
+     "medio": "International Business Times",
+     "titulo": "Anthropic Stock Rebounds 9.5% to $151 as Jefferies Names It Top Pick After Claude Opus 5.6 Launch",
+     "fecha_publicacion": "2026-12-24",
+     "consultado": "2026-12-25T06:40:00-03:00"
+    },
+    {
+     "url": "https://longbridge.com/news/309616680",
+     "medio": "MarketWatch (vía Longbridge)",
+     "titulo": "Anthropic's stock jumps 10% as analysts chart a path to more gains in 2027",
+     "fecha_publicacion": "2026-12-23",
+     "consultado": "2026-12-25T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "La nota de MarketWatch se leyó en parte (muro de pago). Las cifras intradiarias son de la mañana del 23; el valor de mercado varía entre fuentes por la hora."
+  },
+  {
+   "id": "factory-composite",
+   "seccion": "empresas",
+   "titulo": "Factory compra Composite para que sus agentes de programación usen el navegador como una persona",
+   "bajada": "La empresa de agentes de código, valuada en US$ 5.000 millones, suma a los creadores de un agente que repite tareas en la web.",
+   "cuerpo": [
+    "Factory, que vende agentes de programación llamados Droids a empresas como Nvidia, Blackstone y T-Mobile, anunció el miércoles 23 la compra de Composite, una empresa fundada en 2025 que hizo un agente capaz de usar el navegador y repetir tareas con la aprobación del usuario. No se informó el precio. El cofundador Charlie Deane y su equipo se suman para que los Droids trabajen «en toda la computadora, no sólo en el código».",
+    "Deane calcula que 70% de las herramientas que veía en equipos de seguridad no tenían API, y por eso hace falta un agente que haga clic. Composite había levantado US$ 5,6 millones en septiembre de 2025, con el fondo Anthology de Anthropic entre los inversores. Factory consiguió US$ 200 millones a una valuación de US$ 5.000 millones en septiembre."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-23",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://factory.com/news/composite",
+     "medio": "Factory",
+     "titulo": "Factory Acquires Composite: Scaling Computer Use for Droid",
+     "fecha_publicacion": "2026-12-23",
+     "consultado": "2026-12-25T06:40:00-03:00"
+    },
+    {
+     "url": "https://thenextweb.com/news/factory-acquires-composite-browser-agent-droids",
+     "medio": "The Next Web",
+     "titulo": "AI coding startup Factory acquires browser-agent maker Composite",
+     "fecha_publicacion": "2026-12-24",
+     "consultado": "2026-12-25T06:40:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "renesas-atom",
+   "seccion": "empresas",
+   "titulo": "Renesas y la japonesa Atom van a diseñar juntas chips para robots humanoides",
+   "bajada": "El fabricante de semiconductores probará además esos robots en sus propias fábricas, para transporte de materiales e inspección.",
+   "cuerpo": [
+    "Renesas Electronics y Atom, una empresa de robots humanoides fundada en noviembre de 2025, acordaron desarrollar chips para ese tipo de máquinas, informó Reuters el jueves 24 desde Tokio. Los chips cubrirían procesamiento de IA, control de motores, sensores y manejo de energía; Atom aportará los requisitos técnicos y las pruebas. Renesas evaluará usar los robots de Atom en sus plantas.",
+    "Atom apunta a fabricar 200 robots por año para el ejercicio 2027, 10.000 para 2030 y un millón para 2040. No se informaron montos ni plazos para los chips."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-24",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/24/renesas-and-robotics-startup-atom-agree-to-develop-humanoid-robot-chips",
+     "medio": "The Star (Reuters)",
+     "titulo": "Renesas and robotics startup Atom agree to develop humanoid robot chips",
+     "fecha_publicacion": "2026-12-24",
+     "consultado": "2026-12-25T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "Una sola fuente abierta (despacho de Reuters)."
+  },
+  {
+   "id": "cloudflare-3000",
+   "seccion": "tecnologia",
+   "titulo": "Los pedidos de ayuda al equipo de incidentes de Cloudflare subieron 3.000% en diciembre por los ataques con IA",
+   "bajada": "La empresa dice que las herramientas autónomas apuntan sobre todo a los entornos de prueba y desarrollo, que suelen tener menos protección.",
+   "cuerpo": [
+    "Cloudflare informó el martes 22 en su blog, y TechCrunch lo contó el miércoles 23, que las llamadas a REACT, su unidad de respuesta a incidentes creada en octubre de 2025, crecieron 3.000% desde el 1 de diciembre. La explicación es que los atacantes adoptaron herramientas de IA autónomas que prueban miles de variantes sin descanso. La empresa no dijo cuántos clientes usan el servicio.",
+    "Un caso anónimo que describe Unite.AI muestra el patrón: un atacante pasó tres horas y media probando inyecciones de SQL, un centenar de rutas de depuración y más de 1.000 nombres de servicios, recorrió vistas previas de cambios y bajó 4.200 informes de pruebas. Después volvió con una clave de API válida y estuvo diez horas dentro de la cuenta. «Los sistemas que no son de producción necesitan seguridad de producción», escribió Cloudflare, que recomienda inventariar cada dominio, subdominio y punto de acceso, y limitar el ritmo de pedidos por identidad y no por dirección IP."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-23",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+     "medio": "TechCrunch",
+     "titulo": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+     "fecha_publicacion": "2026-12-23",
+     "consultado": "2026-12-25T06:40:00-03:00"
+    },
+    {
+     "url": "https://www.unite.ai/cloudflare-reports-ai-attack-surge-targeting-non-production-systems/",
+     "medio": "Unite.AI",
+     "titulo": "Cloudflare Reports AI Attack Surge Targeting Non-Production Systems",
+     "fecha_publicacion": "2026-12-22",
+     "consultado": "2026-12-25T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se abrió el blog de Cloudflare; los casos detallados salen de Unite.AI."
+  },
+  {
+   "id": "kfc-japon-filtracion",
+   "seccion": "tecnologia",
+   "titulo": "KFC Japón investiga una filtración de hasta 17,45 millones de cuentas de su aplicación",
+   "bajada": "El intruso entró por un servicio externo de análisis de datos en la nube y se llevó datos que incluyen números y claves de tarjetas prepagas.",
+   "cuerpo": [
+    "Nippon KFC informó el miércoles 23 que alguien accedió sin permiso, el 18 de diciembre, a un servicio de análisis de datos en la nube que le presta una empresa externa, que no identificó. Al día siguiente detectó la extracción de datos de clientes. Bajo investigación están hasta unos 17,45 millones de socios de la aplicación; todavía no se sabe cuántos fueron afectados de verdad.",
+    "Lo expuesto puede incluir número de socio, nombre, teléfono, fecha de nacimiento y el número y el PIN de la tarjeta prepaga KFC, más el correo en algunos casos. No hubo tarjetas de crédito, que la empresa no guarda. KFC suspendió algunas funciones de la tarjeta, avisó a la autoridad de datos personales y aclaró que los pedidos de Navidad siguen en pie. ITmedia lo presenta como un caso de riesgo de proveedores de software como servicio."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-23",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004360/",
+     "medio": "ITmedia NEWS",
+     "titulo": "ケンタッキー、最大1745万人分の会員情報流出か",
+     "fecha_publicacion": "2026-12-24",
+     "consultado": "2026-12-25T06:40:00-03:00"
+    },
+    {
+     "url": "https://www.itmedia.co.jp/business/articles/2612/23/news082.html",
+     "medio": "ITmedia ビジネスオンライン",
+     "titulo": "ケンタッキー、最大1745万人分の情報流出か？「SaaSリスク」が浮き彫りに",
+     "fecha_publicacion": "2026-12-23",
+     "consultado": "2026-12-25T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "El proveedor no fue identificado y la cantidad real de afectados no se conoce."
+  },
+  {
+   "id": "samsung-qd-oled-5200",
+   "seccion": "tecnologia",
+   "titulo": "Samsung Display mostrará en el CES paneles QD-OLED de 5.200 nits y su primer tamaño de 83 pulgadas",
+   "bajada": "Son 16% más brillantes que los de este año gracias a una estructura nueva; la producción en serie arranca en enero.",
+   "cuerpo": [
+    "Samsung Display anunció el miércoles 23 que llevará al CES 2027, en Las Vegas, paneles QD-OLED para televisores con un brillo máximo de 5.200 nits, alrededor de 16% más que los 4.500 de la generación de 2026. El salto viene de una estructura que la empresa llama Nano Gap y que, según dice, mejora la eficiencia lumínica hasta 20%.",
+    "La línea pasa de tres a cuatro tamaños con el primer panel de 83 pulgadas, además de 55, 65 y 77. La fabricación masiva empieza en enero y los televisores llegarían en el primer semestre de 2027. El anuncio es sólo para televisores: no hubo novedades de monitores."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-23",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.koreatimes.co.kr/business/companies/20261223/samsung-display-to-unveil-5200-nit-qd-oled-panel-at-ces-2027",
+     "medio": "The Korea Times",
+     "titulo": "Samsung Display to unveil 5,200-nit QD-OLED panel at CES 2027",
+     "fecha_publicacion": "2026-12-23",
+     "consultado": "2026-12-25T06:40:00-03:00"
+    },
+    {
+     "url": "https://tftcentral.co.uk/news/samsung-display-announce-5200-nits-qd-oled-tv-panels-for-ces-2027",
+     "medio": "TFTCentral",
+     "titulo": "Samsung Display Announce 5,200 Nits QD-OLED TV Panels for CES 2027",
+     "fecha_publicacion": "2026-12-23",
+     "consultado": "2026-12-25T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "La mejora de eficiencia es una cifra de la empresa."
+  },
+  {
+   "id": "google-mensajes-diciembre",
+   "seccion": "tecnologia",
+   "titulo": "Google Mensajes suma a Gemini para buscar y resumir chats y renueva su pantalla de inicio",
+   "bajada": "La función de búsqueda con Gemini es sólo en inglés y en Estados Unidos; la protección contra estafas llega a más teléfonos.",
+   "cuerpo": [
+    "9to5Google actualizó el jueves 24 su repaso de lo nuevo en Google Mensajes. Entre lo ya lanzado está una integración más profunda con la aplicación Gemini, que permite buscar y resumir conversaciones y sacar datos de los mensajes, por ahora en inglés y en Estados Unidos. El modo de protección reforzada combina detección de estafas en la nube con revisión de enlaces en el propio teléfono, en los Pixel 10 y modelos recientes de Samsung, como los Galaxy S26 y los plegables Z Flip 8 y Z Fold 8.",
+    "En prueba están una configuración reordenada en seis grupos, un botón de búsqueda flotante junto a «Iniciar chat» con Gemini arriba a la derecha y nuevos indicadores de lectura: un círculo al pie de cada burbuja para enviado, entregado y leído. Las funciones en prueba pueden no llegar a todos."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-24",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://9to5google.com/2026/12/24/new-google-messages-features",
+     "medio": "9to5Google",
+     "titulo": "What new Google Messages features are rolling out [December 2026]",
+     "fecha_publicacion": "2026-12-24",
+     "consultado": "2026-12-25T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "Una sola fuente; parte de lo listado está en prueba."
+  }
+ ],
+ "claude_tip": {
+  "titulo": "Revisá con /doctor prompt-audit si tus memorias le enseñan a Claude a escribir peor",
+  "donde": "Claude Code",
+  "origen": "Visto en ClaudeHub y en el blog de Flavio Copes",
+  "texto": [
+   "Desde la versión 2.1.354, del 22 de diciembre, el comando /doctor prompt-audit también revisa la memoria guardada y avisa cuando una regla de estilo empeora lo que escribe Claude, como «sacrificá la gramática» para ahorrar palabras. Lo contaron ClaudeHub y otros repasos de versiones; la documentación oficial confirma el comando desde la 2.1.283.",
+   "Sirve porque esas reglas se acumulan sin que uno las mire: las escribiste para un modelo viejo o las copiaste de un hilo, y siguen ahí. El comando busca además instrucciones viejas, archivos que ya no existen y contradicciones entre CLAUDE.md, reglas y skills. No cambia nada hasta que le pidas aplicar una corrección."
+  ],
+  "pasos": [
+   "Actualizá con «claude update» y abrí una sesión en tu proyecto.",
+   "Escribí «/doctor prompt-audit» para revisar todo, o «/doctor prompt-audit CLAUDE.md» para un solo archivo.",
+   "Leé el informe y pedí sólo los cambios que te convenzan, por ejemplo «aplicá la corrección 3»."
+  ],
+  "fuentes": [
+   {
+    "url": "https://code.claude.com/docs/en/memory?r=0",
+    "medio": "Claude Code (documentación oficial)",
+    "titulo": "How Claude remembers your project",
+    "fecha_publicacion": "2026-12-25",
+    "consultado": "2026-12-25T06:40:00-03:00"
+   },
+   {
+    "url": "https://www.claudehub.fr/en/blog/claude-code-2-1-354-355-opus-sonnet-5-6-retention-sandbox-tighten/",
+    "medio": "ClaudeHub",
+    "titulo": "Claude Code 2.1.354-355: default Opus 5.6 now requires retention, new sandbox gate",
+    "fecha_publicacion": "2026-12-22",
+    "consultado": "2026-12-25T06:40:00-03:00"
+   },
+   {
+    "url": "https://flaviocopes.com/claude-code-prompt-audit/",
+    "medio": "Flavio Copes",
+    "titulo": "How to audit your CLAUDE.md with /doctor prompt-audit",
+    "fecha_publicacion": "2026-12-23",
+    "consultado": "2026-12-25T06:40:00-03:00"
+   }
+  ]
+ },
+ "glosario": [
+  {
+   "termino": "Transformador en bucle (Loop Transformer)",
+   "definicion": "Diseño de modelo que hace pasar cada token más de una vez por las mismas capas, para ganar profundidad sin sumar parámetros.",
+   "nota_relacionada": "glm-54-pesos"
+  },
+  {
+   "termino": "Prueba de intrusión (pentest)",
+   "definicion": "Ataque autorizado contra los sistemas de una organización para descubrir qué fallas podría aprovechar un intruso real.",
+   "nota_relacionada": "palo-alto-terra"
+  },
+  {
+   "termino": "Entorno de preproducción (staging)",
+   "definicion": "Copia de un sistema para probar cambios antes de publicarlos; suele tener menos controles que el sistema real.",
+   "nota_relacionada": "cloudflare-3000"
+  }
+ ],
+ "fe_de_erratas": []
+}

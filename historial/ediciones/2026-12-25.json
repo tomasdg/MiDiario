@@ -1,0 +1,162 @@
+{
+  "numero": 59,
+  "fecha": "2026-12-25",
+  "cierre": "2026-12-25T05:44:00-03:00",
+  "temas": [
+    {
+      "seccion": "principal",
+      "titulo": "Altman propone una agencia federal que ponga topes a la capacidad de los modelos de IA más poderosos",
+      "urls": [
+        "https://unite.ai/sam-altman-proposes-federal-ai-agency-with-capability-limits",
+        "https://aiweekly.co/alerts/altman-proposes-federal-agency-to-cap-advanced-ai-systems",
+        "https://www.arageek.com/en/sam-altman-calls-for-a-federal-ai-agency-that-would-cap-how-smart-ai-can-be",
+        "https://www.govexec.com/technology/2026/12/openai-proposes-new-federal-agency-ai-oversight/417812/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Anthropic y un matemático pasan la topología cuántica a Lean: 421 resultados centrales en 77 millones de líneas",
+      "urls": [
+        "https://anthropic.com/research/tools-for-a-golden-library",
+        "https://scalevise.com/resources/anthropic-david-jordan-quantum-topology-lean/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Z.ai libera los pesos de GLM-5.4, un modelo de 754.000 millones de parámetros que repite capas",
+      "urls": [
+        "https://officechai.com/ai/z-ai-open-sources-glm-5-4-its-first-looped-transformer-model-that-it-says-matches-2-3-trillion-parameter-models/",
+        "https://cryptobriefing.com/zai-releases-open-source-glm-5-4-weights",
+        "https://letsdatascience.com/news/zai-releases-glm-54-weights-its-first-loop-transformer-flags-f32a3505"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "ChatGPT y Codex empiezan a generar efectos de sonido, ambientes y música instrumental",
+      "urls": [
+        "https://www.powerfulai.tools/blog/chatgpt-sound-generation-music-sound-effects-2026",
+        "https://dev.to/paullovelace/openai-sound-generation-is-live-in-chatgpt-and-codex-stereo-effects-and-music-without-leaving-your-1o3f"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Microsoft espió servidores de atacantes con agentes de IA: una campaña contra 25 bancos costó unos US$ 30",
+      "urls": [
+        "https://windowsforum.com/news/microsoft-finds-hundreds-of-exposed-ai-attack-servers-revealing-agent-logs-and-financial-records.458233/",
+        "https://aiweekly.co/alerts/microsoft-30-agentic-campaign-hit-25-financial-hostnames"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "Memor, un modelo que recuerda escenas",
+      "urls": [
+        "https://aiweekly.co/alerts/meta-and-cmu-open-memor-a-6b-spatial-intelligence-model"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Nvidia invirtió más de US$ 70.000 millones este año, en buena parte en empresas que le compran chips",
+      "urls": [
+        "https://stockanalysis.com/news/nvidia-invests-70-billion-ai-companies-2026/",
+        "https://www.unite.ai/nvidia-invests-at-least-70b-in-2026-across-148-funding-rounds/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Palo Alto Networks compra Terra Security, que ataca sistemas con enjambres de agentes para encontrar sus fallas",
+      "urls": [
+        "https://morningstar.com/news/pr-newswire/20261223sf25977/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders",
+        "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/",
+        "https://www.calcalistech.com/ctechnews/article/cn64e4wv6"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "OpenAI deberá pagar al menos US$ 90.000 millones en cómputo en 2027, y eso empuja su salida a la bolsa",
+      "urls": [
+        "https://investinglive.com/news/openai-s-90-billion-computing-bill-may-force-its-ipo-will-the-market-have-another-case-of-indigestion/",
+        "https://aiweekly.co/alerts/openai-faces-90b-2027-compute-bill-pressuring-ipo-push"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "La acción de Anthropic rebota 10% después de que Jefferies la eligiera como su favorita",
+      "urls": [
+        "https://www.ibtimes.com.au/anthropic-shares-rebound-after-jefferies-backs-claude-models-1881657",
+        "https://longbridge.com/news/309616680"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Factory compra Composite para que sus agentes de programación usen el navegador como una persona",
+      "urls": [
+        "https://factory.com/news/composite",
+        "https://thenextweb.com/news/factory-acquires-composite-browser-agent-droids"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Renesas y la japonesa Atom van a diseñar juntas chips para robots humanoides",
+      "urls": [
+        "https://www.thestar.com.my/tech/tech-news/2026/12/24/renesas-and-robotics-startup-atom-agree-to-develop-humanoid-robot-chips"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Los pedidos de ayuda al equipo de incidentes de Cloudflare subieron 3.000% en diciembre por los ataques con IA",
+      "urls": [
+        "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+        "https://www.unite.ai/cloudflare-reports-ai-attack-surge-targeting-non-production-systems/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "KFC Japón investiga una filtración de hasta 17,45 millones de cuentas de su aplicación",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/24/2000004360/",
+        "https://www.itmedia.co.jp/business/articles/2612/23/news082.html"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Samsung Display mostrará en el CES paneles QD-OLED de 5.200 nits y su primer tamaño de 83 pulgadas",
+      "urls": [
+        "https://www.koreatimes.co.kr/business/companies/20261223/samsung-display-to-unveil-5200-nit-qd-oled-panel-at-ces-2027",
+        "https://tftcentral.co.uk/news/samsung-display-announce-5200-nits-qd-oled-tv-panels-for-ces-2027"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Google Mensajes suma a Gemini para buscar y resumir chats y renueva su pantalla de inicio",
+      "urls": [
+        "https://9to5google.com/2026/12/24/new-google-messages-features"
+      ]
+    }
+  ],
+  "glosario": [
+    "Transformador en bucle (Loop Transformer)",
+    "Prueba de intrusión (pentest)",
+    "Entorno de preproducción (staging)"
+  ],
+  "claude_tip": {
+    "titulo": "Revisá con /doctor prompt-audit si tus memorias le enseñan a Claude a escribir peor",
+    "urls": [
+      "https://code.claude.com/docs/en/memory?r=0",
+      "https://www.claudehub.fr/en/blog/claude-code-2-1-354-355-opus-sonnet-5-6-retention-sandbox-tighten/",
+      "https://flaviocopes.com/claude-code-prompt-audit/"
+    ]
+  },
+  "dolar_oficial": {
+    "compra": 1605,
+    "venta": 1655,
+    "fecha": "2026-12-25"
+  },
+  "fuentes_datos": [
+    "SMN vía Perfil y La Nación (25/12); sábado a lunes, Perfil (Meteored)",
+    "La Noticia 1 e Informate Salta (24/12)"
+  ],
+  "preflight": {
+    "ok": true,
+    "generado": "2026-12-25T09:06:13.378Z"
+  }
+}
