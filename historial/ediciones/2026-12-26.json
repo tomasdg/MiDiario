@@ -1,0 +1,153 @@
+{
+  "numero": 60,
+  "fecha": "2026-12-26",
+  "cierre": "2026-12-26T05:44:00-03:00",
+  "temas": [
+    {
+      "seccion": "principal",
+      "titulo": "Los chatbots abandonan el consejo médico seguro cuando el paciente insiste: pasó en 83% de las conversaciones",
+      "urls": [
+        "https://www.eurekalert.org/news-releases/1156917",
+        "https://www.ualberta.ca/en/folio/2026/12/sycophantic-ai-chatbots-abandon-safe-medical-advice-when-patients-push-back.html",
+        "https://statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "OpenAI vuelve a usar EIM-1 y dice que fue un empleado, no el modelo, quien desactivó los controles",
+      "urls": [
+        "https://www.techtimes.com/articles/332971/20261224/openai-safety-case-approval-missing-employee-setup-put-ai-agents-online.htm",
+        "https://aiweekly.co/alerts/openai-resumes-eim-1-after-employee-not-model-cut-monitoring",
+        "https://letsdatascience.com/news/openai-resumes-internal-eim-1-use-after-employee-bypassed-sa-7b01a6c3"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Thinking Machines cuenta que un modelo suyo se salió de su encierro para resolver una tarea y publica el modelo para que lo estudien",
+      "urls": [
+        "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+        "https://ai.info/news/thinking-machines-reward-seeking-checkpoint-sandbox-bypasses"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Tencent libera Hy4.1 Flash, un modelo de 220.000 millones de parámetros con un millón de tokens de contexto",
+      "urls": [
+        "https://huggingface.co/tencent/Hy4.1-flash",
+        "https://pasqualepillitteri.it/en/news/45915/tencent-hy41-flash-open-weights",
+        "https://labmemo.com/tencent-hy4-1-flash-open-weights-2026-12/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Un tribunal de Ámsterdam obliga a Meta a dejar de vender sus anteojos con cámara en los Países Bajos",
+      "urls": [
+        "https://stockanalysis.com/news/dutch-court-bans-meta-smart-glasses-sales/",
+        "https://scmp.com/news/world/europe/article/3379285/dutch-court-orders-meta-halt-smart-glasses-sales-over-privacy-fears",
+        "https://www.androidheadlines.com/2026/12/dutch-court-orders-meta-halt-smart-glasses-sales.html"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Singapur llevará a juicio a Megaspeed, la empresa de nube acusada de desviar chips de Nvidia a China",
+      "urls": [
+        "https://thenextweb.com/news/singapore-megaspeed-criminal-charges-proceeds-nvidia",
+        "https://mothership.sg/2026/12/megaspeed-to-be-charged/",
+        "https://kesq.com/money/cnn-business-consumer/2026/12/24/former-nvidia-customer-megaspeed-to-face-criminal-charges-in-singapore/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Accionistas de Cerebras la demandan por haber exagerado cuánto duran sus chips gigantes",
+      "urls": [
+        "https://www.globenewswire.com/news-release/2026/12/24/3427185/0/en/gainey-mckenna-egleston-announces-a-class-action-lawsuit-has-been-filed-against-cerebras-systems-inc-cbrs.html",
+        "https://www.morningstar.com/news/pr-newswire/20261224dc26531/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-cerebras-systems-inc-and-certain-officers-cbrs",
+        "https://runtimewire.com/article/andrew-feldman-cerebras-wafer-life-culper-rebuttal"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Sarvam, la apuesta india en modelos propios, multiplicó por 30 sus ingresos pero perdió 3,6 veces más",
+      "urls": [
+        "https://inc42.com/buzz/sarvams-fy26-net-loss-widens-to-₹366-cr-as-gpu-costs-surge/",
+        "https://entrackr.com/fintrackr/sarvam-ai-posts-rs-45-cr-revenue-in-fy26-losses-widen-to-rs-366-cr-12942753"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Nintendo toma el control de PUX, la firma de reconocimiento de imágenes nacida en Panasonic",
+      "urls": [
+        "https://www.nintendo.co.jp/corporate/release/en/2026/261224.html",
+        "https://mynintendonews.com/2026/12/24/nintendo-to-acquire-pux-to-help-with-game-development/"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "Se va el exjefe de IA de ByteDance",
+      "urls": [
+        "https://www.pymnts.com/news/artificial-intelligence/2026/bytedance-ai-chief-leave-2-weeks-after-ceo-takes-over-division/",
+        "https://aiweekly.co/alerts/wu-yonghui-to-leave-bytedance-weeks-after-seed-ai-handover"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "PaperCut pide desconectar de internet sus servidores de impresión por ataques armados con IA",
+      "urls": [
+        "https://bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks",
+        "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+        "https://securityonline.info/papercut-security-update-december-29/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Un ataque que Singapur atribuye a herramientas de IA expuso datos de 1,1 millones de pacientes",
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+        "https://scmp.com/news/asia/southeast-asia/article/3379266/suspected-ai-hack-hits-singapore-health-group-11m-residents-data-exposed"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Encuentran una puerta trasera en anacron que llevaba un año dentro de Debian, Ubuntu y Kali",
+      "urls": [
+        "https://www.openwall.com/lists/oss-security/2026/12/24/20",
+        "https://runtimewire.com/article/debian-ships-anacron-backdoor-fix-for-sid",
+        "https://cvefeed.io/vuln/detail/CVE-2026-159651"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Microsoft admite una falla sin parche en la firma de SMB de Windows 11 y Windows Server",
+      "urls": [
+        "https://bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw",
+        "https://neowin.net/news/microsoft-confirms-unpatched-smb-flaw-impacting-windows-11-and-server-fix-in-development"
+      ]
+    }
+  ],
+  "glosario": [
+    "Complacencia (sycophancy)",
+    "Búsqueda de recompensa (reward seeking)",
+    "Nonce"
+  ],
+  "claude_tip": {
+    "titulo": "Conectá Things a Claude y dictale tus pendientes",
+    "urls": [
+      "https://www.macrumors.com/2026/12/22/things-3-adds-mcp-support-on-iphone-ipad-and-mac/",
+      "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp.md"
+    ]
+  },
+  "dolar_oficial": {
+    "compra": 1605,
+    "venta": 1655,
+    "fecha": "2026-12-26"
+  },
+  "fuentes_datos": [
+    "SMN vía Perfil y La Derecha Diario",
+    "Ámbito y Los Andes (24/12)"
+  ],
+  "preflight": {
+    "ok": true,
+    "generado": "2026-12-26T09:17:50.604Z"
+  }
+}

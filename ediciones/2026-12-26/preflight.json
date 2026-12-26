@@ -1,0 +1,107 @@
+{
+  "generado": "2026-12-26T09:17:50.604Z",
+  "edicion": {
+    "numero": 60,
+    "fecha": "2026-12-26",
+    "cierre": "2026-12-26T05:44:00-03:00",
+    "lugar": "Villa Urquiza, Buenos Aires",
+    "papel": "A4"
+  },
+  "ok": true,
+  "pasos": {
+    "esquema": {
+      "ok": true,
+      "errores": []
+    },
+    "contenido": {
+      "ok": true,
+      "errores": [],
+      "avisos": []
+    },
+    "ajuste": {
+      "cuerpos": [
+        8.5,
+        9.25,
+        9,
+        8.5
+      ],
+      "iteraciones": 4
+    },
+    "geometria": {
+      "paginas": 4,
+      "errores": [],
+      "avisos": []
+    },
+    "densidad": [
+      {
+        "pagina": 1,
+        "ocupacion": 0.798,
+        "mayor_rectangulo_vacio": 0.069,
+        "hueco_mm": {
+          "x": 129,
+          "y": 195,
+          "ancho": 57,
+          "alto": 62
+        },
+        "ok": true
+      },
+      {
+        "pagina": 2,
+        "ocupacion": 0.817,
+        "mayor_rectangulo_vacio": 0.074,
+        "hueco_mm": {
+          "x": 129,
+          "y": 205,
+          "ancho": 57,
+          "alto": 67
+        },
+        "ok": true
+      },
+      {
+        "pagina": 3,
+        "ocupacion": 0.913,
+        "mayor_rectangulo_vacio": 0.021,
+        "hueco_mm": {
+          "x": 129,
+          "y": 252,
+          "ancho": 57,
+          "alto": 19
+        },
+        "ok": true
+      },
+      {
+        "pagina": 4,
+        "ocupacion": 0.905,
+        "mayor_rectangulo_vacio": 0.011,
+        "hueco_mm": {
+          "x": 62,
+          "y": 262,
+          "ancho": 62,
+          "alto": 10
+        },
+        "ok": true
+      }
+    ],
+    "paginas": {
+      "esperadas": 4,
+      "renderizadas": 4,
+      "en_rango": true
+    },
+    "revision_visual": {
+      "estado": "aprobada",
+      "rubrica": "DE_VILLA_URQUIZA_AL_MUNDO.md §6",
+      "hallazgos": [
+        "P3: la bajada de Sarvam usaba el signo $ (pesos) para un monto en rupias.",
+        "P2: queda un hueco al pie de la tercera columna, debajo de Claude Tips, dentro del límite de densidad.",
+        "Sin superposiciones, texto cortado ni títulos separados de su texto en las cuatro páginas; tablas de dólar y clima alineadas; iconos visibles; encabezados, pies y números de página presentes."
+      ],
+      "correcciones": [
+        "Se corrigió la bajada de Sarvam a «340 crore de rupias» y se reconstruyó la edición."
+      ]
+    },
+    "texto_pdf": {
+      "estado": "no_implementado"
+    }
+  },
+  "pdf": "/home/claude/midiario/ediciones/2026-12-26/De-Villa-Urquiza-al-Mundo-N60-2026-12-26.pdf"
+}
