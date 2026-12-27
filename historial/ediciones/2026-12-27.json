@@ -1,0 +1,155 @@
+{
+  "numero": 61,
+  "fecha": "2026-12-27",
+  "cierre": "2026-12-27T05:44:00-03:00",
+  "temas": [
+    {
+      "seccion": "principal",
+      "titulo": "Una red norcoreana usó ChatGPT, Claude, Gemini y Grok en casi cada paso de un robo de US$ 400 millones en criptomonedas",
+      "urls": [
+        "https://aiweekly.co/alerts/north-koreas-facestealer-tapped-four-us-chatbots-for-400m-theft",
+        "https://aienews.org/digest/2026-12-26/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Amazon negocia con Meta y OpenAI para que sus asistentes de IA compren en su tienda",
+      "urls": [
+        "https://www.infobae.com/tecno/2026/12/25/amazon-negocia-con-meta-y-openai-para-que-sus-asistentes-de-ia-compren-por-los-usuarios/",
+        "https://aiweekly.co/alerts/amazon-weighs-openai-meta-agent-tie-ins-wary-of-meta-terms"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Ant Group libera Ling-3.3-flash: 560.000 millones de parámetros, un millón de tokens y licencia MIT",
+      "urls": [
+        "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+        "https://pasqualepillitteri.it/en/news/47034/ant-releases-ling-3-3-flash-mit-weights"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Mistral mejora 11 puntos su modelo chico de programación sin tocarlo: cambió el arnés",
+      "urls": [
+        "https://magica.com/news/mistral-vibe-harness-nano-flash-benchmark-cost",
+        "https://borncity.com/news/mistral-vibe-nano-steigt-ohne-modellumbau-von-31-auf-42-coding-punkte/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "China acelera las reglas para que las empresas entrenen IA con datos obtenidos de forma legal",
+      "urls": [
+        "https://aiweekly.co/alerts/chinas-nda-to-speed-up-rules-for-ai-training-on-lawful-data"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "Alibaba imita cantantes",
+      "urls": [
+        "https://technode.com/2026/12/26/alibabas-new-ai-music-model-can-mimic-singing-styles-and-generate-10-minute-tracks/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Qué cambia la ley de chips que Trump prometió firmar: rastreo de cada placa y presión sobre ASML y Tokyo Electron",
+      "urls": [
+        "https://moneywise.com/news/top-stories/ai-chip-bill-china-exports-nvidia-stock",
+        "https://aiweekly.co/alerts/trump-to-sign-export-controls-bill-warns-of-chip-market-crash"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Nvidia cierra el año 24% abajo y el resto del S&P 500 le gana por primera vez desde 2022",
+      "urls": [
+        "https://247wallst.com/investing/2026/12/26/nvidia-is-down-24-and-the-rest-of-the-sp-500-is-finally-winning/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Straive pide salir a la bolsa en la India por unos US$ 323 millones, y todo lo cobra su dueño, EQT",
+      "urls": [
+        "https://yourstory.com/2026/12/straive-files-draft-papers-for-rs-3000-cr-ipo-entire-issue-to-be-ofs-by-eqt",
+        "https://www.theweek.in/wire-updates/business/2026/12/25/straive-files-draft-papers-for-rs-3-000-cr-ipo-entire-issue-to-be-ofs-by-eqt.amp.html"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "El miedo a la IA les resta fortuna a los fundadores de la informática india: Nilekani sale de la lista de ricos",
+      "urls": [
+        "https://www.socialnews.xyz/2026/12/25/ai-fears-erode-wealth-of-indian-it-billionaires-nandan-nilekani-exits-rich-list/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Nueva York endurece las reglas para los centros de datos: 70% de energía renovable y un aporte por megavatio",
+      "urls": [
+        "https://ny1.com/nyc/all-boroughs/news/2026/12/24/hochul-signs-new-data-center-protections-into-law-in-new-york",
+        "https://www.washingtontimes.com/news/2026/dec/24/new-york-enacts-data-center-law-requiring-renewable-power-community/"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "Seis rondas, US$ 279,5 millones",
+      "urls": [
+        "https://alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-28-26/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Corea del Sur sospecha de un ataque con IA en su aduana: los datos de 860.000 viajeros, expuestos",
+      "urls": [
+        "https://www.ctvnews.ca/sci-tech/article/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers/",
+        "https://thenextweb.com/news/south-korea-customs-hack-ai-860000-travellers"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Orlando Health lleva una semana con sistemas caídos por Artex, una herramienta de ataque con IA",
+      "urls": [
+        "https://www.infobae.com/estados-unidos/2026/12/25/orlando-health-confirmo-que-un-ciberataque-con-una-herramienta-de-ia-lleva-cinco-dias-afectando-sus-sistemas/",
+        "https://www.fox35orlando.com/news/orlando-health-cyberattack-disrupts-care-patient-claims-lawsuits-allege-data-theft"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Fujitsu fija 2029 para pasar sus productos a la criptografía poscuántica",
+      "urls": [
+        "https://global.fujitsu/en-global/pr/news/2026/12/25-01",
+        "https://quantumzeitgeist.com/fujitsu-post-quantum-cryptography-2029-roadmap/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Navidad con parches: fallas críticas en RSA Authentication Manager, Solace y libreoffice-convert",
+      "urls": [
+        "https://cvebrief.com/archive/2026/12/26/",
+        "https://namiq.io/insights/daily-threat-watch-2026-12-26"
+      ]
+    }
+  ],
+  "glosario": [
+    "Arnés (harness)",
+    "Oferta de venta (OFS)",
+    "Criptografía poscuántica (PQC)"
+  ],
+  "claude_tip": {
+    "titulo": "Guardá tu forma de armar dashboards en una skill",
+    "urls": [
+      "https://www.owox.com/blog/articles/claude-dashboard-skill",
+      "https://support.claude.com/en/articles/12512198-how-to-create-custom-skills.md"
+    ]
+  },
+  "dolar_oficial": {
+    "compra": 1605,
+    "venta": 1655,
+    "fecha": "2026-12-27"
+  },
+  "fuentes_datos": [
+    "SMN vía La Nación, Canal 26 y Perfil; miércoles, Cadena 3",
+    "Ámbito (24/12)"
+  ],
+  "preflight": {
+    "ok": true,
+    "generado": "2026-12-27T09:10:54.377Z"
+  }
+}

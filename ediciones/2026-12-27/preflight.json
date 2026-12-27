@@ -1,0 +1,105 @@
+{
+  "generado": "2026-12-27T09:10:54.377Z",
+  "edicion": {
+    "numero": 61,
+    "fecha": "2026-12-27",
+    "cierre": "2026-12-27T05:44:00-03:00",
+    "lugar": "Villa Urquiza, Buenos Aires",
+    "papel": "A4"
+  },
+  "ok": true,
+  "pasos": {
+    "esquema": {
+      "ok": true,
+      "errores": []
+    },
+    "contenido": {
+      "ok": true,
+      "errores": [],
+      "avisos": []
+    },
+    "ajuste": {
+      "cuerpos": [
+        8.5,
+        8.75,
+        8.75,
+        8.75
+      ],
+      "iteraciones": 4
+    },
+    "geometria": {
+      "paginas": 4,
+      "errores": [],
+      "avisos": []
+    },
+    "densidad": [
+      {
+        "pagina": 1,
+        "ocupacion": 0.795,
+        "mayor_rectangulo_vacio": 0.069,
+        "hueco_mm": {
+          "x": 129,
+          "y": 195,
+          "ancho": 57,
+          "alto": 62
+        },
+        "ok": true
+      },
+      {
+        "pagina": 2,
+        "ocupacion": 0.919,
+        "mayor_rectangulo_vacio": 0.013,
+        "hueco_mm": {
+          "x": 48,
+          "y": 5,
+          "ancho": 138,
+          "alto": 5
+        },
+        "ok": true
+      },
+      {
+        "pagina": 3,
+        "ocupacion": 0.909,
+        "mayor_rectangulo_vacio": 0.032,
+        "hueco_mm": {
+          "x": 129,
+          "y": 243,
+          "ancho": 57,
+          "alto": 29
+        },
+        "ok": true
+      },
+      {
+        "pagina": 4,
+        "ocupacion": 0.923,
+        "mayor_rectangulo_vacio": 0.011,
+        "hueco_mm": {
+          "x": 129,
+          "y": 248,
+          "ancho": 57,
+          "alto": 10
+        },
+        "ok": true
+      }
+    ],
+    "paginas": {
+      "esperadas": 4,
+      "renderizadas": 4,
+      "en_rango": true
+    },
+    "revision_visual": {
+      "estado": "aprobada",
+      "hallazgos": [
+        "Primera maquetación: el recuadro de Claude Tips quedaba fuera de la página 2, la principal desbordaba 16 px en la portada y la columna de datos de la página 4 se pasaba 74 px."
+      ],
+      "correcciones": [
+        "HappyShrimp 2.0 pasó a breve; se acortaron la principal, Amazon, Corea, Orlando, Fujitsu y fallas críticas; se sacó una fecha de la agenda y un término del glosario; se abreviaron los comentarios de dólar y clima.",
+        "Revisión final de los cuatro PNG: sin superposiciones, sin texto cortado, títulos pegados a su texto, tablas alineadas, íconos visibles, pie y número de página presentes."
+      ]
+    },
+    "texto_pdf": {
+      "estado": "no_implementado"
+    }
+  },
+  "pdf": "/home/claude/midiario/ediciones/2026-12-27/De-Villa-Urquiza-al-Mundo-N61-2026-12-27.pdf"
+}

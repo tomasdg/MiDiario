@@ -1,0 +1,630 @@
+{
+ "edicion": {
+  "numero": 61,
+  "fecha": "2026-12-27",
+  "cierre": "2026-12-27T05:44:00-03:00",
+  "lugar": "Villa Urquiza, Buenos Aires",
+  "papel": "A4"
+ },
+ "finanzas": "@datos/finanzas.json",
+ "clima": "@datos/clima.json",
+ "portada": {
+  "principal": {
+   "id": "facestealer-chatbots",
+   "seccion": "principal",
+   "titulo": "Una red norcoreana usó ChatGPT, Claude, Gemini y Grok en casi cada paso de un robo de US$ 400 millones en criptomonedas",
+   "bajada": "Según una investigación de The Wall Street Journal, los chatbots escribieron programas maliciosos, revisaron archivos robados y armaron perfiles de las víctimas.",
+   "cuerpo": [
+    "The Wall Street Journal publicó el viernes 25 una investigación sobre FaceStealer, el nombre que el FBI le dio a una red de hackers de Corea del Norte dedicada a robar criptomonedas. Según el diario, citado por AI Weekly y The Next Web, los operadores usaron cuatro chatbots estadounidenses —Gemini de Google, Claude de Anthropic, ChatGPT de OpenAI y Grok de xAI— en casi todas las etapas del trabajo. El FBI vincula a la red con más de US$ 400 millones robados y más de 1.400 víctimas.",
+    "Los asistentes no hicieron el robo por sí solos, pero lo aceleraron: ayudaron a escribir programas maliciosos, a revisar archivos robados en busca de billeteras de criptomonedas y a armar perfiles de las personas que después eran engañadas. El nombre de la red viene del robo de rostros: imágenes de las víctimas que servían para pasar controles de identidad. Las autoridades de Estados Unidos anunciaron el 12 de noviembre el secuestro de servidores, pero según el informe la infraestructura siguió activa hasta el 12 de diciembre y sumó más de 50 víctimas en su última semana.",
+    "Entre los afectados hubo al menos cinco empleados de Binance, la mayor casa de cambio de criptomonedas, dos de ellos ejecutivos. Binance dijo que no encontró pruebas de que esos accesos causaran pérdidas de fondos. Anthropic y OpenAI informaron que habían dado de baja cuentas vinculadas a estos grupos a lo largo del año; según AI Weekly, Google y xAI no lo hicieron público. El caso no tiene relación con el robo de unos US$ 6.000 millones que sufrió Binance en octubre.",
+    "El caso se suma a una semana en la que los ataques asistidos por IA dejaron de ser una advertencia teórica: la aduana de Corea del Sur sospecha de una herramienta de ese tipo en una filtración que alcanzaría a 860.000 viajeros, y la red de hospitales Orlando Health lleva una semana defendiéndose de Artex, otra herramienta de ataque con IA (página 4). Para el usuario común, la lección es desconfiar más que nunca de pedidos de verificación de identidad y de archivos no pedidos."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-25",
+   "importancia": 5,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://aiweekly.co/alerts/north-koreas-facestealer-tapped-four-us-chatbots-for-400m-theft",
+     "medio": "AI Weekly (sobre The Wall Street Journal)",
+     "titulo": "North Korea's FaceStealer tapped four US chatbots for $400M theft",
+     "fecha_publicacion": "2026-12-26",
+     "consultado": "2026-12-27T06:10:00-03:00"
+    },
+    {
+     "url": "https://aienews.org/digest/2026-12-26/",
+     "medio": "AI eNews (resumen diario)",
+     "titulo": "AI News December 26, 2026: What Happened in AI That Day",
+     "fecha_publicacion": "2026-12-26",
+     "consultado": "2026-12-27T06:10:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se pudo abrir la nota original del Journal ni la de The Next Web (permiso no concedido a tiempo); el relato sale de AI Weekly, que resume al Journal, y del titular de The Next Web recogido por AI eNews. La cifra de víctimas y montos es del FBI según el diario."
+  },
+  "secundarias": [
+   {
+    "titulo": "Amazon abre la puerta",
+    "resumen": "Negocia con Meta y OpenAI que sus asistentes de IA compren en su tienda, después de haber bloqueado a Muse en septiembre.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Ant libera un gigante",
+    "resumen": "Ling-3.3-flash: 560.000 millones de parámetros, texto, imagen y video, un millón de tokens de contexto y licencia MIT.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Once puntos sin reentrenar",
+    "resumen": "Mistral cambió el arnés de sus agentes de programación y su modelo Nano saltó de 31 a 42 en el índice de Artificial Analysis.",
+    "pagina": 2
+   },
+   {
+    "titulo": "La ley de chips, en detalle",
+    "resumen": "Rastreo de cada placa y presión sobre ASML y Tokyo Electron: lo que cambia si Trump firma, como prometió el jueves.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Straive, a la bolsa india",
+    "resumen": "El fondo EQT venderá acciones por unos US$ 323 millones de la firma de servicios de IA; la empresa no recibe nada.",
+    "pagina": 3
+   },
+   {
+    "titulo": "860.000 viajeros expuestos",
+    "resumen": "La aduana de Corea del Sur sospecha de un ataque automatizado con IA a su sistema de declaraciones, activo desde 2021.",
+    "pagina": 4
+   },
+   {
+    "titulo": "Hospitales contra Artex",
+    "resumen": "Orlando Health lleva una semana con sistemas apagados por una herramienta de ataque con IA y suma tres demandas.",
+    "pagina": 4
+   }
+  ],
+  "agenda": [
+   {
+    "cuando": "28 dic",
+    "texto": "Vuelve a operar el mercado de cambios."
+   },
+   {
+    "cuando": "Esta semana",
+    "texto": "Trump firmaría la ley de control de exportaciones de chips."
+   },
+   {
+    "cuando": "30 dic",
+    "texto": "Frente frío y tormentas en Buenos Aires."
+   },
+   {
+    "cuando": "Fiscal 2027",
+    "texto": "Fujitsu empieza su pase a la criptografía poscuántica."
+   },
+   {
+    "cuando": "2040",
+    "texto": "70% renovable para los centros de datos de Nueva York."
+   }
+  ],
+  "llamadas": [
+   {
+    "etiqueta": "Claude Tips",
+    "texto": "Tu estilo de dashboard, en una skill.",
+    "pagina": 2
+   },
+   {
+    "etiqueta": "Empresas",
+    "texto": "Qué cambia la ley de chips.",
+    "pagina": 3
+   },
+   {
+    "etiqueta": "Tecnología",
+    "texto": "Hackeo con IA en la aduana coreana.",
+    "pagina": 4
+   },
+   {
+    "etiqueta": "Hoy",
+    "texto": "27° y 18°, sol y sin lluvia.",
+    "pagina": 4
+   }
+  ],
+  "dato_del_dia": {
+   "etiqueta": "La cifra del día",
+   "titulo": "860.000",
+   "texto": "Viajeros cuyos datos pudo exponer el ataque que la aduana de Corea del Sur sospecha que se hizo con herramientas de IA."
+  }
+ },
+ "notas": [
+  {
+   "id": "amazon-agentes",
+   "seccion": "ia",
+   "titulo": "Amazon negocia con Meta y OpenAI para que sus asistentes de IA compren en su tienda",
+   "bajada": "Sería un giro: hasta ahora bloqueó a esos agentes, y sólo dejó entrar a uno, el de la startup Instinct.",
+   "cuerpo": [
+    "Amazon está en conversaciones con Meta y OpenAI para que sus asistentes de IA puedan comprar productos en su tienda en nombre de los usuarios, según informó el viernes 25 el Financial Times, citado por Infobae y AI Weekly. No hay acuerdo cerrado ni condiciones definidas, y ninguna de las tres empresas habló en público.",
+    "El tema es delicado para Amazon. En septiembre bloqueó a Muse, el agente de compras que Meta había lanzado el 8 de ese mes en Estados Unidos: le objetó que no avisaba de sus visitas, que no se identificaba como agente y que parecía guardar credenciales de los clientes, algo que Meta niega. Según el Financial Times, las charlas se retomaron en noviembre y avanzan despacio; cualquier acuerdo por Muse necesitaría la firma de los dos directores ejecutivos. Amazon dijo al diario que espera que los agentes «operen con transparencia» y que los terceros puedan negarse.",
+    "Hasta ahora el único agente externo autorizado es el de Instinct, una startup de asistentes personales: recomienda productos, pero el pago se completa dentro de Amazon. En juego está la publicidad, que le dejó US$ 68.600 millones, cerca de 10% de sus ingresos anuales: un agente que compra no mira anuncios."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-25",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.infobae.com/tecno/2026/12/25/amazon-negocia-con-meta-y-openai-para-que-sus-asistentes-de-ia-compren-por-los-usuarios/",
+     "medio": "Infobae",
+     "titulo": "Amazon negocia con Meta y OpenAI para que sus asistentes de IA compren por los usuarios",
+     "fecha_publicacion": "2026-12-25",
+     "consultado": "2026-12-27T06:10:00-03:00"
+    },
+    {
+     "url": "https://aiweekly.co/alerts/amazon-weighs-openai-meta-agent-tie-ins-wary-of-meta-terms",
+     "medio": "AI Weekly (sobre Financial Times)",
+     "titulo": "Amazon weighs OpenAI, Meta agent tie-ins, wary of Meta terms",
+     "fecha_publicacion": "2026-12-25",
+     "consultado": "2026-12-27T06:10:00-03:00"
+    }
+   ],
+   "incertidumbres": "Todo sale del Financial Times; no se abrió el original. Infobae fecha el inicio de las charlas en noviembre y en diciembre en distintos párrafos."
+  },
+  {
+   "id": "ling-33-flash",
+   "seccion": "ia",
+   "titulo": "Ant Group libera Ling-3.3-flash: 560.000 millones de parámetros, un millón de tokens y licencia MIT",
+   "bajada": "El modelo abierto de inclusionAI entiende texto, imágenes y video, y según sus autores alucina bastante menos que su antecesor.",
+   "cuerpo": [
+    "inclusionAI, el laboratorio de IA de Ant Group, publicó el viernes 25 en Hugging Face los pesos de Ling-3.3-flash, un modelo multimodal de 560.000 millones de parámetros que activa 25.000 millones por palabra. Acepta texto, imágenes y video, y admite un contexto de un millón de tokens. La licencia declarada es MIT, una de las más permisivas, aunque el blog de Pasquale Pillitteri advierte que el repositorio no trae el texto de la licencia.",
+    "Según la ficha del modelo, sube de 30 a 41 puntos en el índice de inteligencia de Artificial Analysis frente a Ling-3.2-flash, publicado el 7 de diciembre, y baja la tasa de alucinaciones en la prueba AA-Omniscience de 34,7% a 20,8%. Son resultados medidos por el propio laboratorio. Los pesos ocupan unos 567 GB y necesitan servidores con varias GPU: la ficha recomienda ocho placas de 141 GB para usar el contexto completo. Todavía no hay precio de API ni versiones reducidas para computadoras personales."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-25",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+     "medio": "Hugging Face (inclusionAI)",
+     "titulo": "Ling-3.3-flash",
+     "fecha_publicacion": "2026-12-25",
+     "consultado": "2026-12-27T06:10:00-03:00"
+    },
+    {
+     "url": "https://pasqualepillitteri.it/en/news/47034/ant-releases-ling-3-3-flash-mit-weights",
+     "medio": "Pasquale Pillitteri",
+     "titulo": "Ant Releases Ling 3.3 Flash, MIT Weights With 560B Total, 25B Active",
+     "fecha_publicacion": "2026-12-25",
+     "consultado": "2026-12-27T06:10:00-03:00"
+    }
+   ],
+   "incertidumbres": "Benchmarks del laboratorio, sin verificación independiente. La ficha no tiene fecha; la del 25 sale de Pillitteri."
+  },
+  {
+   "id": "mistral-vibe",
+   "seccion": "ia",
+   "titulo": "Mistral mejora 11 puntos su modelo chico de programación sin tocarlo: cambió el arnés",
+   "bajada": "Mistral 5 Nano pasó de 31 a 42 en el índice de agentes de programación de Artificial Analysis tras una actualización de Vibe.",
+   "cuerpo": [
+    "Mistral anunció el jueves 24 en X una versión nueva de Vibe, el arnés con el que sus modelos trabajan como agentes de programación: el programa que les da herramientas, les ordena los pasos y maneja los archivos. Con los mismos pesos, Mistral 5 Nano subió de 31 a 42 puntos en el índice de agentes de programación de Artificial Analysis, y Mistral 5 Flash, de 43 a 47. Los dos modelos habían salido en versión preliminar el 17 de diciembre.",
+    "Según Borncity, que detalla la medición, Nano tarda menos por tarea (de 33,8 a 26,5 minutos) pero cuesta más: de US$ 0,35 a 0,42. Flash baja de US$ 0,67 a 0,63. Con 42 puntos, Nano supera a Mistral Large 4, que cuesta US$ 1,34 por tarea. Mistral no publicó una explicación técnica, y no está confirmado qué versión pública de Vibe es la que se midió."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-24",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://magica.com/news/mistral-vibe-harness-nano-flash-benchmark-cost",
+     "medio": "Magica",
+     "titulo": "Mistral Vibe update: coding gains and Nano's higher API cost",
+     "fecha_publicacion": "2026-12-24",
+     "consultado": "2026-12-27T06:10:00-03:00"
+    },
+    {
+     "url": "https://borncity.com/news/mistral-vibe-nano-steigt-ohne-modellumbau-von-31-auf-42-coding-punkte/",
+     "medio": "Borncity",
+     "titulo": "Mistral Vibe: Nano steigt ohne Modellumbau von 31 auf 42 Coding-Punkte",
+     "fecha_publicacion": "2026-12-25",
+     "consultado": "2026-12-27T06:10:00-03:00"
+    }
+   ],
+   "incertidumbres": "Borncity aclara que su nota fue generada con IA. Magica cita una baja de costo de 5% para Flash; con las cifras de Borncity da cerca de 6%. El anuncio es del 24 al mediodía; se aceptó por la demora de los feriados."
+  },
+  {
+   "id": "china-datos-ia",
+   "seccion": "ia",
+   "titulo": "China acelera las reglas para que las empresas entrenen IA con datos obtenidos de forma legal",
+   "bajada": "La Administración Nacional de Datos anunció que apurará una norma de doce puntos que recibió 564 comentarios en consulta pública.",
+   "cuerpo": [
+    "La Administración Nacional de Datos de China dijo el viernes 25, en su conferencia anual de trabajo en Pekín, que acelerará una política que permite a las empresas de IA entrenar y hacer funcionar sus modelos con datos obtenidos legalmente, según informó la televisión estatal CCTV, citada por Bloomberg y AI Weekly. Habló su titular, Liu Liehong.",
+    "La base es un borrador de doce puntos publicado el 26 de noviembre, que cerró su consulta el 6 de diciembre con 564 comentarios. Dice que quien tiene derechos sobre datos puede usarlos para entrenar o cederlos con ese fin «si no viola ninguna ley ni contrato», y que quien procesa datos de clientes necesita su autorización explícita. Se aplicará con pruebas piloto, sin regiones ni sectores definidos, y el texto no aclara qué cuenta como «obtenido legalmente»."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-25",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://aiweekly.co/alerts/chinas-nda-to-speed-up-rules-for-ai-training-on-lawful-data",
+     "medio": "AI Weekly (sobre Bloomberg y CCTV)",
+     "titulo": "China's NDA to Speed Up Rules for AI Training on Lawful Data",
+     "fecha_publicacion": "2026-12-26",
+     "consultado": "2026-12-27T06:10:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se pudo abrir la nota de Bloomberg; una sola fuente abierta, que resume a Bloomberg y a CCTV. Sin fecha para la versión final."
+  },
+  {
+   "id": "happyshrimp-2",
+   "seccion": "breve",
+   "titulo": "Alibaba imita cantantes",
+   "bajada": "",
+   "cuerpo": [
+    "Alibaba lanzó el viernes 25 HappyShrimp 2.0, su modelo de música: genera temas de hasta diez minutos, duetos y retoques por sección, y copia el estilo, la pronunciación y el acento de un cantante a partir de hasta tres grabaciones, según TechNode. Sin precio ni disponibilidad fuera de China."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-25",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://technode.com/2026/12/26/alibabas-new-ai-music-model-can-mimic-singing-styles-and-generate-10-minute-tracks/",
+     "medio": "TechNode",
+     "titulo": "Alibaba's new AI music model can mimic singing styles and generate 10-minute tracks",
+     "fecha_publicacion": "2026-12-25",
+     "consultado": "2026-12-27T06:10:00-03:00"
+    }
+   ],
+   "incertidumbres": "Una sola fuente abierta, que resume a IT Home.",
+   "seccion_destino": "ia"
+  },
+  {
+   "id": "ley-chips",
+   "seccion": "empresas",
+   "titulo": "Qué cambia la ley de chips que Trump prometió firmar: rastreo de cada placa y presión sobre ASML y Tokyo Electron",
+   "bajada": "El Congreso la aprobó por unanimidad; China amenaza con «contramedidas resueltas» y los fabricantes de equipos son los más expuestos.",
+   "cuerpo": [
+    "Donald Trump le dijo el jueves 24 a NBC News que firmará la Ley de Modernización de Controles de Exportación, que el Congreso aprobó por unanimidad esa semana, y que no la vetará, aunque en un mensaje al Wall Street Journal advirtió que podía desatar «una guerra comercial a gran escala» y escribió que «el mercado de chips se está derrumbando». Reuters publicó el sábado 26 un repaso de lo que cambiaría.",
+    "La ley le da al Congreso más poder sobre la exportación de chips avanzados, obliga a las empresas a rastrear sus chips para evitar el contrabando y exige que los aliados de Estados Unidos restrinjan más la venta a China de equipos para fabricar semiconductores. Los nombres propios son los Países Bajos y Japón, sedes de ASML y Tokyo Electron. Además, ordena estudiar sanciones contra empresas extranjeras que copien la propiedad intelectual de laboratorios estadounidenses por destilación, la técnica de entrenar un modelo con las respuestas de otro.",
+    "Según Reuters, las acciones más expuestas son Nvidia, AMD, Broadcom, ASML, Applied Materials, Lam Research y KLA. Nvidia dijo en agosto que sus ventas a centros de datos chinos eran «casi cero». El jueves, en una rueda que cerró temprano por Navidad, ASML bajó 1,5% y también cayeron Marvell, Intel, Applied Materials, Arm, Micron y AMD; Nvidia terminó con una leve suba. La Cancillería china calificó la ley como un «grave alejamiento» de lo acordado entre Trump y Xi Jinping en el G20 del 14 de diciembre. Hasta el cierre de esta edición, la ley no estaba firmada."
+   ],
+   "tipo": "analisis",
+   "fecha_acontecimiento": "2026-12-26",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://moneywise.com/news/top-stories/ai-chip-bill-china-exports-nvidia-stock",
+     "medio": "Moneywise (Reuters)",
+     "titulo": "What's actually in the AI chip bill Trump is about to sign?",
+     "fecha_publicacion": "2026-12-26",
+     "consultado": "2026-12-27T06:10:00-03:00"
+    },
+    {
+     "url": "https://aiweekly.co/alerts/trump-to-sign-export-controls-bill-warns-of-chip-market-crash",
+     "medio": "AI Weekly (sobre NBC News)",
+     "titulo": "Trump to Sign Export Controls Bill, Warns of Chip Market Crash",
+     "fecha_publicacion": "2026-12-25",
+     "consultado": "2026-12-27T06:10:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se abrieron NBC ni el Journal; las frases de Trump salen de AI Weekly. La caída de los chips por la ley ya se publicó el 23/12; lo nuevo es la promesa de firma y el detalle de Reuters."
+  },
+  {
+   "id": "nvidia-anio",
+   "seccion": "empresas",
+   "titulo": "Nvidia cierra el año 24% abajo y el resto del S&P 500 le gana por primera vez desde 2022",
+   "bajada": "El fondo que pondera igual a las 500 empresas superó por 5,2 puntos al que pondera por tamaño.",
+   "cuerpo": [
+    "La acción de Nvidia cerró el jueves 24 a US$ 141,83, 24% por debajo de los US$ 186,50 con que empezó 2026, según 24/7 Wall St. Su peso en el índice S&P 500 bajó de 8,9% en mayo a 5,34%, detrás de Apple (7,85%) y Microsoft (5,41%); su valor de mercado ronda los US$ 3,4 billones.",
+    "El dato muestra un cambio de clima: el fondo RSP de Invesco, que da el mismo peso a cada una de las 500 empresas, le saca 5,2 puntos en el año al SPY, que pondera por capitalización y depende de las grandes tecnológicas. Es la mayor ventaja desde 2022. Para el inversor argentino que compra el índice con certificados de depósito (Cedear), significa que este año diversificar rindió más que concentrarse en las estrellas de la IA."
+   ],
+   "tipo": "analisis",
+   "fecha_acontecimiento": "2026-12-24",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://247wallst.com/investing/2026/12/26/nvidia-is-down-24-and-the-rest-of-the-sp-500-is-finally-winning/",
+     "medio": "24/7 Wall St.",
+     "titulo": "Nvidia Is Down 24% and the Rest of the S&P 500 Is Finally Winning",
+     "fecha_publicacion": "2026-12-26",
+     "consultado": "2026-12-27T06:10:00-03:00"
+    }
+   ],
+   "incertidumbres": "Una sola fuente abierta; cifras al cierre del 24/12."
+  },
+  {
+   "id": "straive-ipo",
+   "seccion": "empresas",
+   "titulo": "Straive pide salir a la bolsa en la India por unos US$ 323 millones, y todo lo cobra su dueño, EQT",
+   "bajada": "La firma de servicios de IA y datos no recibirá un peso: es una venta de acciones del fondo sueco.",
+   "cuerpo": [
+    "Straive, una empresa de servicios de datos e IA con sede en Mumbai, presentó el viernes 25 ante el regulador bursátil indio (Sebi) el prospecto preliminar para una oferta pública inicial de 30.000 millones de rupias (3.000 crore), unos US$ 323 millones, según la agencia PTI. Toda la emisión es una oferta de venta del fondo sueco EQT, que la controla desde 2021: no hay acciones nuevas y la empresa no recibe fondos.",
+    "Sus ingresos operativos crecieron 20,34% en el año fiscal 2026, hasta 34.827,9 millones de rupias. Atiende a clientes de finanzas, industria y salud en 37 países, opera en 10 y tiene más de 4.000 empleados; compró, entre otras, Gramener, SG Analytics y NextGen Invent. Coordinan la colocación Axis Capital, BofA Securities India, Goldman Sachs e IIFL. No hay precio por acción ni fecha de cotización."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-25",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://yourstory.com/2026/12/straive-files-draft-papers-for-rs-3000-cr-ipo-entire-issue-to-be-ofs-by-eqt",
+     "medio": "YourStory (PTI)",
+     "titulo": "Straive files draft papers for Rs 3,000-cr IPO",
+     "fecha_publicacion": "2026-12-25",
+     "consultado": "2026-12-27T06:10:00-03:00"
+    },
+    {
+     "url": "https://www.theweek.in/wire-updates/business/2026/12/25/straive-files-draft-papers-for-rs-3-000-cr-ipo-entire-issue-to-be-ofs-by-eqt.amp.html",
+     "medio": "The Week (PTI)",
+     "titulo": "Straive files draft papers for Rs 3 000-cr IPO entire issue to be OFS by EQT",
+     "fecha_publicacion": "2026-12-25",
+     "consultado": "2026-12-27T06:10:00-03:00"
+    }
+   ],
+   "incertidumbres": "Las dos fuentes son el mismo cable de PTI. El monto en dólares es la conversión de Tech in Asia."
+  },
+  {
+   "id": "it-india-ricos",
+   "seccion": "empresas",
+   "titulo": "El miedo a la IA les resta fortuna a los fundadores de la informática india: Nilekani sale de la lista de ricos",
+   "bajada": "Las acciones de Wipro e Infosys cayeron más de un tercio, según la lista de Forbes India.",
+   "cuerpo": [
+    "Nandan Nilekani y Senapathy Gopalakrishnan, cofundadores de Infosys, están entre los once que salieron de la lista de ricos de Forbes India 2026, informó el viernes 25 la agencia IANS. La causa es el temor de los inversores a que la IA reemplace parte de los servicios de programación y soporte que hicieron grandes a estas empresas.",
+    "Shiv Nadar, fundador de HCLTech, bajó al séptimo lugar: su fortuna cayó US$ 5.800 millones, a US$ 27.400 millones, tras una baja de más de 15% de la acción. Azim Premji (Wipro) y N. R. Narayana Murthy (Infosys) también perdieron, con caídas de más de un tercio en sus empresas. En el otro extremo, Gautam Adani volvió al primer puesto con US$ 112.700 millones. Las empresas intentan reconvertirse: HCLTech facturó US$ 620 millones por servicios de IA en el año, sobre US$ 14.700 millones de ingresos."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-25",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.socialnews.xyz/2026/12/25/ai-fears-erode-wealth-of-indian-it-billionaires-nandan-nilekani-exits-rich-list/",
+     "medio": "SocialNews.XYZ (IANS)",
+     "titulo": "AI fears erode wealth of Indian IT billionaires, Nandan Nilekani exits rich list",
+     "fecha_publicacion": "2026-12-25",
+     "consultado": "2026-12-27T06:10:00-03:00"
+    }
+   ],
+   "incertidumbres": "Una sola fuente abierta, cable de IANS sobre la lista de Forbes India; no se abrió Forbes."
+  },
+  {
+   "id": "ny-centros-datos",
+   "seccion": "empresas",
+   "titulo": "Nueva York endurece las reglas para los centros de datos: 70% de energía renovable y un aporte por megavatio",
+   "bajada": "Hochul firmó la ley y extendió seis meses la moratoria para las instalaciones más grandes.",
+   "cuerpo": [
+    "La gobernadora de Nueva York, Kathy Hochul, firmó el jueves 24 la Ley de Desarrollo Responsable de Centros de Datos. Los de 20 megavatios o más deberán obtener al menos 70% de su energía de fuentes renovables para 2040 y pierden las exenciones del impuesto a las ventas estatal y el acceso a la energía hidroeléctrica con descuento.",
+    "Los de 36 megavatios o más tendrán que avisar a la comunidad, hacer al menos dos audiencias públicas y firmar un acuerdo de beneficios antes de recibir permisos, y aportar al menos US$ 1 millón por megavatio a un fondo comunitario. La moratoria a los nuevos centros de esa escala, firmada en julio, se extiende seis meses más según NY1."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-24",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://ny1.com/nyc/all-boroughs/news/2026/12/24/hochul-signs-new-data-center-protections-into-law-in-new-york",
+     "medio": "NY1",
+     "titulo": "Hochul signs new data center protections into law in New York",
+     "fecha_publicacion": "2026-12-24",
+     "consultado": "2026-12-27T06:10:00-03:00"
+    },
+    {
+     "url": "https://www.washingtontimes.com/news/2026/dec/24/new-york-enacts-data-center-law-requiring-renewable-power-community/",
+     "medio": "The Washington Times",
+     "titulo": "New York enacts data center law requiring renewable power, community benefits",
+     "fecha_publicacion": "2026-12-24",
+     "consultado": "2026-12-27T06:10:00-03:00"
+    }
+   ],
+   "incertidumbres": "La firma fue el 24 a la mañana; se aceptó por la demora de los feriados. NY1 aplica el aporte por megavatio a todos los grandes centros; el Washington Times, sólo a los de hiperescala, y no da plazo para la moratoria."
+  },
+  {
+   "id": "rondas-semana",
+   "seccion": "breve",
+   "titulo": "Seis rondas, US$ 279,5 millones",
+   "bajada": "",
+   "cuerpo": [
+    "La última semana del año en Estados Unidos dejó seis rondas notables por US$ 279,5 millones, según AlleyWatch: Apkudo, de Baltimore, que gestiona dispositivos conectados de empresas, sumó US$ 105 millones; Plaud, de grabadoras con IA, y Pickle, de agentes personales, US$ 73 millones cada una. No se informaron valuaciones."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-26",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-28-26/",
+     "medio": "AlleyWatch",
+     "titulo": "The Weekly Notable Startup Funding Report: 12/28/26",
+     "fecha_publicacion": "2026-12-27",
+     "consultado": "2026-12-27T06:10:00-03:00"
+    }
+   ],
+   "incertidumbres": "Informe semanal sin fecha por ronda; no se indica tipo de ronda ni inversor líder.",
+   "seccion_destino": "empresas"
+  },
+  {
+   "id": "corea-aduana",
+   "seccion": "tecnologia",
+   "titulo": "Corea del Sur sospecha de un ataque con IA en su aduana: los datos de 860.000 viajeros, expuestos",
+   "bajada": "Accesos automatizados al sistema de declaraciones de viajeros pudieron llevarse nombres, fechas de nacimiento y declaraciones aduaneras.",
+   "cuerpo": [
+    "El Servicio de Aduanas de Corea del Sur informó el viernes 25 que un ataque que sospecha impulsado por IA vulneró su sistema en línea de declaraciones de viajeros y pudo exponer los datos personales de unas 860.000 personas, según Reuters, citado por CTV News. The Next Web agrega que el acceso automatizado se detectó el martes 22 a las 17, y que el organismo tardó tres días en hacerlo público.",
+    "Entre los datos comprometidos figurarían nombres, fechas de nacimiento, parte de las declaraciones aduaneras, cantidad de familiares y si la persona es tripulante; de los pasaportes se habrían filtrado sólo los tres primeros caracteres, según el diario Digital Daily. Como el sistema funciona desde 2021, la filtración podría abarcar unos cinco años de viajes.",
+    "La aduana pidió disculpas, pero no dijo por qué cree que se usó IA ni qué herramienta. No es el primer golpe del mes: el 13 de diciembre se vulneró el sistema de autorización de viaje electrónica K-ETA, con unos 12.000 extranjeros afectados, y la agencia de seguridad informática KISA contó 68 ataques a grandes empresas coreanas en los primeros 15 días de diciembre, contra siete un año antes."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-25",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.ctvnews.ca/sci-tech/article/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers/",
+     "medio": "CTV News (Reuters)",
+     "titulo": "South Korea says suspected AI hack exposes data of 860,000 travellers",
+     "fecha_publicacion": "2026-12-25",
+     "consultado": "2026-12-27T06:10:00-03:00"
+    },
+    {
+     "url": "https://thenextweb.com/news/south-korea-customs-hack-ai-860000-travellers",
+     "medio": "The Next Web",
+     "titulo": "Suspected AI hack of South Korea customs site may expose 860,000 travellers",
+     "fecha_publicacion": "2026-12-25",
+     "consultado": "2026-12-27T06:10:00-03:00"
+    }
+   ],
+   "incertidumbres": "La cifra es una estimación; no hay sospechosos ni explicación de por qué se atribuye a la IA. La copia de CTV sólo traía el copete."
+  },
+  {
+   "id": "orlando-artex",
+   "seccion": "tecnologia",
+   "titulo": "Orlando Health lleva una semana con sistemas caídos por Artex, una herramienta de ataque con IA",
+   "bajada": "La red de hospitales de Florida apagó sistemas a propósito; ya enfrenta tres demandas colectivas de pacientes y empleados.",
+   "cuerpo": [
+    "Orlando Health, una de las mayores redes de hospitales de Florida, confirmó que se defiende de Artex, una herramienta de ataque que usa IA. «Estamos defendiendo activamente sistemas seleccionados contra Artex», dijo su vocero Bill Kallus a FOX 35. La empresa apagó algunos sistemas la noche del domingo 20 como precaución; el viernes 25 las fallas de comunicaciones y de historias clínicas cumplían cinco días, según Infobae.",
+    "Las guardias siguen abiertas, pero en el portal MyChart no se pueden pedir turnos, pagar ni renovar recetas, y no hay fecha de normalización. Hay tres demandas colectivas: dos de pacientes en un tribunal del condado de Orange, que citan un supuesto robo de 10,91 GB y más de 21.000 archivos reivindicado por el grupo extorsivo Vortex, y una de una enfermera en el tribunal federal. El hospital no confirmó el robo de datos ni explicó cómo atribuyó el ataque a Artex."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-25",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.infobae.com/estados-unidos/2026/12/25/orlando-health-confirmo-que-un-ciberataque-con-una-herramienta-de-ia-lleva-cinco-dias-afectando-sus-sistemas/",
+     "medio": "Infobae",
+     "titulo": "Orlando Health confirmó que un ciberataque con una herramienta de IA lleva cinco días afectando sus sistemas",
+     "fecha_publicacion": "2026-12-25",
+     "consultado": "2026-12-27T06:10:00-03:00"
+    },
+    {
+     "url": "https://www.fox35orlando.com/news/orlando-health-cyberattack-disrupts-care-patient-claims-lawsuits-allege-data-theft",
+     "medio": "FOX 35 Orlando",
+     "titulo": "Orlando Health cyberattack disrupts care, patient claims, as lawsuits allege data theft",
+     "fecha_publicacion": "2026-12-24",
+     "consultado": "2026-12-27T06:10:00-03:00"
+    }
+   ],
+   "incertidumbres": "FOX 35 (24/12) cuenta dos demandas; Infobae (25/12), tres. Difieren en el día del incidente (cuarto o quinto)."
+  },
+  {
+   "id": "fujitsu-pqc",
+   "seccion": "tecnologia",
+   "titulo": "Fujitsu fija 2029 para pasar sus productos a la criptografía poscuántica",
+   "bajada": "Empieza en el año fiscal 2027 por el intercambio de claves en los sistemas expuestos a internet.",
+   "cuerpo": [
+    "Fujitsu publicó el viernes 25 una hoja de ruta para migrar sus principales productos, servicios y sistemas internos a la criptografía poscuántica, la que resiste a futuras computadoras cuánticas. Son tres pasos: intercambio de claves poscuántico para los datos en tránsito desde el año fiscal 2027, empezando por los sistemas expuestos a internet; medidas para los datos almacenados hasta el fiscal 2028; y certificados digitales poscuánticos para fines de 2029. No nombra productos ni algoritmos. Sigue a los estándares que el instituto estadounidense NIST publicó en agosto de 2024."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-25",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://global.fujitsu/en-global/pr/news/2026/12/25-01",
+     "medio": "Fujitsu (comunicado)",
+     "titulo": "Fujitsu develops roadmap for Post-Quantum Cryptography (PQC) transition",
+     "fecha_publicacion": "2026-12-25",
+     "consultado": "2026-12-27T06:10:00-03:00"
+    },
+    {
+     "url": "https://quantumzeitgeist.com/fujitsu-post-quantum-cryptography-2029-roadmap/",
+     "medio": "Quantum Zeitgeist",
+     "titulo": "Fujitsu sets 2029 target for post-quantum cryptography across its products",
+     "fecha_publicacion": "2026-12-25",
+     "consultado": "2026-12-27T06:10:00-03:00"
+    }
+   ],
+   "incertidumbres": ""
+  },
+  {
+   "id": "cves-navidad",
+   "seccion": "tecnologia",
+   "titulo": "Navidad con parches: fallas críticas en RSA Authentication Manager, Solace y libreoffice-convert",
+   "bajada": "Ninguna figura todavía como explotada, pero varias permiten ejecutar código sin contraseña.",
+   "cuerpo": [
+    "El viernes 25 se publicaron varias fallas de gravedad crítica, según el registro diario de CVE Brief. La más delicada para empresas es CVE-2026-103052, en RSA Authentication Manager, el servidor que valida los tokens de doble factor SecurID: permite ejecutar código a distancia sin autenticarse a través del protocolo CT-KIP (9,8 sobre 10). También figuran un desborde de memoria en Solace PubSub+ (9,9) y una inyección de comandos en la biblioteca libreoffice-convert para Node.js (9,8). Según NamiQ, la agencia CISA no agregó fallas nuevas a su lista de explotadas el 25."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-25",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://cvebrief.com/archive/2026/12/26/",
+     "medio": "CVE Brief",
+     "titulo": "CVE Brief - December 26, 2026",
+     "fecha_publicacion": "2026-12-26",
+     "consultado": "2026-12-27T06:10:00-03:00"
+    },
+    {
+     "url": "https://namiq.io/insights/daily-threat-watch-2026-12-26",
+     "medio": "NamiQ",
+     "titulo": "Daily threat watch, 26 December 2026",
+     "fecha_publicacion": "2026-12-26",
+     "consultado": "2026-12-27T06:10:00-03:00"
+    }
+   ],
+   "incertidumbres": "Puntajes según CVE Brief; no se abrieron los avisos de cada fabricante ni las versiones corregidas de RSA y Solace."
+  }
+ ],
+ "claude_tip": {
+  "titulo": "Guardá tu forma de armar dashboards en una skill",
+  "donde": "claude.ai y Claude Code",
+  "origen": "Visto en el blog de OWOX",
+  "texto": [
+   "OWOX publicó el 18 de diciembre una prueba simple: el mismo pedido de tablero en dos sesiones de Claude Code, una con su skill de dashboards y otra sin ella. Sin la skill, Claude hizo siete supuestos en silencio y pegó una foto fija de los datos; con ella, preguntó antes lo que necesitaba y armó un tablero que vuelve a consultar los datos al abrirse.",
+   "La idea sirve sin OWOX: una skill es una carpeta con un archivo skill.md cuyo nombre y descripción le dicen a Claude cuándo usarla. Ahí podés dejar tu paleta, el período por defecto y las preguntas que querés que haga antes de empezar. Revisá cualquier skill descargada antes de activarla."
+  ],
+  "pasos": [
+   "Creá una carpeta «mi-dashboard» con un skill.md que empiece con name y description, por ejemplo «Usar cuando pida un dashboard».",
+   "Comprimila en un ZIP, con la carpeta en la raíz.",
+   "En claude.ai, entrá a Personalizar > Skills, subila con «Agregar» y activala (pide la ejecución de código encendida).",
+   "Probá «Armame un dashboard de ventas del trimestre» y fijate en el razonamiento si la cargó."
+  ],
+  "fuentes": [
+   {
+    "url": "https://www.owox.com/blog/articles/claude-dashboard-skill",
+    "medio": "OWOX",
+    "titulo": "Claude Dashboard Skill: Install It, Then Compare the Same Prompt With and Without It",
+    "fecha_publicacion": "2026-12-18",
+    "consultado": "2026-12-27T06:10:00-03:00"
+   },
+   {
+    "url": "https://support.claude.com/en/articles/12512198-how-to-create-custom-skills.md",
+    "medio": "Claude (centro de ayuda)",
+    "titulo": "How to create custom skills",
+    "fecha_publicacion": "2026-12-27",
+    "consultado": "2026-12-27T06:10:00-03:00"
+   }
+  ]
+ },
+ "glosario": [
+  {
+   "termino": "Arnés (harness)",
+   "definicion": "Programa que rodea a un modelo de lenguaje cuando trabaja como agente: le da herramientas, ordena sus pasos y maneja archivos. Cambiarlo puede mejorar resultados sin tocar el modelo.",
+   "nota_relacionada": "mistral-vibe"
+  },
+  {
+   "termino": "Oferta de venta (OFS)",
+   "definicion": "Salida a la bolsa en la que sólo venden acciones los dueños actuales; la empresa no emite acciones nuevas ni recibe dinero.",
+   "nota_relacionada": "straive-ipo"
+  },
+  {
+   "termino": "Criptografía poscuántica (PQC)",
+   "definicion": "Algoritmos de cifrado diseñados para resistir ataques de computadoras cuánticas, que podrían romper los que se usan hoy.",
+   "nota_relacionada": "fujitsu-pqc"
+  }
+ ],
+ "fe_de_erratas": []
+}
