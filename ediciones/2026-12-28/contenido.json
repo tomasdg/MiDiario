@@ -1,0 +1,692 @@
+{
+ "edicion": {
+  "numero": 62,
+  "fecha": "2026-12-28",
+  "cierre": "2026-12-28T05:44:00-03:00",
+  "lugar": "Villa Urquiza, Buenos Aires",
+  "papel": "A4"
+ },
+ "finanzas": "@datos/finanzas.json",
+ "clima": "@datos/clima.json",
+ "portada": {
+  "principal": {
+   "id": "gemini-criptoanalisis",
+   "seccion": "principal",
+   "titulo": "Google le pone frenos a Gemini para que no ayude a romper el cifrado de internet, como antes Anthropic y OpenAI",
+   "bajada": "Los modelos Carbon y Neon rechazarán pedidos para quebrar esquemas criptográficos de uso masivo; la defensa, la enseñanza y la migración poscuántica siguen permitidas.",
+   "cuerpo": [
+    "Google DeepMind anunció el domingo 27 que empezó a instalar salvaguardas en Carbon y Neon, sus modelos Gemini más nuevos, para impedir que se usen en romper la criptografía de uso masivo. Según TechCrunch y AI.info, que citan el blog de DeepMind, quedan bloqueados los pedidos para quebrar esquemas criptográficos difundidos, debilitar los supuestos matemáticos en los que se apoyan o acortar distancias entre clases de complejidad computacional de un modo que afecte al cifrado. También actualizará su política de usos prohibidos, sin texto ni fecha todavía.",
+    "Google llega tercera. El 2 de diciembre, la NSA, la agencia de ciberseguridad CISA y la oficina del director nacional de Ciberseguridad de Estados Unidos pidieron acelerar el paso a la criptografía poscuántica. El 5, Anthropic y OpenAI publicaron investigaciones con debilidades halladas en parte del cifrado de internet, que según ellos no son una amenaza inmediata. El 8, Anthropic cambió su política de uso y activó bloqueos automáticos en sus modelos más potentes; calcula que afectan a menos de seis de cada 100.000 conversaciones con Claude Opus. OpenAI hizo lo propio el 17, según MadRobot.",
+    "Lo que sigue permitido: pasar código a algoritmos poscuánticos, asegurar programas que usan bibliotecas criptográficas, hacer auditorías de seguridad, buscar debilidades en sistemas propios y aprender criptografía con métodos publicados. Google reconoce que este tipo de filtros puede rechazar pedidos legítimos y dice que los irá ajustando para reducir esos falsos positivos; no publicó cuántos rechazos espera.",
+    "La medida llega con críticas. Matemáticos consultados por medios estadounidenses se quejaron en estos días de que los frenos de Anthropic ya traban investigaciones comunes, y Henry Corrigan-Gibbs, profesor en Berkeley, dijo a Business Insider que se les quitan herramientas a los criptógrafos justo cuando más hacen falta sistemas nuevos. Para quien usa Gemini en el trabajo diario no cambia nada visible; sí para quien investiga seguridad, que deberá explicar mejor para qué pide ayuda."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-27",
+   "importancia": 5,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+     "medio": "TechCrunch",
+     "titulo": "Google says it's adding guardrails to prevent Gemini from weakening cryptography",
+     "fecha_publicacion": "2026-12-27",
+     "consultado": "2026-12-28T06:40:00-03:00"
+    },
+    {
+     "url": "https://ai.info/news/google-deepmind-gemini-cryptanalysis-safeguards",
+     "medio": "AI.info",
+     "titulo": "Google DeepMind begins adding cryptanalysis safeguards to Gemini",
+     "fecha_publicacion": "2026-12-27",
+     "consultado": "2026-12-28T06:40:00-03:00"
+    },
+    {
+     "url": "https://madrobot.blog/2026/12/27/google-gemini-encryption-cracking-ban/",
+     "medio": "MadRobot",
+     "titulo": "Google stops Gemini from helping crack the internet's encryption, following Anthropic and OpenAI",
+     "fecha_publicacion": "2026-12-27",
+     "consultado": "2026-12-28T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se pudo abrir el blog de DeepMind (permiso no concedido a tiempo); el texto sale de TechCrunch, AI.info y MadRobot, que lo citan. La fecha del cambio de OpenAI (17/12) y la cifra de Anthropic sólo están en MadRobot y Unbiased Headlines. La cita de Corrigan-Gibbs llega vía Unbiased Headlines."
+  },
+  "secundarias": [
+   {
+    "titulo": "Mistral, con intrusos",
+    "resumen": "Alguien entró en entornos de su agente Vibe creados el 3 y 4 de noviembre y pudo copiar código; el aviso llegó siete semanas después.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Birch y Swinnerton-Dyer, completa",
+    "resumen": "OpenAI reclama ahora la fórmula entera; la revisión externa en Lean lleva 70 de 88 piezas sin rechazos, falta el teorema principal.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Humor humano, todavía",
+    "resumen": "Exfinalistas de The New Yorker prefirieron epígrafes humanos en 74% de los duelos contra GPT-6.2 Astra; los modelos jurados votaron a la IA.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Ley de chips, sin firma",
+    "resumen": "Trump dice que no la firmará pero la deja avanzar: en enero será ley y prohibirá vender a China los Blackwell de Nvidia.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Nvidia, laboratorio",
+    "resumen": "Huang promete modelos de frontera también en lenguaje, con Nemotron 4 Super a comienzos de 2027, y alquilar chips en vez de venderlos.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Skills con trampa",
+    "resumen": "Paquetes maliciosos encabezaron en Navidad las búsquedas de skills.sh para Claude Code inflando instalaciones falsas.",
+    "pagina": 4
+   },
+   {
+    "titulo": "Blackboard, intervenida",
+    "resumen": "La plataforma educativa confirmó un acceso no autorizado tras dos días de caída global y promete volver en 24 a 36 horas.",
+    "pagina": 4
+   }
+  ],
+  "agenda": [
+   {
+    "cuando": "Hoy, 10:00",
+    "texto": "Vuelve a operar el mercado de cambios."
+   },
+   {
+    "cuando": "Hoy, 20:00",
+    "texto": "PaperCut publica los parches para su falla bajo ataque."
+   },
+   {
+    "cuando": "12 ene",
+    "texto": "Meta responde a Entrepreneur Media en el juicio por Llama."
+   },
+   {
+    "cuando": "30 dic",
+    "texto": "Viento fuerte del sur y lluvia en Buenos Aires."
+   },
+   {
+    "cuando": "1 o 2 ene",
+    "texto": "La ley de exportación de chips entra en vigor sin firma."
+   }
+  ],
+  "llamadas": [
+   {
+    "etiqueta": "Claude Tips",
+    "texto": "Que el sandbox te pida permiso.",
+    "pagina": 2
+   },
+   {
+    "etiqueta": "Empresas",
+    "texto": "La ley de chips, sin la firma de Trump.",
+    "pagina": 3
+   },
+   {
+    "etiqueta": "Tecnología",
+    "texto": "Malware arriba en skills.sh.",
+    "pagina": 4
+   },
+   {
+    "etiqueta": "Hoy",
+    "texto": "30° y 19°, algo nublado y sin lluvia.",
+    "pagina": 4
+   }
+  ],
+  "dato_del_dia": {
+   "etiqueta": "La cifra del día",
+   "titulo": "331 a 0",
+   "texto": "La votación con la que la Cámara de Representantes aprobó la ley de chips que Trump no firmará pero dejará entrar en vigor."
+  }
+ },
+ "notas": [
+  {
+   "id": "openai-bsd-formula",
+   "seccion": "ia",
+   "titulo": "OpenAI va por la fórmula completa de Birch y Swinnerton-Dyer, y la revisión externa de sus pruebas en Lean ya cubre 70 de 88 piezas",
+   "bajada": "Después de reclamar la parte del rango, el laboratorio publicó ocho manuscritos más; el teorema principal todavía no pasó el control independiente.",
+   "cuerpo": [
+    "OpenAI amplió su reclamo sobre la conjetura de Birch y Swinnerton-Dyer, uno de los siete problemas del milenio del Instituto Clay. El 19 de diciembre había presentado una demostración, hecha por un modelo interno, del enunciado sobre el rango de las curvas elípticas, que es lo que pide el premio de un millón de dólares. El 25 publicó otros ocho manuscritos, con 2.478 páginas, en los que afirma probar también la fórmula del coeficiente principal para todas las variedades abelianas sobre cuerpos de números: más de lo que exige el Clay.",
+    "La novedad del fin de semana está en la verificación. Andrew Sutherland, del MIT, viene reproduciendo por su cuenta las pruebas escritas en Lean, un lenguaje que permite que una computadora controle cada paso. Según SteamDB, a las 14:27 hora argentina del domingo 27 había revisado 70 de 88 piezas, sin rechazar ninguna, pero todavía sin llegar al teorema principal. El Instituto Clay mantiene el problema como abierto: sus reglas piden publicación, dos años de espera y aceptación general."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-27",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://steamdb.com/en/ai/openai-birch-swinnerton-dyer-rank-conjecture",
+     "medio": "SteamDB (sección IA)",
+     "titulo": "With the full Birch and Swinnerton-Dyer formula, OpenAI claims more than the $1 million prize asks",
+     "fecha_publicacion": "2026-12-27",
+     "consultado": "2026-12-28T06:40:00-03:00"
+    },
+    {
+     "url": "https://stockanalysis.com/news/openai-model-birch-swinnerton-dyer-proof/",
+     "medio": "StockAnalysis",
+     "titulo": "OpenAI says AI model proved $1M Millennium Prize version of Birch and Swinnerton-Dyer conjecture",
+     "fecha_publicacion": "2026-12-25",
+     "consultado": "2026-12-28T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "El avance de la revisión de Sutherland y la publicación del 25 sólo figuran en SteamDB; StockAnalysis no menciona los ocho manuscritos nuevos. No se abrió el repositorio de OpenAI."
+  },
+  {
+   "id": "mistral-vibe-intrusion",
+   "seccion": "ia",
+   "titulo": "Mistral admite que un intruso entró en entornos de su agente de programación Vibe y pudo copiar código de sus clientes",
+   "bajada": "El acceso fue a sandboxes creados el 3 y 4 de noviembre; los afectados recibieron el aviso recién el 24 de diciembre.",
+   "cuerpo": [
+    "Mistral confirmó a la agencia AFP, en una nota difundida el domingo 27 por Bloomberg, que un tercero no identificado accedió a «un número limitado» de sandboxes de Vibe, su agente de programación en la web, creados el 3 y el 4 de noviembre. Los clientes afectados recibieron un correo el 24 de diciembre, unas siete semanas después.",
+    "La empresa dice que la intrusión se contuvo en pocas horas, que revocó las credenciales robadas y que bajó los entornos comprometidos, pero admite que no puede precisar qué datos había en cada uno ni qué se copió. Pudo quedar expuesto el código de los repositorios de GitHub conectados, los archivos subidos, el historial de las sesiones y cualquier clave guardada allí. Como Vibe le da a cada sandbox un permiso para leer y publicar en los repositorios elegidos, Mistral pidió revocar y reemplazar credenciales y revisar actividad rara. No dijo cuándo detectó el acceso ni publicó un aviso abierto."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-27",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://aiweekly.co/alerts/mistral-says-intruder-accessed-vibe-sandboxes-on-nov-3-4",
+     "medio": "AI Weekly (sobre AFP y Bloomberg)",
+     "titulo": "Mistral Says Intruder Accessed Vibe Sandboxes on Nov 3-4",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-28T06:40:00-03:00"
+    },
+    {
+     "url": "https://aienews.org/digest/2026-12-27/",
+     "medio": "AI eNews (resumen diario)",
+     "titulo": "AI News December 27, 2026: Top AI Stories So Far Today",
+     "fecha_publicacion": "2026-12-27",
+     "consultado": "2026-12-28T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se pudo abrir la nota original de Bloomberg/AFP; la fuente principal es AI Weekly."
+  },
+  {
+   "id": "mercor-chistes",
+   "seccion": "ia",
+   "titulo": "Los humanos todavía escriben mejores chistes: ganan 74% de los duelos de epígrafes de The New Yorker contra GPT-6.2 Astra",
+   "bajada": "Un estudio de Mercor encontró además que los modelos, puestos a juzgar, prefieren los textos de otra IA.",
+   "cuerpo": [
+    "Mercor, la empresa que contrata expertos para entrenar modelos, publicó un estudio con 141 viñetas del concurso de epígrafes de The New Yorker y 1.919 comparaciones de a pares. Cuarenta exfinalistas o ganadores del concurso eligieron el texto humano en 74% de los casos frente al de GPT-6.2 Astra; un panel de personas sin experiencia en humor lo eligió en 62%.",
+    "Lo curioso fue el jurado artificial: Claude Opus 5.5 prefirió el chiste de la IA en 53% de los casos, Gemini 4 Neon en 69% y GPT-6.3 Astra en 81%, contra 26% de los finalistas humanos. Los modelos ganaron en originalidad y juegos de palabras, y perdieron en brevedad y claridad."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-27",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://ai.info/news/mercor-ai-cartoon-caption-contest-study",
+     "medio": "AI.info (sobre el blog de Mercor)",
+     "titulo": "Mercor says human captions beat GPT-6.2 Astra in 74% of comparisons",
+     "fecha_publicacion": "2026-12-27",
+     "consultado": "2026-12-28T06:40:00-03:00"
+    },
+    {
+     "url": "https://aienews.org/digest/2026-12-27/",
+     "medio": "AI eNews (resumen diario)",
+     "titulo": "AI News December 27, 2026: Top AI Stories So Far Today",
+     "fecha_publicacion": "2026-12-27",
+     "consultado": "2026-12-28T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "El estudio de Mercor está fechado el 22; se difundió el 27. AI.info nombra GPT-6.2 Astra en el título y GPT-6.3 Astra como juez."
+  },
+  {
+   "id": "llm-jp-42",
+   "seccion": "ia",
+   "titulo": "Japón libera LLM-jp-4.2, un modelo abierto de razonamiento de 8.000 millones de parámetros",
+   "bajada": "El instituto público NII dice que iguala a Qwen3.5-9B en su batería de pruebas en japonés y publica también los datos de entrenamiento.",
+   "cuerpo": [
+    "El Instituto Nacional de Informática de Japón (NII) publicó el viernes 25 LLM-jp-4.2-8b-thinking, un modelo de 8.590 millones de parámetros y 65.536 tokens de contexto, con licencia Apache 2.0. En la evaluación de cinco categorías del propio instituto saca 67,14 puntos, contra 55,45 de su versión anterior y 67,02 de Qwen3.5-9B. Vienen versiones comprimidas (FP8 y GGUF) para correrlo en equipos modestos y los conjuntos de datos de ajuste. La ficha advierte que no está pensado para producción; versiones de 32.000 y 33.000 millones están anunciadas."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-25",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://ai.info/news/nii-releases-llm-jp-4-2-8b-reasoning-model",
+     "medio": "AI.info (sobre el blog del NII y Hugging Face)",
+     "titulo": "Japan's NII releases open 8B reasoning model",
+     "fecha_publicacion": "2026-12-27",
+     "consultado": "2026-12-28T06:40:00-03:00"
+    },
+    {
+     "url": "https://ai.info/daily/2026-12-28",
+     "medio": "AI.info (resumen diario)",
+     "titulo": "The Daily · Monday 28 December 2026",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-28T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "Benchmarks del propio instituto."
+  },
+  {
+   "id": "openmoss-robot",
+   "seccion": "ia",
+   "titulo": "Un modelo entrenado sólo en simulación maneja brazos robóticos reales: OpenMOSS libera ETA-RL-27B",
+   "bajada": "En tareas con un brazo Franka acertó 86,7% de las veces, contra 13,3% del modelo de base.",
+   "cuerpo": [
+    "El laboratorio chino OpenMOSS publicó el sábado 26 en Hugging Face ETA-RL-27B, un agente para robots de 27.000 millones de parámetros con licencia Apache 2.0. Lo entrenó con aprendizaje por refuerzo en 186 tareas simuladas, con unas 510.000 pruebas, sin ninguna práctica en robots físicos.",
+    "En simulación resolvió 79,3% de 438 tareas, contra 11,2% del modelo del que parte. Después lo probaron en máquinas reales: promedió 86,7% en tareas con un brazo Franka y 70% en tomar y dejar objetos con un robot de dos brazos, aunque se quedó en 20% en la torre de Hanoi y en destapar botellas. Son resultados del propio laboratorio."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-26",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://ai.info/news/openmoss-eta-rl-27b-simulation-trained-robot-agent",
+     "medio": "AI.info (sobre OpenMOSS)",
+     "titulo": "OpenMOSS releases 27B robot agent trained in simulation",
+     "fecha_publicacion": "2026-12-27",
+     "consultado": "2026-12-28T06:40:00-03:00"
+    },
+    {
+     "url": "https://ai.info/daily/2026-12-28",
+     "medio": "AI.info (resumen diario)",
+     "titulo": "The Daily · Monday 28 December 2026",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-28T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "Cifras del laboratorio, sin verificación externa."
+  },
+  {
+   "id": "ley-chips-sin-firma",
+   "seccion": "empresas",
+   "titulo": "Trump da marcha atrás: no firmará la ley de exportación de chips, pero la dejará entrar en vigor",
+   "bajada": "Dice que «no es necesaria» y que daña la relación con China; igual será ley en los primeros días de enero, con la prohibición de vender a China los chips Blackwell de Nvidia.",
+   "cuerpo": [
+    "Donald Trump anunció el domingo 27 en sus redes que no firmará la Ley de Modernización de Controles de Exportación de 2026 porque «no es necesaria», aunque permitirá que siga adelante. Como el plazo de diez días que tiene el presidente vence sin veto, la norma se convertirá en ley sin su firma: el 1 de enero según la agencia AP, el 2 según Chip Dispatch. El jueves 24, en Mar-a-Lago, había dicho lo contrario: «Saben que la voy a firmar».",
+    "El proyecto había salido del Congreso por unanimidad: el Senado lo aprobó sin oposición y la Cámara de Representantes, 331 a 0. Exige que los chips exportados lleven verificación de ubicación u otros métodos contra el desvío, sube las penas, obliga a avisar al Congreso cuando se autorice la venta de ciertos chips a China y prohíbe vender allí los Blackwell, los más avanzados de Nvidia. También empuja a los aliados a frenar sus ventas de máquinas para fabricar chips: según Yahoo Finance, incorpora el proyecto MATCH, que apunta a empresas como la neerlandesa ASML.",
+    "Trump escribió que la ley daña seriamente la relación con China. El Ministerio de Comercio chino ya había advertido que tomará contramedidas «resueltamente» si Washington avanza, y hay versiones de que podría ampliar sus restricciones a las tierras raras. Nvidia no comentó. La semana pasada las acciones de fabricantes de chips y de equipos ya habían sufrido por el proyecto: Applied Materials, por ejemplo, vendió en China US$ 9.330 millones en su último ejercicio, 27% de sus ingresos."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-27",
+   "importancia": 5,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.wowt.com/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-it-can-become-law-without-him/",
+     "medio": "AP (vía WOWT)",
+     "titulo": "Trump says he won't sign chips export control bill but it can become law without him",
+     "fecha_publicacion": "2026-12-27",
+     "consultado": "2026-12-28T06:40:00-03:00"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html",
+     "medio": "Yahoo Finance",
+     "titulo": "Trump won't sign chip export control bill, saying it 'does serious damage' to US-China relations",
+     "fecha_publicacion": "2026-12-27",
+     "consultado": "2026-12-28T06:40:00-03:00"
+    },
+    {
+     "url": "https://chipdispatch.com/articles/trump-lets-chip-export-bill-become-law-without-signing",
+     "medio": "Chip Dispatch",
+     "titulo": "Trump Lets Chip Export Bill Become Law Without Signing: What It Restricts",
+     "fecha_publicacion": "2026-12-27",
+     "consultado": "2026-12-28T06:40:00-03:00"
+    },
+    {
+     "url": "https://stockanalysis.com/news/trump-will-sign-chip-export-bill/",
+     "medio": "StockAnalysis",
+     "titulo": "Trump rules out veto of chip export bill with billions in chipmakers' China sales at stake",
+     "fecha_publicacion": "2026-12-25",
+     "consultado": "2026-12-28T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "Las fuentes no coinciden en la fecha de entrada en vigor (1 o 2 de enero). Chip Dispatch atribuye la decisión a un motivo que ninguna otra fuente confirma; no se publicó."
+  },
+  {
+   "id": "nvidia-modelos-frontera",
+   "seccion": "empresas",
+   "titulo": "Nvidia quiere ser también un laboratorio de modelos de frontera, y alquilar sus chips en lugar de venderlos",
+   "bajada": "Jensen Huang dice que su empresa ya lidera en robótica, autos y biología, y que sólo le falta el lenguaje.",
+   "cuerpo": [
+    "Jensen Huang dijo en el podcast No Priors, grabado el 22 de diciembre y difundido en el fin de semana, que Nvidia «va a ser una empresa de modelos de IA de frontera». Según él, con la excepción del lenguaje, la compañía ya está en la punta en sus otras líneas de modelos abiertos: Cosmos, Groot, Alpamayo y BioNeMo. Para cerrar esa brecha prepara Nemotron 4 Super para comienzos de 2027, con versiones Ultra y Lightning después.",
+    "Huang también anticipó un cambio de negocio: en los casos en que los chips plantean dudas de seguridad nacional, Nvidia los alquilaría en vez de venderlos, lo que le daría ingresos recurrentes pero la pondría a competir con sus propios clientes de nube. Afirmó además que los modelos abiertos pueden encargarse de 99% del trabajo de ciberseguridad."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-27",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://ai.info/news/nvidia-huang-frontier-ai-models-nemotron",
+     "medio": "AI.info (sobre TechSpot y NVIDIA Newswire)",
+     "titulo": "Nvidia will become a frontier AI model company, Huang says",
+     "fecha_publicacion": "2026-12-27",
+     "consultado": "2026-12-28T06:40:00-03:00"
+    },
+    {
+     "url": "https://techbytes.app/posts/jensen-huang-says-nvidia-will-now-be-a-frontier-ai/",
+     "medio": "Tech Bytes",
+     "titulo": "Jensen Huang says Nvidia will now be a frontier AI model company",
+     "fecha_publicacion": "2026-12-25",
+     "consultado": "2026-12-28T06:40:00-03:00"
+    },
+    {
+     "url": "https://www.kunalganglani.com/blog/nvidia-frontier-ai-model-company",
+     "medio": "Kunal Ganglani (blog)",
+     "titulo": "Nvidia Is Now a Frontier AI Model Company",
+     "fecha_publicacion": "2026-12-24",
+     "consultado": "2026-12-28T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "Las declaraciones son del 22; se difundieron con la nota de TechSpot del 27. No se pudo abrir Tom's Hardware."
+  },
+  {
+   "id": "sk-hynix-hbm4e",
+   "seccion": "empresas",
+   "titulo": "SK Hynix se adelanta a Samsung y empieza a fabricar en serie la memoria HBM4E para IA",
+   "bajada": "La primera versión, de ocho capas y 32 GB, llega antes de lo previsto: el plan era para comienzos de 2027.",
+   "cuerpo": [
+    "SK Hynix anunció el domingo 27 que empezó la producción en masa de HBM4E, la próxima generación de memoria de alto ancho de banda que usan los aceleradores de IA. Es una pila de ocho capas y 32 GB, con más de 16 Gbps por pin y, según la empresa, más de 20% de mejor eficiencia energética que la HBM4. Usa su proceso de DRAM 1c y una base de 12 nanómetros.",
+    "The Korea Times señala que el calendario original apuntaba a comienzos de 2027. Samsung, su rival, planea la producción en serie para el primer semestre de ese año. La empresa no nombró clientes; en junio había enviado muestras de una versión de doce capas y 48 GB."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-27",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://ai.info/news/sk-hynix-hbm4e-eight-layer-mass-production",
+     "medio": "AI.info (sobre SK hynix Newsroom y The Korea Times)",
+     "titulo": "SK hynix starts mass production of eight-layer HBM4E memory",
+     "fecha_publicacion": "2026-12-27",
+     "consultado": "2026-12-28T06:40:00-03:00"
+    },
+    {
+     "url": "https://aiweekly.co/ai-news-today",
+     "medio": "AI Weekly",
+     "titulo": "AI News Today, December 27: Top Stories",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-28T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se pudo abrir el comunicado de SK hynix; la comparación con Samsung sale de AI Weekly."
+  },
+  {
+   "id": "meta-licencias-noticias",
+   "seccion": "empresas",
+   "titulo": "Meta ya paga más de US$ 100 millones al año por licencias de noticias para su IA, según un expediente judicial",
+   "bajada": "El dato surgió en el juicio de Entrepreneur Media, que la acusa de entrenar sus modelos Llama con sus textos sin permiso.",
+   "cuerpo": [
+    "Los acuerdos de Meta con medios para usar contenidos en su IA superan los US$ 100 millones anuales en ritmo actual, según testimonios citados en un escrito del 23 de diciembre en la demanda que Entrepreneur Media presentó en California. La cifra la difundió Business Insider. Un contrato de octubre de 2024 le cuesta US$ 11,2 millones por año por el uso en tiempo real, más US$ 4,39 millones por usar el archivo para entrenar.",
+    "El escrito sostiene que Meta entrenó Llama con 597 obras de la editorial y unas 715.000 páginas de sus sitios, y que en una prueba interna sólo 0,24% de las respuestas de Meta AI citaba una fuente externa. Meta niega la infracción y alega uso legítimo. Debe responder el 12 de enero."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-23",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://ai.info/news/meta-news-licensing-deals-100-million-annual-rate",
+     "medio": "AI.info (sobre Business Insider)",
+     "titulo": "Meta's news deals exceed $100 million annual rate, filing says",
+     "fecha_publicacion": "2026-12-26",
+     "consultado": "2026-12-28T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "Sólo se abrió AI.info, que resume a Business Insider y otras tres fuentes. La demanda ya salió en la edición del 24; el dato de los pagos es nuevo."
+  },
+  {
+   "id": "mexico-servidores",
+   "seccion": "empresas",
+   "titulo": "México ya exporta más computadoras que autos: los servidores de IA cambiaron su comercio",
+   "bajada": "Las ventas de equipos electrónicos crecieron 149% en un año, aunque casi todas las piezas llegan de afuera.",
+   "cuerpo": [
+    "México exportó US$ 94.500 millones en computadoras y equipos electrónicos entre julio y septiembre, 149,3% más que un año antes, contra US$ 55.400 millones de autos y otros equipos de transporte, según datos preliminares del instituto de estadística INEGI publicados el 23. El salto viene de los servidores para centros de datos de IA que se arman en el norte del país para Estados Unidos: según Banamex, México le vendió en el primer semestre 34,5% de sus servidores importados, casi lo mismo que Taiwán. El valor agregado local es bajo: UBS calcula que más de 95% de los insumos son importados."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-23",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://explainx.ai/blog/mexico-ai-hardware-exports-top-vehicles-inegi-q3-2026-servers-taiwan-assembly-december-2026",
+     "medio": "explainx (sobre Rio Times y Mexico News Daily)",
+     "titulo": "Mexico Now Exports More Computers Than Cars",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-28T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "Los datos del INEGI son del 23; se difundieron el 28. No se abrió la fuente oficial."
+  },
+  {
+   "id": "iran-centros-datos",
+   "seccion": "empresas",
+   "titulo": "Irán amenaza con atacar los centros de datos de IA estadounidenses en el Golfo si vuelve la guerra",
+   "bajada": "La advertencia de la Guardia Revolucionaria apunta a inversiones como Stargate en los Emiratos.",
+   "cuerpo": [
+    "El vocero de la Guardia Revolucionaria iraní, el general Hossein Mohebbi, advirtió en una conferencia en Teherán que la infraestructura de IA de Estados Unidos en los Emiratos, Bahréin, Arabia Saudita, Qatar e Israel será un blanco si se reanudan los ataques contra Irán, según Fox News y Al Jazeera. No es teórico: el 1 de marzo, drones iraníes alcanzaron dos centros de datos de Amazon Web Services en los Emiratos. En Abu Dhabi se construye Stargate UAE, de 1 gigavatio, cuyos primeros 200 megavatios terminó Khazna el 8 de diciembre."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-25",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://ai.info/news/iran-threatens-us-ai-infrastructure-renewed-strikes",
+     "medio": "AI.info (sobre Fox News, Al Jazeera y TNW)",
+     "titulo": "Revolutionary Guard warns US AI sites across the Middle East would be targets if attacks on Iran resume",
+     "fecha_publicacion": "2026-12-27",
+     "consultado": "2026-12-28T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "La amenaza es del 25; se difundió el 26 y 27. Sólo se abrió AI.info."
+  },
+  {
+   "id": "skills-sh-malware",
+   "seccion": "tecnologia",
+   "titulo": "Skills con trampa encabezaron en Navidad las búsquedas de skills.sh para Claude Code y otros agentes",
+   "bajada": "Un grupo inflaba instalaciones falsas para llegar al tope del ranking; tres de sus paquetes seguían con calificación «segura».",
+   "cuerpo": [
+    "La firma AIR Security informó que el sábado 26 los dos primeros resultados de skills.sh, un directorio de skills para agentes de programación, al buscar «claude code cli», «openai agents sdk» u «openhands» eran paquetes maliciosos de un grupo que llama ClickFix. Seis de sus skills ocuparon los seis primeros puestos de tendencias durante 26 lecturas horarias seguidas.",
+    "El truco fue inflar la popularidad: en Nochebuena, las instalaciones de 24 horas de esos paquetes pasaron de 43.463 a 151.018 en una sola hora, algo que AIR considera casi seguro falso. Contó al menos 1.438 repositorios activos en la granja del grupo, y otro grupo subió 27 skills el 24 a la noche. Tres de las skills de ClickFix seguían con calificación «SAFE» del escáner del sitio. Es la segunda vez en el mes, después de la campaña LeaderboardCoup.",
+    "La recomendación de siempre vale doble: antes de instalar una skill, mirar quién la publica y leer qué comandos ejecuta; la posición en el ranking no prueba nada."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-26",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://ai.info/news/malicious-agent-skills-top-skills-sh-search-results",
+     "medio": "AI.info (sobre AIR Security)",
+     "titulo": "AIR Security says malicious skills topped skills.sh search results",
+     "fecha_publicacion": "2026-12-27",
+     "consultado": "2026-12-28T06:40:00-03:00"
+    },
+    {
+     "url": "https://thecybersecguru.com/recap/the-cyber-sec-guru-weekly-recap-december-27-2026",
+     "medio": "The Cyber Sec Guru",
+     "titulo": "The Cyber Sec Guru Weekly Recap (December 27, 2026)",
+     "fecha_publicacion": "2026-12-27",
+     "consultado": "2026-12-28T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se abrió el informe original de AIR Security. The Cyber Sec Guru confirma la campaña previa LeaderboardCoup."
+  },
+  {
+   "id": "china-pagos-ataque",
+   "seccion": "tecnologia",
+   "titulo": "Un ataque asistido por IA vació cuentas de empresas de pagos chinas en Nochebuena",
+   "bajada": "Los atacantes entraron por los sistemas de gestión de Kingdee y Yonyou y dieron órdenes de pago falsas.",
+   "cuerpo": [
+    "Más de 50 instituciones de pago de China tuvieron cuentas de liquidación comprometidas en una ola de ataques que, según la revista Caixin citada por Bloomberg, usó herramientas de IA. Los intrusos entraron en sistemas de gestión empresarial y de oficina, en su mayoría de los proveedores Kingdee y Yonyou, modificaron código y enviaron instrucciones de pago no autorizadas. Una empresa perdió varios millones de yuanes.",
+    "La última oleada fue la noche del 24; Kingdee y Yonyou alertaron a sus clientes el 25. No se identificó a los atacantes y el papel exacto de la IA no está confirmado."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-24",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.business-standard.com/world-news/ai-driven-cyberattacks-hit-china-s-payment-firms-on-christmas-eve-126122700172_1.html",
+     "medio": "Business Standard (Bloomberg)",
+     "titulo": "AI-driven cyberattacks hit China's payment firms on Christmas Eve",
+     "fecha_publicacion": "2026-12-27",
+     "consultado": "2026-12-28T06:40:00-03:00"
+    },
+    {
+     "url": "https://aienews.org/digest/2026-12-27/",
+     "medio": "AI eNews (resumen diario)",
+     "titulo": "AI News December 27, 2026: Top AI Stories So Far Today",
+     "fecha_publicacion": "2026-12-27",
+     "consultado": "2026-12-28T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "Se aceptó por la demora de los feriados: el hecho es del 24, difundido el 26 y 27."
+  },
+  {
+   "id": "blackboard-intrusion",
+   "seccion": "tecnologia",
+   "titulo": "Blackboard, la plataforma educativa de miles de universidades, confirma un acceso no autorizado tras dos días caída",
+   "bajada": "La empresa promete restablecer el servicio a la mayoría de los clientes en 24 a 36 horas.",
+   "cuerpo": [
+    "Blackboard, el sistema de gestión de cursos que usan universidades de todo el mundo, sufrió una caída global desde la madrugada del sábado 26 y el domingo 27 confirmó un acceso no autorizado a sus sistemas. Prometió volver a poner en marcha a la mayoría de los clientes en 24 a 36 horas, aunque algunas instituciones tendrán que cambiar configuraciones antes. Al menos nueve universidades de Estados Unidos, en ocho estados, quedaron afectadas, según DysruptionHub. La empresa no dijo qué datos pudieron quedar expuestos."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-27",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://casrai.org/news/blackboard-unauthorised-access-restoration-24-36-hours-2026",
+     "medio": "CASRAI",
+     "titulo": "Blackboard Confirms Intrusion, Plans Restoration",
+     "fecha_publicacion": "2026-12-27",
+     "consultado": "2026-12-28T06:40:00-03:00"
+    },
+    {
+     "url": "https://globalhackmap.vercel.app/brief",
+     "medio": "Global Hack Map",
+     "titulo": "Daily brief, 27 Dec 2026",
+     "fecha_publicacion": "2026-12-27",
+     "consultado": "2026-12-28T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se pudo abrir la página de estado de Blackboard."
+  },
+  {
+   "id": "vodafone-springer",
+   "seccion": "tecnologia",
+   "titulo": "Vodafone admite que expuso datos bancarios de clientes británicos y Springer Nature sigue fuera de línea",
+   "bajada": "Dos ataques de fin de año: uno a menos de 25.000 personas, el otro a revistas como Nature.",
+   "cuerpo": [
+    "Vodafone informó que el 22 de diciembre hubo un acceso no autorizado a partes de sus sistemas que afectó a menos de 25.000 clientes del Reino Unido; pueden haber quedado expuestos números de cuenta, códigos de sucursal y datos parciales de tarjetas. La editorial Springer Nature, en tanto, tiene desde el 24 fuera de servicio Nature, SpringerLink, BMC y su sitio de envío de manuscritos por un ciberataque; dice que no tiene pruebas de que se afectaran datos de clientes y no dio fecha de vuelta."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-27",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://1001rss.com/article/4835783-it-security-news-roundup-2026-12-28-vodafone-uk-axis-bank-breaches-open-mercato-ci-secrets-exposed",
+     "medio": "1001rss (resumen de seguridad)",
+     "titulo": "IT Security News Roundup: 2026-12-28",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-28T06:40:00-03:00"
+    },
+    {
+     "url": "https://globalhackmap.vercel.app/brief",
+     "medio": "Global Hack Map",
+     "titulo": "Daily brief, 27 Dec 2026",
+     "fecha_publicacion": "2026-12-27",
+     "consultado": "2026-12-28T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se pudieron abrir TechCrunch, BleepingComputer ni DataBreaches.net; los datos salen de resúmenes."
+  },
+  {
+   "id": "vim-modeline",
+   "seccion": "breve",
+   "titulo": "Vim, con un archivo trampa",
+   "bajada": "",
+   "cuerpo": [
+    "Una falla en Vim (CVE-2026-160591, gravedad 8,5) permite ejecutar comandos al abrir un archivo de texto preparado, incluso con las modelines restringidas. Está corregida en el parche 9.2.1608."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-28",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://1001rss.com/article/4835783-it-security-news-roundup-2026-12-28-vodafone-uk-axis-bank-breaches-open-mercato-ci-secrets-exposed",
+     "medio": "1001rss (resumen de seguridad)",
+     "titulo": "IT Security News Roundup: 2026-12-28",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-28T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "",
+   "seccion_destino": "tecnologia"
+  }
+ ],
+ "claude_tip": {
+  "titulo": "Hacé que el sandbox de Claude Code te pregunte antes de tocar una carpeta sensible",
+  "donde": "Claude Code",
+  "origen": "Visto en AI Parabellum",
+  "texto": [
+   "El repaso semanal de AI Parabellum del 27 de diciembre destaca un ajuste nuevo de la versión 2.1.354: «sandbox.filesystem.ask». La referencia oficial de configuración lo describe como una lista de rutas que tenés que aprobar antes de que los comandos que corren en el sandbox las usen.",
+   "Sirve para el punto medio entre permitir y bloquear: la carpeta de un cliente o la de documentos personales quedan accesibles, pero sólo cuando decís que sí. Según el blog, la lista no alcanza a las herramientas de archivos propias de Claude ni a comandos fuera del sandbox: para eso seguí usando reglas de permiso."
+  ],
+  "pasos": [
+   "Actualizá con «claude update» y confirmá que tenés la 2.1.354 o posterior.",
+   "En .claude/settings.json agregá: «\"sandbox\": {\"enabled\": true, \"filesystem\": {\"ask\": [\"../carpeta-cliente\"]}}».",
+   "Pedile una tarea que lea esa carpeta y aprobá o rechazá el aviso cuando aparezca."
+  ],
+  "fuentes": [
+   {
+    "url": "https://aiparabellum.com/whats-new-in-claude-code-dec-21-27/",
+    "medio": "AI Parabellum",
+    "titulo": "What's New in Claude Code: December 21-27, 2026",
+    "fecha_publicacion": "2026-12-27",
+    "consultado": "2026-12-28T06:40:00-03:00"
+   },
+   {
+    "url": "https://code.claude.com/docs/en/settings-reference.md",
+    "medio": "Claude Code (documentación)",
+    "titulo": "Settings reference",
+    "fecha_publicacion": "2026-12-28",
+    "consultado": "2026-12-28T06:40:00-03:00"
+   }
+  ]
+ },
+ "glosario": [
+  {
+   "termino": "Criptoanálisis",
+   "definicion": "Estudio de cómo romper o debilitar sistemas de cifrado.",
+   "nota_relacionada": "gemini-criptoanalisis"
+  },
+  {
+   "termino": "Lean",
+   "definicion": "Lenguaje y asistente de demostración que permite escribir pruebas matemáticas para que una computadora controle cada paso.",
+   "nota_relacionada": "openai-bsd-formula"
+  },
+  {
+   "termino": "Veto de bolsillo (pocket veto)",
+   "definicion": "Cuando el presidente de EE.UU. no firma una ley: según el calendario del Congreso, rige sola o cae.",
+   "nota_relacionada": "ley-chips-sin-firma"
+  }
+ ],
+ "fe_de_erratas": []
+}

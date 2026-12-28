@@ -1,0 +1,44 @@
+{
+  "lugar": "Villa Urquiza",
+  "corte": "2026-12-28T05:16:00Z",
+  "fuente": "Hoy, SMN vía La Nación; martes a jueves, Meteored",
+  "dias": [
+    {
+      "fecha": "2026-12-28",
+      "codigo_wmo": 2,
+      "max": 30,
+      "min": 19,
+      "prob_precip": 0,
+      "viento_kmh": 22
+    },
+    {
+      "fecha": "2026-12-29",
+      "codigo_wmo": 0,
+      "max": 31,
+      "min": 21,
+      "prob_precip": 0,
+      "viento_kmh": 37
+    },
+    {
+      "fecha": "2026-12-30",
+      "codigo_wmo": 61,
+      "max": 28,
+      "min": 18,
+      "precip_mm": 1,
+      "prob_precip": 70,
+      "viento_kmh": 64
+    },
+    {
+      "fecha": "2026-12-31",
+      "codigo_wmo": 0,
+      "max": 26,
+      "min": 15,
+      "prob_precip": 0,
+      "viento_kmh": 35
+    }
+  ],
+  "previos": [],
+  "cambio_brusco": "El miércoles, viento fuerte del sur y lluvia débil; el jueves, mínima de 15°.",
+  "alertas": "Ninguna para la Ciudad.",
+  "no_disponible": []
+}

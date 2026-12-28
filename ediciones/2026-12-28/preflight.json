@@ -1,0 +1,104 @@
+{
+  "generado": "2026-12-28T09:11:11.326Z",
+  "edicion": {
+    "numero": 62,
+    "fecha": "2026-12-28",
+    "cierre": "2026-12-28T05:44:00-03:00",
+    "lugar": "Villa Urquiza, Buenos Aires",
+    "papel": "A4"
+  },
+  "ok": true,
+  "pasos": {
+    "esquema": {
+      "ok": true,
+      "errores": []
+    },
+    "contenido": {
+      "ok": true,
+      "errores": [],
+      "avisos": []
+    },
+    "ajuste": {
+      "cuerpos": [
+        8.5,
+        8.5,
+        8.5,
+        8.75
+      ],
+      "iteraciones": 4
+    },
+    "geometria": {
+      "paginas": 4,
+      "errores": [],
+      "avisos": []
+    },
+    "densidad": [
+      {
+        "pagina": 1,
+        "ocupacion": 0.818,
+        "mayor_rectangulo_vacio": 0.058,
+        "hueco_mm": {
+          "x": 129,
+          "y": 205,
+          "ancho": 57,
+          "alto": 52
+        },
+        "ok": true
+      },
+      {
+        "pagina": 2,
+        "ocupacion": 0.912,
+        "mayor_rectangulo_vacio": 0.016,
+        "hueco_mm": {
+          "x": 67,
+          "y": 257,
+          "ancho": 57,
+          "alto": 14
+        },
+        "ok": true
+      },
+      {
+        "pagina": 3,
+        "ocupacion": 0.905,
+        "mayor_rectangulo_vacio": 0.034,
+        "hueco_mm": {
+          "x": 133,
+          "y": 238,
+          "ancho": 52,
+          "alto": 33
+        },
+        "ok": true
+      },
+      {
+        "pagina": 4,
+        "ocupacion": 0.885,
+        "mayor_rectangulo_vacio": 0.016,
+        "hueco_mm": {
+          "x": 0,
+          "y": 257,
+          "ancho": 57,
+          "alto": 14
+        },
+        "ok": true
+      }
+    ],
+    "paginas": {
+      "esperadas": 4,
+      "renderizadas": 4,
+      "en_rango": true
+    },
+    "revision_visual": {
+      "estado": "aprobada",
+      "hallazgos": [
+        "Primera maquetación: principal desbordada y agenda pisando las llamadas en la portada; Claude Tips y breve desplazados a una cuarta columna en la página 2; breve de empresas fuera de página; columna de cierre de la página 4 excedida."
+      ],
+      "correcciones": [
+        "Se acortó la principal y la agenda quedó en cinco fechas; salieron la nota del tribunal de Guangzhou y la breve de DeepSeek (p. 2), la breve de H2Corporation (p. 3), la nota de Moore Threads (p. 4) y el término «Memoria HBM»; se acortaron dos definiciones del glosario. Los cuatro PNG finales no tienen superposiciones, cortes ni huecos; pie y número de página presentes."
+      ]
+    },
+    "texto_pdf": {
+      "estado": "no_implementado"
+    }
+  },
+  "pdf": "/home/claude/midiario/ediciones/2026-12-28/De-Villa-Urquiza-al-Mundo-N62-2026-12-28.pdf"
+}

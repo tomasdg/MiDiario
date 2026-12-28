@@ -1,0 +1,168 @@
+{
+  "numero": 62,
+  "fecha": "2026-12-28",
+  "cierre": "2026-12-28T05:44:00-03:00",
+  "temas": [
+    {
+      "seccion": "principal",
+      "titulo": "Google le pone frenos a Gemini para que no ayude a romper el cifrado de internet, como antes Anthropic y OpenAI",
+      "urls": [
+        "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+        "https://ai.info/news/google-deepmind-gemini-cryptanalysis-safeguards",
+        "https://madrobot.blog/2026/12/27/google-gemini-encryption-cracking-ban/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "OpenAI va por la fórmula completa de Birch y Swinnerton-Dyer, y la revisión externa de sus pruebas en Lean ya cubre 70 de 88 piezas",
+      "urls": [
+        "https://steamdb.com/en/ai/openai-birch-swinnerton-dyer-rank-conjecture",
+        "https://stockanalysis.com/news/openai-model-birch-swinnerton-dyer-proof/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Mistral admite que un intruso entró en entornos de su agente de programación Vibe y pudo copiar código de sus clientes",
+      "urls": [
+        "https://aiweekly.co/alerts/mistral-says-intruder-accessed-vibe-sandboxes-on-nov-3-4",
+        "https://aienews.org/digest/2026-12-27/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Los humanos todavía escriben mejores chistes: ganan 74% de los duelos de epígrafes de The New Yorker contra GPT-6.2 Astra",
+      "urls": [
+        "https://ai.info/news/mercor-ai-cartoon-caption-contest-study",
+        "https://aienews.org/digest/2026-12-27/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Japón libera LLM-jp-4.2, un modelo abierto de razonamiento de 8.000 millones de parámetros",
+      "urls": [
+        "https://ai.info/news/nii-releases-llm-jp-4-2-8b-reasoning-model",
+        "https://ai.info/daily/2026-12-28"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Un modelo entrenado sólo en simulación maneja brazos robóticos reales: OpenMOSS libera ETA-RL-27B",
+      "urls": [
+        "https://ai.info/news/openmoss-eta-rl-27b-simulation-trained-robot-agent",
+        "https://ai.info/daily/2026-12-28"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Trump da marcha atrás: no firmará la ley de exportación de chips, pero la dejará entrar en vigor",
+      "urls": [
+        "https://www.wowt.com/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-it-can-become-law-without-him/",
+        "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html",
+        "https://chipdispatch.com/articles/trump-lets-chip-export-bill-become-law-without-signing",
+        "https://stockanalysis.com/news/trump-will-sign-chip-export-bill/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Nvidia quiere ser también un laboratorio de modelos de frontera, y alquilar sus chips en lugar de venderlos",
+      "urls": [
+        "https://ai.info/news/nvidia-huang-frontier-ai-models-nemotron",
+        "https://techbytes.app/posts/jensen-huang-says-nvidia-will-now-be-a-frontier-ai/",
+        "https://www.kunalganglani.com/blog/nvidia-frontier-ai-model-company"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "SK Hynix se adelanta a Samsung y empieza a fabricar en serie la memoria HBM4E para IA",
+      "urls": [
+        "https://ai.info/news/sk-hynix-hbm4e-eight-layer-mass-production",
+        "https://aiweekly.co/ai-news-today"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Meta ya paga más de US$ 100 millones al año por licencias de noticias para su IA, según un expediente judicial",
+      "urls": [
+        "https://ai.info/news/meta-news-licensing-deals-100-million-annual-rate"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "México ya exporta más computadoras que autos: los servidores de IA cambiaron su comercio",
+      "urls": [
+        "https://explainx.ai/blog/mexico-ai-hardware-exports-top-vehicles-inegi-q3-2026-servers-taiwan-assembly-december-2026"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Irán amenaza con atacar los centros de datos de IA estadounidenses en el Golfo si vuelve la guerra",
+      "urls": [
+        "https://ai.info/news/iran-threatens-us-ai-infrastructure-renewed-strikes"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Skills con trampa encabezaron en Navidad las búsquedas de skills.sh para Claude Code y otros agentes",
+      "urls": [
+        "https://ai.info/news/malicious-agent-skills-top-skills-sh-search-results",
+        "https://thecybersecguru.com/recap/the-cyber-sec-guru-weekly-recap-december-27-2026"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Un ataque asistido por IA vació cuentas de empresas de pagos chinas en Nochebuena",
+      "urls": [
+        "https://www.business-standard.com/world-news/ai-driven-cyberattacks-hit-china-s-payment-firms-on-christmas-eve-126122700172_1.html",
+        "https://aienews.org/digest/2026-12-27/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Blackboard, la plataforma educativa de miles de universidades, confirma un acceso no autorizado tras dos días caída",
+      "urls": [
+        "https://casrai.org/news/blackboard-unauthorised-access-restoration-24-36-hours-2026",
+        "https://globalhackmap.vercel.app/brief"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Vodafone admite que expuso datos bancarios de clientes británicos y Springer Nature sigue fuera de línea",
+      "urls": [
+        "https://1001rss.com/article/4835783-it-security-news-roundup-2026-12-28-vodafone-uk-axis-bank-breaches-open-mercato-ci-secrets-exposed",
+        "https://globalhackmap.vercel.app/brief"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "Vim, con un archivo trampa",
+      "urls": [
+        "https://1001rss.com/article/4835783-it-security-news-roundup-2026-12-28-vodafone-uk-axis-bank-breaches-open-mercato-ci-secrets-exposed"
+      ]
+    }
+  ],
+  "glosario": [
+    "Criptoanálisis",
+    "Lean",
+    "Veto de bolsillo (pocket veto)"
+  ],
+  "claude_tip": {
+    "titulo": "Hacé que el sandbox de Claude Code te pregunte antes de tocar una carpeta sensible",
+    "urls": [
+      "https://aiparabellum.com/whats-new-in-claude-code-dec-21-27/",
+      "https://code.claude.com/docs/en/settings-reference.md"
+    ]
+  },
+  "dolar_oficial": {
+    "compra": 1605,
+    "venta": 1655,
+    "fecha": "2026-12-28"
+  },
+  "fuentes_datos": [
+    "Hoy, SMN vía La Nación; martes a jueves, Meteored",
+    "Ámbito (24/12)"
+  ],
+  "preflight": {
+    "ok": true,
+    "generado": "2026-12-28T09:11:11.326Z"
+  }
+}
