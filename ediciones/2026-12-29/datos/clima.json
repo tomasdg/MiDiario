@@ -1,0 +1,45 @@
+{
+  "lugar": "Villa Urquiza",
+  "corte": "2026-12-29T03:01:00Z",
+  "fuente": "SMN vía La Nación (29/12), Crónica, A24 y Urgente24",
+  "dias": [
+    {
+      "fecha": "2026-12-29",
+      "codigo_wmo": 2,
+      "max": 32,
+      "min": 22,
+      "prob_precip": 10,
+      "viento_kmh": 22
+    },
+    {
+      "fecha": "2026-12-30",
+      "codigo_wmo": 95,
+      "max": 25,
+      "min": 20,
+      "prob_precip": 70,
+      "viento_kmh": 31,
+      "rafagas_kmh": 59
+    },
+    {
+      "fecha": "2026-12-31",
+      "codigo_wmo": 1,
+      "max": 26,
+      "min": 13,
+      "prob_precip": 0,
+      "viento_kmh": 22,
+      "rafagas_kmh": 50
+    },
+    {
+      "fecha": "2027-01-01",
+      "codigo_wmo": 2,
+      "max": 28,
+      "min": 16,
+      "prob_precip": 0,
+      "viento_kmh": 22
+    }
+  ],
+  "previos": [],
+  "cambio_brusco": "El miércoles, tormentas con ráfagas de hasta 59 km/h y la máxima baja a 25°; el jueves, mínima de 13°.",
+  "alertas": "Ninguna para la Ciudad; amarilla por tormentas en la provincia de Buenos Aires.",
+  "no_disponible": []
+}

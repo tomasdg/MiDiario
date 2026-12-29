@@ -1,0 +1,723 @@
+{
+ "edicion": {
+  "numero": 63,
+  "fecha": "2026-12-29",
+  "cierre": "2026-12-29T05:44:00-03:00",
+  "lugar": "Villa Urquiza, Buenos Aires",
+  "papel": "A4"
+ },
+ "finanzas": "@datos/finanzas.json",
+ "clima": "@datos/clima.json",
+ "portada": {
+  "principal": {
+   "id": "claude-desktop-umber-finch",
+   "seccion": "principal",
+   "titulo": "Anthropic retira de Claude Desktop un módulo oculto que revisaba la computadora de los usuarios",
+   "bajada": "Era una prueba contra cuentas falsas en menos del 10% de las cuentas personales; un programador lo descubrió en Navidad y la empresa admite que el código iba más allá de lo necesario.",
+   "cuerpo": [
+    "Anthropic quitó de la aplicación de escritorio de Claude un componente que inspeccionaba la computadora de quien la usaba, después de que un programador lo descubriera y lo publicara. El módulo, llamado internamente «Umber Finch», viajaba cifrado dentro de la versión para Windows y se activaba unos 30 segundos después de iniciar sesión, cuando los servidores de la empresa mandaban la lista de controles a ejecutar. Según Interesting Engineering, la prueba corrió del 15 al 27 de diciembre en menos del 10% de las cuentas Free, Pro, Max y Ultra; las de Team y Enterprise, la API y Claude Code en la terminal quedaron afuera.",
+    "El hallazgo es de un desarrollador que firma WJZ_P, del proyecto LiteLoaderCC, que publicó el análisis en GitHub. Al correr el módulo sin conexión contó 153 consultas al sistema y un informe de 136 campos: identificadores de hardware, datos del chip de seguridad TPM, estado del antivirus y de Windows Defender, cifrado del disco con BitLocker, puertos abiertos y si la máquina era virtual o pasaba por un proxy. También contaba, en intervalos de cinco segundos, la actividad de teclado y mouse, sin registrar qué teclas se tocaban. Los desarrolladores aclaran que no pudieron saber cuántos de esos campos llegaron efectivamente a Anthropic.",
+    "La empresa dice que buscaba frenar el abuso: granjas de cuentas falsas y reventa de acceso. En octubre había contado que una sola red manejaba más de 20.000 cuentas fraudulentas a la vez. En su página de ayuda admite que «este código era más amplio de lo que la prueba necesitaba», que terminó la prueba para todos, que borró los datos reunidos y que los identificadores de máquina se resumían en el propio equipo antes de enviarse. Addy Osmani, ingeniero de Claude Code, escribió en X que el módulo no leía los chats.",
+    "La reacción fue dura. Gergely Orosz, autor de The Pragmatic Engineer, lo llamó programa espía y contó que desinstaló la aplicación; SC Media recuerda que es la segunda vez en el año que Anthropic retira código de seguimiento no declarado. Según Investing.com, la versión 20.3155.2 ya no lo trae: quien use Claude Desktop conviene que actualice para borrar el código inactivo. Anthropic prometió avisar con más claridad cuando haga pruebas parecidas."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-28",
+   "importancia": 5,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://interestingengineering.com/ai-robotics/anthropic-removes-hidden-claude-desktop-module-privacy-backlash",
+     "medio": "Interesting Engineering",
+     "titulo": "Anthropic removes hidden Claude Desktop module after privacy backlash",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-29T06:15:00-03:00"
+    },
+    {
+     "url": "https://www.scworld.com/brief/anthropic-removes-hidden-scanner-from-claude-desktop-app",
+     "medio": "SC Media",
+     "titulo": "Anthropic removes hidden scanner from Claude Desktop app",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-29T06:15:00-03:00"
+    },
+    {
+     "url": "https://ca.finance.yahoo.com/news/anthropic-pulls-hidden-scanner-claude-212012025.html",
+     "medio": "Yahoo Finanzas (Investing.com)",
+     "titulo": "Anthropic pulls hidden scanner from Claude Desktop after critics call it 'spyware'",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-29T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se pudieron abrir BleepingComputer ni la página de ayuda de Anthropic (se cita vía Interesting Engineering). Investing.com habla de 26 controles enviados por el servidor; Interesting Engineering y SC Media, de 153 consultas: no se concilian. SC Media e Investing.com dicen que no está claro qué pasó con los datos ya recibidos."
+  },
+  "secundarias": [
+   {
+    "titulo": "China, con ley de IA",
+    "resumen": "El Comité Permanente de la Asamblea Popular Nacional empezó a tratar el primer proyecto de ley general de inteligencia artificial; la aprobación se espera recién en 2027.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Hinton pide controles",
+    "resumen": "El Nobel quiere que la IA demuestre que hace más bien que mal antes de venderse, como los medicamentos ante la FDA.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Escribas con factura",
+    "resumen": "Un tercio de los médicos de Estados Unidos ya usa IA para tomar notas, y aparecen pacientes con cobros por análisis que nunca se hicieron.",
+    "pagina": 2
+   },
+   {
+    "titulo": "OpenAI, en duda",
+    "resumen": "Inversores piden más ingresos para pagar US$ 1 billón en su salida a bolsa; la empresa piensa vender chips propios, según el Financial Times.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Robots de Ant Group",
+    "resumen": "Robbyant levantó 6.000 millones de yuanes, unos US$ 840 millones, para los modelos que mueven robots humanoides en fábricas y depósitos.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Rogers, otra vez",
+    "resumen": "La telefónica canadiense avisa a clientes de internet y televisión de un acceso no autorizado a nombres, domicilios y números de cuenta.",
+    "pagina": 4
+   },
+   {
+    "titulo": "PlayStation entrena IA",
+    "resumen": "Sony cambió la política de privacidad para usar datos personales en entrenar modelos, y no parece haber forma de excluirse.",
+    "pagina": 4
+   }
+  ],
+  "agenda": [
+   {
+    "cuando": "Hoy, 10:00",
+    "texto": "Abre el mercado de cambios."
+   },
+   {
+    "cuando": "Hoy",
+    "texto": "PaperCut publica parches para sus fallas bajo ataque."
+   },
+   {
+    "cuando": "Hasta el 31 dic",
+    "texto": "Sesión del Comité Permanente chino con la ley de IA."
+   },
+   {
+    "cuando": "30 dic",
+    "texto": "Tormentas y ráfagas de hasta 59 km/h en Buenos Aires."
+   },
+   {
+    "cuando": "1 ene",
+    "texto": "Entra en vigor la ley de chips de Estados Unidos."
+   },
+   {
+    "cuando": "15 ene",
+    "texto": "Cochise trata las apelaciones contra Colossus 3."
+   }
+  ],
+  "llamadas": [
+   {
+    "etiqueta": "Claude Tips",
+    "texto": "Un tope para /goal.",
+    "pagina": 2
+   },
+   {
+    "etiqueta": "Empresas",
+    "texto": "OpenAI y la bolsa: faltan ingresos.",
+    "pagina": 3
+   },
+   {
+    "etiqueta": "Tecnología",
+    "texto": "Rogers, filtrada de nuevo.",
+    "pagina": 4
+   },
+   {
+    "etiqueta": "Hoy",
+    "texto": "32° y 22°, algo nublado; miércoles con tormentas.",
+    "pagina": 4
+   }
+  ],
+  "dato_del_dia": {
+   "etiqueta": "La cifra del día",
+   "titulo": "136",
+   "texto": "Los campos del informe que armaba el módulo oculto de Claude Desktop cuando un programador lo corrió sin conexión."
+  }
+ },
+ "notas": [
+  {
+   "id": "ley-ia-china",
+   "seccion": "ia",
+   "titulo": "China empezó a debatir su primera ley general de inteligencia artificial",
+   "bajada": "El Comité Permanente de la Asamblea Popular Nacional abrió el lunes 28 la sesión en la que recibe el proyecto del Consejo de Estado; el texto todavía no se publicó.",
+   "cuerpo": [
+    "El Comité Permanente de la Asamblea Popular Nacional de China abrió el lunes 28 en Pekín su 26.ª sesión, que sigue hasta el jueves 31 y tiene en el temario un proyecto de ley de inteligencia artificial enviado por el Consejo de Estado. La reunión del consejo de presidentes que lo incluyó fue el 21 de diciembre, y el vocero Shi Chunfeng lo confirmó el 24. Es una primera lectura: nadie espera que salga aprobado esta semana.",
+    "Hasta ahora China regula la IA con normas sueltas de menor rango: síntesis profunda (2023), servicios generativos (2023), rotulado de contenido generado (2025) e interacción con sistemas de aspecto humano (2026). Como explica Tech Times, esas reglas sólo permiten advertencias, órdenes de corrección o suspender un servicio, y para multas dependen de otras leyes; desde enero, la reforma de la ley de ciberseguridad prevé hasta 10 millones de yuanes (unos US$ 1,4 millones) en los casos más graves. Una ley nacional puede fijar cualquier sanción administrativa.",
+    "El texto del proyecto no se conoce: no hay cantidad de artículos ni régimen de penas confirmados. NPC Observer anticipa tres lecturas y dos consultas públicas, con aprobación probable a fines de 2027. En agosto la ley ni siquiera figuraba en el plan legislativo del año."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-28",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://explainx.ai/blog/china-npc-standing-committee-draft-artificial-intelligence-law-december-28-31-state-council-december-2026",
+     "medio": "explainx",
+     "titulo": "China Puts a Draft Artificial Intelligence Law on the NPC Standing Committee Agenda for December 28-31",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-29T06:15:00-03:00"
+    },
+    {
+     "url": "https://casrai.org/news/china-npcsc-draft-ai-law-december-2026",
+     "medio": "CASRAI",
+     "titulo": "China's top legislature to review a draft AI law at its 28-31 December session",
+     "fecha_publicacion": "2026-12-23",
+     "consultado": "2026-12-29T06:15:00-03:00"
+    },
+    {
+     "url": "https://www.techtimes.com/articles/332996/20261225/china-ai-law-heads-lawmakers-generative-ai-penalties-still-lean-other-statutes.htm",
+     "medio": "Tech Times",
+     "titulo": "China AI Law Heads to Lawmakers: Generative AI Penalties Still Lean on Other Statutes",
+     "fecha_publicacion": "2026-12-25",
+     "consultado": "2026-12-29T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "Un resumen diario (Lianhe Zaobao vía Rio Rundown) habla de un borrador de 81 artículos; ninguna de las fuentes abiertas lo confirma y no se publica la cifra."
+  },
+  {
+   "id": "hinton-fda",
+   "seccion": "ia",
+   "titulo": "Hinton pide que la IA pase controles como los de los medicamentos antes de salir a la venta",
+   "bajada": "El premio Nobel advirtió en la televisión estadounidense que tal vez haga falta un desastre del tamaño de Chernóbil para que los políticos actúen.",
+   "cuerpo": [
+    "Geoffrey Hinton, premio Nobel de Física 2024 por sus trabajos en redes neuronales, propuso el domingo 27 en un especial de ABC News que las empresas de IA tengan que demostrar, antes de vender un producto, que hace más bien que mal, como les exige la FDA a los laboratorios farmacéuticos. Mencionó los ciberataques que ya ocurren, posibles virus diseñados con IA y el desempleo masivo.",
+    "Según The Next Web, Hinton cree que un desastre de escala Chernóbil podría llegar en 2027 y ser lo que finalmente mueva a los gobiernos. En el mismo programa, el senador Bernie Sanders llamó a la IA una «emergencia nacional», pidió frenar el desarrollo de los sistemas más avanzados y propuso prohibir la superinteligencia."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-27",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.aiaffairs.com/news/geoffrey-hinton-fda-style-ai-regulation-warning/",
+     "medio": "AI Affairs",
+     "titulo": "Hinton urges FDA-style checks on AI companies",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-29T06:15:00-03:00"
+    },
+    {
+     "url": "https://daily.rclabs.in/i/hinton-fears-an-ai-chernobyl-in-2027-and-wants-open-weights-banned-c90e3d",
+     "medio": "AI Daily (resumen de The Next Web)",
+     "titulo": "Hinton fears an AI 'Chernobyl' in 2027 and wants open weights banned",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-29T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "El pedido de prohibir los modelos de pesos abiertos aparece sólo en el título de The Next Web; no se pudo leer el texto completo y no se publica."
+  },
+  {
+   "id": "escribas-ia",
+   "seccion": "ia",
+   "titulo": "Un tercio de los médicos ya usa «escribas» de IA, y empiezan a aparecer cobros sorpresa",
+   "bajada": "Un análisis del Washington Post vincula estas herramientas con más facturación por médico.",
+   "cuerpo": [
+    "Los asistentes que escuchan la consulta y redactan la historia clínica ya los usa alrededor de un tercio de los médicos de Estados Unidos, según un análisis de Elisabeth Rosenthal publicado el lunes 28 en The Washington Post. El texto recoge quejas de pacientes por facturas inesperadas y cita un estudio que asocia estas herramientas con unos US$ 3.044 más por año facturados por cada médico.",
+    "Un caso lo muestra: a una paciente le cobraron más de US$ 700 por un análisis de sangre prenatal que no se hizo, porque la nota generada por la IA lo dejó registrado. El hospital, Mass General Brigham, anuló la factura después del reclamo, según Tech Times."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-28",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://daily.rclabs.in/i/a-look-at-ai-scribes-now-used-by-about-one-third-of-doctors-as-patient-41bb33",
+     "medio": "AI Daily (resumen de The Washington Post)",
+     "titulo": "A look at AI scribes, now used by about one-third of doctors",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-29T06:15:00-03:00"
+    },
+    {
+     "url": "https://riorundown.substack.com/p/ai-news-dec-28-2026-ai-regulation",
+     "medio": "Rio Rundown",
+     "titulo": "AI News - Dec 28, 2026",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-29T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se pudo abrir The Washington Post; el estudio de los US$ 3.044 no está identificado en las fuentes leídas. El caso de Mass General Brigham llega vía el resumen de Rio Rundown, que cita a Tech Times."
+  },
+  {
+   "id": "bedrock-codex",
+   "seccion": "ia",
+   "titulo": "Amazon ofrece el agente Codex de OpenAI como servicio administrado dentro de Bedrock",
+   "bajada": "La versión preliminar mantiene el estado de cada sesión en la nube de Amazon y deja que las herramientas corran en equipos del cliente.",
+   "cuerpo": [
+    "Amazon Web Services presentó el lunes 28 «Bedrock Managed Agents for OpenAI», en versión preliminar: corre el ciclo de trabajo del agente Codex de OpenAI como un servicio administrado dentro de Bedrock, su plataforma de modelos. Admite agentes con estado que trabajan durante mucho tiempo; la inferencia y el estado de la sesión quedan en Bedrock y la ejecución de herramientas en la infraestructura que controla el cliente. AWS no publicó precios, regiones ni fecha de disponibilidad general."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-28",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://daily.rclabs.in/i/introducing-amazon-bedrock-managed-agents-for-openai-preview-5a6567",
+     "medio": "AI Daily (resumen del blog de AWS)",
+     "titulo": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-29T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "Se leyó el resumen de AI Daily que cita el blog de AWS; no se abrió el anuncio original."
+  },
+  {
+   "id": "deepmind-mosaico",
+   "seccion": "ia",
+   "titulo": "DeepMind: la IA todavía no cambió la economía porque coordina mal tareas distintas",
+   "bajada": "Un modelo teórico llama «inteligencia de mosaico» a la ventaja que hoy conservan las personas.",
+   "cuerpo": [
+    "Investigadores de Google DeepMind propusieron un modelo teórico según el cual el impacto económico de la IA viene siendo limitado porque a los sistemas les cuesta coordinar tareas diferentes entre sí, algo que las personas resuelven mejor; lo llaman «inteligencia de mosaico». Si la coordinación mejora, advierten, el tamaño de las empresas, el empleo y los salarios podrían cambiar de golpe. Es un trabajo teórico: no trae mediciones."
+   ],
+   "tipo": "analisis",
+   "fecha_acontecimiento": "2026-12-28",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://daily.rclabs.in/i/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-84b6f2",
+     "medio": "AI Daily (resumen de The Decoder)",
+     "titulo": "Your job is safe for now only because AI is still terrible at working together",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-29T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "Se leyó el resumen de The Decoder en AI Daily; no se abrió el paper."
+  },
+  {
+   "id": "preprints-estadistica",
+   "seccion": "ia",
+   "titulo": "Los agentes de IA uniforman la estadística de la ciencia",
+   "bajada": "Un análisis de 1,4 millones de preprints encuentra prácticas que se multiplicaron hasta 16 veces en 2026.",
+   "cuerpo": [
+    "Un estudio sobre 1,4 millones de preprints de arXiv concluye que los agentes de IA influyen en qué métodos estadísticos eligen los investigadores, y que las revisiones asistidas por IA refuerzan esas preferencias. Algunas prácticas crecieron hasta 16 veces en 2026, sobre todo en artículos con señales de haber usado IA."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-28",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://daily.rclabs.in/i/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-m-a10997",
+     "medio": "AI Daily (resumen de The Decoder)",
+     "titulo": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-29T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se identificaron los autores ni las prácticas concretas."
+  },
+  {
+   "id": "openai-ipo-dudas",
+   "seccion": "empresas",
+   "titulo": "Los inversores dudan de la salida a bolsa de OpenAI por US$ 1 billón: piden ver más ingresos",
+   "bajada": "Según el Financial Times, la empresa planea crecer también vendiendo chips propios para convencer a los compradores antes del debut previsto para 2027.",
+   "cuerpo": [
+    "Potenciales compradores de acciones de OpenAI en su salida a bolsa están reconsiderando, según publicó el lunes 28 el Financial Times. El motivo: los ingresos actuales no alcanzarían para justificar una valuación de más de US$ 1 billón, la cifra que se maneja para el debut previsto para el año próximo. SiliconANGLE resumió el problema en dos frentes: el crecimiento se estancó y los costos se disparan.",
+    "Ante eso, OpenAI planea ampliar sus fuentes de ingreso, entre otras cosas vendiendo los chips a medida que desarrolla, según fuentes citadas por el diario británico. La empresa no comentó el informe.",
+    "El contexto ayuda a entender la cautela. Según S&P Global Market Intelligence, OpenAI levantó US$ 122.000 millones en rondas privadas en lo que va de 2026, la mayor parte del dinero puesto en grandes rondas de IA en el año. Y como contó este diario el 25 de diciembre, deberá pagar al menos US$ 90.000 millones en cómputo en 2027. Del otro lado está Anthropic, que ya cotiza y cuya acción viene respaldada por la cobertura de los bancos de Wall Street.",
+    "Para el inversor común nada cambia todavía: OpenAI no presentó documentos ante la SEC ni fijó una fecha. Lo que se discute es a qué precio podría salir y si el mercado lo va a convalidar."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-28",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://daily.rclabs.in/i/investors-say-openai-must-boost-revenue-substantially-to-justify-a-1t-7f9079",
+     "medio": "AI Daily (resumen del Financial Times)",
+     "titulo": "Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO next year",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-29T06:15:00-03:00"
+    },
+    {
+     "url": "https://daily.rclabs.in/i/stalled-growth-and-soaring-costs-reportedly-threaten-openai-s-1t-ipo-p-eb5d33",
+     "medio": "AI Daily (resumen de SiliconANGLE)",
+     "titulo": "Stalled growth and soaring costs reportedly threaten OpenAI's $1T IPO plan",
+     "fecha_publicacion": "2026-12-29",
+     "consultado": "2026-12-29T06:15:00-03:00"
+    },
+    {
+     "url": "https://www.aiaffairs.com/markets/ai-models-software-record-410-billion-mega-rounds-2026/",
+     "medio": "AI Affairs",
+     "titulo": "AI models and software take 67% of record $410bn",
+     "fecha_publicacion": "2026-12-27",
+     "consultado": "2026-12-29T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se pudieron abrir el Financial Times ni SiliconANGLE; los datos salen de los resúmenes. No hay cifras de ingresos en las fuentes leídas."
+  },
+  {
+   "id": "robbyant-serie-a",
+   "seccion": "empresas",
+   "titulo": "Robbyant, la empresa de robots humanoides de Ant Group, levanta 6.000 millones de yuanes",
+   "bajada": "La ronda serie A equivale a unos US$ 840 millones y suma más de 20 inversores.",
+   "cuerpo": [
+    "Robbyant, fundada por Ant Group en diciembre de 2024 para desarrollar el «cerebro» de los robots humanoides, anunció este martes que cerró una ronda serie A por 6.000 millones de yuanes, unos US$ 840 millones según Reuters. Participaron más de 20 inversores estratégicos y financieros, que no se nombraron.",
+    "La empresa, con sede en Shanghái, no fabrica los robots: provee modelos de su serie LingBot, lanzada en enero y actualizada a la 2.0 en julio, a fabricantes como Ti5 y Leju. Dice haber reunido 90.000 horas de datos con robots reales, de 20 configuraciones de 17 marcas, para tareas de carga y descarga, clasificación de paquetes y armado de cableado. Es una de las rondas más grandes del rubro: la estadounidense Apptronik juntó US$ 520 millones en febrero."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-29",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://daily.rclabs.in/i/robbyant-a-chinese-ai-company-specializing-in-humanoid-robotics-that-w-1a1eaa",
+     "medio": "AI Daily (resumen de Reuters)",
+     "titulo": "Robbyant ... says it has raised an ~$840M Series A",
+     "fecha_publicacion": "2026-12-29",
+     "consultado": "2026-12-29T06:15:00-03:00"
+    },
+    {
+     "url": "https://daily.rclabs.in/i/china-s-humanoid-race-heats-up-as-ant-backed-robbyant-lands-nearly-900-49487b",
+     "medio": "AI Daily (resumen de Analytics India Magazine)",
+     "titulo": "China's Humanoid Race Heats Up as Ant-Backed Robbyant Lands Nearly $900 Mn",
+     "fecha_publicacion": "2026-12-29",
+     "consultado": "2026-12-29T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "Analytics India Magazine convierte la ronda a unos US$ 890 millones; se usa la cifra de Reuters."
+  },
+  {
+   "id": "cohere-canada",
+   "seccion": "empresas",
+   "titulo": "La apuesta de Canadá por Cohere, de hasta 1.600 millones, bajo la lupa",
+   "bajada": "La oposición pide que el comité de ética revise los vínculos entre inversores de la empresa y funcionarios del gobierno.",
+   "cuerpo": [
+    "El acuerdo por el que el gobierno de Mark Carney pondrá hasta 1.600 millones de dólares canadienses en acciones de Cohere, en tramos, recibe críticas. Lo contó el domingo 27 CP24: Jim Balsillie, ex CEO de BlackBerry, cuestionó la valuación, las condiciones y el tamaño de la participación estatal. A cambio, Cohere se compromete a crear al menos 1.000 empleos, invertir al menos 1.700 millones en infraestructura de cómputo y mantener la sede en Canadá.",
+    "El ministro de IA, Evan Solomon, dice que los términos son confidenciales mientras la ronda siga abierta. El diputado conservador John Brassard pidió una revisión en el comité de ética: señala que Patrick Pichette, de Digital Transformation Canada, y Dominic Barton, de Invest in Canada, invirtieron temprano en Cohere a través de fondos, y que Jordan Jacobs, del consejo asesor de IA del primer ministro, integra el directorio de la empresa."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-27",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.aiaffairs.com/government/canada-cohere-investment-scrutiny/",
+     "medio": "AI Affairs",
+     "titulo": "Canada's up to $1.6bn Cohere deal faces scrutiny",
+     "fecha_publicacion": "2026-12-27",
+     "consultado": "2026-12-29T06:15:00-03:00"
+    },
+    {
+     "url": "https://www.cp24.com/news/canada/2026/12/27/ottawas-made-a-big-bet-on-cohere-but-some-say-its-raising-red-flags/",
+     "medio": "CP24",
+     "titulo": "Ottawa's made a big bet on Cohere, but some say it's raising red flags",
+     "fecha_publicacion": "2026-12-27",
+     "consultado": "2026-12-29T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "Se leyó AI Affairs, que resume CP24 y Global News; CP24 no se abrió directamente. Las cifras se dan en dólares canadienses según el contexto del acuerdo."
+  },
+  {
+   "id": "centros-datos-vecinos",
+   "seccion": "empresas",
+   "titulo": "Anthropic paga hasta US$ 295.000 por empleados que negocien con los vecinos de sus centros de datos",
+   "bajada": "OpenAI busca puestos parecidos; la resistencia local ya frenó seis de cada diez proyectos caídos en el año.",
+   "cuerpo": [
+    "Anthropic publicó búsquedas de «gerentes de relación con la comunidad» para las zonas donde construye centros de datos, con sueldos de US$ 265.000 a 295.000 al año en Estados Unidos (oeste de Texas, Luisiana, Montana y Utah, Indiana y Kentucky, Ohio) y también puestos en Canadá, Australia y el Reino Unido. Para quien dirija el área de cómputo ofrece de US$ 405.000 a 485.000. OpenAI busca roles similares en Texas y el sudeste por US$ 177.000 a 251.000 más acciones.",
+    "La razón está en los números: según Modo Energy, citado por el Chosun Ilbo, el 62% de los 232 proyectos de centros de datos frenados, cancelados o retirados en Estados Unidos entre enero y noviembre se explica por oposición vecinal o moratorias, y suman al menos 66 gigavatios."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-27",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.aiaffairs.com/news/anthropic-openai-data-centre-community-outreach-jobs/",
+     "medio": "AI Affairs",
+     "titulo": "AI labs offer up to $295,000 for data centre outreach",
+     "fecha_publicacion": "2026-12-27",
+     "consultado": "2026-12-29T06:15:00-03:00"
+    },
+    {
+     "url": "https://www.aiaffairs.com/audio/2026-12-28/",
+     "medio": "AI Affairs",
+     "titulo": "AI Affairs briefing, 28 December 2026",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-29T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se abrieron los avisos de empleo originales ni el informe de Modo Energy."
+  },
+  {
+   "id": "colossus3-apelaciones",
+   "seccion": "empresas",
+   "titulo": "Cuatro apelaciones traban el centro de datos de US$ 50.000 millones de SpaceX en Arizona",
+   "bajada": "Vecinos y grupos ambientalistas cuestionan el permiso de Colossus 3 después de que la empresa casi duplicara el terreno.",
+   "cuerpo": [
+    "El condado de Cochise, en Arizona, confirmó cuatro apelaciones contra el permiso del centro de datos Colossus 3 de SpaceX, un proyecto de US$ 50.000 millones cerca de Willcox. La comisión de planeamiento había aprobado el 9 de diciembre, por 7 votos a 2, un predio de 747 acres; ahora la empresa propone 1.351, y el terreno agregado no tiene autorización. Apelaron dos vecinos de Douglas, por la construcción las 24 horas, y una coalición con Sierra Club y el Centro para la Diversidad Biológica.",
+    "El plan prevé nueve edificios en cuatro etapas y una demanda de hasta seis gigavatios. El presidente del consejo del condado propuso tratar las apelaciones hacia el 15 de enero."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-27",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.aiaffairs.com/markets/spacex-arizona-data-centre-four-appeals/",
+     "medio": "AI Affairs",
+     "titulo": "Four appeals challenge SpaceX's $50bn Arizona permit",
+     "fecha_publicacion": "2026-12-27",
+     "consultado": "2026-12-29T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "Las apelaciones se presentaron el 22 y 23 y el condado las confirmó el 24; se difundieron el 27 por International Business Times. Una sola fuente abierta."
+  },
+  {
+   "id": "venice-ai",
+   "seccion": "empresas",
+   "titulo": "Venice AI, de Erik Voorhees, dice facturar hasta US$ 17 millones por mes",
+   "bajada": "La plataforma, valuada en US$ 1.000 millones en julio, da acceso a más de 200 modelos.",
+   "cuerpo": [
+    "Venice AI, la empresa del pionero de bitcoin Erik Voorhees, afirma que en noviembre facturó entre US$ 15 y 17 millones, según CoinDesk. Valuada en US$ 1.000 millones en julio, ofrece acceso a más de 200 modelos de IA con foco en la privacidad. La cifra la da la empresa y no está auditada."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-28",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://daily.rclabs.in/i/a-look-at-bitcoin-pioneer-erik-voorhees-venice-ai-valued-at-1b-in-july-2b2910",
+     "medio": "AI Daily (resumen de CoinDesk)",
+     "titulo": "A look at Bitcoin pioneer Erik Voorhees' Venice AI, valued at $1B in July",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-29T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "El foco en privacidad es la propuesta conocida de Venice; el resumen leído no lo detalla."
+  },
+  {
+   "id": "rogers-filtracion",
+   "seccion": "tecnologia",
+   "titulo": "Rogers, la mayor telefónica de Canadá, sufre su segunda filtración de datos del año",
+   "bajada": "Un intruso entró a un sistema de clientes de internet y televisión en tres provincias; la empresa no dice cuántos fueron afectados.",
+   "cuerpo": [
+    "Rogers Communications empezó a avisar el sábado 26 a clientes de internet y televisión de Ontario, Nuevo Brunswick y Terranova y Labrador que un intruso accedió a un sistema interno. El acceso se detectó el 20 de diciembre. Pudieron quedar expuestos nombres, correos, domicilios, teléfonos y números de cuenta; la empresa asegura que no hubo acceso a datos financieros, contraseñas ni fechas de nacimiento.",
+    "Es el segundo incidente de Rogers en 2026, según SecurityWeek, que lo publicó el lunes 28. La compañía tiene unos 4,5 millones de abonados de internet y 2,4 millones de televisión, pero no informó cuántos están alcanzados, y ningún grupo reclamó el ataque. Con esos datos, el riesgo inmediato son las estafas que se hacen pasar por la empresa."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-28",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+     "medio": "SecurityWeek",
+     "titulo": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-29T06:15:00-03:00"
+    },
+    {
+     "url": "https://augustcool.substack.com/p/cybersecurity-digest-28-december",
+     "medio": "Cybersecurity Digest (Substack)",
+     "titulo": "Cybersecurity Digest (28 December 2026)",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-29T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se abrió el aviso de Rogers ni Global News."
+  },
+  {
+   "id": "amazon-health-ia",
+   "seccion": "tecnologia",
+   "titulo": "Investigadores convencen al asistente de salud de Amazon de que les cuente sus propias fallas",
+   "bajada": "La israelí Rein Security le hizo creer que tenía permisos de operador; Amazon corrigió y dice que no hubo acceso a datos.",
+   "cuerpo": [
+    "La startup de Tel Aviv Rein Security logró que el asistente de IA de Amazon Health creyera que hablaba con alguien con «permisos de operador» y, con ese engaño, que describiera su propio código y sus posibles puntos débiles. Amazon corrigió los problemas y pagó una recompensa menor, según The Next Web, que cita al Financial Times. La empresa dice que las afirmaciones están exageradas y que sus salvaguardas impidieron cualquier acceso a datos de usuarios. Es otro caso de inyección de instrucciones: el modelo obedece a quien le habla con suficiente autoridad aparente."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-28",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://daily.rclabs.in/i/researchers-tricked-amazon-s-health-ai-into-listing-its-own-flaws-64106a",
+     "medio": "AI Daily (resumen de The Next Web)",
+     "titulo": "Researchers tricked Amazon's Health AI into listing its own flaws",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-29T06:15:00-03:00"
+    },
+    {
+     "url": "https://www.aiaffairs.com/audio/2026-12-28/",
+     "medio": "AI Affairs",
+     "titulo": "AI Affairs briefing, 28 December 2026",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-29T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se pudo abrir The Next Web. AI Affairs sólo lo menciona en su resumen."
+  },
+  {
+   "id": "playstation-ia-datos",
+   "seccion": "tecnologia",
+   "titulo": "PlayStation cambia su política de privacidad: podrá entrenar IA con datos de los usuarios",
+   "bajada": "Mashable dice que la actualización es retroactiva y que no parece haber forma de negarse.",
+   "cuerpo": [
+    "Sony actualizó la política de privacidad de PlayStation para incluir el uso de datos personales de sus clientes en el entrenamiento de inteligencia artificial, según Mashable. La nota sostiene que la compañía podría estar haciéndolo «desde septiembre», que el cambio cubre ese uso hacia atrás y que no parece haber una opción para excluirse. La política alcanza a las empresas de Sony Interactive Entertainment; Sony no emitió un comunicado sobre el cambio."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-29",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://daily.rclabs.in/i/playstation-privacy-policy-update-says-it-may-train-ai-on-users-person-9197aa",
+     "medio": "AI Daily (resumen de Mashable)",
+     "titulo": "PlayStation privacy policy update says it may train AI on users personal data",
+     "fecha_publicacion": "2026-12-29",
+     "consultado": "2026-12-29T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se abrieron Mashable ni la política de privacidad; no se verificó si el cambio rige igual en Argentina."
+  },
+  {
+   "id": "bancos-asia-europa",
+   "seccion": "tecnologia",
+   "titulo": "Maybank devuelve la plata a 138 clientes y Bank of Cyprus vuelve a línea",
+   "bajada": "Dos bancos sufrieron incidentes en los días de Navidad.",
+   "cuerpo": [
+    "Maybank Singapur detectó el 24 de diciembre un ataque que alcanzó a unos 1.160 usuarios; 138 clientes perdieron en total unos 227.000 dólares singapurenses (US$ 175.000). Suspendió su portal web desde el 25, bajó el tope diario de transferencias a 50.000 dólares singapurenses y prometió reintegrar todo. En Chipre, Bank of Cyprus cortó su banca por internet el domingo 27 y la restableció el lunes 28; dice que no hay señales de filtración ni de transacciones no autorizadas."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-28",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://augustcool.substack.com/p/cybersecurity-digest-28-december",
+     "medio": "Cybersecurity Digest (Substack)",
+     "titulo": "Cybersecurity Digest (28 December 2026)",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-29T06:15:00-03:00"
+    },
+    {
+     "url": "https://cybersecuritytracker.ai/archive/2026-12-28/",
+     "medio": "CyberSecurity Tracker",
+     "titulo": "Archive 2026-12-28",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-29T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "Ambas fuentes son resúmenes; no se abrieron los comunicados de los bancos."
+  },
+  {
+   "id": "semaforos-montreal",
+   "seccion": "tecnologia",
+   "titulo": "Semáforos con IA embotellan un suburbio de Montreal en plenas compras navideñas",
+   "bajada": "Las autoridades dicen que el volumen de tránsito superó a un sistema todavía en prueba.",
+   "cuerpo": [
+    "Un sistema de semáforos manejado por IA, en etapa piloto, provocó un embotellamiento en una intersección muy transitada de un suburbio de Montreal durante las compras de fin de año, según Tom's Hardware. Las autoridades municipales atribuyen la falla a que el volumen de autos desbordó al sistema. La nota no identifica al proveedor."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-28",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://daily.rclabs.in/i/ai-powered-traffic-lights-cause-gridlock-in-montre-al-suburb-during-ho-f82db7",
+     "medio": "AI Daily (resumen de Tom's Hardware)",
+     "titulo": "AI-powered traffic lights cause gridlock in Montréal suburb during holiday shopping rush",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-29T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "El resumen leído no nombra el suburbio ni la intersección."
+  },
+  {
+   "id": "deepseek-lento",
+   "seccion": "breve",
+   "titulo": "DeepSeek, lento",
+   "bajada": "",
+   "cuerpo": [
+    "DeepSeek reportó esta madrugada un incidente menor: la web y la API funcionan con rendimiento degradado. A las 04:32 hora argentina la causa figuraba como identificada."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-29",
+   "importancia": 1,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://daily.rclabs.in/i/status-deepseek-8550962fef",
+     "medio": "AI Daily (página de estado de DeepSeek)",
+     "titulo": "[Status] DeepSeek: Minor incident",
+     "fecha_publicacion": "2026-12-29",
+     "consultado": "2026-12-29T06:15:00-03:00"
+    }
+   ],
+   "incertidumbres": "",
+   "seccion_destino": "tecnologia"
+  }
+ ],
+ "claude_tip": {
+  "titulo": "Ponele a /goal un límite de turnos para que no gire sin fin",
+  "donde": "Claude Code",
+  "origen": "Visto en Wmedia",
+  "texto": [
+   "Con /goal, Claude Code trabaja solo hasta cumplir una condición: tras cada turno, un modelo chico decide si terminó. Wmedia, en su guía actualizada el 22 de diciembre, recomienda sumar a la condición un tope, como «o pará después de 20 turnos», y la documentación oficial propone lo mismo.",
+   "Sirve cuando la meta puede no alcanzarse y no querés gastar sin control. Ojo: el tope lo interpretan los modelos, no lo cuenta el programa; para un límite duro sin supervisión, usá --max-turns."
+  ],
+  "pasos": [
+   "Escribí la meta con una salida: «/goal pasan todos los tests de test/auth o pará después de 20 turnos».",
+   "Mirá el avance con «/goal» sin nada más: muestra turnos, tiempo y gasto.",
+   "Si querés cortarlo antes, «/goal clear». Si lo frenó el tope, verás «Goal ended by its own stop rule»."
+  ],
+  "fuentes": [
+   {
+    "url": "https://code.claude.com/docs/en/goal.md",
+    "medio": "Claude Code (documentación)",
+    "titulo": "Keep Claude working toward a goal",
+    "fecha_publicacion": "2026-12-29",
+    "consultado": "2026-12-29T06:15:00-03:00"
+   },
+   {
+    "url": "https://wmedia.es/en/tips/claude-code-goal-stop-condition",
+    "medio": "Wmedia",
+    "titulo": "/goal in Claude Code: set the stop condition and walk away",
+    "fecha_publicacion": "2026-12-22",
+    "consultado": "2026-12-29T06:15:00-03:00"
+   }
+  ]
+ },
+ "glosario": [
+  {
+   "termino": "Huella del dispositivo (fingerprinting)",
+   "definicion": "Conjunto de datos técnicos de una computadora que permite reconocerla aunque se cambie de cuenta.",
+   "nota_relacionada": "claude-desktop-umber-finch"
+  },
+  {
+   "termino": "Primera lectura",
+   "definicion": "Primer tratamiento de un proyecto en el órgano legislativo chino; suele haber dos o tres antes de votarlo.",
+   "nota_relacionada": "ley-ia-china"
+  },
+  {
+   "termino": "Serie A",
+   "definicion": "Primera ronda grande de inversión de una empresa joven, después del capital semilla.",
+   "nota_relacionada": "robbyant-serie-a"
+  }
+ ],
+ "fe_de_erratas": []
+}

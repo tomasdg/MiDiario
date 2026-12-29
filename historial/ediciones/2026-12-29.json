@@ -1,0 +1,179 @@
+{
+  "numero": 63,
+  "fecha": "2026-12-29",
+  "cierre": "2026-12-29T05:44:00-03:00",
+  "temas": [
+    {
+      "seccion": "principal",
+      "titulo": "Anthropic retira de Claude Desktop un módulo oculto que revisaba la computadora de los usuarios",
+      "urls": [
+        "https://interestingengineering.com/ai-robotics/anthropic-removes-hidden-claude-desktop-module-privacy-backlash",
+        "https://www.scworld.com/brief/anthropic-removes-hidden-scanner-from-claude-desktop-app",
+        "https://ca.finance.yahoo.com/news/anthropic-pulls-hidden-scanner-claude-212012025.html"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "China empezó a debatir su primera ley general de inteligencia artificial",
+      "urls": [
+        "https://explainx.ai/blog/china-npc-standing-committee-draft-artificial-intelligence-law-december-28-31-state-council-december-2026",
+        "https://casrai.org/news/china-npcsc-draft-ai-law-december-2026",
+        "https://www.techtimes.com/articles/332996/20261225/china-ai-law-heads-lawmakers-generative-ai-penalties-still-lean-other-statutes.htm"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Hinton pide que la IA pase controles como los de los medicamentos antes de salir a la venta",
+      "urls": [
+        "https://www.aiaffairs.com/news/geoffrey-hinton-fda-style-ai-regulation-warning/",
+        "https://daily.rclabs.in/i/hinton-fears-an-ai-chernobyl-in-2027-and-wants-open-weights-banned-c90e3d"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Un tercio de los médicos ya usa «escribas» de IA, y empiezan a aparecer cobros sorpresa",
+      "urls": [
+        "https://daily.rclabs.in/i/a-look-at-ai-scribes-now-used-by-about-one-third-of-doctors-as-patient-41bb33",
+        "https://riorundown.substack.com/p/ai-news-dec-28-2026-ai-regulation"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Amazon ofrece el agente Codex de OpenAI como servicio administrado dentro de Bedrock",
+      "urls": [
+        "https://daily.rclabs.in/i/introducing-amazon-bedrock-managed-agents-for-openai-preview-5a6567"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "DeepMind: la IA todavía no cambió la economía porque coordina mal tareas distintas",
+      "urls": [
+        "https://daily.rclabs.in/i/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-84b6f2"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Los agentes de IA uniforman la estadística de la ciencia",
+      "urls": [
+        "https://daily.rclabs.in/i/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-m-a10997"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Los inversores dudan de la salida a bolsa de OpenAI por US$ 1 billón: piden ver más ingresos",
+      "urls": [
+        "https://daily.rclabs.in/i/investors-say-openai-must-boost-revenue-substantially-to-justify-a-1t-7f9079",
+        "https://daily.rclabs.in/i/stalled-growth-and-soaring-costs-reportedly-threaten-openai-s-1t-ipo-p-eb5d33",
+        "https://www.aiaffairs.com/markets/ai-models-software-record-410-billion-mega-rounds-2026/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Robbyant, la empresa de robots humanoides de Ant Group, levanta 6.000 millones de yuanes",
+      "urls": [
+        "https://daily.rclabs.in/i/robbyant-a-chinese-ai-company-specializing-in-humanoid-robotics-that-w-1a1eaa",
+        "https://daily.rclabs.in/i/china-s-humanoid-race-heats-up-as-ant-backed-robbyant-lands-nearly-900-49487b"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "La apuesta de Canadá por Cohere, de hasta 1.600 millones, bajo la lupa",
+      "urls": [
+        "https://www.aiaffairs.com/government/canada-cohere-investment-scrutiny/",
+        "https://www.cp24.com/news/canada/2026/12/27/ottawas-made-a-big-bet-on-cohere-but-some-say-its-raising-red-flags/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Anthropic paga hasta US$ 295.000 por empleados que negocien con los vecinos de sus centros de datos",
+      "urls": [
+        "https://www.aiaffairs.com/news/anthropic-openai-data-centre-community-outreach-jobs/",
+        "https://www.aiaffairs.com/audio/2026-12-28/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Cuatro apelaciones traban el centro de datos de US$ 50.000 millones de SpaceX en Arizona",
+      "urls": [
+        "https://www.aiaffairs.com/markets/spacex-arizona-data-centre-four-appeals/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Venice AI, de Erik Voorhees, dice facturar hasta US$ 17 millones por mes",
+      "urls": [
+        "https://daily.rclabs.in/i/a-look-at-bitcoin-pioneer-erik-voorhees-venice-ai-valued-at-1b-in-july-2b2910"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Rogers, la mayor telefónica de Canadá, sufre su segunda filtración de datos del año",
+      "urls": [
+        "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+        "https://augustcool.substack.com/p/cybersecurity-digest-28-december"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Investigadores convencen al asistente de salud de Amazon de que les cuente sus propias fallas",
+      "urls": [
+        "https://daily.rclabs.in/i/researchers-tricked-amazon-s-health-ai-into-listing-its-own-flaws-64106a",
+        "https://www.aiaffairs.com/audio/2026-12-28/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "PlayStation cambia su política de privacidad: podrá entrenar IA con datos de los usuarios",
+      "urls": [
+        "https://daily.rclabs.in/i/playstation-privacy-policy-update-says-it-may-train-ai-on-users-person-9197aa"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Maybank devuelve la plata a 138 clientes y Bank of Cyprus vuelve a línea",
+      "urls": [
+        "https://augustcool.substack.com/p/cybersecurity-digest-28-december",
+        "https://cybersecuritytracker.ai/archive/2026-12-28/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Semáforos con IA embotellan un suburbio de Montreal en plenas compras navideñas",
+      "urls": [
+        "https://daily.rclabs.in/i/ai-powered-traffic-lights-cause-gridlock-in-montre-al-suburb-during-ho-f82db7"
+      ]
+    },
+    {
+      "seccion": "breve",
+      "titulo": "DeepSeek, lento",
+      "urls": [
+        "https://daily.rclabs.in/i/status-deepseek-8550962fef"
+      ]
+    }
+  ],
+  "glosario": [
+    "Huella del dispositivo (fingerprinting)",
+    "Primera lectura",
+    "Serie A"
+  ],
+  "claude_tip": {
+    "titulo": "Ponele a /goal un límite de turnos para que no gire sin fin",
+    "urls": [
+      "https://code.claude.com/docs/en/goal.md",
+      "https://wmedia.es/en/tips/claude-code-goal-stop-condition"
+    ]
+  },
+  "dolar_oficial": {
+    "compra": 1605,
+    "venta": 1655,
+    "fecha": "2026-12-29"
+  },
+  "fuentes_datos": [
+    "SMN vía La Nación (29/12), Crónica, A24 y Urgente24",
+    "Ámbito y El Cronista (28/12)"
+  ],
+  "preflight": {
+    "ok": true,
+    "generado": "2026-12-29T09:07:44.084Z"
+  }
+}

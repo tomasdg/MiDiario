@@ -1,0 +1,104 @@
+{
+  "generado": "2026-12-29T09:07:44.084Z",
+  "edicion": {
+    "numero": 63,
+    "fecha": "2026-12-29",
+    "cierre": "2026-12-29T05:44:00-03:00",
+    "lugar": "Villa Urquiza, Buenos Aires",
+    "papel": "A4"
+  },
+  "ok": true,
+  "pasos": {
+    "esquema": {
+      "ok": true,
+      "errores": []
+    },
+    "contenido": {
+      "ok": true,
+      "errores": [],
+      "avisos": []
+    },
+    "ajuste": {
+      "cuerpos": [
+        8.5,
+        8.5,
+        8.75,
+        8.75
+      ],
+      "iteraciones": 4
+    },
+    "geometria": {
+      "paginas": 4,
+      "errores": [],
+      "avisos": []
+    },
+    "densidad": [
+      {
+        "pagina": 1,
+        "ocupacion": 0.844,
+        "mayor_rectangulo_vacio": 0.058,
+        "hueco_mm": {
+          "x": 129,
+          "y": 205,
+          "ancho": 57,
+          "alto": 52
+        },
+        "ok": true
+      },
+      {
+        "pagina": 2,
+        "ocupacion": 0.911,
+        "mayor_rectangulo_vacio": 0.032,
+        "hueco_mm": {
+          "x": 129,
+          "y": 243,
+          "ancho": 57,
+          "alto": 29
+        },
+        "ok": true
+      },
+      {
+        "pagina": 3,
+        "ocupacion": 0.922,
+        "mayor_rectangulo_vacio": 0.021,
+        "hueco_mm": {
+          "x": 129,
+          "y": 252,
+          "ancho": 57,
+          "alto": 19
+        },
+        "ok": true
+      },
+      {
+        "pagina": 4,
+        "ocupacion": 0.92,
+        "mayor_rectangulo_vacio": 0.023,
+        "hueco_mm": {
+          "x": 62,
+          "y": 252,
+          "ancho": 62,
+          "alto": 19
+        },
+        "ok": true
+      }
+    ],
+    "paginas": {
+      "esperadas": 4,
+      "renderizadas": 4,
+      "en_rango": true
+    },
+    "revision_visual": {
+      "estado": "aprobada",
+      "hallazgos": [
+        "Primera maqueta: el recuadro Claude Tips quedaba fuera de la página 2; la página 3 desbordaba; en la 4 los breves invadían la columna de datos."
+      ],
+      "correcciones": [
+        "Se acortaron Hinton, Bedrock y el tip; salió la breve de Cyient; salieron la breve de Cashtab y un término de glosario. Revisión final de los cuatro PNG sin superposiciones, cortes ni huecos; pie y número presentes."
+      ]
+    },
+    "texto_pdf": {
+      "estado": "no_implementado"
+    }
+  },
+  "pdf": "/home/claude/midiario/ediciones/2026-12-29/De-Villa-Urquiza-al-Mundo-N63-2026-12-29.pdf"
+}
