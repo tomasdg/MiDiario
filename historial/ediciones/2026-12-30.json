@@ -1,0 +1,150 @@
+{
+  "numero": 64,
+  "fecha": "2026-12-30",
+  "cierre": "2026-12-30T05:44:00-03:00",
+  "temas": [
+    {
+      "seccion": "principal",
+      "titulo": "Un intruso se llevó en Navidad código de dos modelos Gemini 4 de Google",
+      "urls": [
+        "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/",
+        "https://cryptoslate.com/google-traces-gemini-4-code-theft-to-an-employee-credential-vulnerability/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Siete investigadores de OpenAI y Anthropic declaran bajo juramento que sus empresas relajaron la seguridad para lanzar antes",
+      "urls": [
+        "https://aiweekly.co/alerts/openai-anthropic-researchers-allege-safety-cuts-in-court-filings"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Codex de OpenAI ya muestra en el navegador una vista viva de apps de iPhone y iPad",
+      "urls": [
+        "https://aiweekly.co/alerts/openai-puts-live-iphone-and-ipad-previews-in-codex-cloud"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Una prueba de programación «de senior» deja a los mejores agentes en 34,6% cuando se exige código prolijo",
+      "urls": [
+        "https://letsdatascience.com/news/senior-swe-bench-shows-coding-agents-top-out-at-346-overall-e05f08c8",
+        "https://snorkel.ai/blog/senior-swe-bench/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "DeepSeek entrenó parte de su último modelo con chips de Huawei",
+      "urls": [
+        "https://aiweekly.co/alerts/deepseek-moonshot-tap-huawei-ascend-chips-to-cut-nvidia-reliance"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Ant libera un modelo de voz que escucha y habla a la vez",
+      "urls": [
+        "https://aiweekly.co/alerts/ants-inclusion-ai-open-sources-llada30-live-duplex-speech-llm"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Proofpoint cierra la compra de Varonis por US$ 6.300 millones, meses antes de lo previsto",
+      "urls": [
+        "https://www.globenewswire.com/news-release/2026/12/28/3427723/0/en/proofpoint-completes-acquisition-of-varonis.html",
+        "https://www.thomabravo.com/press-releases/proofpoint-completes-acquisition-of-varonis",
+        "https://thenextweb.com/news/proofpoint-varonis-acquisition-completed-6-3bn"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Italia, a punto de quedar afuera de las gigafábricas de IA europeas: TIM suspendió la reunión que debía aprobar la oferta",
+      "urls": [
+        "https://live.euronext.com/en/financial-news/tim-drops-board-review-italys-bid-eu-backed-ai-gigafactory-sources-say",
+        "https://casrai.org/news/italy-ai-gigafactory-bid-tim-board-review-dropped-2026"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Michael Moritz anticipa un 2027 duro para financiar startups de IA, y apunta a los «neolabs»",
+      "urls": [
+        "https://www.thecodew.com/2026/12/the-newsroom-december-29-2026.html"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Un consorcio de nueve empresas coreanas va por un centro de datos de IA de 240 megavatios en Chuncheon",
+      "urls": [
+        "https://view.asiae.co.kr/en/article/2026122808525308785",
+        "https://fourweekmba.com/korea-chuncheon-ai-data-center-koramco-3-9-trillion-won-240-mw-12-3m-per-mw/",
+        "https://killtheai.com/news/top-10-ai-news-today-december-29-2026/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "IndraMind, de la española Indra, compra los programas de Graphext para análisis de inteligencia y defensa",
+      "urls": [
+        "https://unite.ai/indramind-agrees-to-acquire-graphexts-ai-analytics-assets"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "HaloPSA apagó toda su plataforma en la nube por una falla publicada con exploit incluido",
+      "urls": [
+        "https://huntress.com/blog/halo2shell-halopsa",
+        "https://bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks",
+        "https://securityonline.info/halopsa-remote-code-execution-halo2shell/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Wyoming declara la emergencia por una serie de ciberataques y pone en guardia a la Guardia Nacional",
+      "urls": [
+        "https://cowboystatedaily.com/2026/12/28/wyoming-declares-state-of-emergency-over-cyberattacks-puts-national-guard-on-call/",
+        "https://cowboystatedaily.com/2026/12/28/personal-data-breached-in-wyo-cyber-attacks-national-guard-activates/",
+        "https://runtimewire.com/article/wyoming-declares-cyber-emergency-after-crowdstrike-alerted-state-to-mass"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Waymo podrá circular sin conductor en Filadelfia y Pittsburgh, pero todavía no cobrar viajes",
+      "urls": [
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/statewide/2026/waymo-meets-legal-requirements-under-act-130-to-operate-driverless-vehicles-first-application-approved-in-select-municipalities",
+        "https://fox29.com/news/waymo-approved-driverless-vehicle-operations-4-pennsylvania-counties",
+        "https://www.inquirer.com/transportation/waymo-robotaxis-philadelphia-penndot-approval-20261228.html"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Un atacante usó una falla vieja de Next.js para robar la llave maestra de LiteLLM y crear una clave de US$ 1 millón",
+      "urls": [
+        "https://aiweekly.co/alerts/attacker-mints-1m-litellm-virtual-key-via-react2shell-flaw"
+      ]
+    }
+  ],
+  "glosario": [
+    "Formulario 8-K",
+    "Full dúplex",
+    "PUE"
+  ],
+  "claude_tip": {
+    "titulo": "Revisá los cambios de cada repositorio en su propia pestaña con /diff",
+    "urls": [
+      "https://claude.com/changelog/also-shipped-december-14-2026"
+    ]
+  },
+  "dolar_oficial": {
+    "compra": 1605,
+    "venta": 1655,
+    "fecha": "2026-12-30"
+  },
+  "fuentes_datos": [
+    "SMN vía El Cronista (29/12 22:54), La Nación (29/12 19:00) y MDZ (29/12 08:02)",
+    "El Litoral, BAE Negocios y Blog del Contador (29/12)"
+  ],
+  "preflight": {
+    "ok": true,
+    "generado": "2026-12-30T09:14:18.720Z"
+  }
+}

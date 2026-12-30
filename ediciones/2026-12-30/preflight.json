@@ -1,0 +1,105 @@
+{
+  "generado": "2026-12-30T09:14:18.720Z",
+  "edicion": {
+    "numero": 64,
+    "fecha": "2026-12-30",
+    "cierre": "2026-12-30T05:44:00-03:00",
+    "lugar": "Villa Urquiza, Buenos Aires",
+    "papel": "A4"
+  },
+  "ok": true,
+  "pasos": {
+    "esquema": {
+      "ok": true,
+      "errores": []
+    },
+    "contenido": {
+      "ok": true,
+      "errores": [],
+      "avisos": []
+    },
+    "ajuste": {
+      "cuerpos": [
+        8.75,
+        8.5,
+        8.5,
+        8.5
+      ],
+      "iteraciones": 4
+    },
+    "geometria": {
+      "paginas": 4,
+      "errores": [],
+      "avisos": []
+    },
+    "densidad": [
+      {
+        "pagina": 1,
+        "ocupacion": 0.826,
+        "mayor_rectangulo_vacio": 0.064,
+        "hueco_mm": {
+          "x": 129,
+          "y": 200,
+          "ancho": 57,
+          "alto": 57
+        },
+        "ok": true
+      },
+      {
+        "pagina": 2,
+        "ocupacion": 0.931,
+        "mayor_rectangulo_vacio": 0.016,
+        "hueco_mm": {
+          "x": 129,
+          "y": 257,
+          "ancho": 57,
+          "alto": 14
+        },
+        "ok": true
+      },
+      {
+        "pagina": 3,
+        "ocupacion": 0.899,
+        "mayor_rectangulo_vacio": 0.048,
+        "hueco_mm": {
+          "x": 67,
+          "y": 229,
+          "ancho": 57,
+          "alto": 43
+        },
+        "ok": true
+      },
+      {
+        "pagina": 4,
+        "ocupacion": 0.906,
+        "mayor_rectangulo_vacio": 0.024,
+        "hueco_mm": {
+          "x": 71,
+          "y": 248,
+          "ancho": 52,
+          "alto": 24
+        },
+        "ok": true
+      }
+    ],
+    "paginas": {
+      "esperadas": 4,
+      "renderizadas": 4,
+      "en_rango": true
+    },
+    "revision_visual": {
+      "estado": "aprobada",
+      "hallazgos": [
+        "Primer armado: breves de la página 3 y fuente de la última nota de la página 4 desbordaban; columna de cierre excedida."
+      ],
+      "correcciones": [
+        "Se quitaron las breves de cotizaciones de ciberseguridad y de Liberty Global–Wyre, la nota de AdalFlow (ataque del 24, fuera de ventana) y el término «Clave virtual»; se acortaron LiteLLM, Wyoming y los comentarios de clima.",
+        "Revisión final de los cuatro PNG: sin superposiciones, sin texto cortado, títulos pegados a su texto, tablas alineadas, iconos visibles, pie y número de página presentes."
+      ]
+    },
+    "texto_pdf": {
+      "estado": "no_implementado"
+    }
+  },
+  "pdf": "/home/claude/midiario/ediciones/2026-12-30/De-Villa-Urquiza-al-Mundo-N64-2026-12-30.pdf"
+}

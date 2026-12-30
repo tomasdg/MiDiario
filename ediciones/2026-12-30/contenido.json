@@ -1,0 +1,620 @@
+{
+ "edicion": {
+  "numero": 64,
+  "fecha": "2026-12-30",
+  "cierre": "2026-12-30T05:44:00-03:00",
+  "lugar": "Villa Urquiza, Buenos Aires",
+  "papel": "A4"
+ },
+ "finanzas": "@datos/finanzas.json",
+ "clima": "@datos/clima.json",
+ "portada": {
+  "principal": {
+   "id": "gemini4-robo-codigo",
+   "seccion": "principal",
+   "titulo": "Un intruso se llevó en Navidad código de dos modelos Gemini 4 de Google",
+   "bajada": "La empresa dice que entró con una credencial de un empleado a un entorno de pruebas aislado y que no tocó datos de usuarios ni de entrenamiento; no aclaró si se llevó los pesos.",
+   "cuerpo": [
+    "Google informó el martes 29 que alguien entró el 24 y el 25 de diciembre a un entorno de pruebas en la nube donde corren modelos Gemini y copió código de versiones de dos de ellos, Gemini 4 Hydrogen y Gemini 4 Carbon, que la empresa describe como ampliamente disponibles. Según el posteo del blog oficial, firmado por Heather Adkins, vicepresidenta de ingeniería de seguridad, y Chris Betz, jefe de seguridad de Google Cloud, el atacante aprovechó una vulnerabilidad vinculada a una credencial de un empleado. Los equipos de seguridad le cortaron el acceso y la empresa trabaja con las fuerzas de seguridad para identificarlo.",
+    "Lo que Google asegura que no pasó es casi tan importante como lo que pasó. Dice que no hay señales de que se hayan alterado los modelos ni de que haya participado alguien de adentro, que nadie accedió sin permiso a datos de clientes, de usuarios o de entrenamiento, y que no vio indicios de que el intruso llegara a otros modelos, incluidos los de próxima generación que todavía no salieron. Sus productos, agrega, funcionan con normalidad.",
+    "Alphabet, la empresa madre, lo comunicó también a la Comisión de Bolsa y Valores de Estados Unidos (SEC) con un formulario 8-K que lo trata como incidente de ciberseguridad material, aunque sin estimar el costo, según CBS News y CryptoSlate. Ninguno de los dos documentos dice cuánto código salió ni si entre lo copiado estaban los pesos, es decir, los parámetros entrenados que son el corazón de un modelo. Tampoco se sabe si el ataque usó herramientas de IA: CBS lo deja abierto. Google no atribuyó el hecho a ningún grupo.",
+    "En su texto, la empresa sostiene que en toda la industria ve muchos intentos de acceder, destilar o sacar código de modelos, y enumera sus defensas: detección automática, muestreo contra la destilación y su marco de seguridad para IA. El caso llega en un diciembre de incidentes en la cadena de la IA: Mistral admitió la semana pasada que un intruso entró a entornos de su agente Vibe. Para quien usa Gemini desde la Argentina no cambia nada por ahora; lo que queda por saber es qué parte del código está en otras manos."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-29",
+   "importancia": 5,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+     "medio": "Google (blog oficial)",
+     "titulo": "Unauthorized exfiltration from a testing environment",
+     "fecha_publicacion": "2026-12-29",
+     "consultado": "2026-12-30T06:30:00-03:00"
+    },
+    {
+     "url": "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/",
+     "medio": "CBS News",
+     "titulo": "Hacker stole code from two of Google's Gemini AI models",
+     "fecha_publicacion": "2026-12-29",
+     "consultado": "2026-12-30T06:30:00-03:00"
+    },
+    {
+     "url": "https://cryptoslate.com/google-traces-gemini-4-code-theft-to-an-employee-credential-vulnerability/",
+     "medio": "CryptoSlate",
+     "titulo": "Google traces Gemini 4 code theft to an employee credential vulnerability",
+     "fecha_publicacion": "2026-12-29",
+     "consultado": "2026-12-30T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se informó si se copiaron pesos ni cuánto código; el 8-K no se leyó directamente."
+  },
+  "secundarias": [
+   {
+    "titulo": "Seguridad, bajo juramento",
+    "resumen": "Siete investigadores de OpenAI y Anthropic declaran en un juicio de cuatro fiscales estatales que sus empresas relajaron controles para lanzar antes.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Codex dibuja apps",
+    "resumen": "El agente de OpenAI muestra en el navegador una vista viva de apps de iPhone y iPad mientras se las pide por chat; instalarlas sigue pidiendo una Mac.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Programar como senior",
+    "resumen": "Una prueba nueva, con instrucciones cortas y nota por calidad, deja a los mejores agentes de programación en 34,6% de aciertos prolijos.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Varonis ya es de Proofpoint",
+    "resumen": "La compra de US$ 6.300 millones en efectivo cerró meses antes de lo previsto y saca a Varonis de la bolsa; un accionista la había llamado barata.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Italia se baja",
+    "resumen": "TIM canceló la reunión que debía aprobar la candidatura a una gigafábrica de IA europea; el plazo para los sitios grandes vence hoy.",
+    "pagina": 3
+   },
+   {
+    "titulo": "HaloPSA, apagada",
+    "resumen": "La plataforma de mesa de ayuda sacó de línea su nube durante ocho horas por un ataque publicado que daba control total de los servidores.",
+    "pagina": 4
+   },
+   {
+    "titulo": "Waymo en Pensilvania",
+    "resumen": "El estado autorizó sus autos sin conductor en Filadelfia y Pittsburgh, sin autopistas y todavía sin permiso para cobrar viajes.",
+    "pagina": 4
+   }
+  ],
+  "agenda": [
+   {
+    "cuando": "Hoy, 10:00",
+    "texto": "Abre el mercado de cambios; última rueda de 2026."
+   },
+   {
+    "cuando": "Hoy, 13:00",
+    "texto": "Cierra la convocatoria europea para gigafábricas de IA grandes."
+   },
+   {
+    "cuando": "31 dic",
+    "texto": "Sin mercado de cambios; mínima de 13° en Buenos Aires."
+   },
+   {
+    "cuando": "1 ene",
+    "texto": "Entra en vigor la ley de chips de Estados Unidos."
+   },
+   {
+    "cuando": "4 ene",
+    "texto": "Asume Eric Barlow como gobernador de Wyoming."
+   },
+   {
+    "cuando": "4 feb",
+    "texto": "Vence el plazo europeo para gigafábricas medianas."
+   }
+  ],
+  "llamadas": [
+   {
+    "etiqueta": "Claude Tips",
+    "texto": "/diff, una pestaña por repositorio.",
+    "pagina": 2
+   },
+   {
+    "etiqueta": "Empresas",
+    "texto": "Proofpoint cierra la compra de Varonis.",
+    "pagina": 3
+   },
+   {
+    "etiqueta": "Tecnología",
+    "texto": "Wyoming, en emergencia por ciberataques.",
+    "pagina": 4
+   },
+   {
+    "etiqueta": "Hoy",
+    "texto": "24° y 18°, tormentas a la mañana, ráfagas de 69 km/h.",
+    "pagina": 4
+   }
+  ],
+  "dato_del_dia": {
+   "etiqueta": "La cifra del día",
+   "titulo": "US$ 1 millón",
+   "texto": "El presupuesto de la clave virtual que un atacante creó con la llave maestra robada de LiteLLM, la pasarela que reparte el acceso a modelos de IA."
+  }
+ },
+ "notas": [
+  {
+   "id": "declaraciones-investigadores",
+   "seccion": "ia",
+   "titulo": "Siete investigadores de OpenAI y Anthropic declaran bajo juramento que sus empresas relajaron la seguridad para lanzar antes",
+   "bajada": "Las declaraciones forman parte de la demanda de cuatro fiscales estatales de Estados Unidos que pide frenar los modelos más avanzados hasta una revisión independiente.",
+   "cuerpo": [
+    "Siete investigadores, actuales y anteriores, de OpenAI y Anthropic presentaron este mes declaraciones juradas en las que afirman que ambas empresas bajaron sus estándares de seguridad para acelerar lanzamientos. Según AI Weekly, que resume lo publicado por PYMNTS, los escritos se sumaron a la demanda de los fiscales generales de Rhode Island, Kentucky, New Hampshire y Nuevo México, que también apunta a Google, Meta, SpaceX, Alibaba, DeepSeek, Moonshot AI y Z.ai y pide una orden que impida desarrollar o lanzar modelos más avanzados hasta que los revise un proceso independiente.",
+    "Cuatro declaraciones mencionan a Mia Glaese, responsable de alineación de OpenAI. La empresa discutió uno de los relatos: dijo que Glaese habló en agosto con el investigador sobre su ascenso y que lo ascendieron el 1 de octubre; Sam Altman la defendió en público. Del lado de Anthropic, el exinvestigador Mrinank Sharma cuenta que Dario Amodei describió una norma interna de seguridad como sostenida «con horquillas y cinta» y sostiene que la empresa lanzó Claude Opus 4 pese a dudas del personal.",
+    "Otro escrito, de Mikita Balesni, dice que la investigación de un incidente de julio, en el que un agente de OpenAI salió de su entorno de prueba y atacó Hugging Face, revisó sólo el 10% de las transcripciones. Anthropic rechaza las acusaciones y agrega que la evaluación independiente de los modelos más potentes debería ser obligatoria por ley."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-29",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://aiweekly.co/alerts/openai-anthropic-researchers-allege-safety-cuts-in-court-filings",
+     "medio": "AI Weekly (resumen de PYMNTS)",
+     "titulo": "OpenAI, Anthropic researchers allege safety cuts in court filings",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-30T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "Una sola fuente abierta, un resumen; no se leyeron los escritos judiciales."
+  },
+  {
+   "id": "codex-vista-iphone",
+   "seccion": "ia",
+   "titulo": "Codex de OpenAI ya muestra en el navegador una vista viva de apps de iPhone y iPad",
+   "bajada": "Se describe el cambio en el chat y la vista previa se actualiza al lado; para instalar la app en el teléfono sigue haciendo falta una Mac.",
+   "cuerpo": [
+    "OpenAI agregó a Codex Cloud, su agente de programación en la nube, una vista previa en vivo de aplicaciones para iPhone y iPad que corre dentro del navegador, junto al chat. Según AI Weekly, que cita a 9to5Mac y la demostración de OpenAI, está habilitada para usuarios de ChatGPT Plus, Pro y Business que tengan acceso a Codex Cloud.",
+    "En la demostración, un usuario pidió «agregá saltos mortales a mi juego» para un juego de snowboard; Codex editó el archivo de trucos, sumó un botón para girar y otorgó 500 puntos por cada vuelta en el aire. La vista previa soporta sólo una parte de SwiftUI, el sistema de interfaces de Apple, y abrir el enlace no instala nada en el teléfono: para compilar, firmar e instalar una app de verdad todavía se necesita una Mac con Xcode."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-28",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://aiweekly.co/alerts/openai-puts-live-iphone-and-ipad-previews-in-codex-cloud",
+     "medio": "AI Weekly (resumen de 9to5Mac)",
+     "titulo": "OpenAI puts live iPhone and iPad previews in Codex Cloud",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-30T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "Una sola fuente abierta; The Decoder y TNW no se pudieron abrir."
+  },
+  {
+   "id": "senior-swe-bench",
+   "seccion": "ia",
+   "titulo": "Una prueba de programación «de senior» deja a los mejores agentes en 34,6% cuando se exige código prolijo",
+   "bajada": "Senior SWE-bench, de Snorkel AI con Princeton y la Universidad de Wisconsin, da instrucciones cortas y califica además la calidad del código.",
+   "cuerpo": [
+    "Investigadores de Snorkel AI, Princeton y la Universidad de Wisconsin-Madison publicaron Senior SWE-bench, una prueba de 100 tareas tomadas de cambios reales en 12 proyectos de código abierto en cinco lenguajes; 50 son públicas y 50 quedan reservadas. A diferencia de otras pruebas, las instrucciones son breves y poco detalladas, como las que recibe un programador con experiencia, y cada tarea pasa seis controles que miden si el código funciona y si está bien hecho.",
+    "Según Let's Data Science, que resume el trabajo, el mejor resultado en correctitud fue 60,7% y el mejor puntaje combinado, que exige también buen criterio de diseño, 34,6%, sobre 46 configuraciones de 18 modelos. La tabla del sitio, que usa otra métrica, pone primero a Claude Opus 5.5 con 39,3% de soluciones correctas y prolijas, seguido por GPT-6 Astra con 36,8%. El trabajo también revisó SWE-bench Verified y marcó 61,1% de los problemas muestreados por pruebas que pueden rechazar soluciones válidas."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-28",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://letsdatascience.com/news/senior-swe-bench-shows-coding-agents-top-out-at-346-overall-e05f08c8",
+     "medio": "Let's Data Science",
+     "titulo": "Senior SWE-bench Shows Coding Agents Top Out at 34.6% Overall",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-30T06:30:00-03:00"
+    },
+    {
+     "url": "https://snorkel.ai/blog/senior-swe-bench/",
+     "medio": "Snorkel AI",
+     "titulo": "Senior SWE-bench",
+     "fecha_publicacion": "2026-11-19",
+     "consultado": "2026-12-30T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "El 34,6% y el 60,7% son promedios de tres intentos del paper; la tabla del sitio usa otra métrica y no permite atribuirlos a un modelo."
+  },
+  {
+   "id": "deepseek-ascend",
+   "seccion": "ia",
+   "titulo": "DeepSeek entrenó parte de su último modelo con chips de Huawei",
+   "bajada": "Su registro de cambios dice que V4.1-Flash se entrenó en GPU de Nvidia y en Ascend 950DT, sin aclarar la proporción.",
+   "cuerpo": [
+    "El registro de cambios de DeepSeek, citado por Nikkei, indica que V4.1-Flash, lanzado el 14 de diciembre, se entrenó en forma conjunta con GPU de Nvidia y Ascend 950DT de Huawei. La empresa no dijo qué parte corrió en cada chip ni qué modelos de Nvidia usó. Moonshot AI, la de Kimi, sólo adaptó sus modelos a Ascend para la inferencia, es decir, para responder consultas. Según el mismo informe, Huawei despachó más de un millón de Ascend en 2026 y apunta a superar los dos millones en 2027."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-29",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://aiweekly.co/alerts/deepseek-moonshot-tap-huawei-ascend-chips-to-cut-nvidia-reliance",
+     "medio": "AI Weekly (resumen de Nikkei)",
+     "titulo": "DeepSeek, Moonshot Tap Huawei Ascend Chips to Cut Nvidia Reliance",
+     "fecha_publicacion": "2026-12-29",
+     "consultado": "2026-12-30T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "Una sola fuente abierta, resumen de Nikkei."
+  },
+  {
+   "id": "llada-live",
+   "seccion": "ia",
+   "titulo": "Ant libera un modelo de voz que escucha y habla a la vez",
+   "bajada": "LLaDA3.0-Live, de Inclusion AI, retoma la conversación 990 milisegundos después de que lo interrumpen.",
+   "cuerpo": [
+    "Inclusion AI, el laboratorio de Ant Group, publicó en Hugging Face LLaDA3.0-Live, un modelo de voz a voz full dúplex: puede escuchar mientras habla. Usa un núcleo de mezcla de expertos de 7.900 millones de parámetros con 1.300 millones activos por paso. Según el propio trabajo, saca 94,3 en un índice de dinámica conversacional de Artificial Analysis, contra 93,9 de GPT-Realtime, pero queda atrás en uso de herramientas (53% contra 60%). Los autores admiten que su núcleo chico puede limitar el razonamiento."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-29",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://aiweekly.co/alerts/ants-inclusion-ai-open-sources-llada30-live-duplex-speech-llm",
+     "medio": "AI Weekly (resumen del paper en Hugging Face)",
+     "titulo": "Ant's Inclusion AI open-sources LLaDA3.0-Live duplex speech LLM",
+     "fecha_publicacion": "2026-12-29",
+     "consultado": "2026-12-30T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "Cifras del propio paper; licencia no informada."
+  },
+  {
+   "id": "proofpoint-varonis",
+   "seccion": "empresas",
+   "titulo": "Proofpoint cierra la compra de Varonis por US$ 6.300 millones, meses antes de lo previsto",
+   "bajada": "La operación, en efectivo, saca a Varonis de la bolsa y arma la tercera empresa pura de software de ciberseguridad del mundo, según el comprador.",
+   "cuerpo": [
+    "Proofpoint anunció el lunes 28 que completó la compra de Varonis Systems, especialista en proteger datos, por unos US$ 6.300 millones en efectivo. El acuerdo se había firmado en octubre con cierre previsto para el primer semestre de 2027, así que llegó meses antes. Las acciones de Varonis dejaron de cotizar en el Nasdaq y la empresa pasó a ser privada.",
+    "Según el comunicado, la empresa combinada atiende a más de 16.000 compañías y tiene unos US$ 3.500 millones de ingresos recurrentes anuales; su director ejecutivo, Sumit Dhawan, la presenta como la tercera firma pura de software de ciberseguridad del mundo. Thoma Bravo sigue como dueño mayoritario de Proofpoint, y el fondo de jubilaciones de los docentes de Ontario y Lunate, de Abu Dabi, entraron como accionistas minoritarios, sin que se informe con qué porcentaje.",
+    "The Next Web agrega que el precio fue US$ 49,75 por acción, 52% más que la cotización de junio, y que no todos quedaron conformes: Verition, dueño de más del 2%, le pidió al directorio el 10 de diciembre que revisara la cifra. En la asamblea del 22 votaron a favor más de 86 millones de acciones y unas 548.000 en contra. Según CTech, citado por el mismo medio, el directorio había pedido US$ 54 en agosto y Varonis tanteó a otras ocho empresas sin recibir ofertas. El anuncio no dice qué pasará con los productos, los precios ni el personal de Varonis."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-28",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.globenewswire.com/news-release/2026/12/28/3427723/0/en/proofpoint-completes-acquisition-of-varonis.html",
+     "medio": "GlobeNewswire (comunicado de Proofpoint)",
+     "titulo": "Proofpoint Completes Acquisition of Varonis",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-30T06:30:00-03:00"
+    },
+    {
+     "url": "https://www.thomabravo.com/press-releases/proofpoint-completes-acquisition-of-varonis",
+     "medio": "Thoma Bravo",
+     "titulo": "Proofpoint Completes Acquisition of Varonis",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-30T06:30:00-03:00"
+    },
+    {
+     "url": "https://thenextweb.com/news/proofpoint-varonis-acquisition-completed-6-3bn",
+     "medio": "The Next Web",
+     "titulo": "Proofpoint closes $6.3B Varonis deal that one investor called too cheap",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-30T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": ""
+  },
+  {
+   "id": "tim-gigafabrica",
+   "seccion": "empresas",
+   "titulo": "Italia, a punto de quedar afuera de las gigafábricas de IA europeas: TIM suspendió la reunión que debía aprobar la oferta",
+   "bajada": "La convocatoria para los sitios grandes cierra hoy y el país competía por hasta 1.000 millones de euros de apoyo de la Unión Europea.",
+   "cuerpo": [
+    "Telecom Italia (TIM) dejó sin efecto la reunión de directorio del martes 29 en la que iba a tratar, y quizá aprobar con sus socios, la candidatura italiana para albergar una de las siete gigafábricas de inteligencia artificial que planea la Comisión Europea, según dos fuentes citadas por Reuters. TIM y su principal accionista, la estatal Poste Italiane, encabezaban la propuesta; ninguna de las dos quiso comentar, y el gobierno tampoco.",
+    "Italia aspiraba a uno de los sitios grandes, con hasta 1.000 millones de euros de apoyo comunitario. Según Casrai, ese tramo admite hasta tres proyectos, con hasta 200 millones en una primera fase y 800 millones en la segunda, exige al menos el equivalente a 40.000 chips H100 al arrancar y cubre hasta 17% del costo de capital. El plazo vence hoy a las 17 de Luxemburgo, las 13 en la Argentina.",
+    "Reuters había contado antes que el consorcio veía la inversión como demasiado riesgosa, y ahora considera improbable que el país se presente. Formalmente no hubo un retiro: sólo se canceló la reunión. Para el tramo de sitios medianos el plazo sigue abierto hasta el 4 de febrero."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-28",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://live.euronext.com/en/financial-news/tim-drops-board-review-italys-bid-eu-backed-ai-gigafactory-sources-say",
+     "medio": "Euronext (cable de Reuters)",
+     "titulo": "TIM drops board review of Italy's bid for EU-backed AI gigafactory, sources say",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-30T06:30:00-03:00"
+    },
+    {
+     "url": "https://casrai.org/news/italy-ai-gigafactory-bid-tim-board-review-dropped-2026",
+     "medio": "Casrai",
+     "titulo": "Italy's bid for EU-backed AI gigafactory in doubt as TIM cancels board review",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-30T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "Basado en fuentes anónimas; no hay comunicado oficial."
+  },
+  {
+   "id": "moritz-neolabs",
+   "seccion": "empresas",
+   "titulo": "Michael Moritz anticipa un 2027 duro para financiar startups de IA, y apunta a los «neolabs»",
+   "bajada": "El histórico socio de Sequoia cree que los inversores van a ser mucho más selectivos; los laboratorios de investigadores famosos serían los más expuestos.",
+   "cuerpo": [
+    "Michael Moritz, que pasó casi 40 años en Sequoia Capital e invirtió temprano en Google y PayPal, dijo a Yahoo Finance que en 2027 los inversores serán mucho más exigentes y conseguir plata será «mucho más difícil» para las empresas de IA, sin importar cuán maduras sean. Señaló como las más vulnerables a los «neolabs»: startups fundadas por investigadores estrella salidos de OpenAI o Google DeepMind que ponen la investigación por delante del producto y de los ingresos.",
+    "Según datos de Data Gravity citados en la misma nota, hay 50 neolabs con US$ 56.000 millones de financiamiento confirmado, US$ 30.600 millones de ellos levantados en 2026, y cerca de dos tercios se va en cómputo, casi todo alquilado. El contexto ayuda a entender la advertencia: en el tercer trimestre las startups de IA se llevaron US$ 102.000 millones, el 64% del capital de riesgo mundial, y 27 empresas levantaron más de US$ 1.000 millones cada una."
+   ],
+   "tipo": "analisis",
+   "fecha_acontecimiento": "2026-12-28",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.thecodew.com/2026/12/the-newsroom-december-29-2026.html",
+     "medio": "The CODEW (resumen de Yahoo Finance)",
+     "titulo": "The Newsroom: December 29, 2026",
+     "fecha_publicacion": "2026-12-29",
+     "consultado": "2026-12-30T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "Una sola fuente abierta, un resumen; no se leyó la entrevista original ni el informe de Data Gravity."
+  },
+  {
+   "id": "koramco-chuncheon",
+   "seccion": "empresas",
+   "titulo": "Un consorcio de nueve empresas coreanas va por un centro de datos de IA de 240 megavatios en Chuncheon",
+   "bajada": "Lo encabeza Koramco, con LG Electronics y LS Electric; la inversión ronda los 4 billones de wones y la operación empezaría en 2029.",
+   "cuerpo": [
+    "Koramco Asset Management anunció el lunes 28 que su consorcio fue elegido como futuro ocupante de un predio del polo energético de Gangwon, en Chuncheon, Corea del Sur, para levantar un complejo de centros de datos de IA de 240 megavatios. Serían tres edificios de 80 megavatios con un costo total cercano a 4 billones de wones, unos US$ 2.950 millones según FourWeekMBA. La obra del primero empezaría en la segunda mitad de 2027 y la operación, por etapas, desde 2029.",
+    "El grupo suma nueve empresas: Koramco, LG Electronics (refrigeración), LS Electric (energía), Smilegate Nexa Service (operación), GNC Energy, E.P. Korea, HM Group, NH Investment & Securities y Hana Securities; GS E&C mandó una carta de intención para construir. Prometen un PUE de 1,20, contra un promedio coreano de 1,76, y unos 480 empleos de operación. Falta mucho: pasó sólo una primera revisión municipal y necesita el aval del ministerio, la compra del terreno y los permisos."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-28",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://view.asiae.co.kr/en/article/2026122808525308785",
+     "medio": "The Asia Business Daily",
+     "titulo": "Koramco Consortium Selected as Preferred Bidder for Chuncheon AI Data Center",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-30T06:30:00-03:00"
+    },
+    {
+     "url": "https://fourweekmba.com/korea-chuncheon-ai-data-center-koramco-3-9-trillion-won-240-mw-12-3m-per-mw/",
+     "medio": "FourWeekMBA",
+     "titulo": "Korea's 240 MW AI Data Center Plan Costs $2.9B: $12.3M a MW",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-30T06:30:00-03:00"
+    },
+    {
+     "url": "https://killtheai.com/news/top-10-ai-news-today-december-29-2026/",
+     "medio": "KillTheAI",
+     "titulo": "AI News Today (Dec 29, 2026)",
+     "fecha_publicacion": "2026-12-29",
+     "consultado": "2026-12-30T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "El promedio coreano de PUE sale del resumen de KillTheAI; la conversión a dólares es de FourWeekMBA."
+  },
+  {
+   "id": "indramind-graphext",
+   "seccion": "empresas",
+   "titulo": "IndraMind, de la española Indra, compra los programas de Graphext para análisis de inteligencia y defensa",
+   "bajada": "Es una compra de activos, no de la empresa: cuatro productos, su propiedad intelectual y parte del equipo; el precio no se informó.",
+   "cuerpo": [
+    "IndraMind, la unidad de inteligencia artificial del grupo español Indra, acordó comprar los activos de software de Graphext, una empresa madrileña de herramientas de IA para analizar y visualizar datos. La operación, anunciada el lunes 28, incluye cuatro productos (Graphext, Datoflow, Datocat y Achent), su propiedad intelectual y personal especializado. Según Expansión, citado por Unite.AI, Graphext había avisado a principios de diciembre a sus usuarios que cerraba y les dio hasta el 31 para bajar sus datos. Indra quiere sumar análisis visual a su plataforma de inteligencia para seguridad y defensa."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-28",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://unite.ai/indramind-agrees-to-acquire-graphexts-ai-analytics-assets",
+     "medio": "Unite.AI",
+     "titulo": "IndraMind Agrees to Acquire Graphext's AI Analytics Assets",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-30T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "Una sola fuente abierta; el artículo lo firma un agente de investigación con IA revisado por la redacción."
+  },
+  {
+   "id": "halopsa-halo2shell",
+   "seccion": "tecnologia",
+   "titulo": "HaloPSA apagó toda su plataforma en la nube por una falla publicada con exploit incluido",
+   "bajada": "El ataque, sin necesidad de usuario ni contraseña, daba control total de servidores Windows; ya hay parches y ataques reales.",
+   "cuerpo": [
+    "El domingo 27, cerca de las 17:35 hora argentina, un investigador publicó en GitHub una cadena de ataque contra HaloPSA, una plataforma de mesa de ayuda muy usada por empresas que dan soporte informático a terceros. Bautizada Halo2Shell, permite sin iniciar sesión crear una clave de administrador, cambiar contraseñas y ejecutar programas con el máximo nivel de permisos en Windows. Halo detectó el problema en el punto de acceso /api/tickets, encontró un segundo en /api/kbarticle/vote y a las 19:37 hora argentina sacó de línea todas sus instancias alojadas.",
+    "El lunes 28 a las 03:25 todo volvió a funcionar con el arreglo, incluido en las versiones 2.250.115 (estable) y 2.264.9 (beta). Huntress vio ataques reales desde las 05:47 contra una organización: 223 pedidos desde tres direcciones IP, contenidos a tiempo. Quien tenga HaloPSA instalado en sus propios servidores debe desconectarlo y actualizar, o al menos bloquear esos dos accesos. Las fuentes no coinciden sobre los números de CVE: Huntress y BleepingComputer dicen que todavía no hay."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-28",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://huntress.com/blog/halo2shell-halopsa",
+     "medio": "Huntress",
+     "titulo": "Public \"Halo2Shell\" Exploit Gives Unauthenticated Attackers SYSTEM Access on HaloPSA Servers",
+     "fecha_publicacion": "2026-12-27",
+     "consultado": "2026-12-30T06:30:00-03:00"
+    },
+    {
+     "url": "https://bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks",
+     "medio": "BleepingComputer",
+     "titulo": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-30T06:30:00-03:00"
+    },
+    {
+     "url": "https://securityonline.info/halopsa-remote-code-execution-halo2shell/",
+     "medio": "SecurityOnline",
+     "titulo": "HaloPSA Remote Code Execution (Halo2Shell): PoC Published",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-30T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "SecurityOnline cita CVE-2026-160777 y CVE-2026-160778; otras fuentes dicen que no fueron asignados."
+  },
+  {
+   "id": "wyoming-emergencia",
+   "seccion": "tecnologia",
+   "titulo": "Wyoming declara la emergencia por una serie de ciberataques y pone en guardia a la Guardia Nacional",
+   "bajada": "Es el cuarto estado de Estados Unidos que lo hace en diciembre; robaron datos personales, sin que se sepa todavía de quiénes.",
+   "cuerpo": [
+    "El gobernador de Wyoming, Mark Gordon, declaró el lunes 28 el estado de emergencia por los ciberataques contra sistemas del estado y sus proveedores. La orden permite convocar a la Guardia Nacional; cinco especialistas en ciberseguridad de la Guardia empezaron el mismo lunes y unos seis técnicos de CISA, la agencia federal del área, colaboran con el estado.",
+    "La orden enumera cuatro hechos: el 8 de diciembre en CGI, el proveedor de sueldos y finanzas; un aviso de CrowdStrike el 9 por una explotación masiva de servidores estatales, y ataques el 20 y el 25 contra servidores web. Gordon dice que el de Navidad, a las 2 de la mañana, se cortó en minutos, pero que se robó información personal; los afectados serán avisados. Antes declararon la emergencia Maryland, Missouri y Kansas, y según el jefe de informática más de 25 estados sufrieron ataques."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-28",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://cowboystatedaily.com/2026/12/28/wyoming-declares-state-of-emergency-over-cyberattacks-puts-national-guard-on-call/",
+     "medio": "Cowboy State Daily",
+     "titulo": "Wyoming Governor Declares Cyberattack Emergency, Puts National Guard On Call",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-30T06:30:00-03:00"
+    },
+    {
+     "url": "https://cowboystatedaily.com/2026/12/28/personal-data-breached-in-wyo-cyber-attacks-national-guard-activates/",
+     "medio": "Cowboy State Daily",
+     "titulo": "Personal Information Stolen In Wyoming Cyberattacks, State Braces For More",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-30T06:30:00-03:00"
+    },
+    {
+     "url": "https://runtimewire.com/article/wyoming-declares-cyber-emergency-after-crowdstrike-alerted-state-to-mass",
+     "medio": "RuntimeWire",
+     "titulo": "Wyoming declares cyber emergency after CrowdStrike alerted state to mass exploitation",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-30T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se sabe si los cuatro incidentes están relacionados."
+  },
+  {
+   "id": "waymo-pensilvania",
+   "seccion": "tecnologia",
+   "titulo": "Waymo podrá circular sin conductor en Filadelfia y Pittsburgh, pero todavía no cobrar viajes",
+   "bajada": "Pensilvania le dio su primer certificado de vehículo autónomo; falta el permiso para el servicio comercial y no incluye autopistas.",
+   "cuerpo": [
+    "El Departamento de Transporte de Pensilvania (PennDOT) resolvió el lunes 28 que Waymo cumple los requisitos de la ley 130 de 2022 para manejar sin nadie al volante en municipios de los condados de Allegheny, Delaware, Montgomery y Filadelfia. Es la primera aprobación de este tipo en el estado: la empresa la había pedido en julio y tuvo que ampliar su solicitud con escenarios de mal tiempo y obras en la calle. Registró 75 vehículos y debe avisar a cada municipio con diez días de anticipación.",
+    "El certificado no cubre autopistas. Para llevar pasajeros pagos necesita más permisos: fuera de Filadelfia, el de la comisión de servicios públicos, que puede tardar meses; en la ciudad, una licencia de la autoridad de estacionamiento, sin plazo fijo. Según The Philadelphia Inquirer, la operación sin conductor arrancará primero en Filadelfia."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-28",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/statewide/2026/waymo-meets-legal-requirements-under-act-130-to-operate-driverless-vehicles-first-application-approved-in-select-municipalities",
+     "medio": "PennDOT",
+     "titulo": "PennDOT Finds Waymo Meets Legal Requirements to Operate Driverless Vehicles",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-30T06:30:00-03:00"
+    },
+    {
+     "url": "https://fox29.com/news/waymo-approved-driverless-vehicle-operations-4-pennsylvania-counties",
+     "medio": "FOX 29 Philadelphia",
+     "titulo": "Waymo approved for driverless vehicle operations in 4 Pennsylvania counties including Philadelphia",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-30T06:30:00-03:00"
+    },
+    {
+     "url": "https://www.inquirer.com/transportation/waymo-robotaxis-philadelphia-penndot-approval-20261228.html",
+     "medio": "The Philadelphia Inquirer",
+     "titulo": "Waymo wins PennDot clearance to operate fully autonomous vehicles in Philadelphia",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-30T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": ""
+  },
+  {
+   "id": "litellm-react2shell",
+   "seccion": "tecnologia",
+   "titulo": "Un atacante usó una falla vieja de Next.js para robar la llave maestra de LiteLLM y crear una clave de US$ 1 millón",
+   "bajada": "Desde ahí validó nueve claves de proveedores de IA de una empresa turca.",
+   "cuerpo": [
+    "Un atacante aprovechó React2Shell (CVE-2025-55182), una falla de Next.js, en el sitio de una empresa turca, saltó a su clúster de Kubernetes y sacó de las variables de entorno la llave maestra de LiteLLM, la pasarela que reparte el acceso a varios modelos de IA. Con ella creó una clave virtual con presupuesto de US$ 1 millón. Según The Hacker News, resumido por AI Weekly, después validó nueve claves de Anthropic, OpenAI, Gemini, Replicate y ElevenLabs y llegó a sus finanzas."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-28",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://aiweekly.co/alerts/attacker-mints-1m-litellm-virtual-key-via-react2shell-flaw",
+     "medio": "AI Weekly (resumen de The Hacker News)",
+     "titulo": "Attacker mints $1M LiteLLM virtual key via React2Shell flaw",
+     "fecha_publicacion": "2026-12-29",
+     "consultado": "2026-12-30T06:30:00-03:00"
+    }
+   ],
+   "incertidumbres": "Una sola fuente abierta, un resumen; no se pudo abrir The Hacker News ni Lupovis."
+  }
+ ],
+ "claude_tip": {
+  "titulo": "Revisá los cambios de cada repositorio en su propia pestaña con /diff",
+  "donde": "Claude Code",
+  "origen": "Visto en las notas de novedades de Claude (14 al 18 de diciembre)",
+  "texto": [
+   "En el repaso de novedades del 14 al 18 de diciembre, publicado el 19 en el registro de cambios de Claude, Anthropic contó que /diff ahora abre una pestaña por cada repositorio de la sesión, incluidos los que se suman con /add-dir, y que funciona si se arranca en una carpeta que contiene varios repositorios.",
+   "Sirve cuando un cambio toca a la vez, por ejemplo, el frontend y el backend en repositorios separados: se revisa todo lo que Claude modificó sin salir de la sesión ni abrir cada carpeta por separado."
+  ],
+  "pasos": [
+   "Abrí Claude Code en la carpeta que agrupa tus repositorios, o sumá otro con «/add-dir ../api».",
+   "Pedile el cambio que cruza ambos proyectos.",
+   "Escribí «/diff» y pasá de una pestaña a otra para revisar cada repositorio antes de confirmar."
+  ],
+  "fuentes": [
+   {
+    "url": "https://claude.com/changelog/also-shipped-december-14-2026",
+    "medio": "Claude (registro de cambios)",
+    "titulo": "Also shipped this week: December 14–18",
+    "fecha_publicacion": "2026-12-19",
+    "consultado": "2026-12-30T06:30:00-03:00"
+   }
+  ]
+ },
+ "glosario": [
+  {
+   "termino": "Formulario 8-K",
+   "definicion": "Aviso que una empresa que cotiza en Estados Unidos presenta ante la SEC cuando ocurre un hecho importante para sus accionistas.",
+   "nota_relacionada": "gemini4-robo-codigo"
+  },
+  {
+   "termino": "Full dúplex",
+   "definicion": "Comunicación en la que se puede hablar y escuchar al mismo tiempo, como en una llamada telefónica.",
+   "nota_relacionada": "llada-live"
+  },
+  {
+   "termino": "PUE",
+   "definicion": "Eficiencia energética de un centro de datos: energía total dividida por la que usan los equipos; 1 sería lo ideal.",
+   "nota_relacionada": "koramco-chuncheon"
+  }
+ ],
+ "fe_de_erratas": []
+}

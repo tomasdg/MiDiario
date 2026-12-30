@@ -1,0 +1,41 @@
+{
+  "lugar": "Villa Urquiza",
+  "corte": "2026-12-30T01:54:07Z",
+  "fuente": "SMN vía El Cronista (29/12 22:54), La Nación (29/12 19:00) y MDZ (29/12 08:02)",
+  "dias": [
+    {
+      "fecha": "2026-12-30",
+      "codigo_wmo": 95,
+      "max": 24,
+      "min": 18,
+      "prob_precip": 70,
+      "viento_kmh": 31,
+      "rafagas_kmh": 69
+    },
+    {
+      "fecha": "2026-12-31",
+      "codigo_wmo": 1,
+      "max": 27,
+      "min": 13,
+      "prob_precip": 0
+    },
+    {
+      "fecha": "2027-01-01",
+      "codigo_wmo": 2,
+      "max": 30,
+      "min": 17,
+      "prob_precip": 0
+    },
+    {
+      "fecha": "2027-01-02",
+      "codigo_wmo": 2,
+      "max": 31,
+      "min": 21,
+      "prob_precip": 0
+    }
+  ],
+  "previos": [],
+  "cambio_brusco": "Hoy, tormentas y ráfagas de hasta 69 km/h; el jueves, mínima de 13°.",
+  "alertas": "Ninguna para la Ciudad.",
+  "no_disponible": []
+}
