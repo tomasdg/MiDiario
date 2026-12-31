@@ -1,0 +1,166 @@
+{
+  "numero": 65,
+  "fecha": "2026-12-31",
+  "cierre": "2026-12-31T05:44:00-03:00",
+  "temas": [
+    {
+      "seccion": "principal",
+      "titulo": "SpaceX entrenó a Grok con respuestas de Claude durante más de un año, y Anthropic le cortó el acceso",
+      "urls": [
+        "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/",
+        "https://dailyai.com/2026/12/anthropic-cuts-off-spacex-tesla-claude-grok-distillation/",
+        "https://finance.yahoo.com/technology/article/spacex-stopped-using-anthropics-ai-to-train-grok-after-getting-caught-nyt-reports-164029343.html",
+        "https://www.marketscreener.com/news/musk-says-he-cut-off-anthropic-at-spacex-tesla-over-tainted-data-dispute-ce7959d8d08ff324"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "El jefe de IA de Meta pide disculpas por una grabación en la que llama «estúpidos» a los humanos",
+      "urls": [
+        "https://www.inquirer.com/news/nation-world/meta-ai-chief-private-speech-ai-replace-humans-alexandr-wang-zuckerberg-20261229.html",
+        "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+        "https://thenationalnews.com/future/technology/2026/12/29/alexandr-wang-comments-ai-meta-controversy",
+        "https://econotimes.com/Meta-s-Alexandr-Wang-Says-AI-Job-Replacement-Remarks-Were-Hypothetical-1790604"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Telegram libera TinyASR, un reconocedor de voz que cabe en 35 MB y funciona sin internet",
+      "urls": [
+        "https://rits.shanghai.nyu.edu/ai/telegram-open-sources-tinyasr-35-mb-speech-models-for-75-languages/",
+        "https://analyticsindiamag.com/ai-news/telegram-just-open-sourced-a-family-of-tiny-speech-models",
+        "https://www.testingcatalog.com/telegrams-tinyasr-is-now-trending-on-hugging-face/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "DeepSeek encontró 34 fallas en el código de Ramp con US$ 1.000; los modelos de OpenAI y Anthropic, 10 y 8",
+      "urls": [
+        "https://journalarta.com/en/2026/12/30/deepseek-openai-anthropic-ramp-1000-code-test"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Moore Threads presenta un sistema de 256 chips para entrenar IA y dice que le gana al de Nvidia",
+      "urls": [
+        "https://www.aiaffairs.com/technology/moore-threads-256-chip-ai-training-supernode/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Cinco jefes de las grandes de IA declararán el 9 de febrero ante la Cámara de Representantes",
+      "urls": [
+        "https://www.aiaffairs.com/government/five-tech-ceos-house-ai-safety-hearing/",
+        "https://thenationalnews.com/future/technology/2026/12/29/alexandr-wang-comments-ai-meta-controversy"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Oracle pide prestados hasta US$ 16.000 millones para comprar los chips propios de OpenAI",
+      "urls": [
+        "https://www.aiaffairs.com/markets/oracle-openai-jalapeno-chips-16-billion-loan/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Entrust compra la israelí PlainID para poner límites a lo que hacen los agentes de IA en las empresas",
+      "urls": [
+        "https://www.entrust.com/company/newsroom/entrust-acquires-plainid",
+        "https://unite.ai/entrust-buys-plainid-to-put-real-time-limits-on-enterprise-ai-agents"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Los accionistas de CCC aprueban su venta a GTCR y Elliott, que la sacarán de la bolsa",
+      "urls": [
+        "https://www.globenewswire.com/news-release/2026/12/30/3428654/0/en/ccc-intelligent-solutions-stockholders-approve-acquisition-by-gtcr-and-elliott.html"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Manifold AI, de Pekín, supera los US$ 1.000 millones de valuación con modelos del mundo para robots",
+      "urls": [
+        "https://dealroom.co/news/185899-manifold-ai-raises-45m-series-a1-at-1b-valuation-for-robot-brains/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "La sueca Rerun, que ordena los datos de los robots, levantaría € 33 millones",
+      "urls": [
+        "https://pomegra.io/startups/rerun-series-a-2026-33m-for-physical-ai-data-2026-12-31",
+        "https://app.dealroom.co/news/feed/rerun-raises-170m-for-smart-robots"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Wolters Kluwer cierra la compra de AgileMD, que lleva IA a las guías clínicas",
+      "urls": [
+        "https://infotechlead.com/analytics/tech-ma-deals-wolters-kluwer-jungherz-solidion-technology-100477"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Liberty Global vende a Ardian el 56,8% de su red belga Wyre por € 711 millones",
+      "urls": [
+        "https://www.everhint.com/global-business-news-december-29-2026-midday-update-last-9-hours-pacific-time/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Roban credenciales de clientes del servicio de Citrix para administrar celulares y notebooks de empresas",
+      "urls": [
+        "https://bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach",
+        "https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/",
+        "https://cybersecuritynews.com/citrix-cloud-breach/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Atacan servidores MCP del agente UI-TARS de ByteDance por una falla cuyo arreglo nunca se publicó",
+      "urls": [
+        "https://labs.cloudsecurityalliance.org/research/csa-research-note-ui-tars-mcp-server-cve-2026-81735-npm-unpa/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Hackean la página de la Asamblea Nacional de Francia en plena ola de ataques",
+      "urls": [
+        "https://lcp.fr/actualites/le-site-internet-de-l-assemblee-nationale-victime-d-une-cyberattaque-une-enquete-a-ete",
+        "https://www.sudradio.fr/societe/la-menace-cyber-a-un-niveau-grave-et-inedit-et-rien-ne-laisse-a-penser-que-les-choses-vont-sarranger-dit-lecornu"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Exponen los datos de 494.000 clientes de la lotería estatal de Singapur",
+      "urls": [
+        "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/29/singapore-pools-becomes-latest-victim-of-data-breach-almost-500000-customers-data-compromised",
+        "https://mustsharenews.com/singapore-pools-data-breach/"
+      ]
+    }
+  ],
+  "glosario": [
+    "Destilación de modelos",
+    "Reconocimiento automático del habla (ASR)",
+    "Desfiguración (defacement)",
+    "Garantía de valor residual"
+  ],
+  "claude_tip": {
+    "titulo": "Pasale un archivo de tu disco a un conector desde Claude Code",
+    "urls": [
+      "https://code.claude.com/docs/en/changelog.md"
+    ]
+  },
+  "dolar_oficial": {
+    "compra": 1605,
+    "venta": 1655,
+    "fecha": "2026-12-31"
+  },
+  "fuentes_datos": [
+    "SMN vía Infobae (31/12 02:30) y Big Bang News (30/12 14:01)",
+    "El Litoral, MinutoYA y Qué Pasa Salta (30/12)"
+  ],
+  "preflight": {
+    "ok": true,
+    "generado": "2026-12-31T09:14:25.106Z"
+  }
+}

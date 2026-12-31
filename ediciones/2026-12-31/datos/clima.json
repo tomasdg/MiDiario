@@ -1,0 +1,40 @@
+{
+  "lugar": "Villa Urquiza",
+  "corte": "2026-12-31T05:30:00Z",
+  "fuente": "SMN vía Infobae (31/12 02:30) y Big Bang News (30/12 14:01)",
+  "dias": [
+    {
+      "fecha": "2026-12-31",
+      "codigo_wmo": 0,
+      "max": 27,
+      "min": 14,
+      "prob_precip": 0,
+      "rafagas_kmh": 50
+    },
+    {
+      "fecha": "2027-01-01",
+      "codigo_wmo": 2,
+      "max": 30,
+      "min": 20,
+      "prob_precip": 0
+    },
+    {
+      "fecha": "2027-01-02",
+      "codigo_wmo": 1,
+      "max": 30,
+      "min": 21,
+      "prob_precip": 0
+    },
+    {
+      "fecha": "2027-01-03",
+      "codigo_wmo": 2,
+      "max": 30,
+      "min": 22,
+      "prob_precip": 0
+    }
+  ],
+  "previos": [],
+  "cambio_brusco": "A la medianoche, ráfagas de 42 a 50 km/h para el brindis.",
+  "alertas": "Ninguna para la Ciudad.",
+  "no_disponible": []
+}

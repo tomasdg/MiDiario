@@ -1,0 +1,678 @@
+{
+ "edicion": {
+  "numero": 65,
+  "fecha": "2026-12-31",
+  "cierre": "2026-12-31T05:44:00-03:00",
+  "lugar": "Villa Urquiza, Buenos Aires",
+  "papel": "A4"
+ },
+ "finanzas": "@datos/finanzas.json",
+ "clima": "@datos/clima.json",
+ "portada": {
+  "principal": {
+   "id": "spacex-grok-claude",
+   "seccion": "principal",
+   "titulo": "SpaceX entrenó a Grok con respuestas de Claude durante más de un año, y Anthropic le cortó el acceso",
+   "bajada": "Según The New York Times, ingenieros de la empresa de Musk usaron los modelos de Anthropic para mejorar su propio chatbot; en noviembre el corte alcanzó también a Tesla durante unos días.",
+   "cuerpo": [
+    "Ingenieros de SpaceX, la empresa que absorbió a xAI a comienzos de año, usaron durante más de un año los modelos de Anthropic para mejorar Grok, su propio chatbot, según una investigación de The New York Times publicada el miércoles 30, basada en más de una docena de empleados actuales y anteriores. El método fue la destilación: alimentar a Grok con las respuestas de Claude y comparar las de ambos. Cuando les cerraban el acceso, siguieron por cuentas personales y servicios intermediarios, de acuerdo con lo que relevaron Electrek, DailyAI y Yahoo Finanzas. Un proyecto apuntaba a reunir un millón de ejemplos de programación y se frenó en unos 100.000.",
+    "El diario cuenta que altos directivos de Anthropic se quejaron ante SpaceX y que en noviembre la empresa cortó el acceso a Claude. El corte alcanzó también a los ingenieros de Tesla, que lo perdieron durante unos días; el Times aclara que no los acusa de haber entrenado a Grok. Anthropic consiguió además el derecho a auditar cómo SpaceX usa sus modelos, y quienes trabajaron en ese entrenamiento quedaron afuera para siempre. Seis personas dijeron que SpaceX cerró proyectos en los que trabajaban cientos de empleados. Anthropic no quiso hacer comentarios.",
+    "Elon Musk respondió en X, según Reuters, que el conflicto giró en torno a «datos contaminados», que se resolvió rápido y que la relación es muy buena. Restó importancia a lo ocurrido: dijo que Grok se entrena con unos 130 billones de tokens y que los ejemplos de Anthropic eran una cantidad mínima. Reuters agrega que Tesla firmó la semana pasada un acuerdo de largo plazo para usar la tecnología de Anthropic. Ya en junio The Information había contado algo parecido sobre xAI, a la que Anthropic le había cerrado el acceso oficial en enero.",
+    "El caso es incómodo para las dos partes porque hoy son socias: en los papeles de su salida a la bolsa, Anthropic se compromete a pagar hasta US$ 120.500 millones por capacidad de cómputo de SpaceX hasta 2029, unos US$ 3.100 millones por mes. La acción de SpaceX cayó más de 3% el miércoles. Lo nuevo es que el señalado por destilar es uno de sus principales proveedores."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-30",
+   "importancia": 5,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/",
+     "medio": "Electrek",
+     "titulo": "Tesla lost Claude AI for days after SpaceX used it to train Grok: report",
+     "fecha_publicacion": "2026-12-30",
+     "consultado": "2026-12-31T06:40:00-03:00"
+    },
+    {
+     "url": "https://dailyai.com/2026/12/anthropic-cuts-off-spacex-tesla-claude-grok-distillation/",
+     "medio": "DailyAI",
+     "titulo": "Anthropic cut off SpaceX after Claude was used to train Grok",
+     "fecha_publicacion": "2026-12-30",
+     "consultado": "2026-12-31T06:40:00-03:00"
+    },
+    {
+     "url": "https://finance.yahoo.com/technology/article/spacex-stopped-using-anthropics-ai-to-train-grok-after-getting-caught-nyt-reports-164029343.html",
+     "medio": "Yahoo Finanzas",
+     "titulo": "SpaceX stopped using Anthropic's AI to train Grok after getting caught, NYT reports",
+     "fecha_publicacion": "2026-12-30",
+     "consultado": "2026-12-31T06:40:00-03:00"
+    },
+    {
+     "url": "https://www.marketscreener.com/news/musk-says-he-cut-off-anthropic-at-spacex-tesla-over-tainted-data-dispute-ce7959d8d08ff324",
+     "medio": "MarketScreener (Reuters)",
+     "titulo": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
+     "fecha_publicacion": "2026-12-30",
+     "consultado": "2026-12-31T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se leyó el artículo del Times. Reuters dice que el texto no afirma que SpaceX haya cerrado proyectos y Musk dice que fue él quien cortó el acceso; las demás fuentes dicen que lo cortó Anthropic. La nota de Reuters se leyó en parte."
+  },
+  "secundarias": [
+   {
+    "titulo": "Disculpas en Meta",
+    "resumen": "Alexandr Wang, jefe de IA, pidió perdón por una grabación en la que llama «estúpidos» a los humanos y dice que la IA armará mejores empresas.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Voz sin internet",
+    "resumen": "Telegram liberó TinyASR, reconocedores de voz de unos 35 MB para 75 idiomas, español incluido, que transcriben en el propio teléfono.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Mil dólares por cabeza",
+    "resumen": "Con el mismo presupuesto, DeepSeek encontró 34 fallas en el código de Ramp; los modelos de OpenAI y Anthropic, 10 y 8.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Deuda para Jalapeño",
+    "resumen": "Oracle toma hasta US$ 16.000 millones en préstamos para comprar los chips que OpenAI diseñó con Broadcom, y los bancos acortan los plazos.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Límites para agentes",
+    "resumen": "Entrust compró la israelí PlainID para controlar en tiempo real qué pueden hacer los agentes de IA dentro de una empresa; no hubo precio.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Citrix, vulnerada",
+    "resumen": "Robaron credenciales y certificados de clientes de su servicio en la nube para administrar dispositivos; piden rotar todo desde el 24.",
+    "pagina": 4
+   },
+   {
+    "titulo": "Asamblea francesa",
+    "resumen": "La página del Parlamento amaneció desfigurada y fuera de línea; la fiscalía de París investiga en plena ola de ataques.",
+    "pagina": 4
+   }
+  ],
+  "agenda": [
+   {
+    "cuando": "Hoy",
+    "texto": "Sin mercado de cambios: el dólar queda con el cierre del 30."
+   },
+   {
+    "cuando": "Hoy, 0:00",
+    "texto": "Brindis con ráfagas de 42 a 50 km/h en la Ciudad."
+   },
+   {
+    "cuando": "1 ene",
+    "texto": "Feriado de Año Nuevo; 30° y 20° en la Ciudad."
+   },
+   {
+    "cuando": "4 ene",
+    "texto": "Reabren los bancos; cierre previsto de la venta de CCC a GTCR."
+   },
+   {
+    "cuando": "9 feb",
+    "texto": "Amodei, Altman, Pichai, Zuckerberg y Musk, ante la Cámara de Representantes."
+   }
+  ],
+  "llamadas": [
+   {
+    "etiqueta": "Claude Tips",
+    "texto": "Mandale un archivo local a un conector.",
+    "pagina": 2
+   },
+   {
+    "etiqueta": "Empresas",
+    "texto": "Oracle se endeuda por los chips de OpenAI.",
+    "pagina": 3
+   },
+   {
+    "etiqueta": "Tecnología",
+    "texto": "Citrix pide cambiar todas las claves.",
+    "pagina": 4
+   },
+   {
+    "etiqueta": "Hoy",
+    "texto": "27° y 14°, despejado, viento a la medianoche.",
+    "pagina": 4
+   }
+  ],
+  "dato_del_dia": {
+   "etiqueta": "La cifra del día",
+   "titulo": "100.000",
+   "texto": "Los ejemplos de programación sacados de Claude que llegó a juntar un proyecto de SpaceX para entrenar a Grok antes de frenarse; la meta era un millón."
+  }
+ },
+ "notas": [
+  {
+   "id": "wang-grabacion",
+   "seccion": "ia",
+   "titulo": "El jefe de IA de Meta pide disculpas por una grabación en la que llama «estúpidos» a los humanos",
+   "bajada": "Alexandr Wang dijo en un retiro privado de fundadores que la IA armará empresas mejor que las personas; ahora sostiene que le pidieron explorar escenarios provocadores.",
+   "cuerpo": [
+    "The New York Times publicó el martes 29 el audio de una charla de 45 minutos que Alexandr Wang, jefe de inteligencia artificial de Meta, dio este año en un retiro privado de fundadores de empresas. El diario dice haber verificado la grabación por su cuenta. Allí Wang afirma que los humanos son «estúpidos» y que la IA va a construir negocios mejor que ellos, y que los gobiernos podrían redistribuir la riqueza que genere.",
+    "En la misma charla describió el trabajo de IA de Meta anterior a su llegada como un desastre, calificó a Llama 4 como un mal modelo y llamó al capitalismo un objetivo equivocado, según el Times y Engadget.",
+    "Wang se disculpó el mismo martes en X: dijo que sus palabras fueron «totalmente tontas y equivocadas». Al Times le explicó que los fragmentos están sacados de contexto y que le habían pedido explorar escenarios provocadores; Neil Mehta, del fondo Greenoaks, anfitrión del retiro, confirmó que fue él quien se lo pidió. Meta repitió esa explicación."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-29",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.inquirer.com/news/nation-world/meta-ai-chief-private-speech-ai-replace-humans-alexandr-wang-zuckerberg-20261229.html",
+     "medio": "The Philadelphia Inquirer (The New York Times)",
+     "titulo": "At private retreat, Meta AI chief called humans stupid, said AI will supplant them",
+     "fecha_publicacion": "2026-12-29",
+     "consultado": "2026-12-31T06:40:00-03:00"
+    },
+    {
+     "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+     "medio": "Engadget",
+     "titulo": "Meta AI chief says 'humans are so stupid' in leaked comments",
+     "fecha_publicacion": "2026-12-29",
+     "consultado": "2026-12-31T06:40:00-03:00"
+    },
+    {
+     "url": "https://thenationalnews.com/future/technology/2026/12/29/alexandr-wang-comments-ai-meta-controversy",
+     "medio": "The National",
+     "titulo": "Meta AI chief Alexandr Wang is 'sorry' for comments made about humans during tech event",
+     "fecha_publicacion": "2026-12-29",
+     "consultado": "2026-12-31T06:40:00-03:00"
+    },
+    {
+     "url": "https://econotimes.com/Meta-s-Alexandr-Wang-Says-AI-Job-Replacement-Remarks-Were-Hypothetical-1790604",
+     "medio": "EconoTimes",
+     "titulo": "Meta's Alexandr Wang Says AI Job Replacement Remarks Were Hypothetical",
+     "fecha_publicacion": "2026-12-29",
+     "consultado": "2026-12-31T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "La fecha exacta del retiro no se publicó («este verano», según el Times)."
+  },
+  {
+   "id": "telegram-tinyasr",
+   "seccion": "ia",
+   "titulo": "Telegram libera TinyASR, un reconocedor de voz que cabe en 35 MB y funciona sin internet",
+   "bajada": "Cubre 75 idiomas, el español incluido, en paquetes que corren en el teléfono; las comparaciones favorables las publicó la propia Telegram.",
+   "cuerpo": [
+    "Telegram publicó en Hugging Face TinyASR, una familia de modelos de reconocimiento de voz que transcriben en el propio dispositivo, sin mandar el audio a ningún servidor. Son 38 paquetes que cubren 75 idiomas y variantes; el español viene en uno compartido con inglés, italiano y portugués. Cada paquete pesa entre 29 y 38 MB, según RITS, que fecha el repositorio el 17 de diciembre.",
+    "En sus propias pruebas, Telegram informa una tasa de error de 7,77% en la prueba FLEURS en inglés, contra 14,15% de Whisper Tiny y 11,67% de Whisper Base, aunque Whisper Small sigue mejor. En español, el reconocedor de Apple mantiene ventaja (4,9% contra 5,7%). Una medición independiente de ComputingForGeeks dio 9,01% en inglés. Las fuentes no coinciden sobre la licencia: unas hablan de GPL 3 con una excepción para tiendas de aplicaciones y otra, de Apache 2.0."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-28",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://rits.shanghai.nyu.edu/ai/telegram-open-sources-tinyasr-35-mb-speech-models-for-75-languages/",
+     "medio": "RITS (NYU Shanghai)",
+     "titulo": "Telegram open-sources TinyASR: 35 MB speech models for 75 languages",
+     "fecha_publicacion": "2026-12-29",
+     "consultado": "2026-12-31T06:40:00-03:00"
+    },
+    {
+     "url": "https://analyticsindiamag.com/ai-news/telegram-just-open-sourced-a-family-of-tiny-speech-models",
+     "medio": "Analytics India Magazine",
+     "titulo": "Telegram Just Open-Sourced a Family of Tiny Speech Models",
+     "fecha_publicacion": "2026-12-28",
+     "consultado": "2026-12-31T06:40:00-03:00"
+    },
+    {
+     "url": "https://www.testingcatalog.com/telegrams-tinyasr-is-now-trending-on-hugging-face/",
+     "medio": "TestingCatalog",
+     "titulo": "Telegram's TinyASR is now trending on Hugging Face",
+     "fecha_publicacion": "2026-12-29",
+     "consultado": "2026-12-31T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "Licencia informada de forma contradictoria; no se leyó la ficha del modelo."
+  },
+  {
+   "id": "ramp-prueba-codigo",
+   "seccion": "ia",
+   "titulo": "DeepSeek encontró 34 fallas en el código de Ramp con US$ 1.000; los modelos de OpenAI y Anthropic, 10 y 8",
+   "bajada": "La empresa de finanzas dio el mismo presupuesto a tres modelos para revisar uno de sus repositorios; los dos estadounidenses se quedaron sin plata antes de terminar.",
+   "cuerpo": [
+    "Ramp, la empresa estadounidense de tarjetas y gastos corporativos, le dio US$ 1.000 a cada uno de tres modelos para buscar vulnerabilidades en uno de sus repositorios principales. Según JournalArta, ChatGPT Astra, de OpenAI, encontró 10 fallas y Claude Mythos, de Anthropic, 8, pero los dos agotaron el presupuesto antes de terminar. DeepSeek encontró 34, con más fallas graves, según la empresa.",
+    "Ara Kharazian, economista principal de Ramp, dijo que los modelos abiertos pueden funcionar como un techo competitivo para lo que cobran OpenAI y Anthropic. La prueba mide cuánto rinde cada dólar y no la calidad absoluta: no se publicó la metodología, ni la versión de DeepSeek, ni cómo se clasificó la gravedad."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-30",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://journalarta.com/en/2026/12/30/deepseek-openai-anthropic-ramp-1000-code-test",
+     "medio": "JournalArta",
+     "titulo": "DeepSeek Finds 34 Code Flaws in Ramp's $1,000 Test",
+     "fecha_publicacion": "2026-12-30",
+     "consultado": "2026-12-31T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "Una sola fuente; Ramp no publicó el método ni la versión de DeepSeek."
+  },
+  {
+   "id": "moore-threads-c256",
+   "seccion": "ia",
+   "titulo": "Moore Threads presenta un sistema de 256 chips para entrenar IA y dice que le gana al de Nvidia",
+   "bajada": "La empresa china asegura que su MTT C256 entrena un modelo 6% más rápido que un rack Blackwell; la cifra es suya.",
+   "cuerpo": [
+    "La fabricante china de procesadores gráficos Moore Threads mostró el martes 29, en su conferencia de desarrolladores en Pekín, el MTT C256, un sistema que une 256 chips S6000 y que, según la empresa, puede entrenar modelos de 10 billones de parámetros.",
+    "Moore Threads afirma que entrena el modelo Kimi K3.1 Pro un 6% más rápido que el NVL72 de Nvidia, de la generación Blackwell; la comparación es de la propia empresa. También lanzó el procesador MTT T1000 y el equipo de inferencia MTT C32. Falta una medición independiente."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-29",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.aiaffairs.com/technology/moore-threads-256-chip-ai-training-supernode/",
+     "medio": "AI Affairs",
+     "titulo": "Moore Threads unveils 256-chip Nvidia rival for AI training",
+     "fecha_publicacion": "2026-12-29",
+     "consultado": "2026-12-31T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "Una sola fuente, que a su vez cita a SCMP y Wccftech; las cifras de rendimiento son de la empresa."
+  },
+  {
+   "id": "audiencia-ceos",
+   "seccion": "ia",
+   "titulo": "Cinco jefes de las grandes de IA declararán el 9 de febrero ante la Cámara de Representantes",
+   "bajada": "Amodei, Altman, Pichai, Zuckerberg y Musk aceptaron ir a la Comisión de Energía y Comercio, que discute reglas de seguridad para la IA.",
+   "cuerpo": [
+    "La Cámara de Representantes de Estados Unidos anunció el martes 29 que Dario Amodei (Anthropic), Sam Altman (OpenAI), Sundar Pichai (Google), Mark Zuckerberg (Meta) y Elon Musk (SpaceX) aceptaron declarar el 9 de febrero ante la Comisión de Energía y Comercio, según AI Affairs, que cita a Political Wire. Se hablará de seguridad de la IA, del peso creciente de estas empresas y de si apoyarían reglas para su desarrollo."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-29",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.aiaffairs.com/government/five-tech-ceos-house-ai-safety-hearing/",
+     "medio": "AI Affairs",
+     "titulo": "Five tech CEOs agree to face House AI safety hearing",
+     "fecha_publicacion": "2026-12-29",
+     "consultado": "2026-12-31T06:40:00-03:00"
+    },
+    {
+     "url": "https://thenationalnews.com/future/technology/2026/12/29/alexandr-wang-comments-ai-meta-controversy",
+     "medio": "The National",
+     "titulo": "Meta AI chief Alexandr Wang is 'sorry' for comments made about humans during tech event",
+     "fecha_publicacion": "2026-12-29",
+     "consultado": "2026-12-31T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se leyó el anuncio de la Cámara; las empresas no confirmaron por su cuenta."
+  },
+  {
+   "id": "oracle-jalapeno",
+   "seccion": "empresas",
+   "titulo": "Oracle pide prestados hasta US$ 16.000 millones para comprar los chips propios de OpenAI",
+   "bajada": "Los fondos irían a los procesadores «Jalapeño», que OpenAI desarrolló con Broadcom; los bancos piden plazos más cortos para todo lo que toque a OpenAI.",
+   "cuerpo": [
+    "Oracle está tomando hasta US$ 16.000 millones en préstamos para comprar los chips para centros de datos que OpenAI diseñó con Broadcom, conocidos como Jalapeño, según publicó The Information el miércoles 30, en el resumen de AI Affairs. Broadcom habría aceptado respaldar la mayor parte del financiamiento del despliegue, y analistas de Morgan Stanley escribieron que el financiamiento de proveedor que Oracle mencionó coincide con lo que Broadcom informó y que es, casi con seguridad, para Jalapeño.",
+    "El dato muestra cómo se paga hoy la expansión de OpenAI: con deuda de terceros. Según el Financial Times, los prestamistas piden créditos de tres años en vez de cinco para el equipamiento ligado a OpenAI y que se devuelvan antes de que terminen los contratos de alquiler de esos equipos. OpenAI comprometió unos US$ 600.000 millones en chips, cómputo e infraestructura hasta 2030; a fines de septiembre tenía unos US$ 130.000 millones en caja, va camino a perder unos US$ 45.000 millones este año y no tiene calificación crediticia.",
+    "Broadcom, por su parte, tenía al 1 de noviembre garantías de valor residual por US$ 1.500 millones con dos clientes y espera llegar a unos US$ 50.000 millones a fines de su año fiscal 2027. En otra nota del miércoles, CNBC habló de US$ 15.700 millones aportados por Broadcom; no se pudo abrir."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-30",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.aiaffairs.com/markets/oracle-openai-jalapeno-chips-16-billion-loan/",
+     "medio": "AI Affairs",
+     "titulo": "Oracle borrows up to $16bn for OpenAI chips",
+     "fecha_publicacion": "2026-12-30",
+     "consultado": "2026-12-31T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "Una sola fuente abierta, un resumen de The Information, el FT y 24/7 Wall St; la cifra de CNBC no se verificó."
+  },
+  {
+   "id": "entrust-plainid",
+   "seccion": "empresas",
+   "titulo": "Entrust compra la israelí PlainID para poner límites a lo que hacen los agentes de IA en las empresas",
+   "bajada": "PlainID controla en tiempo real qué puede hacer cada usuario o programa; no se informó el precio.",
+   "cuerpo": [
+    "La estadounidense Entrust, conocida por sus sistemas de identidad y certificados digitales, anunció el martes 29 la compra de PlainID, una empresa fundada en 2014 con sede en Israel, Estados Unidos y el Reino Unido y unos 100 empleados. PlainID hace autorización en tiempo de ejecución: decide en cada momento qué datos o acciones están permitidos, y según Entrust ya protege más de 35 millones de identidades.",
+    "Entrust la va a usar como núcleo de lo que llama una capa de confianza para agentes de IA. «Una identidad establece quién es un agente», dijo su director ejecutivo, Tony Ball; el de PlainID, Oren Ohayon Harel, agregó que un agente que puede actuar también puede excederse. Los términos no se dieron a conocer. PlainID tenía entre sus inversores a Viola Ventures e Insight Partners."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-29",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.entrust.com/company/newsroom/entrust-acquires-plainid",
+     "medio": "Entrust (comunicado)",
+     "titulo": "Entrust Acquires PlainID to Build the Enterprise Trust Layer for Agentic AI",
+     "fecha_publicacion": "2026-12-29",
+     "consultado": "2026-12-31T06:40:00-03:00"
+    },
+    {
+     "url": "https://unite.ai/entrust-buys-plainid-to-put-real-time-limits-on-enterprise-ai-agents",
+     "medio": "Unite.AI",
+     "titulo": "Entrust buys PlainID to put real-time limits on enterprise AI agents",
+     "fecha_publicacion": "2026-12-29",
+     "consultado": "2026-12-31T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "La copia de Business Wire tiene una fecha del 21 en la dirección; el comunicado está fechado el 29."
+  },
+  {
+   "id": "ccc-gtcr",
+   "seccion": "empresas",
+   "titulo": "Los accionistas de CCC aprueban su venta a GTCR y Elliott, que la sacarán de la bolsa",
+   "bajada": "Cobrarán US$ 7,75 por acción en efectivo; el cierre se espera para el 4 de enero.",
+   "cuerpo": [
+    "Los accionistas de CCC Intelligent Solutions, que hace software para aseguradoras y talleres de autos en Estados Unidos, aprobaron el miércoles 30 en una asamblea especial la fusión con un grupo encabezado por el fondo GTCR, con participación de Elliott Investment Management. Recibirán US$ 7,75 por acción en efectivo.",
+    "La operación debería cerrar alrededor del 4 de enero, sujeta a las condiciones habituales y a algunas aprobaciones regulatorias; después CCC dejará de cotizar en el Nasdaq. El comunicado no da el porcentaje de votos a favor ni el valor total de la operación."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-30",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.globenewswire.com/news-release/2026/12/30/3428654/0/en/ccc-intelligent-solutions-stockholders-approve-acquisition-by-gtcr-and-elliott.html",
+     "medio": "GlobeNewswire (comunicado de CCC)",
+     "titulo": "CCC Intelligent Solutions Stockholders Approve Acquisition by GTCR and Elliott",
+     "fecha_publicacion": "2026-12-30",
+     "consultado": "2026-12-31T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "Sólo el comunicado de la empresa."
+  },
+  {
+   "id": "manifold-ai",
+   "seccion": "empresas",
+   "titulo": "Manifold AI, de Pekín, supera los US$ 1.000 millones de valuación con modelos del mundo para robots",
+   "bajada": "Levantó más de 300 millones de yuanes con fondos públicos de la capital china entre los nuevos inversores.",
+   "cuerpo": [
+    "La china Manifold AI, que desarrolla modelos del mundo, es decir, sistemas que simulan cómo se comporta el entorno físico para entrenar robots, cerró una ronda Serie A1 de más de 300 millones de yuanes, unos US$ 45 millones, con una valuación superior a US$ 1.000 millones, según Dealroom.",
+    "Entraron el Zhongguancun Science City Fund, el Beijing Information Industry Fund y el Beijing Artificial Intelligence Fund, y pusieron más dinero Innoangel, Jinqiu, Cowin Capital y Delta Capital. Es otra muestra del dinero estatal que Pekín vuelca en la llamada IA física."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-30",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://dealroom.co/news/185899-manifold-ai-raises-45m-series-a1-at-1b-valuation-for-robot-brains/",
+     "medio": "Dealroom",
+     "titulo": "Manifold AI raises $45M Series A1 at $1B valuation for robot brains",
+     "fecha_publicacion": "2026-12-31",
+     "consultado": "2026-12-31T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "Una sola fuente, un agregador."
+  },
+  {
+   "id": "rerun-serie-a",
+   "seccion": "empresas",
+   "titulo": "La sueca Rerun, que ordena los datos de los robots, levantaría € 33 millones",
+   "bajada": "La ronda casi triplicaría su valuación; la empresa todavía no la confirmó.",
+   "cuerpo": [
+    "Rerun, de Estocolmo, hace una base de datos y herramientas de visualización para los datos que generan robots, drones y autos, y cuenta a Meta, Google y Hugging Face entre sus usuarios. Según Pomegra, que cita la prensa sueca, cerró una Serie A de 380 millones de coronas suecas, unos € 33 millones, encabezada por Spark Capital, con una valuación posterior de unos 1.700 millones de coronas (€ 151 millones). En marzo de 2025 había levantado 170 millones de coronas en su ronda semilla. La empresa no confirmó la operación."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-30",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://pomegra.io/startups/rerun-series-a-2026-33m-for-physical-ai-data-2026-12-31",
+     "medio": "Pomegra",
+     "titulo": "Rerun Series A 2026: €33M for Physical AI Data",
+     "fecha_publicacion": "2026-12-30",
+     "consultado": "2026-12-31T06:40:00-03:00"
+    },
+    {
+     "url": "https://app.dealroom.co/news/feed/rerun-raises-170m-for-smart-robots",
+     "medio": "Dealroom",
+     "titulo": "Rerun raises SEK 170M for smart robots",
+     "fecha_publicacion": "2025-03-20",
+     "consultado": "2026-12-31T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "La ronda no está confirmada por la empresa ni por el inversor."
+  },
+  {
+   "id": "wolters-agilemd",
+   "seccion": "empresas",
+   "titulo": "Wolters Kluwer cierra la compra de AgileMD, que lleva IA a las guías clínicas",
+   "bajada": "Paga US$ 40 millones de entrada y hasta US$ 60 millones más si se cumplen metas.",
+   "cuerpo": [
+    "La editorial y empresa de software holandesa Wolters Kluwer completó el martes 29 la compra de AgileMD, una empresa de San Francisco que lleva protocolos clínicos con IA al flujo de trabajo de los hospitales. Pagó US$ 40 millones al cierre y podría sumar hasta US$ 60 millones en pagos diferidos atados al desempeño, hasta US$ 100 millones en total. El acuerdo se había anunciado el 13 de noviembre."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-29",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://infotechlead.com/analytics/tech-ma-deals-wolters-kluwer-jungherz-solidion-technology-100477",
+     "medio": "InfotechLead",
+     "titulo": "Tech M&A deals: Wolters Kluwer, Jungherz, Solidion Technology",
+     "fecha_publicacion": "2026-12-30",
+     "consultado": "2026-12-31T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "Una sola fuente, un resumen."
+  },
+  {
+   "id": "liberty-wyre",
+   "seccion": "empresas",
+   "titulo": "Liberty Global vende a Ardian el 56,8% de su red belga Wyre por € 711 millones",
+   "bajada": "La red de fibra y cable de Flandes pasa a manos del fondo francés.",
+   "cuerpo": [
+    "Liberty Global acordó vender a Ardian el 56,8% de Wyre, la empresa conjunta dueña de la red de fibra y cable de Flandes, en Bélgica, por € 711 millones, según el resumen de negocios del martes 29 de EverHint. Es otra señal de que los grandes operadores de cable venden infraestructura a fondos para quedarse con el servicio."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-29",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.everhint.com/global-business-news-december-29-2026-midday-update-last-9-hours-pacific-time/",
+     "medio": "EverHint",
+     "titulo": "Global Business News — December 29, 2026 — Midday Update",
+     "fecha_publicacion": "2026-12-29",
+     "consultado": "2026-12-31T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "Una sola fuente, un resumen automático; no se leyó el comunicado."
+  },
+  {
+   "id": "citrix-cem",
+   "seccion": "tecnologia",
+   "titulo": "Roban credenciales de clientes del servicio de Citrix para administrar celulares y notebooks de empresas",
+   "bajada": "El atacante entró el 24 por una falla de un componente de 2006 y Citrix pide a los clientes cambiar claves, certificados y tokens de Apple.",
+   "cuerpo": [
+    "Citrix informó el martes 29 que el 24 de diciembre un atacante entró al entorno de producción de Citrix Endpoint Management, su servicio en la nube para administrar los dispositivos de los empleados (antes XenMobile), y copió datos de clientes. Entró por la falla CVE-2026-90436 de Apache Axis 1.4, un componente de 2006 sin mantenimiento que ya se atacaba desde noviembre. Llegó a credenciales, bases de clientes y copias de seguridad, según BleepingComputer y CyberScoop.",
+    "Entre lo expuesto hay nombres, correos, teléfonos, datos de dispositivos con historial de ubicación y credenciales, tokens, certificados y claves, incluidos los de Apple para gestionar iPhones. No dijo cuántos clientes fueron afectados.",
+    "La empresa reconstruyó el servicio en servidores nuevos y retiró el componente. Pide rotar claves de API y tokens, renovar los certificados APNs, cambiar las credenciales de Active Directory y Entra ID cargadas en el servicio y las claves de Wi-Fi y VPN de las políticas, y revisar los equipos desde el 24. Los XenMobile propios deben instalar el parche CTX697472."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-24",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach",
+     "medio": "BleepingComputer",
+     "titulo": "Citrix discloses breach, urges customers to rotate credentials",
+     "fecha_publicacion": "2026-12-29",
+     "consultado": "2026-12-31T06:40:00-03:00"
+    },
+    {
+     "url": "https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/",
+     "medio": "CyberScoop",
+     "titulo": "Hackers breached Citrix's cloud service for managing work devices",
+     "fecha_publicacion": "2026-12-29",
+     "consultado": "2026-12-31T06:40:00-03:00"
+    },
+    {
+     "url": "https://cybersecuritynews.com/citrix-cloud-breach/",
+     "medio": "Cyber Security News",
+     "titulo": "Hackers Breach Citrix Cloud, Steal Customer Data and Expose Access Credentials",
+     "fecha_publicacion": "2026-12-29",
+     "consultado": "2026-12-31T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se leyó el aviso de Citrix directamente."
+  },
+  {
+   "id": "ui-tars-mcp",
+   "seccion": "tecnologia",
+   "titulo": "Atacan servidores MCP del agente UI-TARS de ByteDance por una falla cuyo arreglo nunca se publicó",
+   "bajada": "Escuchan en todas las interfaces sin pedir contraseña y dejan ejecutar comandos; la versión de npm sigue siendo la vulnerable.",
+   "cuerpo": [
+    "Los servidores MCP del proyecto UI-TARS, el agente de escritorio de ByteDance, tienen una falla de gravedad máxima (CVE-2026-81735, 10 sobre 10 según VulnCheck): en modo HTTP escuchan en todas las interfaces de red sin autenticación, así que cualquiera que llegue al puerto puede ejecutar comandos. Ya hay intentos de ataque, según la Cloud Security Alliance.",
+    "El arreglo se incorporó al código en julio, pero nunca se publicó en npm, donde la versión sigue siendo la 1.2.4; el repositorio se archivó en noviembre. Afecta a mcp-http-server 1.2.0 a 1.2.4 y a los paquetes @agent-infra 1.2.0 a 1.2.29. La recomendación es pasar a stdio o quitarlos y cambiar las credenciales de cualquier equipo expuesto."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-30",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-ui-tars-mcp-server-cve-2026-81735-npm-unpa/",
+     "medio": "Cloud Security Alliance",
+     "titulo": "UI-TARS MCP Server Exploitation: When the Fix Never Ships",
+     "fecha_publicacion": "2026-12-30",
+     "consultado": "2026-12-31T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "Una sola fuente abierta, que resume a VulnCheck, Pluto Security y Phoenix Security."
+  },
+  {
+   "id": "asamblea-francia",
+   "seccion": "tecnologia",
+   "titulo": "Hackean la página de la Asamblea Nacional de Francia en plena ola de ataques",
+   "bajada": "El sitio amaneció con una pantalla negra y una firma; el presunto autor se atribuye el robo de 81 millones de registros del catastro.",
+   "cuerpo": [
+    "En la noche del 29 al 30 de diciembre, la página de la Asamblea Nacional francesa fue desfigurada: la portada mostraba una pantalla negra con una firma. Desde las 8 del miércoles quedó fuera de línea, igual que el de elecciones legislativas, según el canal parlamentario LCP. La fiscalía de París abrió una investigación.",
+    "El presunto autor es el mismo que esa noche se atribuyó el robo de 81 millones de registros del catastro de la Dirección General de Finanzas Públicas, y que la Asamblea no confirmó. Francia sufre una racha de ataques que el primer ministro Sébastien Lecornu calificó en noviembre de nivel grave e inédito."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-30",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://lcp.fr/actualites/le-site-internet-de-l-assemblee-nationale-victime-d-une-cyberattaque-une-enquete-a-ete",
+     "medio": "LCP",
+     "titulo": "Le site internet de l'Assemblée nationale victime d'une cyberattaque, une enquête a été ouverte",
+     "fecha_publicacion": "2026-12-30",
+     "consultado": "2026-12-31T06:40:00-03:00"
+    },
+    {
+     "url": "https://www.sudradio.fr/societe/la-menace-cyber-a-un-niveau-grave-et-inedit-et-rien-ne-laisse-a-penser-que-les-choses-vont-sarranger-dit-lecornu",
+     "medio": "Sud Radio (AFP)",
+     "titulo": "La menace cyber à un niveau grave et inédit, dit Lecornu",
+     "fecha_publicacion": "2026-11-19",
+     "consultado": "2026-12-31T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": "Las cifras del atacante no están confirmadas."
+  },
+  {
+   "id": "singapore-pools",
+   "seccion": "tecnologia",
+   "titulo": "Exponen los datos de 494.000 clientes de la lotería estatal de Singapur",
+   "bajada": "El atacante entró al sistema de verificación de identidad; los datos de apuestas y saldos no se tocaron, según la empresa.",
+   "cuerpo": [
+    "Singapore Pools, la operadora oficial de lotería y apuestas de Singapur, informó el martes 29 que alguien accedió sin permiso a su sistema de verificación de identidad, detectado el 26. Quedaron expuestos nombres, números de documento, domicilios, fechas de nacimiento y nacionalidades de unos 494.000 clientes que se verificaron en una sucursal o por videollamada. Quienes usaron Singpass, la identidad digital estatal, no fueron afectados. La empresa suspendió ese sistema y dice que no hubo movimientos de dinero no autorizados."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-29",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/29/singapore-pools-becomes-latest-victim-of-data-breach-almost-500000-customers-data-compromised",
+     "medio": "The Star",
+     "titulo": "Singapore Pools becomes latest victim of data breach",
+     "fecha_publicacion": "2026-12-29",
+     "consultado": "2026-12-31T06:40:00-03:00"
+    },
+    {
+     "url": "https://mustsharenews.com/singapore-pools-data-breach/",
+     "medio": "MS News",
+     "titulo": "494K S'pore Pools customers' personal info accessed in data breach",
+     "fecha_publicacion": "2026-12-30",
+     "consultado": "2026-12-31T06:40:00-03:00"
+    }
+   ],
+   "incertidumbres": ""
+  }
+ ],
+ "claude_tip": {
+  "titulo": "Pasale un archivo de tu disco a un conector desde Claude Code",
+  "donde": "Claude Code",
+  "origen": "Visto en las notas de versión de Claude Code (2.1.354, 21 de diciembre)",
+  "texto": [
+   "La versión 2.1.354 de Claude Code, del 21 de diciembre, sumó dos cosas que pasaron casi inadvertidas entre los modelos nuevos: Claude puede mandar archivos locales a los conectores que tengas configurados, y guarda en tu disco los archivos que un conector le ofrece, en una carpeta connector-downloads dentro de ~/.claude/projects.",
+   "Sirve para cerrar el circuito sin descargar y subir a mano: un informe que Claude armó en el proyecto puede ir directo al servicio conectado, y lo que baja de ahí queda disponible para seguir trabajando. Antes del primer archivo hacia cada conector, Claude pide permiso; no funciona en modo -p."
+  ],
+  "pasos": [
+   "Actualizá con «claude update» y comprobá con «claude --version» que tenés la 2.1.354 o una posterior.",
+   "En una sesión interactiva, pedile algo como «mandá ./informe.md al conector de mi gestor de documentos».",
+   "Leé el aviso de permiso antes de aceptar: confirmá qué archivo sale y hacia qué servicio.",
+   "Buscá lo que te devuelva el conector en ~/.claude/projects, carpeta connector-downloads."
+  ],
+  "fuentes": [
+   {
+    "url": "https://code.claude.com/docs/en/changelog.md",
+    "medio": "Claude Code (registro de cambios oficial)",
+    "titulo": "Changelog — 2.1.354",
+    "fecha_publicacion": "2026-12-21",
+    "consultado": "2026-12-31T06:40:00-03:00"
+   }
+  ]
+ },
+ "glosario": [
+  {
+   "termino": "Destilación de modelos",
+   "definicion": "Entrenar un modelo con las respuestas de otro más capaz para copiar su comportamiento a menor costo.",
+   "nota_relacionada": "spacex-grok-claude"
+  },
+  {
+   "termino": "Reconocimiento automático del habla (ASR)",
+   "definicion": "Tecnología que convierte la voz en texto escrito.",
+   "nota_relacionada": "telegram-tinyasr"
+  },
+  {
+   "termino": "Desfiguración (defacement)",
+   "definicion": "Ataque que reemplaza la portada de un sitio web por un mensaje del atacante.",
+   "nota_relacionada": "asamblea-francia"
+  },
+  {
+   "termino": "Garantía de valor residual",
+   "definicion": "Compromiso de cubrir la diferencia si un equipo vale menos de lo pactado al terminar su alquiler.",
+   "nota_relacionada": "oracle-jalapeno"
+  }
+ ],
+ "fe_de_erratas": []
+}
