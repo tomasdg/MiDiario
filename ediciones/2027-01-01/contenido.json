@@ -1,0 +1,586 @@
+{
+  "edicion": {
+    "numero": 66,
+    "fecha": "2027-01-01",
+    "cierre": "2027-01-01T05:44:00-03:00",
+    "lugar": "Villa Urquiza, Buenos Aires",
+    "papel": "A4"
+  },
+  "finanzas": "@datos/finanzas.json",
+  "clima": "@datos/clima.json",
+  "portada": {
+    "principal": {
+      "id": "demanda-umber-finch",
+      "seccion": "principal",
+      "titulo": "Demandan a Anthropic en California por el programa que revisó computadoras desde Claude Desktop",
+      "bajada": "Una demanda colectiva propuesta acusa a la empresa de haber inspeccionado equipos de usuarios sin pedirles permiso; Anthropic dice que fue una prueba contra el fraude que ya apagó.",
+      "cuerpo": [
+        "Dos estudios de abogados, Hall Attorneys y Cutter Law, presentaron el miércoles 30 ante un tribunal federal del norte de California una demanda colectiva propuesta contra Anthropic por Umber Finch, el módulo de la aplicación de escritorio de Claude que revisaba datos de la computadora de algunos usuarios. La causa, Boswell y otros contra Anthropic (expediente 3:26-cv-17205), sostiene que la empresa inspeccionó equipos de clientes sin preguntarles, según AI.info, que cita a los abogados y a Anthropic.",
+        "Anthropic ya había reconocido el programa. En su centro de ayuda explica que fue una prueba de prevención de fraude que corrió del 15 al 27 de diciembre, que alcanzó a menos del 10% de las cuentas Free, Pro, Max y Ultra que usan la aplicación de escritorio y que su código era «más amplio de lo que la prueba requería». Según la empresa, los datos variaban por equipo y podían incluir números de serie del hardware, claves públicas del chip de seguridad, el estado del cifrado del disco y del antivirus y el uso de VPN o proxy, pero no chats, documentos ni lo que se escribe. Dice que la prueba está apagada y que borra lo reunido salvo lo que la ley obligue a conservar.",
+        "La demanda agrega que el control llegó en actualizaciones de rutina, sin mención en las notas de versión, y que no había ningún ajuste para rechazarlo. Proponen dos grupos nacionales de afectados entre el 15 y el 27 de diciembre y dejan afuera a quienes usaron Claude en el navegador, el teléfono, la terminal, la API o en planes Team y Enterprise. Reclaman once cargos bajo leyes de California, Texas y Michigan, entre ellos intromisión en la intimidad y acceso no autorizado a una computadora, y piden daños, restitución, daños punitivos y juicio por jurado.",
+        "Son acusaciones: no hay ningún fallo y el tribunal todavía no certificó a los grupos. El caso importa porque es la primera vez que un programa de verificación de dispositivos de un laboratorio de IA llega a la Justicia, justo cuando Claude suma funciones que tocan archivos locales. Para quien usa Claude Desktop en Argentina la demanda no cambia nada en lo inmediato: según Anthropic, la prueba terminó el 27 y los datos se están borrando."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-30",
+      "importancia": 5,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://ai.info/news/anthropic-claude-desktop-privacy-class-action",
+          "medio": "AI.info",
+          "titulo": "Claude Desktop privacy complaint targets Anthropic device checks",
+          "fecha_publicacion": "2026-12-31",
+          "consultado": "2027-01-01T06:10:00-03:00"
+        }
+      ],
+      "incertidumbres": "Sólo se abrió el resumen de AI.info; no se pudo leer la demanda ni el comunicado de Hall Attorneys."
+    },
+    "secundarias": [
+      {
+        "titulo": "Pesos chinos",
+        "resumen": "China Telecom liberó Xing4.1-Flash, de 285.000 millones de parámetros, entrenado sólo con chips Huawei y pensado para programar y manejar agentes.",
+        "pagina": 2
+      },
+      {
+        "titulo": "Robots sin ajuste",
+        "resumen": "Xiaomi dice que su modelo Robotics-2 resolvió más de 200 tareas sin entrenamiento extra; todavía no publicó los pesos ni el artículo técnico.",
+        "pagina": 2
+      },
+      {
+        "titulo": "Inventor humano",
+        "resumen": "La Corte Suprema china confirmó que una IA no puede figurar como inventora en una patente, aunque sí se patenta lo hecho con su ayuda.",
+        "pagina": 2
+      },
+      {
+        "titulo": "Veto a Naver",
+        "resumen": "Corea del Sur prohibió que Naver compre a Dunamu, dueña de Upbit, por US$ 11.340 millones: temió un dominio de las monedas estables.",
+        "pagina": 3
+      },
+      {
+        "titulo": "Snap paga",
+        "resumen": "Hasta US$ 500 millones a 39 estados y límites de uso por defecto para adolescentes, para cerrar las acusaciones por adicción.",
+        "pagina": 3
+      },
+      {
+        "titulo": "Baterías en Indiana",
+        "resumen": "Samsung SDI le compra a Stellantis el 49% de StarPlus Energy por unos US$ 812 millones y se queda con toda la planta.",
+        "pagina": 3
+      },
+      {
+        "titulo": "Navidad sin sistemas",
+        "resumen": "Los ciberataques le quitaron a Woolworths unos A$ 1.000 millones en ventas; la compra en línea volvería a fin de enero.",
+        "pagina": 4
+      }
+    ],
+    "agenda": [
+      {
+        "cuando": "Hoy",
+        "texto": "Feriado de Año Nuevo, sin mercado de cambios; 30° y 20°."
+      },
+      {
+        "cuando": "4 ene",
+        "texto": "Reabre el mercado de cambios a las 10."
+      },
+      {
+        "cuando": "5 ene",
+        "texto": "Se apaga el asesor experimental de Claude Code."
+      },
+      {
+        "cuando": "8 ene",
+        "texto": "Opus 4.1 deja de estar disponible en Bedrock."
+      },
+      {
+        "cuando": "Fin de ene",
+        "texto": "Woolworths espera recuperar la compra en línea."
+      },
+      {
+        "cuando": "1 feb",
+        "texto": "Empieza a regir el acuerdo de Snap con los estados."
+      }
+    ],
+    "llamadas": [
+      {
+        "etiqueta": "Claude Tips",
+        "texto": "Revisá si tu MEMORY.md entra entero.",
+        "pagina": 2
+      },
+      {
+        "etiqueta": "Empresas",
+        "texto": "Corea frena la compra de Upbit.",
+        "pagina": 3
+      },
+      {
+        "etiqueta": "Tecnología",
+        "texto": "El costo del ataque a Woolworths.",
+        "pagina": 4
+      },
+      {
+        "etiqueta": "Hoy",
+        "texto": "30° y 20°, algo nublado, ráfagas a la noche.",
+        "pagina": 4
+      }
+    ],
+    "dato_del_dia": {
+      "etiqueta": "La cifra del día",
+      "titulo": "10%",
+      "texto": "La porción máxima de las cuentas de Claude Desktop que alcanzó la prueba antifraude Umber Finch entre el 15 y el 27 de diciembre, según Anthropic."
+    }
+  },
+  "notas": [
+    {
+      "id": "xing41-flash",
+      "seccion": "ia",
+      "titulo": "China Telecom libera Xing4.1-Flash, un modelo de 285.000 millones de parámetros entrenado sólo con chips Huawei",
+      "bajada": "Los pesos salieron con licencia Apache 2.0 y el modelo apunta a programación y agentes; en las pruebas que publica no le gana en todo a sus rivales chinos.",
+      "cuerpo": [
+        "La unidad de IA de China Telecom publicó en Hugging Face los pesos de Xing4.1-Flash con licencia Apache 2.0, que permite el uso comercial. Es un modelo de mezcla de expertos: tiene 285.000 millones de parámetros pero activa 17.000 millones por cada token, lo que abarata cada respuesta. Lee hasta un millón de tokens de contexto y se entrenó con 8.192 chips Ascend 910C de Huawei y el entorno MindSpore, sin hardware de Nvidia, según el resumen de AI.info y el blog Voltable, que ubica el repositorio el 30 de diciembre.",
+        "La ficha del modelo lo compara con DeepSeek V4.1 Flash y GLM 5.3. En Terminal-Bench 4.1 marca 50 puntos, contra 32,3 y 40,9; en una versión interna de SWE-Bench, 65,6 contra 45 y 61,8. Pero en DeepSWE queda apenas debajo de DeepSeek (73,5 contra 74,3) y en MMLU-Pro, detrás de los dos. Son cifras de la propia empresa. La ficha dice que funciona con Codex, OpenCode y Claude Code como entornos de trabajo."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-30",
+      "importancia": 4,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://ai.info/news/china-telecom-xing41-flash-open-weights",
+          "medio": "AI.info",
+          "titulo": "China Telecom posts 285-billion-parameter Xing4.1-Flash weights",
+          "fecha_publicacion": "2026-12-31",
+          "consultado": "2027-01-01T06:10:00-03:00"
+        }
+      ],
+      "incertidumbres": "No se abrió la ficha de Hugging Face; las cifras vienen del resumen de AI.info, que la cita."
+    },
+    {
+      "id": "xiaomi-robotics-2",
+      "seccion": "ia",
+      "titulo": "Xiaomi dice que su nuevo modelo para robots hizo más de 200 tareas sin entrenamiento extra",
+      "bajada": "En una prueba de 48 tareas abiertas logró 54,2% de éxito; los pesos y el artículo técnico todavía figuran como «próximamente».",
+      "cuerpo": [
+        "Xiaomi presentó el 30 de diciembre Xiaomi-Robotics-2, un modelo general para controlar robots. La empresa asegura que un mismo juego de pesos resolvió más de 200 tareas en ambientes desconocidos sin ajuste adicional, entre ellas doblar telas, abrir cajones y usar herramientas. En una evaluación de 48 tareas abiertas promedió 78,1% de avance y 54,2% de éxito completo.",
+        "En una línea de su fábrica de autos eléctricos, dos robots doblaron 3.294 cajas durante 20 horas seguidas, según Interesting Engineering, citado por AI.info. Xiaomi promete liberar el modelo y ofrecerlo por API, pero por ahora el repositorio sólo tiene la descripción y la licencia, y ningún equipo externo repitió los resultados."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-30",
+      "importancia": 3,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://ai.info/news/xiaomi-robotics-2-foundation-model",
+          "medio": "AI.info",
+          "titulo": "Xiaomi says its new robot model handled more than 200 tasks without fine-tuning",
+          "fecha_publicacion": "2026-12-31",
+          "consultado": "2027-01-01T06:10:00-03:00"
+        }
+      ],
+      "incertidumbres": "No se pudo abrir la página de Xiaomi; las cifras son de la empresa."
+    },
+    {
+      "id": "qwen-image-35",
+      "seccion": "ia",
+      "titulo": "Alibaba lanza Qwen-Image-3.5, que edita una imagen cien veces sin que se deforme",
+      "bajada": "Genera y corrige en el mismo modelo, acepta hasta diez imágenes de referencia y escribe texto en decenas de idiomas.",
+      "cuerpo": [
+        "Alibaba puso en su plataforma Model Studio el modelo Qwen-Image-3.5, que une generación y edición de imágenes. La empresa dice que mantiene la coherencia píxel por píxel a lo largo de más de 100 rondas de cambios, el problema típico de estos sistemas, que van degradando la imagen con cada retoque. Admite hasta diez imágenes de referencia, máscaras y marcas con pincel, y puede devolver fondos transparentes.",
+        "En la región de Singapur cobra unos 0,087 yuanes por cada imagen de salida de 1K. Alibaba afirma que es bastante más rápido que el modelo anterior, pero no publica cifras. No admite indicaciones negativas («sin tal cosa»)."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-31",
+      "importancia": 3,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://ai.info/news/alibaba-qwen-image-3-5-iterative-editing",
+          "medio": "AI.info",
+          "titulo": "Alibaba releases Qwen-Image-3.5 for repeated image editing",
+          "fecha_publicacion": "2026-12-31",
+          "consultado": "2027-01-01T06:10:00-03:00"
+        }
+      ],
+      "incertidumbres": "Sólo se abrió el resumen de AI.info, que cita la documentación de Model Studio."
+    },
+    {
+      "id": "dabus-china",
+      "seccion": "ia",
+      "titulo": "La Corte Suprema china confirma que una IA no puede figurar como inventora",
+      "bajada": "Rechazó la patente que nombraba al sistema DABUS; aclaró que un invento hecho con ayuda de IA sí puede patentarse si una persona aportó lo creativo.",
+      "cuerpo": [
+        "El Tribunal Popular Supremo de China confirmó el rechazo de una solicitud de patente que nombraba como único inventor a DABUS, el sistema de IA de Stephen Thaler. El fallo, fechado el 8 de diciembre y publicado el 28, dice que el inventor tiene que ser una persona física porque la ley china no le reconoce derechos civiles a una IA.",
+        "El tribunal agregó que eso no impide patentar inventos logrados con IA y que el solicitante puede describir qué partes generó la máquina. China se suma así a Estados Unidos, el Reino Unido y la Unión Europea, que ya habían rechazado a DABUS."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-28",
+      "importancia": 3,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://ai.info/news/china-supreme-court-dabus-ai-patent-inventor",
+          "medio": "AI.info",
+          "titulo": "China's Supreme People's Court upholds DABUS patent rejection, says an inventor must be a person",
+          "fecha_publicacion": "2026-12-31",
+          "consultado": "2027-01-01T06:10:00-03:00"
+        }
+      ],
+      "incertidumbres": "La comparación con otros países es contexto general, no viene de la fuente del día."
+    },
+    {
+      "id": "tencent-cube",
+      "seccion": "ia",
+      "titulo": "Tencent prepara la versión estable de Cube Sandbox, donde los agentes de IA retoman su trabajo",
+      "bajada": "La plataforma abierta guarda el espacio de trabajo de cada agente en una máquina virtual propia y lo recupera en milisegundos.",
+      "cuerpo": [
+        "Tencent Cloud anticipó Cube Sandbox 1.0, la versión estable de su plataforma abierta de entornos aislados para agentes de IA, publicada con licencia Apache 2.0 en abril. Cada agente trabaja en su propia microVM, puede pausarse y seguir en otra máquina, y se pueden sacar fotos del estado sin apagarlo. Tencent informa arranques de menos de 60 milisegundos y dice que la tecnología ya atendió unos 10.000 millones de invocaciones."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-31",
+      "importancia": 2,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://ai.info/news/tencent-cloud-previews-cube-sandbox-1-ai-agents",
+          "medio": "AI.info",
+          "titulo": "Tencent Cloud's Cube Sandbox 1.0 will keep AI agents' workspaces between steps",
+          "fecha_publicacion": "2026-12-31",
+          "consultado": "2027-01-01T06:10:00-03:00"
+        }
+      ],
+      "incertidumbres": "Cifras de la propia Tencent."
+    },
+    {
+      "id": "naver-dunamu",
+      "seccion": "empresas",
+      "titulo": "Corea del Sur frena la compra de la dueña de Upbit por parte de Naver, una operación de US$ 11.340 millones",
+      "bajada": "El regulador de la competencia temió que la unión dominara el futuro mercado de monedas estables en wones; es el primer veto del organismo sólo por riesgos de integración.",
+      "cuerpo": [
+        "La Comisión de Comercio Justo de Corea del Sur prohibió el miércoles 30 que Naver Financial, el brazo de pagos del mayor buscador del país, compre Dunamu, la empresa que opera Upbit, la principal casa de cambio de criptomonedas coreana. La operación, anunciada en noviembre de 2025 como un canje de 2,54 acciones de Naver Financial por cada una de Dunamu, valuaba a Dunamu en 15,1 billones de wones, unos US$ 11.340 millones, según Al Jazeera y Reuters.",
+        "El regulador dice que Naver tiene entre 52% y 62% de los mercados de pagos en línea, búsqueda y publicidad digital, y que Dunamu controla cerca del 70% de los intercambios de activos digitales. Juntas, podrían dominar las monedas estables atadas al won que Corea prepara: decidir qué monedas rivales se venden en Upbit, atar la billetera de Upbit a Naver Pay o favorecer a Upbit en los resultados del buscador. Detectó diez problemas en ocho mercados y concluyó que los compromisos de conducta que ofrecieron las empresas no alcanzaban.",
+        "Según el Korea JoongAng Daily, la decisión fue en contra de lo que recomendaba el propio examinador del organismo, que creía que bastaban remedios más fuertes. Es el décimo bloqueo de una fusión en la historia de la comisión y el primero basado sólo en riesgos de integración vertical y de conglomerado. Naver, Naver Financial y Dunamu expresaron su «profundo pesar»; no dijeron si irán a la Justicia."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-30",
+      "importancia": 4,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "fuentes": [
+        {
+          "url": "https://aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange",
+          "medio": "Al Jazeera",
+          "titulo": "South Korean regulator blocks Naver's $11b purchase of crypto exchange",
+          "fecha_publicacion": "2026-12-30",
+          "consultado": "2027-01-01T06:10:00-03:00"
+        },
+        {
+          "url": "https://koreatimes.co.kr/economy/cryptocurrency/20261230/antitrust-agency-blocks-naver-financial-dunamu-merger",
+          "medio": "The Korea Times",
+          "titulo": "Antitrust agency blocks Naver Financial-Dunamu merger",
+          "fecha_publicacion": "2026-12-30",
+          "consultado": "2027-01-01T06:10:00-03:00"
+        },
+        {
+          "url": "https://www.koreajoongangdaily.com/business/naverupbit-deal-blocked-over-market-dominance-stablecoin-risks/13046809",
+          "medio": "Korea JoongAng Daily",
+          "titulo": "Naver-Upbit deal blocked over market dominance, stablecoin risks",
+          "fecha_publicacion": "2026-12-30",
+          "consultado": "2027-01-01T06:10:00-03:00"
+        }
+      ],
+      "incertidumbres": "Al Jazeera habla de un 60% de Naver en búsqueda y pagos; The Korea Times, de 52% a 62%."
+    },
+    {
+      "id": "snap-estados",
+      "seccion": "empresas",
+      "titulo": "Snap pagará hasta US$ 500 millones a 39 estados y limitará el uso de Snapchat a los adolescentes",
+      "bajada": "El acuerdo, informado a la SEC, impone topes diarios de tiempo y restricciones nocturnas por defecto para chicos de 13 a 17 años; la empresa no admite culpa.",
+      "cuerpo": [
+        "Snap cerró un acuerdo con los fiscales generales de 39 estados, territorios y el Distrito de Columbia, que la acusaban de diseñar Snapchat para generar adicción en chicos y adolescentes y de engañar sobre su seguridad. Según la presentación ante la SEC, pagará unos US$ 350 millones, que pueden subir a US$ 500 millones si se suman más jurisdicciones. El dinero irá a salud mental juvenil, atención de crisis y alfabetización digital.",
+        "Para los usuarios de 13 a 17 años habrá límites de tiempo diario y restricciones de acceso nocturno por defecto, menos notificaciones en horario escolar y nuevos controles para padres. El acuerdo rige desde el 1 de febrero, y en los 18 meses siguientes Snap debe desenfocar por defecto los desnudos en las fotos que reciben o mandan los adolescentes. Snap no reconoció ninguna falta. El caso sigue al de Meta, que en diciembre acordó pagar hasta US$ 18.000 millones a 52 fiscales."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-30",
+      "importancia": 4,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://abc7.com/story/snap-settles-states-child-safety-claims/20208301/",
+          "medio": "ABC7 (ABC News)",
+          "titulo": "Snap settles with states over child safety claims",
+          "fecha_publicacion": "2026-12-30",
+          "consultado": "2027-01-01T06:10:00-03:00"
+        }
+      ],
+      "incertidumbres": ""
+    },
+    {
+      "id": "samsung-starplus",
+      "seccion": "empresas",
+      "titulo": "Samsung SDI se queda con toda la fábrica de baterías que tenía con Stellantis en Indiana",
+      "bajada": "Paga unos US$ 812 millones por el 49% de StarPlus Energy y reconvierte parte de las líneas de autos eléctricos a almacenamiento de energía.",
+      "cuerpo": [
+        "Samsung SDI acordó comprarle a Stellantis su 49% de StarPlus Energy, la empresa conjunta que opera la planta de baterías de Kokomo, Indiana, creada en 2022. Pagará unos US$ 812 millones, según Reuters citado por MoparInsiders. La operación necesita la aprobación del Departamento de Energía de Estados Unidos y se cerraría en 2027.",
+        "La planta ya pasa parte de sus líneas de baterías para autos eléctricos a sistemas de almacenamiento de energía, el negocio que crece con los centros de datos, y aceleró la producción de celdas de litio-ferrofosfato. Stellantis, que en febrero ya le había vendido a LG su parte de otra fábrica, dijo que la venta le da flexibilidad financiera."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-30",
+      "importancia": 3,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "fuentes": [
+        {
+          "url": "https://www.koreatimes.co.kr/business/companies/20261230/samsung-sdi-to-take-full-ownership-of-us-battery-plant",
+          "medio": "The Korea Times",
+          "titulo": "Samsung SDI to take full ownership of US battery plant",
+          "fecha_publicacion": "2026-12-30",
+          "consultado": "2027-01-01T06:10:00-03:00"
+        },
+        {
+          "url": "https://moparinsiders.com/stellantis-starplus-energy-sale-samsung-sdi/",
+          "medio": "MoparInsiders",
+          "titulo": "Stellantis To Sell Its StarPlus Energy Stake For $812 Million",
+          "fecha_publicacion": "2026-12-30",
+          "consultado": "2027-01-01T06:10:00-03:00"
+        }
+      ],
+      "incertidumbres": "The Korea Times no da precio; el monto viene de Reuters vía MoparInsiders. Los centros de datos como motor del almacenamiento es contexto general."
+    },
+    {
+      "id": "faa-asi",
+      "seccion": "empresas",
+      "titulo": "El gobierno de Estados Unidos se queda con una opción sobre parte de la empresa que le hace el software a los controladores aéreos",
+      "bajada": "La FAA recibió sin costo un título para comprar acciones de Air Space Intelligence, valuada en US$ 3.000 millones en octubre.",
+      "cuerpo": [
+        "La Administración Federal de Aviación (FAA) firmó un acuerdo con Air Space Intelligence (ASI), la empresa de Boston que hace SMART, su herramienta de planificación del tráfico aéreo. A cambio, el gobierno recibe sin pagar un warrant: el derecho a comprar acciones más adelante. The Wall Street Journal informó que cubre hasta el 10% de la empresa, una cifra que el comunicado oficial no menciona.",
+        "ASI levantó US$ 325 millones en octubre con una valuación de US$ 3.000 millones y en junio ganó un contrato a 12 años que Politico estimó en hasta US$ 875,9 millones. La FAA dice que SMART ya desvió más de 1.000 vuelos con un ahorro promedio de 12 minutos por vuelo."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-31",
+      "importancia": 3,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://ai.info/news/faa-warrant-air-space-intelligence-stake",
+          "medio": "AI.info",
+          "titulo": "FAA takes a warrant in Air Space Intelligence, maker of its SMART traffic tool",
+          "fecha_publicacion": "2026-12-31",
+          "consultado": "2027-01-01T06:10:00-03:00"
+        }
+      ],
+      "incertidumbres": "No se pudo abrir el comunicado de la FAA; el 10% viene del WSJ citado por AI.info."
+    },
+    {
+      "id": "ionos-gigafabrica",
+      "seccion": "empresas",
+      "titulo": "La alemana IONOS no se presenta a la licitación europea de gigafábricas de IA",
+      "bajada": "Dice que reservar cómputo a precio fijo para el sector público le dejaba casi todo el riesgo.",
+      "cuerpo": [
+        "El proveedor de nube IONOS anunció el 31 que no ofertará en la licitación de la Comisión Europea para hasta siete gigafábricas de IA, que cuenta con hasta € 10.000 millones de fondos públicos. Las bases exigían reservar durante años una parte grande de la capacidad para el sector público a precios fijados de antemano, sin saber cuánto se usaría. Su director, Achim Weiss, dijo que esas obligaciones no guardaban proporción con el beneficio esperado. En 2025 había presentado con Hochtief un interés preliminar por una planta de más de 50.000 GPU."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-31",
+      "importancia": 2,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://ai.info/news/ionos-skips-eu-ai-gigafactory-tender",
+          "medio": "AI.info",
+          "titulo": "IONOS skips EU AI gigafactory tender over financial terms",
+          "fecha_publicacion": "2026-12-31",
+          "consultado": "2027-01-01T06:10:00-03:00"
+        }
+      ],
+      "incertidumbres": "Sólo se abrió el resumen de AI.info, que cita el comunicado de IONOS."
+    },
+    {
+      "id": "cuantica-francia",
+      "seccion": "empresas",
+      "titulo": "Las empresas francesas de computación cuántica juntaron € 163 millones en diciembre",
+      "bajada": "Quandela levantó € 130 millones y el Estado sumó € 108 millones para tres fabricantes de computadoras cuánticas.",
+      "cuerpo": [
+        "Según el repaso mensual de The Quantum Insider, las empresas cuánticas de Francia anunciaron € 163 millones de financiamiento nuevo en diciembre. Quandela levantó € 130 millones para producir chips y avanzar hacia máquinas tolerantes a fallas, y Quobly amplió su serie A a € 140 millones. El Estado, por su parte, comprometió € 108 millones en la segunda fase del programa PROQCIMA: € 36 millones para cada una de Alice & Bob, Quandela y Quobly, con la meta de llegar a 1.024 cúbits lógicos y dos prototipos para 2032."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-31",
+      "importancia": 2,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://thequantuminsider.com/2026/12/31/french-national-quantum-update-december-2026",
+          "medio": "The Quantum Insider",
+          "titulo": "French National Quantum Update: December 2026",
+          "fecha_publicacion": "2026-12-31",
+          "consultado": "2027-01-01T06:10:00-03:00"
+        }
+      ],
+      "incertidumbres": "Repaso mensual: las rondas se anunciaron a lo largo de diciembre, no en las últimas 48 horas."
+    },
+    {
+      "id": "woolworths-ciber",
+      "seccion": "tecnologia",
+      "titulo": "Los ciberataques le costaron a Woolworths unos A$ 1.000 millones en ventas en plena Navidad",
+      "bajada": "La mayor cadena de supermercados de Australia todavía no tiene compras en línea y espera recuperar sus sistemas centrales a fin de enero.",
+      "cuerpo": [
+        "Woolworths informó el 31 de diciembre que los ataques informáticos sufridos este mes le restaron alrededor de A$ 1.000 millones en ventas entre el 8 y el 30 de diciembre: unos A$ 860 millones en sus supermercados de Australia, NZ$ 90 millones en Nueva Zelanda y A$ 80 millones en la cadena BIG W. El golpe más fuerte fue en la semana previa a Navidad, con góndolas vacías por falta de reposición.",
+        "Hubo dos incidentes. El 4 de diciembre la empresa reveló que delincuentes accedieron a una base con unos 14 millones de registros de clientes, con nombres, fechas de nacimiento, datos de contacto y números de la tarjeta de fidelidad. El 8, un segundo ataque trabó depósitos y tiendas en los dos países.",
+        "Ya volvieron a funcionar SAP, los sistemas de depósitos y la nube operativa. La compra en línea en Australia debería volver antes de fin de enero, y el resto de la infraestructura recién en el tercer trimestre. El impacto en las ganancias se conocerá con el balance semestral de febrero."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-31",
+      "importancia": 4,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": true,
+      "fuentes": [
+        {
+          "url": "https://www.sharecafe.com.au/2026/12/31/woolworths-group-provides-cyber-incident-and-sales-impact-update/",
+          "medio": "Sharecafe",
+          "titulo": "Woolworths Group Provides Cyber Incident and Sales Impact Update",
+          "fecha_publicacion": "2026-12-31",
+          "consultado": "2027-01-01T06:10:00-03:00"
+        },
+        {
+          "url": "https://www.retailgazette.co.uk/blog/2026/12/cyber-attack-wipes-91m-off-woolworths-sales-in-six-days/",
+          "medio": "Retail Gazette",
+          "titulo": "Cyber attack wipes £91m off Woolworths sales in six days",
+          "fecha_publicacion": "2026-12-14",
+          "consultado": "2027-01-01T06:10:00-03:00"
+        }
+      ],
+      "incertidumbres": "La fecha de la nota de Retail Gazette se toma de su URL y de su contenido (ventas del 8 al 13)."
+    },
+    {
+      "id": "mastra-ataques",
+      "seccion": "tecnologia",
+      "titulo": "Mastra, plataforma para armar agentes de IA, sufrió dos ataques que expusieron claves de sus clientes",
+      "bajada": "Uno aprovechó una falla que permitía ejecutar código sin autenticación; el otro usó una llave robada en el hackeo de Railway.",
+      "cuerpo": [
+        "Sam Bhagwat, fundador de Mastra, publicó el 30 el detalle de dos ataques contra su plataforma para agentes. En el primero, iniciado el 30 de noviembre, un atacante explotó una falla del paquete de servidor de Agent Builder que permitía ejecutar código sin autenticación y leyó variables de entorno sin cifrar. Mastra recién avisó a todos sus clientes el 15 de diciembre y les pidió rotar sus secretos.",
+        "En el segundo, el 25 de diciembre, el atacante usó una llave privada de una aplicación interna de GitHub robada en el hackeo de Railway y buscó claves de proveedores de IA durante 46 minutos. Ahora Mastra cifra los secretos con una llave por cliente y activa la autenticación por defecto."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-30",
+      "importancia": 3,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://ai.info/news/mastra-two-security-incidents-agent-platform",
+          "medio": "AI.info",
+          "titulo": "Mastra reports two attacks that exposed platform secrets",
+          "fecha_publicacion": "2026-12-31",
+          "consultado": "2027-01-01T06:10:00-03:00"
+        }
+      ],
+      "incertidumbres": "No se pudo abrir el blog de Mastra; el resumen de AI.info lo cita como fuente."
+    },
+    {
+      "id": "starcloud-fcc",
+      "seccion": "tecnologia",
+      "titulo": "Estados Unidos autoriza a Starcloud a poner hasta 88.000 centros de datos en órbita",
+      "bajada": "La aprobación de la FCC es para un sistema propuesto: la empresa tiene hasta 2033 para empezar y hasta 2040 para completarlo.",
+      "cuerpo": [
+        "La Comisión Federal de Comunicaciones (FCC) autorizó a Starcloud, de Redmond, a desplegar hasta 88.000 centros de datos en órbita baja, entre 600 y 850 kilómetros de altura, conectados por láser con otras constelaciones. Tiene que empezar antes del 30 de diciembre de 2033 y terminar antes del 30 de diciembre de 2040. Starcloud ya voló una GPU H100 de Nvidia en 2025 y levantó US$ 450 millones en total. En noviembre la FCC había aprobado un pedido de SpaceX por hasta un millón de módulos de cómputo orbital."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-31",
+      "importancia": 3,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://ai.info/news/fcc-starcloud-88000-orbital-data-centers",
+          "medio": "AI.info",
+          "titulo": "FCC clears Starcloud for up to 88,000 orbital data centers",
+          "fecha_publicacion": "2026-12-31",
+          "consultado": "2027-01-01T06:10:00-03:00"
+        }
+      ],
+      "incertidumbres": "No se pudo abrir el documento de la FCC."
+    },
+    {
+      "id": "lenovo-p7",
+      "seccion": "tecnologia",
+      "titulo": "Lenovo vende en China una cajita de 320 gramos que corre modelos de IA sin internet",
+      "bajada": "El AI Host P7 cuesta 19.999 yuanes, trae 80 GB de memoria y, según la marca, mueve modelos de hasta 125.000 millones de parámetros.",
+      "cuerpo": [
+        "Lenovo puso a la venta el 30 en China el AI Host P7, una computadora sin pantalla de unos 15 por 9 centímetros que consume 30 vatios y puede funcionar con una batería externa. Combina dos chips chinos, Cixin P1 y Houmo M50, con 80 GB de memoria y Debian. Las velocidades de 15 a 50 tokens por segundo las informan medios chinos, no mediciones independientes. No hay fecha de lanzamiento fuera de China."
+      ],
+      "tipo": "hecho",
+      "fecha_acontecimiento": "2026-12-30",
+      "importancia": 2,
+      "sensible_al_tiempo": true,
+      "verificado_en_dos_fuentes": false,
+      "fuentes": [
+        {
+          "url": "https://ai.info/news/lenovo-p7-local-ai-computer-china-sale",
+          "medio": "AI.info",
+          "titulo": "Lenovo puts P7 local AI computer on sale in China for 19,999 yuan",
+          "fecha_publicacion": "2026-12-31",
+          "consultado": "2027-01-01T06:10:00-03:00"
+        }
+      ],
+      "incertidumbres": "Sólo se abrió el resumen de AI.info."
+    }
+  ],
+  "claude_tip": {
+    "titulo": "Fijate en /status si tu MEMORY.md ya no entra entero",
+    "donde": "Claude Code",
+    "origen": "Visto en las notas de versión de Claude Code (2.1.354) recopiladas por AgentsRoom y Vi.ki",
+    "texto": [
+      "Desde la versión 2.1.354, del 21 de diciembre, Claude Code avisa al arrancar y muestra una línea en /status cuando el archivo MEMORY.md de la memoria automática supera su límite de carga: 200 líneas o 25 KB. Lo que pasa de ese tope no se carga en la sesión.",
+      "Sirve porque la memoria automática crece sola y, sin el aviso, Claude se olvidaba en silencio de lo que quedaba al final del archivo. Con la advertencia sabés cuándo conviene condensar y pasar lo detallado a archivos aparte."
+    ],
+    "pasos": [
+      "Actualizá con «claude update» y abrí una sesión en tu proyecto.",
+      "Escribí «/status» y buscá la línea de la memoria automática.",
+      "Si figura pasada del límite, hacé una copia de MEMORY.md y pedile: «condensá MEMORY.md a menos de 200 líneas y mové el detalle a archivos por tema».",
+      "Revisá el resultado antes de aceptar los cambios."
+    ],
+    "fuentes": [
+      {
+        "url": "https://agentsroom.dev/cli-changelogs/claude-code",
+        "medio": "AgentsRoom",
+        "titulo": "Claude Code Changelog: Latest Version 2.1.358 and Release Notes",
+        "fecha_publicacion": "2026-12-31",
+        "consultado": "2027-01-01T06:10:00-03:00"
+      },
+      {
+        "url": "https://claude.vi.ki/claude-release-notes",
+        "medio": "Vi.ki",
+        "titulo": "Claude Release Notes (Dec 2026): Code 2.1.358 & API",
+        "fecha_publicacion": "2026-12-31",
+        "consultado": "2027-01-01T06:10:00-03:00"
+      }
+    ]
+  },
+  "glosario": [
+    {
+      "termino": "Moneda estable (stablecoin)",
+      "definicion": "Criptomoneda atada al valor de una moneda tradicional, como el dólar o el won, para que su precio no oscile.",
+      "nota_relacionada": "naver-dunamu"
+    },
+    {
+      "termino": "Warrant",
+      "definicion": "Título que da derecho, sin obligación, a comprar acciones de una empresa más adelante a un precio pactado.",
+      "nota_relacionada": "faa-asi"
+    },
+    {
+      "termino": "Máquina microvirtual (microVM)",
+      "definicion": "Máquina virtual mínima, con su propio núcleo, que arranca en milisegundos y aísla un programa del resto del servidor.",
+      "nota_relacionada": "tencent-cube"
+    },
+    {
+      "termino": "Demanda colectiva (class action)",
+      "definicion": "Juicio que una o pocas personas inician en nombre de un grupo grande de afectados por el mismo hecho; un juez debe aprobar ese grupo.",
+      "nota_relacionada": "demanda-umber-finch"
+    }
+  ],
+  "fe_de_erratas": []
+}

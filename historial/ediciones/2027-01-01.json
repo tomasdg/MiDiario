@@ -1,0 +1,149 @@
+{
+  "numero": 66,
+  "fecha": "2027-01-01",
+  "cierre": "2027-01-01T05:44:00-03:00",
+  "temas": [
+    {
+      "seccion": "principal",
+      "titulo": "Demandan a Anthropic en California por el programa que revisó computadoras desde Claude Desktop",
+      "urls": [
+        "https://ai.info/news/anthropic-claude-desktop-privacy-class-action"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "China Telecom libera Xing4.1-Flash, un modelo de 285.000 millones de parámetros entrenado sólo con chips Huawei",
+      "urls": [
+        "https://ai.info/news/china-telecom-xing41-flash-open-weights"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Xiaomi dice que su nuevo modelo para robots hizo más de 200 tareas sin entrenamiento extra",
+      "urls": [
+        "https://ai.info/news/xiaomi-robotics-2-foundation-model"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Alibaba lanza Qwen-Image-3.5, que edita una imagen cien veces sin que se deforme",
+      "urls": [
+        "https://ai.info/news/alibaba-qwen-image-3-5-iterative-editing"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "La Corte Suprema china confirma que una IA no puede figurar como inventora",
+      "urls": [
+        "https://ai.info/news/china-supreme-court-dabus-ai-patent-inventor"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Tencent prepara la versión estable de Cube Sandbox, donde los agentes de IA retoman su trabajo",
+      "urls": [
+        "https://ai.info/news/tencent-cloud-previews-cube-sandbox-1-ai-agents"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Corea del Sur frena la compra de la dueña de Upbit por parte de Naver, una operación de US$ 11.340 millones",
+      "urls": [
+        "https://aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange",
+        "https://koreatimes.co.kr/economy/cryptocurrency/20261230/antitrust-agency-blocks-naver-financial-dunamu-merger",
+        "https://www.koreajoongangdaily.com/business/naverupbit-deal-blocked-over-market-dominance-stablecoin-risks/13046809"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Snap pagará hasta US$ 500 millones a 39 estados y limitará el uso de Snapchat a los adolescentes",
+      "urls": [
+        "https://abc7.com/story/snap-settles-states-child-safety-claims/20208301/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Samsung SDI se queda con toda la fábrica de baterías que tenía con Stellantis en Indiana",
+      "urls": [
+        "https://www.koreatimes.co.kr/business/companies/20261230/samsung-sdi-to-take-full-ownership-of-us-battery-plant",
+        "https://moparinsiders.com/stellantis-starplus-energy-sale-samsung-sdi/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "El gobierno de Estados Unidos se queda con una opción sobre parte de la empresa que le hace el software a los controladores aéreos",
+      "urls": [
+        "https://ai.info/news/faa-warrant-air-space-intelligence-stake"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "La alemana IONOS no se presenta a la licitación europea de gigafábricas de IA",
+      "urls": [
+        "https://ai.info/news/ionos-skips-eu-ai-gigafactory-tender"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Las empresas francesas de computación cuántica juntaron € 163 millones en diciembre",
+      "urls": [
+        "https://thequantuminsider.com/2026/12/31/french-national-quantum-update-december-2026"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Los ciberataques le costaron a Woolworths unos A$ 1.000 millones en ventas en plena Navidad",
+      "urls": [
+        "https://www.sharecafe.com.au/2026/12/31/woolworths-group-provides-cyber-incident-and-sales-impact-update/",
+        "https://www.retailgazette.co.uk/blog/2026/12/cyber-attack-wipes-91m-off-woolworths-sales-in-six-days/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Mastra, plataforma para armar agentes de IA, sufrió dos ataques que expusieron claves de sus clientes",
+      "urls": [
+        "https://ai.info/news/mastra-two-security-incidents-agent-platform"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Estados Unidos autoriza a Starcloud a poner hasta 88.000 centros de datos en órbita",
+      "urls": [
+        "https://ai.info/news/fcc-starcloud-88000-orbital-data-centers"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Lenovo vende en China una cajita de 320 gramos que corre modelos de IA sin internet",
+      "urls": [
+        "https://ai.info/news/lenovo-p7-local-ai-computer-china-sale"
+      ]
+    }
+  ],
+  "glosario": [
+    "Moneda estable (stablecoin)",
+    "Warrant",
+    "Máquina microvirtual (microVM)",
+    "Demanda colectiva (class action)"
+  ],
+  "claude_tip": {
+    "titulo": "Fijate en /status si tu MEMORY.md ya no entra entero",
+    "urls": [
+      "https://agentsroom.dev/cli-changelogs/claude-code",
+      "https://claude.vi.ki/claude-release-notes"
+    ]
+  },
+  "dolar_oficial": {
+    "compra": 1605,
+    "venta": 1655,
+    "fecha": "2027-01-01"
+  },
+  "fuentes_datos": [
+    "SMN vía BAE Negocios (31/12 11:21), Infobae (31/12) y Crónica (30/12 17:43)",
+    "C5N, Ámbito y La Gaceta (30/12)"
+  ],
+  "preflight": {
+    "ok": true,
+    "generado": "2027-01-01T08:59:19.148Z"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "generado": "2027-01-01T08:59:19.148Z",
+  "edicion": {
+    "numero": 66,
+    "fecha": "2027-01-01",
+    "cierre": "2027-01-01T05:44:00-03:00",
+    "lugar": "Villa Urquiza, Buenos Aires",
+    "papel": "A4"
+  },
+  "ok": true,
+  "pasos": {
+    "esquema": {
+      "ok": true,
+      "errores": []
+    },
+    "contenido": {
+      "ok": true,
+      "errores": [],
+      "avisos": []
+    },
+    "ajuste": {
+      "cuerpos": [
+        8.5,
+        9,
+        8.75,
+        9.25
+      ],
+      "iteraciones": 4
+    },
+    "geometria": {
+      "paginas": 4,
+      "errores": [],
+      "avisos": []
+    },
+    "densidad": [
+      {
+        "pagina": 1,
+        "ocupacion": 0.815,
+        "mayor_rectangulo_vacio": 0.064,
+        "hueco_mm": {
+          "x": 129,
+          "y": 200,
+          "ancho": 57,
+          "alto": 57
+        },
+        "ok": true
+      },
+      {
+        "pagina": 2,
+        "ocupacion": 0.898,
+        "mayor_rectangulo_vacio": 0.027,
+        "hueco_mm": {
+          "x": 67,
+          "y": 248,
+          "ancho": 57,
+          "alto": 24
+        },
+        "ok": true
+      },
+      {
+        "pagina": 3,
+        "ocupacion": 0.944,
+        "mayor_rectangulo_vacio": 0.015,
+        "hueco_mm": {
+          "x": 29,
+          "y": 5,
+          "ancho": 157,
+          "alto": 5
+        },
+        "ok": true
+      },
+      {
+        "pagina": 4,
+        "ocupacion": 0.93,
+        "mayor_rectangulo_vacio": 0.009,
+        "hueco_mm": {
+          "x": 24,
+          "y": 24,
+          "ancho": 100,
+          "alto": 5
+        },
+        "ok": true
+      }
+    ],
+    "paginas": {
+      "esperadas": 4,
+      "renderizadas": 4,
+      "en_rango": true
+    },
+    "revision_visual": {
+      "estado": "aprobada",
+      "hallazgos": [
+        "Sin superposiciones, texto cortado ni huecos; encabezados, pies y números de página presentes en las cuatro páginas.",
+        "Faltaba una coma en el primer párrafo de la nota principal.",
+        "La bajada de Xiaomi (pág. 2) queda con espaciado amplio en una línea por la justificación; no afecta la lectura."
+      ],
+      "correcciones": [
+        "Coma agregada en la principal y reconstrucción."
+      ]
+    },
+    "texto_pdf": {
+      "estado": "no_implementado"
+    }
+  },
+  "pdf": "/home/claude/midiario/ediciones/2027-01-01/De-Villa-Urquiza-al-Mundo-N66-2027-01-01.pdf"
+}

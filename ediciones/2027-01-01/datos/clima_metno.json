@@ -1,0 +1,7 @@
+{"updated_at": "2027-01-01T09:05:00Z",
+ "dias": [
+  {"fecha": "2027-01-01", "max_c": 30, "min_c": 20, "prob_precip": 0, "rafagas_kmh": 50, "symbol_code": "partlycloudy_day"},
+  {"fecha": "2027-01-02", "max_c": 31, "min_c": 21, "prob_precip": 0, "symbol_code": "partlycloudy_day"},
+  {"fecha": "2027-01-03", "max_c": 31, "min_c": 22, "prob_precip": 0, "rafagas_kmh": 50, "symbol_code": "partlycloudy_day"},
+  {"fecha": "2027-01-04", "max_c": 31, "min_c": 23, "prob_precip": 0, "rafagas_kmh": 50, "symbol_code": "cloudy"}
+ ]}

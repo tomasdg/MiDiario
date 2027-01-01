@@ -1,0 +1,42 @@
+{
+  "lugar": "Villa Urquiza",
+  "corte": "2027-01-01T09:05:00Z",
+  "fuente": "SMN vía BAE Negocios (31/12 11:21), Infobae (31/12) y Crónica (30/12 17:43)",
+  "dias": [
+    {
+      "fecha": "2027-01-01",
+      "codigo_wmo": 2,
+      "max": 30,
+      "min": 20,
+      "prob_precip": 0,
+      "rafagas_kmh": 50
+    },
+    {
+      "fecha": "2027-01-02",
+      "codigo_wmo": 2,
+      "max": 31,
+      "min": 21,
+      "prob_precip": 0
+    },
+    {
+      "fecha": "2027-01-03",
+      "codigo_wmo": 2,
+      "max": 31,
+      "min": 22,
+      "prob_precip": 0,
+      "rafagas_kmh": 50
+    },
+    {
+      "fecha": "2027-01-04",
+      "codigo_wmo": 3,
+      "max": 31,
+      "min": 23,
+      "prob_precip": 0,
+      "rafagas_kmh": 50
+    }
+  ],
+  "previos": [],
+  "cambio_brusco": "Esta noche, viento del este con ráfagas de hasta 50 km/h.",
+  "alertas": "Ninguna para la Ciudad.",
+  "no_disponible": []
+}
