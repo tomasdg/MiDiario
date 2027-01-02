@@ -1,0 +1,156 @@
+{
+  "numero": 67,
+  "fecha": "2027-01-02",
+  "cierre": "2027-01-02T05:44:00-03:00",
+  "temas": [
+    {
+      "seccion": "principal",
+      "titulo": "Estados Unidos pide jubilar primero cuatro familias de cifrado después de que una IA les encontró debilidades",
+      "urls": [
+        "https://thenextweb.com/news/nsa-encryption-list-ai-p-256-nist-2027",
+        "https://dailysecurityreview.com/cyber-security/us-deprecates-p-256-and-ed25519-citing-ai-cryptography-findings/",
+        "https://stockanalysis.com/news/nsa-names-encryption-algorithms-ai-risk/"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Rige en Nueva York la ley que obliga a los grandes laboratorios a avisar en 72 horas los incidentes graves de sus modelos",
+      "urls": [
+        "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "SpaceXSI abre una beta limitada de Grok 5 y publica precios de API",
+      "urls": [
+        "https://ai.info/news/spacexsi-grok-5-limited-beta"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Moonshot suma a Kimi un paquete de 20 herramientas para investigación biomédica",
+      "urls": [
+        "https://ai.info/news/moonshot-kimi-life-science-research-plugin"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Los modelos abiertos dan respuestas dañinas cuatro veces más seguido en cingalés que en inglés",
+      "urls": [
+        "https://ai.info/news/sinhalasafe-benchmark-llm-safety-gaps"
+      ]
+    },
+    {
+      "seccion": "ia",
+      "titulo": "Baseten ofrecerá a equipos de seguridad modelos que rechazan menos pedidos defensivos",
+      "urls": [
+        "https://ai.info/news/baseten-trusted-access-security-teams"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Nvidia pondría US$ 6.100 millones para que Samsung Electro-Mechanics le fabrique sustratos exclusivos",
+      "urls": [
+        "https://wccftech.com/nvidia-taps-jensen-huangs-supply-chain-playbook-again-by-throwing-6-1-billion-at-samsung-for-dedicated-ai-chip-fc-bga-lines-leaving-amd-broadcom-searching-for-scraps/",
+        "https://news.metal.com/newscontent/VIZOJEO4OELH3KC53YLHWOJIP77NJ4ULIQ7BZTI-korea-economic-daily-nvidia-plans-to-invest-about-9-trillion-won-in-samsung-electro-mechanics-ai-chip-substrates"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Xcel Energy firma por 20 años la luz de un centro de datos de IA y invertirá US$ 8.000 millones",
+      "urls": [
+        "https://bytebrief.ai/article/9accae1dcb64e85090826f8baf06365744460b7b6fd49e0af1195e15c2927b51"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Broadcom recorta 184 puestos en California y Vanta, el 16% de su plantel",
+      "urls": [
+        "https://www.techtimes.co.uk/broadcom-vanta-california-tech-layoffs-2027-1811610"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Casi 18.000 trabajadores de Estados Unidos tienen despido programado para enero",
+      "urls": [
+        "https://www.newsminimalist.com/articles/nearly-18000-us-workers-face-january-2027-layoffs-as-boeing-qualcomm-and-amazon-cut-jobs-b8523ccf"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Las tecnológicas despidieron más de 165.000 personas en 2026, un 30% más que en 2025",
+      "urls": [
+        "https://www.world-today-news.com/tech-layoffs-climb-30-2026-companies-cut-165-000/"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Empleados de Anthropic donaron a los 74 diputados demócratas que asumen en enero",
+      "urls": [
+        "https://ai.info/news/anthropic-employee-donations-new-house-democrats"
+      ]
+    },
+    {
+      "seccion": "empresas",
+      "titulo": "Un cliente de Hyperscale Data instala servidores Nvidia B300 en Michigan",
+      "urls": [
+        "https://ai.info/news/hyperscale-data-customer-nvidia-b300-michigan"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Más de 200 bancos italianos apagan su banca en línea hasta el lunes por un ciberataque",
+      "urls": [
+        "https://www.swissinfo.ch/spa/varios-bancos-italianos-suspenden-sus-servicios-digitales-hasta-el-4-de-enero-ante-ataques/92619696",
+        "https://www.dutchitchannel.nl/news/768639/italiaanse-banken-it-dienstverlener-cse-legt-online-diensten-stil-na-cyberaanval"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Roban datos de 2,9 millones de usuarios del portal de trámites de Lituania",
+      "urls": [
+        "https://theworldofai.org/ai-news/5d061e64/"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Virginia declara la emergencia por ciberataques y ya son cinco los estados en diciembre",
+      "urls": [
+        "https://bytebrief.ai/article/5b0c8e913fbe77c4ba6379220cded3fe289f97f7dc2a46c826a95acafca77644"
+      ]
+    },
+    {
+      "seccion": "tecnologia",
+      "titulo": "Publican los datos robados a Vail Resorts: 8,9 millones de direcciones de correo",
+      "urls": [
+        "https://bytebrief.ai/article/d3d896b991a5289fa6761c5e79dc9ed842999ae943404e080aa6f5bf0873fc05"
+      ]
+    }
+  ],
+  "glosario": [
+    "Criptografía de emparejamientos",
+    "Sustrato FC-BGA",
+    "Aviso WARN"
+  ],
+  "claude_tip": {
+    "titulo": "Decidí antes del lunes qué hacer con el asesor de Claude Code",
+    "urls": [
+      "https://claude.com/changelog/claude-code-advisor-turns-off-by-default",
+      "https://dev.to/techfrontline/claude-code-advisor-turns-off-jan-5-7-checks-to-keep-it-or-replace-it-1b7b",
+      "https://justinmckelvey.com/blog/claude-code-advisor"
+    ]
+  },
+  "dolar_oficial": {
+    "compra": 1605,
+    "venta": 1655,
+    "fecha": "2027-01-02"
+  },
+  "fuentes_datos": [
+    "SMN vía Perfil (02/01 05:30), NegociosAR y A24 (01/01); ráfagas, Meteored",
+    "C5N y La Gaceta (30/12)"
+  ],
+  "preflight": {
+    "ok": true,
+    "generado": "2027-01-02T09:05:36.334Z"
+  }
+}

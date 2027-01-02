@@ -1,0 +1,20 @@
+{
+  "corte": "2026-12-30T18:00:00.000Z",
+  "dolar": [
+    {
+      "casa": "Oficial (BNA)",
+      "clave": "oficial",
+      "compra": 1605,
+      "venta": 1655,
+      "actualizado": "2026-12-30T18:00:00.000Z"
+    }
+  ],
+  "anterior": {
+    "compra": 1605,
+    "venta": 1655,
+    "fecha": "2027-01-01"
+  },
+  "comentario": "Cotización de cierre del miércoles 30/12, última rueda de 2026: hoy es sábado y el mercado de cambios reabre el lunes 4 a las 10.",
+  "fuente": "C5N y La Gaceta (30/12)",
+  "no_disponible": []
+}

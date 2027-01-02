@@ -1,0 +1,106 @@
+{
+  "generado": "2027-01-02T09:05:36.334Z",
+  "edicion": {
+    "numero": 67,
+    "fecha": "2027-01-02",
+    "cierre": "2027-01-02T05:44:00-03:00",
+    "lugar": "Villa Urquiza, Buenos Aires",
+    "papel": "A4"
+  },
+  "ok": true,
+  "pasos": {
+    "esquema": {
+      "ok": true,
+      "errores": []
+    },
+    "contenido": {
+      "ok": true,
+      "errores": [],
+      "avisos": []
+    },
+    "ajuste": {
+      "cuerpos": [
+        8.5,
+        8.5,
+        8.75,
+        9
+      ],
+      "iteraciones": 4
+    },
+    "geometria": {
+      "paginas": 4,
+      "errores": [],
+      "avisos": []
+    },
+    "densidad": [
+      {
+        "pagina": 1,
+        "ocupacion": 0.85,
+        "mayor_rectangulo_vacio": 0.064,
+        "hueco_mm": {
+          "x": 129,
+          "y": 200,
+          "ancho": 57,
+          "alto": 57
+        },
+        "ok": true
+      },
+      {
+        "pagina": 2,
+        "ocupacion": 0.881,
+        "mayor_rectangulo_vacio": 0.042,
+        "hueco_mm": {
+          "x": 67,
+          "y": 233,
+          "ancho": 57,
+          "alto": 38
+        },
+        "ok": true
+      },
+      {
+        "pagina": 3,
+        "ocupacion": 0.881,
+        "mayor_rectangulo_vacio": 0.027,
+        "hueco_mm": {
+          "x": 67,
+          "y": 248,
+          "ancho": 57,
+          "alto": 24
+        },
+        "ok": true
+      },
+      {
+        "pagina": 4,
+        "ocupacion": 0.88,
+        "mayor_rectangulo_vacio": 0.063,
+        "hueco_mm": {
+          "x": 62,
+          "y": 219,
+          "ancho": 62,
+          "alto": 52
+        },
+        "ok": true
+      }
+    ],
+    "paginas": {
+      "esperadas": 4,
+      "renderizadas": 4,
+      "en_rango": true
+    },
+    "revision_visual": {
+      "estado": "aprobada",
+      "hallazgos": [
+        "Sin superposiciones, texto cortado ni huecos grandes; encabezados y pies presentes en las cuatro páginas.",
+        "Primer armado: el recuadro Claude Tips desbordaba la página 2 y la columna de cierre de la página 4 pasaba el área útil."
+      ],
+      "correcciones": [
+        "Se sacaron las notas de Spacetimer (p. 2) y del sitio de impuestos de Francia (p. 4), el término de glosario «Hiperescalador» y se acortó la fuente del clima.",
+        "Se cambió «Curva elíptica» (ya publicado el 21/12) por «Criptografía de emparejamientos»."
+      ]
+    },
+    "texto_pdf": {
+      "estado": "no_implementado"
+    }
+  },
+  "pdf": "/home/claude/midiario/ediciones/2027-01-02/De-Villa-Urquiza-al-Mundo-N67-2027-01-02.pdf"
+}

@@ -1,0 +1,40 @@
+{
+  "lugar": "Villa Urquiza",
+  "corte": "2027-01-02T08:30:00Z",
+  "fuente": "SMN vía Perfil (02/01 05:30), NegociosAR y A24 (01/01); ráfagas, Meteored",
+  "dias": [
+    {
+      "fecha": "2027-01-02",
+      "codigo_wmo": 2,
+      "max": 31,
+      "min": 21,
+      "prob_precip": 0,
+      "rafagas_kmh": 40
+    },
+    {
+      "fecha": "2027-01-03",
+      "codigo_wmo": 2,
+      "max": 31,
+      "min": 23,
+      "prob_precip": 0
+    },
+    {
+      "fecha": "2027-01-04",
+      "codigo_wmo": 2,
+      "max": 31,
+      "min": 23,
+      "prob_precip": 10
+    },
+    {
+      "fecha": "2027-01-05",
+      "codigo_wmo": 1,
+      "max": 30,
+      "min": 23,
+      "prob_precip": 0
+    }
+  ],
+  "previos": [],
+  "cambio_brusco": "Hoy a la tarde y a la noche, viento del este con ráfagas de hasta 40 km/h.",
+  "alertas": "Ninguna para la Ciudad.",
+  "no_disponible": []
+}

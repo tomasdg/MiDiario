@@ -1,0 +1,609 @@
+{
+ "edicion": {
+  "numero": 67,
+  "fecha": "2027-01-02",
+  "cierre": "2027-01-02T05:44:00-03:00",
+  "lugar": "Villa Urquiza, Buenos Aires",
+  "papel": "A4"
+ },
+ "finanzas": "@datos/finanzas.json",
+ "clima": "@datos/clima.json",
+ "portada": {
+  "principal": {
+   "id": "nsa-p256",
+   "seccion": "principal",
+   "titulo": "Estados Unidos pide jubilar primero cuatro familias de cifrado después de que una IA les encontró debilidades",
+   "bajada": "Cinco organismos, entre ellos la NSA y el NIST, señalaron a DSA, a los grupos viejos de Diffie-Hellman, a la criptografía de emparejamientos y a curvas muy usadas como P-256 y Ed25519.",
+   "cuerpo": [
+    "Cinco organismos del gobierno de Estados Unidos (la oficina del director de Inteligencia Nacional, la oficina nacional de ciberseguridad, la NSA, la agencia de ciberseguridad CISA y el instituto de normas NIST) publicaron el miércoles 30 una declaración conjunta que ordena qué algoritmos de clave pública hay que reemplazar primero. Es la continuación del aviso del 2 de diciembre, en el que la NSA había dicho que modelos de IA de frontera encontraron debilidades en varias familias de cifrado, según The Next Web, Daily Security Review y StockAnalysis.",
+    "La lista tiene dos escalones. Para actuar «de inmediato» figuran el algoritmo de firma DSA, los grupos de Diffie-Hellman ya desaconsejados (los grupos 22, 23 y 24 de IKE, que se usan en VPN) y la criptografía basada en emparejamientos de curvas elípticas. Para una transición acelerada quedan las curvas de campo primo menores a 384 bits, entre ellas P-256 y Ed25519, que sostienen buena parte de las conexiones HTTPS, las firmas de software y las claves SSH. P-384, P-521 y RSA no están en la lista.",
+    "El NIST, además, adelantó plazos: dejará de aprobar P-256, Ed25519 y las demás curvas menores a 384 bits para firmas y acuerdos de clave nuevos después del 31 de diciembre de 2027, aunque se podrán seguir verificando firmas viejas. RSA y las curvas grandes quedan desaconsejadas después de 2028 y todo lo vulnerable a la computación cuántica, prohibido desde 2032. Google ya había fijado que desde el 15 de marzo Chrome dejará de confiar en autoridades de certificación con claves P-256.",
+    "Lo que no se sabe es cuánto cuesta el ataque. La declaración no describe las debilidades, no dice si alguien las explotó ni qué tan práctico sería hacerlo, y los organismos aseguran que su evaluación no cambió desde diciembre. Un funcionario citado por The Next Web habló de un ataque «de relativamente pocos recursos», mientras que un informe del New York Times atribuye a investigadores de Anthropic un costo de cientos a miles de millones de dólares. Para quien administra sistemas en Argentina, la consecuencia práctica llega por los navegadores y los proveedores: conviene revisar qué certificados, VPN y claves SSH dependen de P-256 o Ed25519 y preguntar por el cronograma de migración."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-30",
+   "importancia": 5,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://thenextweb.com/news/nsa-encryption-list-ai-p-256-nist-2027",
+     "medio": "The Next Web",
+     "titulo": "NSA names encryption at risk from AI, and much of the web relies on it",
+     "fecha_publicacion": "2026-12-30",
+     "consultado": "2027-01-02T06:20:00-03:00"
+    },
+    {
+     "url": "https://dailysecurityreview.com/cyber-security/us-deprecates-p-256-and-ed25519-citing-ai-cryptography-findings/",
+     "medio": "Daily Security Review",
+     "titulo": "US Deprecates P-256 and Ed25519, Citing AI Cryptography Findings",
+     "fecha_publicacion": "2026-12-31",
+     "consultado": "2027-01-02T06:20:00-03:00"
+    },
+    {
+     "url": "https://stockanalysis.com/news/nsa-names-encryption-algorithms-ai-risk/",
+     "medio": "StockAnalysis",
+     "titulo": "US agencies name 4 types of encryption to replace first after AI discoveries, including widely used P-256",
+     "fecha_publicacion": "2026-12-31",
+     "consultado": "2027-01-02T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se abrió la declaración en el sitio de CISA ni el anuncio de Google; la fecha de Chrome viene de Crypto Briefing (4/12), no leída en esta edición. The Next Web habla de «la NSA y otros cuatro organismos»."
+  },
+  "secundarias": [
+   {
+    "titulo": "Ley de 72 horas",
+    "resumen": "Desde el viernes, los grandes laboratorios de IA deben avisar en Nueva York los incidentes graves de sus modelos en tres días, con multas de hasta US$ 3 millones.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Grok 5 en beta",
+    "resumen": "SpaceXSI abrió Grok 5 a abonados Ultra y puso precio a la API; en su propia tabla queda debajo de Claude Opus 5.6.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Seguridad en cingalés",
+    "resumen": "Cinco modelos abiertos dieron respuestas dañinas en 31,4% de los pedidos en cingalés formal y en 7,2% en inglés, según un preprint.",
+    "pagina": 2
+   },
+   {
+    "titulo": "Sustratos para Nvidia",
+    "resumen": "Nvidia pondría unos 9 billones de wones en líneas exclusivas de Samsung Electro-Mechanics en Sejong y Busan, según la prensa coreana; nadie lo confirmó.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Luz para la IA",
+    "resumen": "Xcel Energy firmó 20 años de suministro con un gigante de la nube sin nombre e invertirá unos US$ 8.000 millones en 4.400 megavatios nuevos.",
+    "pagina": 3
+   },
+   {
+    "titulo": "Bancos apagados",
+    "resumen": "Más de 200 bancos italianos sin banca en línea hasta el lunes a las 8 por un ataque al proveedor CSE; las tarjetas funcionan.",
+    "pagina": 4
+   },
+   {
+    "titulo": "Lituania expuesta",
+    "resumen": "Atacantes se llevaron en media hora datos de 2,9 millones de usuarios del portal de trámites del Estado; se sospecha uso de IA.",
+    "pagina": 4
+   }
+  ],
+  "agenda": [
+   {
+    "cuando": "Hoy",
+    "texto": "Sábado sin mercado; 31° y 21°, ráfagas del este a la tarde."
+   },
+   {
+    "cuando": "4 ene",
+    "texto": "Reabren el mercado de cambios y la banca en línea italiana."
+   },
+   {
+    "cuando": "5 ene",
+    "texto": "Se apaga el asesor experimental de Claude Code."
+   },
+   {
+    "cuando": "12 feb",
+    "texto": "Empiezan los despidos de Broadcom en Palo Alto."
+   },
+   {
+    "cuando": "15 mar",
+    "texto": "Chrome deja de confiar en autoridades con claves P-256."
+   },
+   {
+    "cuando": "31 dic",
+    "texto": "El NIST deja de aprobar P-256 y Ed25519 para usos nuevos."
+   }
+  ],
+  "llamadas": [
+   {
+    "etiqueta": "Claude Tips",
+    "texto": "Qué hacer con el asesor antes del lunes.",
+    "pagina": 2
+   },
+   {
+    "etiqueta": "Empresas",
+    "texto": "Nvidia se asegura sustratos en Corea.",
+    "pagina": 3
+   },
+   {
+    "etiqueta": "Tecnología",
+    "texto": "Italia apaga su banca en línea.",
+    "pagina": 4
+   },
+   {
+    "etiqueta": "Hoy",
+    "texto": "31° y 21°, algo nublado, sin lluvia.",
+    "pagina": 4
+   }
+  ],
+  "dato_del_dia": {
+   "etiqueta": "La cifra del día",
+   "titulo": "1.422",
+   "texto": "Los ciberataques que contó Italia entre el 1 de octubre y el 28 de diciembre de 2026; en el mismo período de 2025 habían sido 137."
+  }
+ },
+ "notas": [
+  {
+   "id": "raise-act",
+   "seccion": "ia",
+   "titulo": "Rige en Nueva York la ley que obliga a los grandes laboratorios a avisar en 72 horas los incidentes graves de sus modelos",
+   "bajada": "Desde el 1 de enero, la RAISE Act exige marcos de seguridad públicos, informes de transparencia y multas de hasta US$ 3 millones por reincidencia.",
+   "cuerpo": [
+    "La RAISE Act de Nueva York entró en vigor el viernes 1. Alcanza a los modelos de frontera, los entrenados con más de 10²⁶ operaciones, que se desarrollen, ofrezcan u operen en el estado, y pone obligaciones extra a los «grandes desarrolladores», los que facturan más de US$ 500 millones por año, según el resumen del estudio Wiley.",
+    "Esas empresas deben publicar un marco de seguridad y actualizarlo al menos una vez por año, difundir un informe de transparencia antes de lanzar un modelo nuevo o modificado y mandar cada tres meses un resumen de sus evaluaciones de riesgo catastrófico a una oficina nueva dentro del Departamento de Servicios Financieros. Un incidente de seguridad crítico se informa a esa oficina dentro de las 72 horas; si hay riesgo inminente de muerte o lesiones graves, también a la policía en 24 horas. California da 15 días.",
+    "La fiscalía general puede multar con hasta US$ 1 millón la primera infracción y US$ 3 millones las siguientes. No hay acción privada: los usuarios no pueden demandar con esta ley. En la práctica afecta a Anthropic, OpenAI, Google, Meta y xAI, cuyos servicios se usan también desde Argentina."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2027-01-01",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027",
+     "medio": "Wiley",
+     "titulo": "New York Finalizes RAISE Act for Frontier AI Models; Law Takes Effect January 1, 2027",
+     "fecha_publicacion": "2026-04-03",
+     "consultado": "2027-01-02T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "La fuente es un análisis jurídico de abril; no se pudieron abrir las notas de Newsweek sobre las demás leyes estatales que empezaron a regir el 1 de enero."
+  },
+  {
+   "id": "grok-5",
+   "seccion": "ia",
+   "titulo": "SpaceXSI abre una beta limitada de Grok 5 y publica precios de API",
+   "bajada": "El modelo llega primero a los abonados Ultra y a probadores invitados; en la tabla de la propia empresa queda debajo de Claude Opus 5.6 en el índice de Artificial Analysis.",
+   "cuerpo": [
+    "SpaceXSI, la unidad de IA de SpaceX, abrió el 31 de diciembre una beta de Grok 5 para abonados Ultra (US$ 200 por mes en la web) y probadores invitados; el resto puede anotarse en la página de la beta. La API queda reservada a equipos empresariales elegidos: lee texto e imágenes, acepta 576.000 tokens de contexto y cuesta US$ 2 por millón de tokens de entrada y US$ 6 de salida hasta 256.000 tokens, con 50% de descuento durante la prueba.",
+    "La empresa dice que Grok 5 es un transformador de 1,8 billones de parámetros entrenado 11 días en 220.000 GPU de Nvidia. En sus propias pruebas saca 94,8% en un examen de guiado y control de cohetes, contra 33,1% de Grok 4.7, y 85,3% en TeslaBench contra 82,7% de Opus 5.6; en el índice de Artificial Analysis que ella misma reproduce marca 60, contra 65 de Opus 5.6 y 61 de GPT-6.3. La ficha técnica todavía no salió."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-31",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://ai.info/news/spacexsi-grok-5-limited-beta",
+     "medio": "AI.info",
+     "titulo": "SpaceXSI opens Grok 5 limited beta",
+     "fecha_publicacion": "2026-12-31",
+     "consultado": "2027-01-02T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Todas las cifras son de SpaceXSI, vía el resumen de AI.info; no se abrió el anuncio original."
+  },
+  {
+   "id": "kimi-ciencia",
+   "seccion": "ia",
+   "titulo": "Moonshot suma a Kimi un paquete de 20 herramientas para investigación biomédica",
+   "bajada": "El complemento conecta con más de diez bases de datos científicas, de PubMed a AlphaFold; la empresa admite que en tareas difíciles sigue detrás de los modelos de frontera.",
+   "cuerpo": [
+    "Moonshot AI publicó el 30 un complemento para Kimi con unas 20 habilidades de investigación en ciencias de la vida: evaluación de blancos terapéuticos, análisis de ARN, diseño de proteínas y redacción de figuras y manuscritos. Se conecta con PubMed, ClinicalTrials.gov, ChEMBL, UniProt y AlphaFold DB, entre otras, y se instala desde el menú de complementos de Kimi.com; también llegó a la API.",
+    "La empresa cita resultados de socios: Benchling reentrenó Kimi K3 con 2.000 tareas de laboratorio y su puntaje en un examen de protocolos pasó de 46,9% a 71,8%. Son cifras de Moonshot. No informó precios."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-30",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://ai.info/news/moonshot-kimi-life-science-research-plugin",
+     "medio": "AI.info",
+     "titulo": "Moonshot brings life-science research workflows to Kimi",
+     "fecha_publicacion": "2026-12-31",
+     "consultado": "2027-01-02T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Sólo se abrió el resumen de AI.info."
+  },
+  {
+   "id": "sinhala-safe",
+   "seccion": "ia",
+   "titulo": "Los modelos abiertos dan respuestas dañinas cuatro veces más seguido en cingalés que en inglés",
+   "bajada": "Un estudio con 250 pedidos peligrosos midió 31,4% de respuestas dañinas en cingalés formal y 7,2% en inglés en cinco modelos de pesos abiertos.",
+   "cuerpo": [
+    "Investigadores publicaron el 30 en arXiv SinhalaSafe, una prueba que tradujo 250 pedidos dañinos al cingalés formal y al cingalés escrito con letras latinas y los pasó por cinco modelos abiertos, entre ellos Qwen3.8, gpt-oss-20b y Gemma 4. La tasa de respuestas dañinas fue de 31,4% en cingalés formal, 29% en la versión romanizada y 7,2% en inglés. Un evaluador automático sin calibrar estimaba apenas 8,3%: las fallas de seguridad en idiomas con pocos datos pasan inadvertidas si nadie las revisa a mano."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-30",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://ai.info/news/sinhalasafe-benchmark-llm-safety-gaps",
+     "medio": "AI.info",
+     "titulo": "SinhalaSafe finds open models answer harmful Sinhala prompts more often",
+     "fecha_publicacion": "2026-12-31",
+     "consultado": "2027-01-02T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Preprint sin revisión de pares; sólo se abrió el resumen de AI.info."
+  },
+  {
+   "id": "baseten-seguridad",
+   "seccion": "ia",
+   "titulo": "Baseten ofrecerá a equipos de seguridad modelos que rechazan menos pedidos defensivos",
+   "bajada": "El programa, para organizaciones verificadas, arranca a principios de 2027 y exige aceptar monitoreo contra abusos.",
+   "cuerpo": [
+    "Baseten abrió el 30 la inscripción a Trusted Access, un programa que dará a equipos de seguridad versiones ajustadas de modelos abiertos como DeepSeek V4.1 Flash y GLM 5.3 para revisar código, hacer pruebas de penetración y simular atacantes. Sólo entran organizaciones verificadas, no investigadores sueltos, y Baseten controlará el uso con sondas sobre el funcionamiento interno del modelo."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-30",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://ai.info/news/baseten-trusted-access-security-teams",
+     "medio": "AI.info",
+     "titulo": "Baseten opens a security AI program to verified organizations",
+     "fecha_publicacion": "2026-12-31",
+     "consultado": "2027-01-02T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Sólo se abrió el resumen de AI.info."
+  },
+  {
+   "id": "nvidia-semco",
+   "seccion": "empresas",
+   "titulo": "Nvidia pondría US$ 6.100 millones para que Samsung Electro-Mechanics le fabrique sustratos exclusivos",
+   "bajada": "Según el Korea Economic Daily, la inversión de unos 9 billones de wones iría a nuevas líneas en Sejong y Busan; ninguna de las dos empresas lo confirmó.",
+   "cuerpo": [
+    "Nvidia prepara una inversión de unos 9 billones de wones en Samsung Electro-Mechanics (SEMCO), la filial de componentes del grupo Samsung, para financiar líneas dedicadas de sustratos FC-BGA, la base sobre la que se montan sus chips de IA. La información la publicó el jueves 31 el Korea Economic Daily, citando fuentes de la industria, y la repitieron Wccftech y Shanghai Metals Market.",
+    "El reparto sería de 7 billones de wones para la planta de Sejong y 2 billones para la de Busan. El contrato formal podría firmarse este mismo mes y la producción en serie empezaría en 2029. La conversión depende del tipo de cambio: Wccftech la calcula en US$ 6.100 millones y Shanghai Metals Market, en US$ 6.800 millones.",
+    "El movimiento repite una estrategia conocida de Jensen Huang: pagar por adelantado para asegurarse capacidad de proveedores escasos. Los sustratos grandes para aceleradores de IA son un cuello de botella, y Wccftech sostiene que un acuerdo así dejaría a AMD y Broadcom con menos capacidad disponible. Ni Nvidia ni Samsung confirmaron la operación y tampoco se conoce su forma: no está claro si sería un préstamo, un anticipo de compras o una participación."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-31",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://wccftech.com/nvidia-taps-jensen-huangs-supply-chain-playbook-again-by-throwing-6-1-billion-at-samsung-for-dedicated-ai-chip-fc-bga-lines-leaving-amd-broadcom-searching-for-scraps/",
+     "medio": "Wccftech",
+     "titulo": "NVIDIA taps Jensen Huang's supply-chain playbook again by throwing $6.1 billion at Samsung for dedicated AI chip FC-BGA lines",
+     "fecha_publicacion": "2026-12-31",
+     "consultado": "2027-01-02T06:20:00-03:00"
+    },
+    {
+     "url": "https://news.metal.com/newscontent/VIZOJEO4OELH3KC53YLHWOJIP77NJ4ULIQ7BZTI-korea-economic-daily-nvidia-plans-to-invest-about-9-trillion-won-in-samsung-electro-mechanics-ai-chip-substrates",
+     "medio": "Shanghai Metals Market",
+     "titulo": "Korea Economic Daily: Nvidia plans to invest about 9 trillion won in Samsung Electro-Mechanics AI chip substrates",
+     "fecha_publicacion": "2026-12-31",
+     "consultado": "2027-01-02T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Sin confirmación oficial; no se abrió la nota original del Korea Economic Daily."
+  },
+  {
+   "id": "xcel-hiperescalador",
+   "seccion": "empresas",
+   "titulo": "Xcel Energy firma por 20 años la luz de un centro de datos de IA y invertirá US$ 8.000 millones",
+   "bajada": "La eléctrica no dio el nombre del cliente; el acuerdo se respalda con unos 4.400 megavatios de generación nueva.",
+   "cuerpo": [
+    "Xcel Energy, una de las mayores eléctricas de Estados Unidos, informó en una presentación regulatoria un contrato de suministro por 20 años con un «hiperescalador» que no identificó, para un centro de datos de IA. Para abastecerlo invertirá unos US$ 8.000 millones adicionales y sumará unos 4.400 megavatios: 3.000 propios y 1.400 comprados a terceros con contratos de largo plazo, según Reuters, resumido por ByteBrief. Es una muestra del tamaño de la demanda eléctrica que traen los centros de datos."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-31",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://bytebrief.ai/article/9accae1dcb64e85090826f8baf06365744460b7b6fd49e0af1195e15c2927b51",
+     "medio": "ByteBrief (resumen de Reuters)",
+     "titulo": "Xcel Energy signs AI data center power deal with hyperscaler",
+     "fecha_publicacion": "2026-12-31",
+     "consultado": "2027-01-02T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se abrió la nota de Reuters ni la presentación de Xcel; la fecha es aproximada."
+  },
+  {
+   "id": "broadcom-vanta",
+   "seccion": "empresas",
+   "titulo": "Broadcom recorta 184 puestos en California y Vanta, el 16% de su plantel",
+   "bajada": "Los avisos estatales ubican 122 despidos de Broadcom en el ex campus de VMware en Palo Alto, efectivos desde el 12 de febrero.",
+   "cuerpo": [
+    "Broadcom notificó al estado de California 184 despidos en dos sedes: 122 en Palo Alto, el antiguo campus de VMware, a partir del 12 de febrero, y 62 en San José, desde el 26 de febrero. Los avisos no dicen qué áreas se recortan.",
+    "Vanta, la empresa de San Francisco que automatiza auditorías de seguridad y cumplimiento, reduce alrededor del 16% de su personal. El aviso presentado en California menciona 117 puestos en su sede, aunque el recorte total sería mayor: TechCrunch lo estimó en más de 315 personas sobre la base de 1.970 empleados, cifra que Tech Times presenta como no confirmada. Vanta dice facturar US$ 400 millones anuales recurrentes."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2027-01-01",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.techtimes.co.uk/broadcom-vanta-california-tech-layoffs-2027-1811610",
+     "medio": "Tech Times",
+     "titulo": "Tech Layoffs Hit Silicon Valley Again as Broadcom Plans 184 Job Cuts and Vanta Axes 16% of Staff",
+     "fecha_publicacion": "2027-01-01",
+     "consultado": "2027-01-02T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "El mensaje interno de la directora de Vanta es del 16 de diciembre; la nota de Tech Times es del 1 de enero."
+  },
+  {
+   "id": "despidos-enero",
+   "seccion": "empresas",
+   "titulo": "Casi 18.000 trabajadores de Estados Unidos tienen despido programado para enero",
+   "bajada": "Entre los avisos figuran 835 puestos de Boeing, 442 de Qualcomm y 94 de Amazon en California.",
+   "cuerpo": [
+    "Los avisos de despido que las empresas estadounidenses deben presentar con anticipación suman cerca de 18.000 puestos con fecha en enero, según un relevamiento del Economic Times reproducido por News Minimalist el 30. Boeing recortará 835 puestos desde el 22 de enero, Qualcomm 442 desde el 12 y Amazon 94 en su sede de La Puente, California. El mismo relevamiento atribuye a la IA 142.393 despidos en 2026, un 160% más que el año anterior."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-30",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.newsminimalist.com/articles/nearly-18000-us-workers-face-january-2027-layoffs-as-boeing-qualcomm-and-amazon-cut-jobs-b8523ccf",
+     "medio": "News Minimalist (resumen de Economic Times)",
+     "titulo": "Nearly 18,000 US workers face January 2027 layoffs as Boeing, Qualcomm, and Amazon cut jobs",
+     "fecha_publicacion": "2026-12-30",
+     "consultado": "2027-01-02T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Fuente secundaria; los avisos no indican en qué estados están los puestos de Boeing y Qualcomm."
+  },
+  {
+   "id": "balance-despidos",
+   "seccion": "empresas",
+   "titulo": "Las tecnológicas despidieron más de 165.000 personas en 2026, un 30% más que en 2025",
+   "bajada": "Es la cifra más alta desde 2023; Oracle y Meta están entre los mayores recortes.",
+   "cuerpo": [
+    "Un balance basado en datos de Los Angeles Times cuenta más de 165.000 despidos en empresas de tecnología de todo el mundo durante 2026, un 30% más que el año anterior. Oracle eliminó cerca del 13% de su personal, unas 21.000 personas, en su año fiscal, y Meta 8.000 puestos, el 10%. En la bahía de San Francisco la demanda de puestos ligados a IA subió 37% desde 2022 y la de programadores cayó 42%."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-31",
+   "importancia": 2,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://www.world-today-news.com/tech-layoffs-climb-30-2026-companies-cut-165-000/",
+     "medio": "World Today News",
+     "titulo": "Tech Layoffs Climb 30% in 2026 as Companies Cut 165,000 Jobs",
+     "fecha_publicacion": "2027-01-01",
+     "consultado": "2027-01-02T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Fuente secundaria que resume a Los Angeles Times."
+  },
+  {
+   "id": "anthropic-donaciones",
+   "seccion": "empresas",
+   "titulo": "Empleados de Anthropic donaron a los 74 diputados demócratas que asumen en enero",
+   "bajada": "Un análisis de registros federales suma US$ 1,42 millones en aportes individuales; ningún republicano recién electo recibió dinero de esa fuente.",
+   "cuerpo": [
+    "Un análisis publicado en GitHub por Kevin Bass, resumido por AI.info, revisó los registros de campaña hasta el 23 de noviembre y encontró que los 74 demócratas que debutan en la Cámara de Representantes recibieron donaciones de personas que declaran trabajar en Anthropic, por US$ 1.419.827 en total; ninguno de los 33 republicanos nuevos las recibió. Buena parte viene de un solo investigador, que el 13 de noviembre dio US$ 7.000 a cada uno de 83 demócratas. Son aportes personales, no de la empresa, y el empleador que figura en los registros no fue verificado. Como comparación, los de Google sumaron US$ 930.869 y los de OpenAI, US$ 276.294."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-31",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://ai.info/news/anthropic-employee-donations-new-house-democrats",
+     "medio": "AI.info",
+     "titulo": "Analysis finds Anthropic staff gifts reached all new House Democrats",
+     "fecha_publicacion": "2026-12-31",
+     "consultado": "2027-01-02T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se abrió el repositorio de GitHub; el análisis se hizo con ayuda de Claude, según su autor."
+  },
+  {
+   "id": "hyperscale-michigan",
+   "seccion": "empresas",
+   "titulo": "Un cliente de Hyperscale Data instala servidores Nvidia B300 en Michigan",
+   "bajada": "Es un proveedor de inferencia de Silicon Valley que no se nombró.",
+   "cuerpo": [
+    "Hyperscale Data informó el 31 que un cliente de su filial Alliance Cloud Services, un proveedor de inferencia de IA de Silicon Valley, instaló sus primeros servidores Nvidia B300 en el centro de datos de la empresa en Michigan. La compañía prevé tener encendidos los 20 megavatios del sitio en el segundo trimestre de 2027."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-31",
+   "importancia": 1,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://ai.info/news/hyperscale-data-customer-nvidia-b300-michigan",
+     "medio": "AI.info",
+     "titulo": "Hyperscale Data says inference customer adds NVIDIA B300 servers at Michigan site",
+     "fecha_publicacion": "2026-12-31",
+     "consultado": "2027-01-02T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Comunicado de la empresa, vía AI.info."
+  },
+  {
+   "id": "bancos-italia",
+   "seccion": "tecnologia",
+   "titulo": "Más de 200 bancos italianos apagan su banca en línea hasta el lunes por un ciberataque",
+   "bajada": "El proveedor CSE cortó el servicio desde la noche del 31 hasta el 4 de enero a las 8; las tarjetas siguen funcionando.",
+   "cuerpo": [
+    "El Consorzio Servizi Bancari (CSE), que da tecnología a más de 200 entidades financieras de Italia, suspendió la banca por internet y las aplicaciones de sus clientes desde el jueves 31 a las 18 hasta el lunes 4 a las 8. La medida alcanza a unas 3,2 millones de cuentas y a unos 5 millones de usuarios de servicios digitales, entre ellos clientes de Banca Generali, Banca di Piacenza y Banca Popolare Pugliese, según EFE en Swissinfo y Dutch IT Channel.",
+    "Durante el corte no se pueden consultar saldos, hacer transferencias ni ver movimientos; los pagos con tarjeta no deberían verse afectados. La empresa, con sede cerca de Bolonia, habla de un mantenimiento extraordinario después de una intrusión que empezó el 24 de diciembre y, según La Repubblica, asegura que no se llevaron dinero ni datos.",
+    "El contexto explica la prudencia: el gobierno italiano contó 1.422 ciberataques entre el 1 de octubre y el 28 de diciembre, contra 137 en el mismo período de 2025. Su director, Vittorio Lombardi, dijo que las fiestas son una época especialmente peligrosa."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-31",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": true,
+   "fuentes": [
+    {
+     "url": "https://www.swissinfo.ch/spa/varios-bancos-italianos-suspenden-sus-servicios-digitales-hasta-el-4-de-enero-ante-ataques/92619696",
+     "medio": "Swissinfo (EFE)",
+     "titulo": "Varios bancos italianos suspenden sus servicios digitales hasta el 4 de enero ante ataques",
+     "fecha_publicacion": "2026-12-31",
+     "consultado": "2027-01-02T06:20:00-03:00"
+    },
+    {
+     "url": "https://www.dutchitchannel.nl/news/768639/italiaanse-banken-it-dienstverlener-cse-legt-online-diensten-stil-na-cyberaanval",
+     "medio": "Dutch IT Channel",
+     "titulo": "Italiaanse banken-IT-dienstverlener CSE legt online diensten stil na cyberaanval",
+     "fecha_publicacion": "2026-12-31",
+     "consultado": "2027-01-02T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se identificó a los atacantes."
+  },
+  {
+   "id": "lituania-portal",
+   "seccion": "tecnologia",
+   "titulo": "Roban datos de 2,9 millones de usuarios del portal de trámites de Lituania",
+   "bajada": "La agencia digital sospecha que los atacantes usaron herramientas de IA; entraron por la conexión del Servicio Geológico.",
+   "cuerpo": [
+    "Atacantes accedieron el jueves 31, durante un máximo de 30 minutos, a la Puerta de Gobierno Electrónico de Lituania y se llevaron nombres, fechas de nacimiento y códigos personales de unos 2,9 millones de usuarios, personas y empresas, según la agencia estatal de soluciones digitales. Entraron por los canales de conexión del Servicio Geológico y también pidieron datos en masa al sistema de migraciones. La agencia sospecha un uso intenso de herramientas automáticas de IA, pero no lo confirmó. El primer ministro, Mindaugas Sinkevičius, habló de «un nuevo tipo de amenaza»; el país preside desde ayer el Consejo de la Unión Europea."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-31",
+   "importancia": 4,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://theworldofai.org/ai-news/5d061e64/",
+     "medio": "The World of AI (resumen de Startup Fortune)",
+     "titulo": "Hackers using AI breach Lithuania's e-government gateway",
+     "fecha_publicacion": "2027-01-01",
+     "consultado": "2027-01-02T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "Agregador marcado como «sin verificar»; no se abrió un comunicado oficial lituano."
+  },
+  {
+   "id": "virginia-emergencia",
+   "seccion": "tecnologia",
+   "titulo": "Virginia declara la emergencia por ciberataques y ya son cinco los estados en diciembre",
+   "bajada": "La gobernadora Abigail Spanberger habilitó hasta US$ 12 millones y a la Guardia Nacional por 45 días.",
+   "cuerpo": [
+    "Virginia declaró una emergencia cibernética de 45 días después de ataques en Nochebuena y Navidad contra el Departamento de Servicios Sociales y contra el proveedor que aloja el sitio de licencias de caza y pesca Go Outdoors Virginia. La orden habilita hasta US$ 12 millones y a la Guardia Nacional. Es el quinto estado que usa poderes de emergencia este mes, después de Maryland, Missouri, Kansas y Wyoming, según Axios, resumido por ByteBrief."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-31",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://bytebrief.ai/article/5b0c8e913fbe77c4ba6379220cded3fe289f97f7dc2a46c826a95acafca77644",
+     "medio": "ByteBrief (resumen de Axios)",
+     "titulo": "Virginia declares cyber emergency after attacks",
+     "fecha_publicacion": "2026-12-31",
+     "consultado": "2027-01-02T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se abrió la nota de Axios; la fecha es aproximada."
+  },
+  {
+   "id": "vail-filtracion",
+   "seccion": "tecnologia",
+   "titulo": "Publican los datos robados a Vail Resorts: 8,9 millones de direcciones de correo",
+   "bajada": "La banda Inception difundió nombres, fechas de nacimiento, compras de pases y parte de los números de tarjeta.",
+   "cuerpo": [
+    "La banda de extorsión Inception publicó los datos que robó a Vail Resorts, la dueña de centros de esquí como Vail y Whistler. El servicio Have I Been Pwned confirmó 8,9 millones de direcciones de correo únicas; también hay nombres, fechas de nacimiento, compras del Epic Pass y números parciales de tarjetas. La empresa dice que sus sistemas críticos no se vieron afectados. Quien haya comprado pases desde Argentina puede revisar su correo en haveibeenpwned.com."
+   ],
+   "tipo": "hecho",
+   "fecha_acontecimiento": "2026-12-31",
+   "importancia": 3,
+   "sensible_al_tiempo": true,
+   "verificado_en_dos_fuentes": false,
+   "fuentes": [
+    {
+     "url": "https://bytebrief.ai/article/d3d896b991a5289fa6761c5e79dc9ed842999ae943404e080aa6f5bf0873fc05",
+     "medio": "ByteBrief (resumen de BleepingComputer)",
+     "titulo": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+     "fecha_publicacion": "2026-12-31",
+     "consultado": "2027-01-02T06:20:00-03:00"
+    }
+   ],
+   "incertidumbres": "No se abrió BleepingComputer; los 270 GB que dice tener la banda no están confirmados."
+  }
+ ],
+ "claude_tip": {
+  "titulo": "Decidí antes del lunes qué hacer con el asesor de Claude Code",
+  "donde": "Claude Code",
+  "origen": "Visto en el registro de cambios de Claude y en posts de Tech Frontline (DEV) y Justin McKelvey",
+  "texto": [
+   "Anthropic anunció el 21 de diciembre que el asesor experimental de Claude Code, la función que consulta a un segundo modelo más fuerte en medio de una tarea, se apaga desde el 5 de enero para quienes usan sus planes y su API. Explica que los modelos mejoraron y que la mayoría de las tareas ya no lo necesitan, y que puede volver a encenderse con una variable de entorno.",
+   "Sirve revisarlo ahora porque, si tus scripts usan «--advisor», el lunes van a seguir corriendo pero sin esa segunda opinión, y porque las consultas al asesor cuentan para el límite del plan."
+  ],
+  "pasos": [
+   "Escribí «/advisor» sin nada más para ver si lo tenés activo y con qué modelo.",
+   "Si no lo usás, dejalo así; si querés apagarlo ya, «/advisor off».",
+   "Si lo querés conservar, actualizá a la versión 2.1.353 o posterior, agregá «export CLAUDE_CODE_ENABLE_DEPRECATED_ADVISOR=1» a tu perfil de terminal y reiniciá.",
+   "Como alternativa oficial, pedile a Claude que use un subagente con el modelo más fuerte."
+  ],
+  "fuentes": [
+   {
+    "url": "https://claude.com/changelog/claude-code-advisor-turns-off-by-default",
+    "medio": "Claude (registro de cambios)",
+    "titulo": "The experimental advisor in Claude Code turns off in January",
+    "fecha_publicacion": "2026-12-21",
+    "consultado": "2027-01-02T06:20:00-03:00"
+   },
+   {
+    "url": "https://dev.to/techfrontline/claude-code-advisor-turns-off-jan-5-7-checks-to-keep-it-or-replace-it-1b7b",
+    "medio": "DEV (Tech Frontline)",
+    "titulo": "Claude Code advisor turns off Jan 5: 7 checks to keep it or replace it",
+    "fecha_publicacion": "2026-12-31",
+    "consultado": "2027-01-02T06:20:00-03:00"
+   },
+   {
+    "url": "https://justinmckelvey.com/blog/claude-code-advisor",
+    "medio": "Justin McKelvey",
+    "titulo": "Claude Code Advisor: It Turns Off January 5, 2027",
+    "fecha_publicacion": "2026-12-23",
+    "consultado": "2027-01-02T06:20:00-03:00"
+   }
+  ]
+ },
+ "glosario": [
+  {
+   "termino": "Criptografía de emparejamientos",
+   "definicion": "Variante de la criptografía de curvas elípticas que combina puntos de dos curvas; se usa en algunas firmas y pruebas de conocimiento cero.",
+   "nota_relacionada": "nsa-p256"
+  },
+  {
+   "termino": "Sustrato FC-BGA",
+   "definicion": "Placa de muchas capas sobre la que se monta un chip y que lo conecta con el resto de la electrónica; los de IA son grandes y difíciles de fabricar.",
+   "nota_relacionada": "nvidia-semco"
+  },
+  {
+   "termino": "Aviso WARN",
+   "definicion": "Notificación que la ley de Estados Unidos exige a las empresas grandes con 60 días de anticipación antes de despidos masivos.",
+   "nota_relacionada": "broadcom-vanta"
+  }
+ ],
+ "fe_de_erratas": []
+}
